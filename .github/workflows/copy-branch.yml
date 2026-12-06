@@ -1,76 +1,43 @@
-# Copies a branch from another (public) repository into this repository,
-# as an exact mirror: the target branch is force-pushed to match the source.
-#
-# Setup:
-#   1. Edit the three defaults under `env:` below (or pass them as inputs
-#      when running the workflow by hand from the Actions tab).
-#   2. Optional: add a repository secret named SYNC_TOKEN (a personal access
-#      token with Contents: read/write, plus Workflows: read/write if the
-#      source branch contains .github/workflows files). Without it the
-#      built-in GITHUB_TOKEN is used, which cannot push workflow files.
-#   3. Optional: uncomment the `schedule:` block to run it daily.
-
-name: Copy branch from another repo
+name: Auto-sync upstream README
 
 on:
-  workflow_dispatch:
-    inputs:
-      source_repo:
-        description: "Source repository (owner/name). Blank = default below."
-        required: false
-      source_branch:
-        description: "Branch to copy from the source. Blank = default below."
-        required: false
-      target_branch:
-        description: "Branch to overwrite in this repo. Blank = default below."
-        required: false
   schedule:
-     - cron: "0 * * * *" # daily at 00:00 UTC
-
-env:
-  DEFAULT_SOURCE_REPO: "OWNER/REPO"   # <- change me
-  DEFAULT_SOURCE_BRANCH: "main"       # <- change me
-  DEFAULT_TARGET_BRANCH: "mirror"     # <- change me (never this repo's default branch)
+    - cron: "*/30 * * * *"
+  push:
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: copy-branch
+  group: auto-sync-upstream-readme
   cancel-in-progress: false
 
 jobs:
-  copy:
+  sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Copy source branch to target branch
-        env:
-          SOURCE_REPO: ${{ inputs.source_repo || env.DEFAULT_SOURCE_REPO }}
-          SOURCE_BRANCH: ${{ inputs.source_branch || env.DEFAULT_SOURCE_BRANCH }}
-          TARGET_BRANCH: ${{ inputs.target_branch || env.DEFAULT_TARGET_BRANCH }}
-          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
-          THIS_REPO: ${{ github.repository }}
-          PUSH_TOKEN: ${{ secrets.SYNC_TOKEN || github.token }}
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download upstream README
         run: |
-          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/PuteraPerlis74/Tv/blob/25905c6eb9c56a7887e865c8bfd058b2c84055bc/MYTV.m3u \
+            --output MYTV.m3u
 
-          if [ "$SOURCE_REPO" = "OWNER/REPO" ] || [ -z "$SOURCE_REPO" ]; then
-            echo "::error::Set DEFAULT_SOURCE_REPO in the workflow or pass source_repo."
-            exit 1
+      - name: Commit and push only if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- MYTV.m3u; then
+            echo "No changes."
+            exit 0
           fi
-          if [ "$TARGET_BRANCH" = "$DEFAULT_BRANCH" ]; then
-            echo "::error::Refusing to overwrite '$DEFAULT_BRANCH': it holds this workflow and would delete it."
-            exit 1
-          fi
 
-          echo "Copying $SOURCE_REPO@$SOURCE_BRANCH -> $THIS_REPO@$TARGET_BRANCH"
-
-          git init -q mirror
-          cd mirror
-          git fetch --no-tags "https://github.com/${SOURCE_REPO}.git" \
-            "+refs/heads/${SOURCE_BRANCH}:refs/remotes/source/${SOURCE_BRANCH}"
-          git push --force \
-            "https://x-access-token:${PUSH_TOKEN}@github.com/${THIS_REPO}.git" \
-            "refs/remotes/source/${SOURCE_BRANCH}:refs/heads/${TARGET_BRANCH}"
-
-          echo "Done: $TARGET_BRANCH now matches $SOURCE_REPO@$SOURCE_BRANCH ($(git rev-parse --short "refs/remotes/source/${SOURCE_BRANCH}"))."
+          git add MYTV.m3u
+          git commit -m "Sync MYTV.m3u"
+          git push origin main
