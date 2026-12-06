@@ -3,8 +3,8 @@ name: Auto-sync upstream README
 on:
   schedule:
     - cron: "*/30 * * * *"
-  push:
   workflow_dispatch:
+  push:
 
 permissions:
   contents: write
@@ -17,27 +17,37 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out destination repository
+        uses: actions/checkout@v4
         with:
           ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
 
       - name: Download upstream README
         run: |
+          set -euo pipefail
           curl --fail --silent --show-error --location --retry 3 \
-            https://github.com/PuteraPerlis74/Tv/blob/25905c6eb9c56a7887e865c8bfd058b2c84055bc/MYTV.m3u \
+            "https://github.com/PuteraPerlis74/Tv/blob/25905c6eb9c56a7887e865c8bfd058b2c84055bc/MYTV.m3u" \
             --output MYTV.m3u
 
-      - name: Commit and push only if changed
+      - name: Commit and push if changed
         run: |
+          set -euo pipefail
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet -- MYTV.m3u; then
-            echo "No changes."
+          if [ -z "$(git status --porcelain -- MYTV.m3u)" ]; then
+            echo "source is unchanged."
             exit 0
           fi
 
-          git add MYTV.m3u
-          git commit -m "Sync MYTV.m3u"
+          git add -- MYTV.m3u
+          git diff --cached --quiet -- MYTV.m3u && {
+            echo "source is unchanged."
+            exit 0
+          }
+
+          git commit -m "Sync source from target"
           git push origin main
