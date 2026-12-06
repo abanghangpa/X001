@@ -24,8 +24,8 @@ on:
       target_branch:
         description: "Branch to overwrite in this repo. Blank = default below."
         required: false
-  # schedule:
-  #   - cron: "0 0 * * *" # daily at 00:00 UTC
+  schedule:
+     - cron: "0 * * * *" # daily at 00:00 UTC
 
 env:
   DEFAULT_SOURCE_REPO: "OWNER/REPO"   # <- change me
