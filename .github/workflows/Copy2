@@ -1,4 +1,4 @@
-name: Auto-sync upstream README
+ifname: Auto-sync upstream README
 
 on:
   schedule:
@@ -28,7 +28,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --location --retry 3 \
-            "https://github.com/ipmirti68/-p/blob/main/MIRTI_TV.m3u" \
+            "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/MIRTI_TV.m3u" \
             --output ip2.m3u
 
       - name: Commit and push if changed
