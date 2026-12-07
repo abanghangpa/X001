@@ -38,13 +38,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if [ -z "$(git status --porcelain -- MIRTI_TV.m3u)" ]; then
+          if [ -z "$(git status --porcelain -- ip2.m3u)" ]; then
             echo "source is unchanged."
             exit 0
           fi
 
-          git add -- MIRTI_TV.m3u
-          git diff --cached --quiet -- MIRTI_TV.m3u && {
+          git add -- ip2.m3u
+          git diff --cached --quiet -- ip2.m3u && {
             echo "source is unchanged."
             exit 0
           }
