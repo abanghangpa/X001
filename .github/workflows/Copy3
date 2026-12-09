@@ -1,0 +1,53 @@
+name: Auto-sync upstream README
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-sync-upstream-readme
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Download upstream README
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u" \
+            --output ip3.m3u8
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -z "$(git status --porcelain -- ip3.m3u8)" ]; then
+            echo "source is unchanged."
+            exit 0
+          fi
+
+          git add -- ip3.m3u8
+          git diff --cached --quiet -- ip3.m3u8 && {
+            echo "source is unchanged."
+            exit 0
+          }
+
+          git commit -m "Sync source from target"
+          git push origin main
