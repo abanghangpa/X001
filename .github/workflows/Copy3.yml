@@ -29,7 +29,7 @@ jobs:
           set -euo pipefail
           curl --fail --silent --show-error --location --retry 3 \
             "https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u" \
-            --output ip3.m3u8
+            --output ip3.m3u
 
       - name: Commit and push if changed
         run: |
@@ -38,13 +38,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if [ -z "$(git status --porcelain -- ip3.m3u8)" ]; then
+          if [ -z "$(git status --porcelain -- ip3.m3u)" ]; then
             echo "source is unchanged."
             exit 0
           fi
 
-          git add -- ip3.m3u8
-          git diff --cached --quiet -- ip3.m3u8 && {
+          git add -- ip3.m3u
+          git diff --cached --quiet -- ip3.m3u && {
             echo "source is unchanged."
             exit 0
           }
