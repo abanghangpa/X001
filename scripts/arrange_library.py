@@ -74,7 +74,7 @@ MIN_CHANNELS = 20
 
 # sidebar order: the folders people open most come first
 TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
-             "News", "Sports", "Events", "Movies & Series", "Entertainment", "Kids",
+             "News", "Sports", "Events", "Movies & Series", "Entertainment", "Kids", "Anime",
              "Music & Radio", "Documentary & Science", "True Crime", "Religion & Lifestyle",
              "Chinese", "Indian", "Korean", "International", "Spanish-language",
              "Other"]
@@ -121,7 +121,7 @@ GUESS_GROUP = [
                 "soccer", "football", "futbol", "nba", "nfl", "nhl", "mlb", "ncaa", "ufc", "aew", "wwe",
                 "wrestling", "fighting", "boxing", "mma", "f1", "motogp", "nascar", "cricket", "rugby"]),
     ("Music & Radio", ["radio", "audio", "music", "fm", "music videos"]),
-    ("Entertainment", ["anime", "animax", "aniplus", "crunchyroll"]),
+    ("Anime", ["anime", "animax", "aniplus", "crunchyroll", "hidive"]),
     ("Kids", ["kids", "kid", "children", "cartoons", "cartoon", "animation", "family"]),
     ("News", ["news", "berita", "weather", "business"]),
     ("Sports", ["sports", "sport", "sukan", "olahraga"]),
@@ -145,7 +145,7 @@ GUESS_GROUP = [
 ]
 GUESS_NAME = [
     ("Music & Radio", ["radio", "fm", "mtv", "music", "hits", "karaoke", "concert"]),
-    ("Entertainment", ["anime", "animax", "aniplus", "crunchyroll"]),
+    ("Anime", ["anime", "animax", "aniplus", "crunchyroll", "hidive"]),
     ("Kids", ["kids", "cartoon", "cartoonito", "nick", "nickelodeon", "nick jr", "disney junior",
               "disney channel", "cbeebies", "boomerang", "baby tv", "babytv", "cocomelon", "duck tv",
               "da vinci", "junior"]),
