@@ -85,10 +85,11 @@ jobs:
             python3 -I scripts/arrange_library.py \
               --map scripts/arrange_map.csv \
               --out TV.m3u \
+              --provenance TV.provenance.json \
               *.m3u *.m3u8
 
             if [ -z "$(git status --porcelain -- TV.m3u TV.provenance.json $SETTINGS)" ]; then
-              echo "TV.m3u is unchanged."
+              echo "TV.m3u, provenance manifest, and arrangement settings are unchanged."
               exit 0
             fi
 
