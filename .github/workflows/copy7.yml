@@ -1,10 +1,13 @@
-name: Auto-sync upstream README
+name: Sync FootOnSat (ip7)
 
 on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
+    paths:
+      - "scripts/normalise_footonsat.py"
+      - ".github/workflows/copy7.yml"
 
 permissions:
   contents: write
@@ -12,6 +15,10 @@ permissions:
 concurrency:
   group: auto-sync-upstream-readme
   cancel-in-progress: false
+
+env:
+  # pinned commit of the source list, same as before
+  SOURCE_URL: https://raw.githubusercontent.com/BuiCong1403/BuiCong1403/1b1ac4a6cd0e1a9c51813373233486ad3b10b28a/footonsat.m3u
 
 jobs:
   sync:
@@ -24,12 +31,20 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 1
 
-      - name: Download upstream README
+      - name: Download the match list
         run: |
           set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/in"
           curl --fail --silent --show-error --location --retry 3 \
-            "https://raw.githubusercontent.com/BuiCong1403/BuiCong1403/1b1ac4a6cd0e1a9c51813373233486ad3b10b28a/footonsat.m3u" \
-            --output ip7.m3u
+            "$SOURCE_URL" --output "$RUNNER_TEMP/in/footonsat.m3u"
+
+      - name: Clean it up into ip7.m3u
+        # stops with an error, and leaves ip7.m3u as it was, when the result doesn't look right
+        run: |
+          set -euo pipefail
+          python3 -I scripts/normalise_footonsat.py \
+            --in  "$RUNNER_TEMP/in/footonsat.m3u" \
+            --out ip7.m3u
 
       - name: Commit and push if changed
         run: |
@@ -39,15 +54,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           if [ -z "$(git status --porcelain -- ip7.m3u)" ]; then
-            echo "source is unchanged."
+            echo "ip7.m3u is unchanged."
             exit 0
           fi
 
           git add -- ip7.m3u
-          git diff --cached --quiet -- ip7.m3u && {
-            echo "source is unchanged."
-            exit 0
-          }
-
-          git commit -m "Sync source from target"
+          git commit -m "Sync FootOnSat (cleaned)"
           git push origin main
