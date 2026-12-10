@@ -280,11 +280,65 @@ def link_key(url):
     return host + rest.rstrip("/")
 
 
+# Sidebar order actually used: arrange_layout.csv's order first, then TOP_ORDER for the rest.
+FOLDER_ORDER = list(TOP_ORDER)
+
+
 def sort_key(top, sub, name):
     def pos(order, v):
         return order.index(v) if v in order else len(order)
-    return (pos(TOP_ORDER, top), pos(EVENT_SUB_ORDER, sub) if top == "Events" else 0,
+    return (pos(FOLDER_ORDER, top), pos(EVENT_SUB_ORDER, sub) if top == "Events" else 0,
             sub, name_key(name), name)
+
+
+def _csv_rows(path):
+    """Rows of a settings CSV, '#' comment lines and blank lines skipped."""
+    if not path or not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
+        lines = [l for l in f if l.strip() and not l.lstrip().startswith("#")]
+    return list(csv.DictReader(lines))
+
+
+def load_layout(path):
+    """arrange_layout.csv -> ({folder: shown folder}, [shown folders in sidebar order]).
+
+    'folder' is what the rules give: a whole folder ("Malaysia TV · Sooka") or a top folder
+    ("Events", which then covers all its sub-folders, flattened into 'shown'). The sidebar
+    order is the order in which the 'shown' folders first appear in the file."""
+    mapping, order = {}, []
+    for row in _csv_rows(path):
+        src = (row.get("folder") or "").strip()
+        dst = (row.get("shown") or "").strip()
+        if not dst:
+            continue
+        if src:  # an empty 'folder' only gives 'shown' its place in the order
+            mapping[src] = dst
+        top = dst.split(" · ")[0]
+        if top not in order:
+            order.append(top)
+    return mapping, order
+
+
+def load_overrides(path):
+    """arrange_overrides.csv -> {(link key, name): folder}; folder '-' drops the channel."""
+    out = {}
+    for row in _csv_rows(path):
+        link = (row.get("link") or "").strip()
+        name = (row.get("name") or "").strip()
+        folder = (row.get("folder") or "").strip()
+        if link and name and folder:
+            out[(link, name)] = folder
+    return out
+
+
+def shown_folder(layout, top, sub):
+    """The folder a row shows in after arrange_layout.csv: (top, sub)."""
+    full = top + (" · " + sub if sub else "")
+    dst = layout.get(full) or layout.get(top)
+    if not dst:
+        return top, sub
+    return tuple(dst.split(" · ", 1)) if " · " in dst else (dst, "")
 
 
 def main():
@@ -293,10 +347,18 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--min-channels", type=int, default=MIN_CHANNELS,
                     help="refuse to write fewer than this many channels (default %(default)s)")
+    ap.add_argument("--layout", help="folder merges and sidebar order "
+                    "(default: arrange_layout.csv next to --map, if there)")
+    ap.add_argument("--overrides", help="channels placed by hand "
+                    "(default: arrange_overrides.csv next to --map, if there)")
     ap.add_argument("files", nargs="+")
     a = ap.parse_args()
 
     rules = load_rules(a.map)
+    here = os.path.dirname(os.path.abspath(a.map))
+    layout, layout_order = load_layout(a.layout or os.path.join(here, "arrange_layout.csv"))
+    overrides = load_overrides(a.overrides or os.path.join(here, "arrange_overrides.csv"))
+    FOLDER_ORDER[:] = layout_order + [t for t in TOP_ORDER if t not in layout_order]
     out_real = os.path.realpath(a.out)
     out_name = os.path.basename(out_real)
     # never eat our own output (nor another copy of it under the same name)
@@ -347,9 +409,21 @@ def main():
                         top, sub = genre, ""
                 if top == "Events" and not sub:
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
-                attrs["group-title"] = top + (" · " + sub if sub else "")
 
             url = e["url"]
+            # your own arrangement on top of the rules: folders merged or renamed, then
+            # channels you placed (or removed) by hand
+            top, sub = shown_folder(layout, top, sub)
+            placed = overrides.get((link_key(url), name))
+            if placed == DROP:
+                dropped["removed by hand (arrange_overrides.csv)"] += 1
+                continue
+            if placed:
+                top, sub = tuple(placed.split(" · ", 1)) if " · " in placed else (placed, "")
+            attrs["group-title"] = top + (" · " + sub if sub else "")
+            if top not in FOLDER_ORDER:
+                FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
+                                    len(FOLDER_ORDER), top)
             if keep_copies:
                 # a match guide repeats a channel under every match it airs: keep those
                 key = ("keep", attrs["group-title"], link_key(url))

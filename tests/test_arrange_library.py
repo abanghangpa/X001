@@ -20,6 +20,7 @@ _spec = importlib.util.spec_from_file_location(
 al = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(al)
 
+NO_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "no-such-settings.csv")  # plain rules only
 MAP = os.path.join(REPO, "scripts", "arrange_map.csv")
 
 
@@ -207,7 +208,7 @@ class MainIntegrationTest(unittest.TestCase):
         out = os.path.join(self.dir, "TV.m3u")
 
         old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, "--min-channels", "5",
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "5",
                     my, pl, ip2, ip4, ip8, ip7, out]  # the output among inputs: must be skipped
         try:
             with contextlib.redirect_stdout(io.StringIO()):
@@ -264,7 +265,7 @@ class MainIntegrationTest(unittest.TestCase):
             + self._entry("BRAND NEW GROUP", "Fresh TV", "http://y/fresh.m3u8"))
         out = os.path.join(self.dir, "TV.m3u")
         old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, "--min-channels", "5", my, new]
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "5", my, new]
         try:
             with contextlib.redirect_stdout(io.StringIO()):
                 al.main()
@@ -279,7 +280,7 @@ class MainIntegrationTest(unittest.TestCase):
         out = os.path.join(self.dir, "TV.m3u")
         self._write("TV.m3u", "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n")
         old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, out]
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, out]
         try:
             with self.assertRaises(SystemExit):
                 with contextlib.redirect_stdout(io.StringIO()):
@@ -294,7 +295,7 @@ class MainIntegrationTest(unittest.TestCase):
         out = os.path.join(self.dir, "TV.m3u")
         self._write("TV.m3u", "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n")
         old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, tiny]
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, tiny]
         try:
             with self.assertRaises(SystemExit):
                 with contextlib.redirect_stdout(io.StringIO()):
