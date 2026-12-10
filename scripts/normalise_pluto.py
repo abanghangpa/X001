@@ -70,20 +70,25 @@ def name_key(s):
 
 
 def parse_m3u(text):
-    """-> (header line, [entry]); entry = {'extinf', 'opts': [lines], 'url'}"""
+    """-> (header line, [entry]); entry = {'extinf', 'opts': [lines], 'url'}
+
+    Tolerates tags missing their leading '#' (some sources write 'EXTINF:' or
+    'EXTVLCOPT:' bare); the option lines are normalised back to '#…' on output.
+    """
     header = "#EXTM3U"
     entries, cur_inf, opts = [], None, []
+    tag = re.compile(r"^(EXTINF|EXTVLCOPT|KODIPROP|EXTGRP|EXT-X-)", re.IGNORECASE)
     for raw in text.splitlines():
         line = raw.strip()
         if not line:
             continue
-        if line.upper().startswith("#EXTM3U"):
-            header = line
-        elif line.upper().startswith("#EXTINF"):
+        if re.match(r"^#?EXTM3U", line, re.IGNORECASE):
+            header = line if line.startswith("#") else "#" + line
+        elif re.match(r"^#?EXTINF", line, re.IGNORECASE):
             cur_inf, opts = line, []
-        elif line.startswith("#"):
+        elif line.startswith("#") or tag.match(line):
             if cur_inf is not None:
-                opts.append(line)
+                opts.append(line if line.startswith("#") else "#" + line)
         elif cur_inf is not None:
             entries.append({"extinf": cur_inf, "opts": opts, "url": line})
             cur_inf, opts = None, []

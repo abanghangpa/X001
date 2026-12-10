@@ -1,0 +1,59 @@
+# Arrangement rules for TV.m3u (the one library).
+# Columns: source file (or * for any), regex matched against the channel's group, target folder.
+# First match wins. Target "Folder · Sub" is the app's two-level folder form (Library.SEP).
+# A target of "-" drops the row. Targets under "Events" get a sport sub-folder from the keywords
+# in arrange_library.py (EVENT_KEYWORDS). Group "*" rows fall through to the name rules there.
+# "=KEEP" passes the group through as it is; "=MATCH" turns a match guide's "<Folder> · <when> |
+# <match>" groups into Events · Football rows named "<match> | <channel> (<when>)".
+# A group no rule matches is not lost: it shows under "Other · <file>" (e.g. Other · ip9) until
+# a rule here gives it a proper folder.
+#
+source,group_pattern,target
+*,^Pluto TV US · ,=KEEP
+*,^FootOnSat · ,=MATCH
+*,^1 Pix Media$,-
+*,^$,-
+
+# ── radio blocks first, so they never fall into a country folder ──
+*,AUDIO,Music & Radio
+*,^ASTRO AUDIO$,Music & Radio
+
+# ── MYTV.m3u: regional live TV, brand blocks ──
+MYTV.m3u,^MALAYSIA,Malaysia TV
+MYTV.m3u,^SOOKA,Malaysia TV · Sooka
+MYTV.m3u,^INDONESIA,Indonesia TV
+MYTV.m3u,^SINGAPURA,Singapore & Brunei
+MYTV.m3u,^BRUNEI,Singapore & Brunei
+MYTV.m3u,^THAILAND,Thailand
+MYTV.m3u,^CHINESE,International · Chinese
+MYTV.m3u,^KOREA,International · Korean
+MYTV.m3u,^INDIAN,International · Indian
+MYTV.m3u,^RTM SPECIAL,Malaysia TV · RTM Special
+MYTV.m3u,^KIDS,Kids
+MYTV.m3u,^NEWS,News
+MYTV.m3u,^DOCUMENTARY,Movies & Series
+MYTV.m3u,^MOVIES,Movies & Series
+MYTV.m3u,^SPORTS,Sports
+MYTV.m3u,^LIFESTYLE,Religion & Lifestyle
+MYTV.m3u,^RELIGI,Religion & Lifestyle
+
+# ── ip2.m3u8: US/international channels + live events ──
+ip2.m3u8,^TV$,International
+ip2.m3u8,^Live Events$,Events
+
+# ── ip3–ip6: event feeds, by sport ──
+ip3.m3u,.*,Events
+ip4.m3u,^SOCCER,Events
+ip4.m3u,^NBA,Events
+ip4.m3u,^FIGHTING,Events
+ip4.m3u,^NHL,Events
+ip4.m3u,^OTHER,Events
+ip5.m3u,.*,Events
+ip6.m3u,.*,Events
+
+# ── playlist.m3u: curated Malaysian free-to-air ──
+playlist.m3u,^News,News
+playlist.m3u,^Culture,News
+playlist.m3u,^Business,News
+playlist.m3u,^Education,Kids
+playlist.m3u,.*,Malaysia TV
