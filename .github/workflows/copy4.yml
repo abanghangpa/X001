@@ -31,6 +31,9 @@ jobs:
             "https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/roxiestreams.m3u" \
             --output ip4.m3u
 
+      - name: Drop watermark rows (1 Pix Media)
+        run: python3 -I scripts/drop_watermark.py ip4.m3u
+
       - name: Commit and push if changed
         run: |
           set -euo pipefail
