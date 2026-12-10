@@ -1,10 +1,17 @@
 name: Arrange library (TV.m3u)
 
 # Turns the mirrored lists into the one arranged library the app plays.
-# Same pattern as copy8: download/mirror happens in the copyN workflows,
-# this runs the clean-up, refuses bad results, and commits only on change.
+# The sync workflows download/mirror each list; this runs straight after any of
+# them finishes (and every 30 minutes as a backstop), refuses bad results, and
+# commits only when TV.m3u changes.
 
 on:
+  workflow_run:
+    workflows:
+      - "Auto-sync upstream README"   # Copy2/3/4/5/6 and copy-branch (MYTV)
+      - "Sync FootOnSat (ip7)"
+      - "Sync Pluto TV US (ip8)"
+    types: [completed]
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
@@ -23,12 +30,15 @@ permissions:
   contents: write
 
 concurrency:
-  # shared with the copyN workflows, so arranging never races a mirror commit
-  group: auto-sync-upstream-readme
+  # its own queue: joining the sync workflows' queue would push their waiting runs out.
+  # Only the newest waiting rebuild is kept, which is the one that sees the latest lists.
+  group: arrange-library
   cancel-in-progress: false
 
 jobs:
   arrange:
+    # after a sync, only when it succeeded (a failed sync changed nothing)
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Check out destination repository
@@ -38,28 +48,37 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 1
 
-      - name: Arrange every list into TV.m3u
-        # stops with an error, and leaves TV.m3u as it was, when the result doesn't look right.
-        # The script skips TV.m3u itself among the inputs, so it never eats its own output.
-        run: |
-          set -euo pipefail
-          python3 -I scripts/arrange_library.py \
-            --map scripts/arrange_map.csv \
-            --out TV.m3u \
-            *.m3u *.m3u8
-
-      - name: Commit and push if changed
+      - name: Arrange every list into TV.m3u and push if changed
+        # The script stops with an error, and leaves TV.m3u as it was, when the result doesn't
+        # look right. It skips TV.m3u itself among the inputs. A sync may push to main while
+        # this runs: then start again from the new main (only this workflow writes TV.m3u).
         run: |
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if [ -z "$(git status --porcelain -- TV.m3u)" ]; then
-            echo "TV.m3u is unchanged."
-            exit 0
-          fi
+          for attempt in 1 2 3 4 5; do
+            python3 -I scripts/arrange_library.py \
+              --map scripts/arrange_map.csv \
+              --out TV.m3u \
+              *.m3u *.m3u8
 
-          git add -- TV.m3u
-          git commit -m "Arrange library (refreshed)"
-          git push origin main
+            if [ -z "$(git status --porcelain -- TV.m3u)" ]; then
+              echo "TV.m3u is unchanged."
+              exit 0
+            fi
+
+            git add -- TV.m3u
+            git commit -q -m "Arrange library (refreshed)"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            echo "main moved on (a sync pushed); rebuilding from the new main (attempt $attempt)"
+            git fetch -q --depth=1 origin main
+            git reset -q --hard origin/main
+            sleep $((attempt * 5))
+          done
+          echo "could not push TV.m3u after 5 attempts" >&2
+          exit 1
