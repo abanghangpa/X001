@@ -108,23 +108,23 @@ ip9.m3u,^(Our Radio|World Radio|Borneo Radio|RTM Radio|Web Radio|Media Prima Rad
 ip10.m3u,^Astro$,Malaysia TV
 ip10.m3u,^Indian$,Indian
 ip10.m3u,^Chinese$,Chinese
-ip10.m3u,^Asian Favorites$,Malaysia TV,^\\s*\\d*\\s*Astro Daebak$
-ip10.m3u,^Asian Favorites$,Korean,^\\s*\\d*\\s*(KBS World HD|tvN HD)$
-ip10.m3u,^Asian Favorites$,News,^\\s*\\d*\\s*NHK World Japan$
+ip10.m3u,^Asian Favorites$,Malaysia TV,^\s*\d*\s*Astro Daebak$
+ip10.m3u,^Asian Favorites$,Korean,^\s*\d*\s*(KBS World HD|tvN HD)$
+ip10.m3u,^Asian Favorites$,News,^\s*\d*\s*NHK World Japan$
 ip10.m3u,^Asian Favorites$,International
-ip10.m3u,^Movies$,Malaysia TV,^\\s*\\d*\\s*(HITS MOVIES HD|Astro Boo|Astro Showcase)$
-ip10.m3u,^Movies$,Korean,^\\s*\\d*\\s*tvN Movies HD$
+ip10.m3u,^Movies$,Malaysia TV,^\s*\d*\s*(HITS MOVIES HD|Astro Boo|Astro Showcase)$
+ip10.m3u,^Movies$,Korean,^\s*\d*\s*tvN Movies HD$
 ip10.m3u,^Movies$,Movies & Series
-ip10.m3u,^News & Documentary$,Malaysia TV,^\\s*\\d*\\s*(Astro Awani HD|Bernama TV|Berita RTM)$
-ip10.m3u,^News & Documentary$,News,^\\s*\\d*\\s*(CGTN HD|CNN HD|BBC News HD|Al Jazeera English HD|CNA HD|CNBC HD|DW English|Sky News HD)
-ip10.m3u,^News & Documentary$,Documentary & Science,^\\s*\\d*\\s*(Love Nature|Discovery Asia|BBC Earth|History|Global Trekker|Animal Planet)
+ip10.m3u,^News & Documentary$,Malaysia TV,^\s*\d*\s*(Astro Awani HD|Bernama TV|Berita RTM)$
+ip10.m3u,^News & Documentary$,News,^\s*\d*\s*(CGTN HD|CNN HD|BBC News HD|Al Jazeera English HD|CNA HD|CNBC HD|DW English|Sky News HD)
+ip10.m3u,^News & Documentary$,Documentary & Science,^\s*\d*\s*(Love Nature|Discovery Asia|BBC Earth|History|Global Trekker|Animal Planet)
 ip10.m3u,^News & Documentary$,Documentary & Science
-ip10.m3u,^Kids$,Malaysia TV,^\\s*\\d*\\s*(Astro Tutor TV|Astro Ceria)
+ip10.m3u,^Kids$,Malaysia TV,^\s*\d*\s*(Astro Tutor TV|Astro Ceria)
 ip10.m3u,^Kids$,Kids
-ip10.m3u,^Variety$,Religion & Lifestyle,^\\s*\\d*\\s*(Lifetime HD|TLC HD|HGTV HD|Food Network)
-ip10.m3u,^Variety$,Documentary & Science,^\\s*\\d*\\s*DMAX$
+ip10.m3u,^Variety$,Religion & Lifestyle,^\s*\d*\s*(Lifetime HD|TLC HD|HGTV HD|Food Network)
+ip10.m3u,^Variety$,Documentary & Science,^\s*\d*\s*DMAX$
 ip10.m3u,^Variety$,Entertainment
-ip10.m3u,^Sports$,Malaysia TV,^\\s*\\d*\\s*(Astro |beIN SPORTS|Unifi Sports)
+ip10.m3u,^Sports$,Malaysia TV,^\s*\d*\s*(Astro |beIN SPORTS|Unifi Sports)
 ip10.m3u,^Sports$,Sports
 ip10.m3u,^PPV$,Malaysia TV
 ip10.m3u,^Mediacorp SG$,Singapore & Brunei
