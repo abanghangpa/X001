@@ -475,8 +475,8 @@ def main():
             attrs.pop("x-src", None)
             attrs["x-src"] = source
             rec["disposition"] = "retained_in_master"
-            rec["output_name"] = name
-            rec["output_group"] = attrs["group-title"]
+            rec["output_name"] = _provenance._safe_label(name)
+            rec["output_group"] = _provenance._safe_label(attrs["group-title"])
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
