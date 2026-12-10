@@ -1,0 +1,96 @@
+name: Copy target and exclude existing Test1 data
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "Test1.txt"
+      - ".github/workflows/Copy10.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copy10-exclude-test1
+  cancel-in-progress: false
+
+env:
+  # Replace this placeholder with the raw URL of the file to copy.
+  SOURCE_URL: https://raw.githubusercontent.com/OWNER/REPOSITORY/refs/heads/BRANCH/PATH/FILE.txt
+  REFERENCE_FILE: Test1.txt
+  OUTPUT_FILE: test2.txt
+
+jobs:
+  copy-and-filter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Download target file
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/input"
+          curl --fail --silent --show-error --location --retry 3 \
+            "$SOURCE_URL" \
+            --output "$RUNNER_TEMP/input/source.txt"
+
+          test -s "$RUNNER_TEMP/input/source.txt"
+          test -f "$REFERENCE_FILE"
+
+      - name: Keep only data not present in Test1.txt
+        run: |
+          set -euo pipefail
+          python3 -I - <<'PY'
+          from pathlib import Path
+          import os
+
+          source_path = Path(os.environ["RUNNER_TEMP"]) / "input" / "source.txt"
+          reference_path = Path(os.environ["REFERENCE_FILE"])
+          output_path = Path(os.environ["OUTPUT_FILE"])
+
+          # Compare complete lines, ignoring only line-ending differences.
+          # Preserve source order and original text for every retained line.
+          reference = {
+              line.rstrip("\\r\\n")
+              for line in reference_path.read_text(encoding="utf-8-sig").splitlines()
+              if line.rstrip("\\r\\n")
+          }
+
+          source_lines = source_path.read_text(encoding="utf-8-sig").splitlines(keepends=True)
+          new_lines = [
+              line for line in source_lines
+              if line.rstrip("\\r\\n") and line.rstrip("\\r\\n") not in reference
+          ]
+
+          output_path.write_text("".join(new_lines), encoding="utf-8")
+          print(f"Reference entries: {len(reference)}")
+          print(f"New entries written: {len(new_lines)}")
+          PY
+
+      - name: Commit and push if output changed
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -z "$(git status --porcelain -- "$OUTPUT_FILE")" ]; then
+            echo "Output is unchanged."
+            exit 0
+          fi
+
+          git add -- "$OUTPUT_FILE"
+          git diff --cached --quiet -- "$OUTPUT_FILE" && {
+            echo "Output is unchanged."
+            exit 0
+          }
+
+          git commit -m "Update filtered target data"
+          git push origin main
