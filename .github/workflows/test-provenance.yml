@@ -27,3 +27,32 @@ jobs:
         run: python -m py_compile scripts/arrange_library.py scripts/playlist_provenance.py
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
+
+      - name: Build read-only provenance preview from current playlists
+        run: |
+          python -I scripts/arrange_library.py \
+            --map scripts/arrange_map.csv \
+            --out "$RUNNER_TEMP/TV.m3u" \
+            --provenance "$RUNNER_TEMP/TV.provenance.json" \
+            --min-channels 20 \
+            *.m3u *.m3u8
+          python - <<'PY'
+          import json, os
+          path = os.path.join(os.environ["RUNNER_TEMP"], "TV.provenance.json")
+          with open(path, encoding="utf-8") as handle:
+              data = json.load(handle)
+          print(json.dumps(data["summary"], ensure_ascii=False, indent=2))
+          with open(path, encoding="utf-8") as handle:
+              manifest_text = handle.read()
+          for marker in ("http://", "https://", "PRIVATE-DRM-KEY"):
+              if marker in manifest_text:
+                  raise SystemExit("Unsafe value found in provenance manifest")
+          PY
+
+      - name: Upload credential-safe provenance preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: playlist-provenance-preview
+          path: \${{ runner.temp }}/TV.provenance.json
+          if-no-files-found: error
+          retention-days: 7
