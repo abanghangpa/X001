@@ -6,8 +6,11 @@ The lists are loaded into abah2jer as a single playlist, so everything shares on
 sidebar. This script gives every channel one home:
 
   * one folder grammar everywhere: "Top" or "Top · Sub" (the app's Library.SEP),
-    tops in a fixed order (Malaysia TV … Music & Radio), Pluto TV US passes through
-    untouched
+    tops in a fixed order (TOP_ORDER): countries first, then one folder per genre
+    (News, Sports, Events, Movies & Series … Spanish-language) shared by every list,
+    then language folders (Chinese, Indian, Korean) and International. Pluto TV US's
+    categories join the genre folders; a channel in a country/language folder whose
+    name plainly names a genre ("Fox Sports 1", "Cinemax", "News24") moves to it
   * one name grammar: tidy spaces/pipes, quality suffixes kept for the app's badges,
     watermark rows ("Brought to you by …") dropped
   * Events land in Events · Football / Basketball / Hockey / Fighting / College
@@ -71,9 +74,26 @@ MIN_CHANNELS = 20
 
 # sidebar order: the folders people open most come first
 TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
-             "International", "News", "Movies & Series", "Sports", "Events",
-             "Kids", "Music & Radio", "Religion & Lifestyle",
-             "Pluto TV US", "Other"]
+             "News", "Sports", "Events", "Movies & Series", "Entertainment", "Kids",
+             "Music & Radio", "Documentary & Science", "True Crime", "Religion & Lifestyle",
+             "Chinese", "Indian", "Korean", "International", "Spanish-language",
+             "Other"]
+
+# Country and language folders hold a place's general channels. A channel whose name says
+# plainly what it is ("… News", "… Sports", Cinemax, Cartoon Network, "… Music") goes to that
+# genre folder instead, so each genre is in one place whichever list it came from. Words that
+# also fit general channels (drama, filem, hijrah) don't move anything. First hit wins.
+PLACE_TOPS = {"Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
+              "Chinese", "Indian", "Korean", "International"}
+GENRE_PULL = [
+    ("Sports", ["sport", "sports", "golf", "tennis", "racing", "floracing", "nba tv", "nfl network",
+                "nhl network", "mlb network", "espn", "bein", "eurosport", "dazn", "willow", "spotv"]),
+    ("News", ["news", "bloomberg", "france 24", "nhk world", "cnbc", "cnn", "al jazeera", "euronews",
+              "dw", "sky news"]),
+    ("Movies & Series", ["movie", "movies", "cinema", "cinemax"]),
+    ("Kids", ["cartoon network", "pbs kids", "nickelodeon", "nick jr", "disney junior", "kids"]),
+    ("Music & Radio", ["music", "mtv"]),
+]
 
 # sub-folder order inside Events (checked top to bottom; first hit wins)
 EVENT_KEYWORDS = [
@@ -106,14 +126,21 @@ GUESS_GROUP = [
     ("Sports", ["sports", "sport", "sukan", "olahraga"]),
     ("Religion & Lifestyle", ["religion", "religious", "religi", "islam", "islamic", "agama", "quran",
                               "christian", "gospel", "lifestyle", "travel", "food", "cooking", "home"]),
+    ("Documentary & Science", ["documentary", "documentaries", "science", "dokumentari", "nature"]),
+    ("True Crime", ["true crime", "crime"]),
+    ("Spanish-language", ["en español", "español", "espanol", "spanish", "latino", "latin"]),
     ("Movies & Series", ["movies", "movie", "films", "film", "cinema", "series", "drama", "dramas",
-                         "entertainment", "documentary", "documentaries", "hiburan", "filem"]),
+                         "filem"]),
+    ("Entertainment", ["entertainment", "hiburan", "variety", "reality", "comedy"]),
     ("Malaysia TV", ["malaysia", "my", "astro", "rtm", "unifi", "sooka"]),
     ("Indonesia TV", ["indonesia", "id", "indo"]),
     ("Singapore & Brunei", ["singapore", "singapura", "sg", "brunei", "bn", "mediacorp"]),
     ("Thailand", ["thailand", "thai", "th"]),
-    ("International", ["international", "world", "usa", "us", "uk", "english", "global", "chinese",
-                       "korea", "korean", "india", "indian", "arabic", "philippines", "vietnam"]),
+    ("Chinese", ["chinese", "china", "cina", "mandarin", "cantonese", "hk", "hong kong", "taiwan"]),
+    ("Indian", ["indian", "india", "tamil", "hindi", "telugu", "malayalam", "bollywood"]),
+    ("Korean", ["korean", "korea", "kdrama", "k drama"]),
+    ("International", ["international", "world", "usa", "us", "uk", "english", "global", "arabic",
+                       "philippines", "vietnam"]),
 ]
 GUESS_NAME = [
     ("Music & Radio", ["radio", "fm", "mtv", "music", "hits", "karaoke", "concert"]),
@@ -128,9 +155,11 @@ GUESS_NAME = [
                 "nba tv", "nfl network", "wwe", "ufc", "motorsport", "racing"]),
     ("Religion & Lifestyle", ["hijrah", "quran", "islam", "islamic", "makkah", "madinah", "god tv",
                               "gospel", "food network", "cooking", "travel", "hgtv", "tlc", "lifestyle"]),
+    ("Documentary & Science", ["documentary", "discovery", "nat geo", "national geographic",
+                               "history", "animal planet", "bbc earth", "science", "smithsonian"]),
+    ("True Crime", ["crime", "true crime", "investigation", "forensic"]),
     ("Movies & Series", ["movie", "movies", "cinema", "cinemax", "hbo", "film", "filem", "series",
-                         "drama", "novela", "sitcom", "documentary", "discovery", "nat geo",
-                         "national geographic", "history", "animal planet", "axn", "warner"]),
+                         "drama", "novela", "sitcom", "axn", "warner"]),
 ]
 _VS = re.compile(r"\s(?:vs\.?|v\.?|x|@)\s", re.IGNORECASE)
 
@@ -142,6 +171,22 @@ def _words(text):
 
 def _hit(words, keys):
     return any(" " + k + " " in words for k in keys)
+
+
+# words that mean the genre even when joined to another (News24, Newsmax, INEWS, SportsNet)
+GENRE_PULL_INSIDE = [("Sports", ["sportsnet", "sports"]), ("News", ["news"])]
+
+
+def genre_pull(name):
+    """The genre folder a channel's name plainly names, or None."""
+    n = _words(name)
+    for folder, keys in GENRE_PULL:
+        if _hit(n, keys):
+            return folder
+    for folder, parts in GENRE_PULL_INSIDE:
+        if any(part in n for part in parts):
+            return folder
+    return None
 
 
 def guess_folder(group, name):
@@ -295,9 +340,11 @@ def main():
             if keep_copies:
                 top, sub = group.split(" · ", 1) if " · " in group else (group, "")
             else:
-                if target == "International" and "news" in name_key(name):
-                    target = "News"  # news channels inside big country groups
                 top, sub = target.split(" · ", 1) if " · " in target else (target, "")
+                if top in PLACE_TOPS:
+                    genre = genre_pull(raw_name)
+                    if genre:  # "Fox Sports 1" in International -> Sports
+                        top, sub = genre, ""
                 if top == "Events" and not sub:
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
                 attrs["group-title"] = top + (" · " + sub if sub else "")
