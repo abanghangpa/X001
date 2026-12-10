@@ -59,7 +59,7 @@ jobs:
               records = []
               current = None
 
-              for line in text.lstrip("\\ufeff").splitlines(keepends=True):
+              for line in text.lstrip("\ufeff").splitlines(keepends=True):
                   # Only active EXTINF lines begin records; ###EXTINF comments do not.
                   if line.startswith("#EXTINF:"):
                       if current is not None:
@@ -121,7 +121,7 @@ jobs:
           if not m3u_headers:
               raise SystemExit("Source playlist has no #EXTM3U header.")
 
-          output_text = m3u_headers[-1].rstrip("\\r\\n") + "\\n\\n"
+          output_text = m3u_headers[-1].rstrip("\r\n") + "\n\n"
           output_text += "".join("".join(record) for record in output_records)
 
           if not output_records:
