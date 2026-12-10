@@ -63,6 +63,20 @@ class ParseM3uTest(unittest.TestCase):
         _, entries = np.parse_m3u(text)
         self.assertEqual(len(entries), 1)
 
+    def test_tags_missing_the_hash_are_kept(self):
+        # real sources write 'EXTINF:' / 'EXTVLCOPT:' bare; the entry must survive
+        text = ("#EXTM3U\n"
+                "EXTINF:-1 tvg-logo=\"x.png\" group-title=\"SPORTS\",BEIN 4\n"
+                "EXTVLCOPT:http-referrer=https://a/\n"
+                "http://a/1.mpd\n")
+        _, entries = np.parse_m3u(text)
+        self.assertEqual(len(entries), 1)
+        attrs, name = np.split_extinf(entries[0]["extinf"])
+        self.assertEqual(name, "BEIN 4")
+        self.assertEqual(attrs["group-title"], "SPORTS")
+        self.assertEqual(entries[0]["opts"], ["#EXTVLCOPT:http-referrer=https://a/"])
+        self.assertEqual(entries[0]["url"], "http://a/1.mpd")
+
 
 class SplitExtinfTest(unittest.TestCase):
     def test_attrs_and_name(self):
