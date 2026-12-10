@@ -86,8 +86,6 @@ TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
 PLACE_TOPS = {"Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
               "Chinese", "Indian", "Korean", "International"}
 GENRE_PULL = [
-    ("Sports", ["sport", "sports", "golf", "tennis", "racing", "floracing", "nba tv", "nfl network",
-                "nhl network", "mlb network", "espn", "bein", "eurosport", "dazn", "willow", "spotv"]),
     ("News", ["news", "bloomberg", "france 24", "nhk world", "cnbc", "cnn", "al jazeera", "euronews",
               "dw", "sky news"]),
     ("Movies & Series", ["movie", "movies", "cinema", "cinemax"]),
