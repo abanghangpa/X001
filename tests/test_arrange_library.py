@@ -7,6 +7,7 @@ Run from the repo root:
 import contextlib
 import importlib.util
 import io
+import json
 import os
 import sys
 import tempfile
@@ -257,6 +258,60 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn(",A vs B | Chan (10/12 22:30)\n", text)
         self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
         self.assertNotIn("FootOnSat", text)
+
+    def test_provenance_keeps_duplicate_lineage_without_changing_master(self):
+        import importlib.util
+        prov_spec = importlib.util.spec_from_file_location(
+            "playlist_provenance",
+            os.path.join(REPO, "scripts", "playlist_provenance.py"))
+        prov = importlib.util.module_from_spec(prov_spec)
+        prov_spec.loader.exec_module(prov)
+
+        my = self._write("MYTV.m3u", "#EXTM3U\n"
+            + self._entry("ASTRO AUDIO", "AI FM", "https://example.test/radio.mpd",
+                          extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
+        ip9 = self._write("ip9.m3u", "#EXTM3U\n"
+            + self._entry("Astro Audio", "AI FM", "https://example.test/radio.mpd",
+                          extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
+        # Distinct playback settings must produce distinct fingerprints, but raw
+        # values and sensitive option values must never enter the manifest.
+        with open(my, "a", encoding="utf-8") as f:
+            f.write("#EXTVLCOPT:http-user-agent=MYTV-PRIVATE-AGENT\\n")
+            f.write("#KODIPROP:inputstream.adaptive.license_key=PRIVATE-DRM-KEY\\n")
+        with open(ip9, "a", encoding="utf-8") as f:
+            f.write("#EXTVLCOPT:http-user-agent=IP9-PRIVATE-AGENT\\n")
+            f.write("#KODIPROP:inputstream.adaptive.license_key=OTHER-PRIVATE-KEY\\n")
+
+        out = os.path.join(self.dir, "TV.m3u")
+        manifest = os.path.join(self.dir, "TV.provenance.json")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE,
+                    "--overrides", NO_FILE, "--out", out, "--provenance", manifest,
+                    "--min-channels", "1", my, ip9]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+
+        master = open(out, encoding="utf-8").read()
+        data = json.load(open(manifest, encoding="utf-8"))
+        self.assertEqual(master.count("#EXTINF"), 1)
+        self.assertEqual(data["summary"]["input_records"], 2)
+        self.assertEqual(data["summary"]["retained_in_master"], 1)
+        self.assertEqual(data["summary"]["deduplicated"], 1)
+        records = data["records"]
+        self.assertEqual({r["source_file"] for r in records}, {"MYTV.m3u", "ip9.m3u"})
+        self.assertEqual(len({r["playback_options_fingerprint"] for r in records}), 2)
+        self.assertEqual(sum(r["disposition"] == "retained_in_master" for r in records), 1)
+        self.assertEqual(sum(r["disposition"].startswith("deduplicated_") for r in records), 1)
+        manifest_text = open(manifest, encoding="utf-8").read()
+        for secret in ("MYTV-PRIVATE-AGENT", "IP9-PRIVATE-AGENT",
+                       "PRIVATE-DRM-KEY", "OTHER-PRIVATE-KEY",
+                       "radio.mpd"):
+            self.assertNotIn(secret, manifest_text)
+        self.assertFalse(data["security"]["raw_urls_included"])
+        self.assertFalse(data["security"]["raw_playback_options_included"])
 
     def test_unmapped_list_shown_under_other(self):
         my = self._write("MYTV.m3u", "#EXTM3U\n"
