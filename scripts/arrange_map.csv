@@ -12,7 +12,7 @@
 # and only when none fits, under "Other · <file>" (e.g. Other · ip9). The rebuild log lists every
 # group placed that way; add a rule here wherever the guess is wrong.
 #
-source,group_pattern,target
+source,group_pattern,target,name_pattern
 # ── Pluto TV US (ip8): its categories go to the genre folders everyone shares ──
 *,^Pluto TV US · Documentary & Science$,Documentary & Science
 *,^Pluto TV US · En Español$,Spanish-language
@@ -74,3 +74,54 @@ playlist.m3u,^Culture,Documentary & Science
 playlist.m3u,^Business,News
 playlist.m3u,^Education,Kids
 playlist.m3u,.*,Malaysia TV
+# ── ip9: Dropbeaterz TV (country-aware groups and mixed genre blocks) ──
+ip9.m3u,^Info$,-
+ip9.m3u,^Malaysia$,Malaysia TV
+ip9.m3u,^Malaysian Satellite Channels$,Malaysia TV
+ip9.m3u,^Singapore$,Singapore & Brunei
+ip9.m3u,^Indonesia$,Indonesia TV
+ip9.m3u,^International$,International
+ip9.m3u,^International$,Singapore & Brunei,^RTB Sukmaindera$
+ip9.m3u,^Knowledge$,Malaysia TV,^Astro Tutor TV$
+ip9.m3u,^Knowledge$,Documentary & Science
+ip9.m3u,^Lifestyle$,Religion & Lifestyle
+ip9.m3u,^Music$,Music & Radio
+ip9.m3u,^Movies & Entertainment$,Anime,^(JapanimTV|Crunchyroll|SamsungTV Anime|Anime 24/7 TCL|Roku Anime|Animax)
+ip9.m3u,^Movies & Entertainment$,Kids,^Pocoyo
+ip9.m3u,^Movies & Entertainment$,Chinese,^(Celestial Movies|CCM|TVB Xing He|TVB Classic|iQIYI Chinese|Astro AOD)
+ip9.m3u,^Movies & Entertainment$,Indian,^(Zee Bioskop|Colors Hindi|Zee Cinema|Astro Thangathirai)
+ip9.m3u,^Movies & Entertainment$,Malaysia TV,^Astro Showcase$
+ip9.m3u,^Movies & Entertainment$,Movies & Series
+ip9.m3u,^Sports$,Malaysia TV,^(Astro |beIN SPORTS .*Malaysia Feed)
+ip9.m3u,^Sports$,Indonesia TV,^TVRI Sport
+ip9.m3u,^Sports$,Thailand,^MONO29
+ip9.m3u,^Sports$,Sports
+ip9.m3u,^Live Events & Pop-up Channels$,Events
+ip9.m3u,^Cloud Channels by BambooCloud$,Other · ip9
+ip9.m3u,^Test Centre$,Other · Test Centre
+ip9.m3u,^(Our Radio|World Radio|Borneo Radio|RTM Radio|Web Radio|Media Prima Radio|The Star Radio|Peninsular Malaysia Radio|Astro Radio)$,Music & Radio
+
+# ── ip10: Astro lineup (split mixed groups by channel identity) ──
+ip10.m3u,^Astro$,Malaysia TV
+ip10.m3u,^Indian$,Indian
+ip10.m3u,^Chinese$,Chinese
+ip10.m3u,^Asian Favorites$,Malaysia TV,^Astro Daebak$
+ip10.m3u,^Asian Favorites$,Korean,^(KBS World HD|tvN HD)$
+ip10.m3u,^Asian Favorites$,News,^NHK World Japan$
+ip10.m3u,^Asian Favorites$,International
+ip10.m3u,^Movies$,Malaysia TV,^(HITS MOVIES HD|Astro Boo|Astro Showcase)$
+ip10.m3u,^Movies$,Korean,^tvN Movies HD$
+ip10.m3u,^Movies$,Movies & Series
+ip10.m3u,^News & Documentary$,Malaysia TV,^(Astro Awani HD|Bernama TV|Berita RTM)$
+ip10.m3u,^News & Documentary$,News,^(CGTN HD|CNN HD|BBC News HD|Al Jazeera English HD|CNA HD|CNBC HD|DW English|Sky News HD)
+ip10.m3u,^News & Documentary$,Documentary & Science,^(Love Nature|Discovery Asia|BBC Earth|History|Global Trekker|Animal Planet)
+ip10.m3u,^News & Documentary$,Documentary & Science
+ip10.m3u,^Kids$,Malaysia TV,^(Astro Tutor TV|Astro Ceria)
+ip10.m3u,^Kids$,Kids
+ip10.m3u,^Variety$,Religion & Lifestyle,^(Lifetime HD|TLC HD|HGTV HD|Food Network)
+ip10.m3u,^Variety$,Documentary & Science,^DMAX$
+ip10.m3u,^Variety$,Entertainment
+ip10.m3u,^Sports$,Malaysia TV,^(Astro |beIN SPORTS|Unifi Sports)
+ip10.m3u,^Sports$,Sports
+ip10.m3u,^PPV$,Malaysia TV
+ip10.m3u,^Mediacorp SG$,Singapore & Brunei
