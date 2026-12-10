@@ -2,7 +2,8 @@
 # These rules come first. Your own arrangement goes on top of them: arrange_layout.csv (folder
 # merges/renames and the sidebar order) and arrange_overrides.csv (channels placed or removed by
 # hand). Both are written for you when you arrange TV.m3u by hand (see learn_arrangement.py).
-# Columns: source file (or * for any), regex matched against the channel's group, target folder.
+# Columns: source file (or *), group regex, target folder, optional channel-name regex. Name regex
+# lets mixed upstream groups split into country/language/genre folders without changing the source.
 # First match wins. Target "Folder · Sub" is the app's two-level folder form (Library.SEP).
 # A target of "-" drops the row. Targets under "Events" get a sport sub-folder from the keywords
 # in arrange_library.py (EVENT_KEYWORDS). Group "*" rows fall through to the name rules there.
