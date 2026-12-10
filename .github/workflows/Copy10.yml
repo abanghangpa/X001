@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: \${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 1
 
       - name: Download target file
@@ -58,15 +58,15 @@ jobs:
           # Compare complete lines, ignoring only line-ending differences.
           # Preserve source order and original text for every retained line.
           reference = {
-              line.rstrip("\\r\\n")
+              line.rstrip("\r\n")
               for line in reference_path.read_text(encoding="utf-8-sig").splitlines()
-              if line.rstrip("\\r\\n")
+              if line.rstrip("\r\n")
           }
 
           source_lines = source_path.read_text(encoding="utf-8-sig").splitlines(keepends=True)
           new_lines = [
               line for line in source_lines
-              if line.rstrip("\\r\\n") and line.rstrip("\\r\\n") not in reference
+              if line.rstrip("\r\n") and line.rstrip("\r\n") not in reference
           ]
 
           output_path.write_text("".join(new_lines), encoding="utf-8")
