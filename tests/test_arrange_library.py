@@ -67,10 +67,45 @@ class MatchRowNameTest(unittest.TestCase):
         self.assertEqual(al.match_row_name("FootOnSat · A vs B", "Chan"), "A vs B | Chan")
 
 
+class GuessFolderTest(unittest.TestCase):
+    """Groups with no rule: placed by the group's words, then the channel's name."""
+
+    def test_group_words_first(self):
+        self.assertEqual(al.guess_folder("MALAYSIA RADIO", "Era FM"), "Music & Radio")
+        self.assertEqual(al.guess_folder("Berita", "TV9"), "News")
+        self.assertEqual(al.guess_folder("MALAYSIA🇲🇾", "TV3"), "Malaysia TV")
+        self.assertEqual(al.guess_folder("INDONESIA", "RCTI"), "Indonesia TV")
+        self.assertEqual(al.guess_folder("Kids Zone", "Some Toon"), "Kids")
+        self.assertEqual(al.guess_folder("Live Events", "Anything"), "Events")
+        self.assertEqual(al.guess_folder("USA", "WABC"), "International")
+        self.assertEqual(al.guess_folder("AEW Wrestling", "AEW Dynamite"), "Events")
+        self.assertEqual(al.guess_folder("SOCCER RS", "A - B"), "Events")
+        self.assertEqual(al.guess_folder("SPORTS", "Astro Arena"), "Sports")  # channels, not matches
+
+    def test_then_the_name(self):
+        self.assertEqual(al.guess_folder("VIP", "Minnesota Vikings vs New England Patriots"), "Events")
+        self.assertEqual(al.guess_folder("VIP", "CNN International"), "News")
+        self.assertEqual(al.guess_folder("VIP", "beIN Sports 1"), "Sports")
+        self.assertEqual(al.guess_folder("VIP", "HBO Signature"), "Movies & Series")
+        self.assertEqual(al.guess_folder("VIP", "Nick Jr"), "Kids")
+        self.assertEqual(al.guess_folder("VIP", "Hot FM"), "Music & Radio")
+        self.assertEqual(al.guess_folder("VIP", "TV Al Hijrah"), "Religion & Lifestyle")
+
+    def test_whole_words_only(self):
+        # "hits" inside "White", "fm" inside "Fmovies", "dw" inside "Dwayne": no hits
+        self.assertIsNone(al.guess_folder("VIP", "White Channel"))
+        self.assertIsNone(al.guess_folder("VIP", "Fmovies Plus"))
+        self.assertIsNone(al.guess_folder("VIP", "Dwayne TV"))
+
+    def test_no_idea(self):
+        self.assertIsNone(al.guess_folder("Group 7", "Channel 42"))
+
+
 class EventSubTest(unittest.TestCase):
     def test_sport_words_win(self):
         self.assertEqual(al.event_sub("UEFA Champions League", "A vs B"), "Events · Football")
         self.assertEqual(al.event_sub("NBA RS", "A vs B"), "Events · Basketball")
+        self.assertEqual(al.event_sub("NFL RS", "Vikings vs Patriots"), "Events · American Football")
         self.assertEqual(al.event_sub("NHL RS", "A vs B"), "Events · Hockey")
         self.assertEqual(al.event_sub("", "AEW Dynamite"), "Events · Fighting")
         self.assertEqual(al.event_sub("NCAA Men", "BYU vs Utah"), "Events · College Sport")

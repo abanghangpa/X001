@@ -18,8 +18,10 @@ sidebar. This script gives every channel one home:
     favourites made under either name
   * the FootOnSat match guide (target "=MATCH") goes to Events · Football, one row per
     channel per match, named like the other match rows: "A vs B | CHANNEL (10/12 22:30)"
-  * a group no rule matches goes to "Other · <file>" (e.g. Other · ip9) instead of
-    being dropped, so a new list shows up at once; map it in arrange_map.csv later
+  * a group no rule matches is placed by keywords (GUESS_GROUP: its own label, then
+    GUESS_NAME: the channel's name; "A vs B" names go to Events), and only if none
+    fits, under "Other · <file>" (e.g. Other · ip9). So a new list is arranged from its
+    first sync; a rule in arrange_map.csv overrides the guess
   * rows sorted A–Z inside each folder (stable muscle memory)
   * every row says which list it came from (x-src="ip2.m3u8"): the Worker hands that
     on to the app, which folds one link found in two lists into one row
@@ -79,6 +81,8 @@ EVENT_KEYWORDS = [
     ("Fighting", "aew", "ufc", "boxing", "wwe", "fight", "mma", "wrestling", "impact wrestling"),
     ("Hockey", "hockey", "nhl", "shl", "khl", "liiga"),
     ("Basketball", "nba", "basketball", "euroleague", "fiba"),
+    ("American Football", "nfl", "american football", "super bowl", "monday night football",
+     "sunday night football", "thursday night football"),
     ("Football", "soccer", "football", "futbol", "fútbol", "uefa", "champions league", "europa",
      "conference league", "la liga", "liga", "betplay", "primera", "división", "division",
      "mundial", "league one", "apertura", "clausura", "serie a", "serie b", "bundesliga",
@@ -87,6 +91,73 @@ EVENT_KEYWORDS = [
     ("Motorsport", "formula", "f1", "f2", "f3", "nascar", "motogp", "indy", "rally", "grand prix"),
 ]
 EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Other"]
+
+# Groups no rule in arrange_map.csv covers (a new list, or a new group in one) are placed by
+# these words, matched as whole words: first the group's own words (its label is the best hint),
+# then the channel's name. Checked top to bottom; first hit wins. Nothing matches: Other · <file>.
+GUESS_GROUP = [
+    ("Events", ["live events", "events", "event", "ppv", "matches", "fixtures", "match day", "matchday",
+                # a group named after a sport or league lists its matches
+                "soccer", "football", "futbol", "nba", "nfl", "nhl", "mlb", "ncaa", "ufc", "aew", "wwe",
+                "wrestling", "fighting", "boxing", "mma", "f1", "motogp", "nascar", "cricket", "rugby"]),
+    ("Music & Radio", ["radio", "audio", "music", "fm", "music videos"]),
+    ("Kids", ["kids", "kid", "children", "cartoons", "cartoon", "anime", "animation", "family"]),
+    ("News", ["news", "berita", "weather", "business"]),
+    ("Sports", ["sports", "sport", "sukan", "olahraga"]),
+    ("Religion & Lifestyle", ["religion", "religious", "religi", "islam", "islamic", "agama", "quran",
+                              "christian", "gospel", "lifestyle", "travel", "food", "cooking", "home"]),
+    ("Movies & Series", ["movies", "movie", "films", "film", "cinema", "series", "drama", "dramas",
+                         "entertainment", "documentary", "documentaries", "hiburan", "filem"]),
+    ("Malaysia TV", ["malaysia", "my", "astro", "rtm", "unifi", "sooka"]),
+    ("Indonesia TV", ["indonesia", "id", "indo"]),
+    ("Singapore & Brunei", ["singapore", "singapura", "sg", "brunei", "bn", "mediacorp"]),
+    ("Thailand", ["thailand", "thai", "th"]),
+    ("International", ["international", "world", "usa", "us", "uk", "english", "global", "chinese",
+                       "korea", "korean", "india", "indian", "arabic", "philippines", "vietnam"]),
+]
+GUESS_NAME = [
+    ("Music & Radio", ["radio", "fm", "mtv", "music", "hits", "karaoke", "concert"]),
+    ("Kids", ["kids", "cartoon", "cartoonito", "nick", "nickelodeon", "nick jr", "disney junior",
+              "disney channel", "cbeebies", "boomerang", "baby tv", "babytv", "cocomelon", "duck tv",
+              "da vinci", "animax", "junior"]),
+    ("News", ["news", "berita", "awani", "bernama", "cnn", "cnbc", "bbc world", "al jazeera",
+              "bloomberg", "reuters", "france 24", "dw", "sky news", "cna", "euronews", "kompas tv",
+              "metro tv", "tvone", "tv one", "inews", "weather", "abc news", "nbc news", "cbs news"]),
+    ("Sports", ["sport", "sports", "sukan", "espn", "bein", "eurosport", "dazn", "arena sport",
+                "supersport", "tnt sports", "sky sports", "fox sports", "golf", "tennis", "cricket",
+                "nba tv", "nfl network", "wwe", "ufc", "motorsport", "racing"]),
+    ("Religion & Lifestyle", ["hijrah", "quran", "islam", "islamic", "makkah", "madinah", "god tv",
+                              "gospel", "food network", "cooking", "travel", "hgtv", "tlc", "lifestyle"]),
+    ("Movies & Series", ["movie", "movies", "cinema", "cinemax", "hbo", "film", "filem", "series",
+                         "drama", "novela", "sitcom", "documentary", "discovery", "nat geo",
+                         "national geographic", "history", "animal planet", "axn", "warner"]),
+]
+_VS = re.compile(r"\s(?:vs\.?|v\.?|x|@)\s", re.IGNORECASE)
+
+
+def _words(text):
+    """'MALAYSIA🇲🇾 | Sukan' -> ' malaysia sukan ' (letters and digits, single spaces, padded)."""
+    return " " + " ".join(re.findall(r"[^\W_]+", text.lower())) + " "
+
+
+def _hit(words, keys):
+    return any(" " + k + " " in words for k in keys)
+
+
+def guess_folder(group, name):
+    """Where a row with no rule belongs, from its group's words, then its name; None: no idea."""
+    g = _words(group)
+    for folder, keys in GUESS_GROUP:
+        if _hit(g, keys):
+            return folder
+    if _VS.search(" " + name + " "):
+        return "Events"  # "Team A vs Team B": a match listing
+    n = _words(name)
+    for folder, keys in GUESS_NAME:
+        if _hit(n, keys):
+            return folder
+    return None
+
 
 WATERMARK = re.compile(r"^\s*brought to you by", re.IGNORECASE)
 
@@ -182,11 +253,15 @@ def main():
 
     rules = load_rules(a.map)
     out_real = os.path.realpath(a.out)
-    files = [f for f in a.files if os.path.realpath(f) != out_real]  # never eat our own output
+    out_name = os.path.basename(out_real)
+    # never eat our own output (nor another copy of it under the same name)
+    files = [f for f in a.files
+             if os.path.realpath(f) != out_real and os.path.basename(f) != out_name]
     if not files:
         fail("no input files (only the output?)")
     report = Counter()
     dropped = Counter()
+    guessed = Counter()  # (source, group, folder) -> rows placed without a rule
     # global one-link-one-row bookkeeping (pass-through lists keep their own copies)
     best = {}   # link key -> (score, index placeholder) for rows we may replace
     out = []    # (top, sub, name, attrs, opts, url)
@@ -204,9 +279,12 @@ def main():
                 continue
             target = map_group(rules, source, group)
             if target is None:
-                # a new list (or a new group in one): show it rather than lose it
-                target = "Other · " + os.path.splitext(source)[0]
-                report[f"no rule, shown under {target}: '{group}'"] += 1
+                # a new list (or a new group in one): place it by its words, else show it under
+                # Other rather than lose it. A rule in arrange_map.csv overrides either.
+                target = guess_folder(group, raw_name)
+                if target is None:
+                    target = "Other · " + os.path.splitext(source)[0]
+                guessed[(source, group, target.split(" · ")[0])] += 1
             if target == MATCH:
                 name = match_row_name(group, name)
                 target = "Events · Football"
@@ -283,6 +361,10 @@ def main():
         print(f"    {sub + '/':<24} {n}")
     for k in sorted(report):
         print(f"  {k}: {report[k]}")
+    if guessed:
+        print("  no rule in arrange_map.csv, placed by keywords (add a rule to change it):")
+        for (src, grp, folder), n in sorted(guessed.items()):
+            print(f"    {src}: '{grp}' -> {folder} ({n})")
     for k in sorted(dropped):
         print(f"  dropped — {k}: {dropped[k]}")
 

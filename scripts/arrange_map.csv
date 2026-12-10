@@ -5,8 +5,9 @@
 # in arrange_library.py (EVENT_KEYWORDS). Group "*" rows fall through to the name rules there.
 # "=KEEP" passes the group through as it is; "=MATCH" turns a match guide's "<Folder> · <when> |
 # <match>" groups into Events · Football rows named "<match> | <channel> (<when>)".
-# A group no rule matches is not lost: it shows under "Other · <file>" (e.g. Other · ip9) until
-# a rule here gives it a proper folder.
+# A group no rule matches is placed by keywords (GUESS_GROUP / GUESS_NAME in arrange_library.py),
+# and only when none fits, under "Other · <file>" (e.g. Other · ip9). The rebuild log lists every
+# group placed that way; add a rule here wherever the guess is wrong.
 #
 source,group_pattern,target
 *,^Pluto TV US · ,=KEEP
@@ -47,6 +48,7 @@ ip4.m3u,^SOCCER,Events
 ip4.m3u,^NBA,Events
 ip4.m3u,^FIGHTING,Events
 ip4.m3u,^NHL,Events
+ip4.m3u,^NFL,Events
 ip4.m3u,^OTHER,Events
 ip5.m3u,.*,Events
 ip6.m3u,.*,Events
