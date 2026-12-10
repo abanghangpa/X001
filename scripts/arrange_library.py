@@ -277,6 +277,10 @@ def link_key(url):
     host = host.lower()
     if (scheme == "http" and host.endswith(":80")) or (scheme == "https" and host.endswith(":443")):
         host = host.rsplit(":", 1)[0]
+    # Some providers rotate authentication tokens in the query string on every sync.
+    # Keep those streams' hand-arrangement keys stable across token refreshes.
+    if host == "cdnlivetv.tv":
+        rest = rest.split("?", 1)[0]
     return host + rest.rstrip("/")
 
 
