@@ -129,7 +129,7 @@ class MainIntegrationTest(unittest.TestCase):
 
         old = sys.argv
         sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, "--min-channels", "5",
-                    my, pl, ip2, ip4, ip8, ip7]
+                    my, pl, ip2, ip4, ip8, ip7, out]  # the output among inputs: must be skipped
         try:
             with contextlib.redirect_stdout(io.StringIO()):
                 al.main()
@@ -167,6 +167,19 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn('group-title="News",ABC News Live', text)
         # FootOnSat keeps one row per match
         self.assertEqual(text.count("http://x/ch.m3u8"), 2)
+
+    def test_only_the_output_as_input_refused(self):
+        out = os.path.join(self.dir, "TV.m3u")
+        self._write("TV.m3u", "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, out]
+        try:
+            with self.assertRaises(SystemExit):
+                with contextlib.redirect_stdout(io.StringIO()):
+                    with contextlib.redirect_stderr(io.StringIO()):
+                        al.main()
+        finally:
+            sys.argv = old
 
     def test_too_few_channels_refused(self):
         tiny = self._write("MYTV.m3u", "#EXTM3U\n"

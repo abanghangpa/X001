@@ -164,13 +164,17 @@ def main():
     a = ap.parse_args()
 
     rules = load_rules(a.map)
+    out_real = os.path.realpath(a.out)
+    files = [f for f in a.files if os.path.realpath(f) != out_real]  # never eat our own output
+    if not files:
+        fail("no input files (only the output?)")
     report = Counter()
     dropped = Counter()
     # global one-link-one-row bookkeeping (pass-through lists keep their own copies)
     best = {}   # link key -> (score, index placeholder) for rows we may replace
     out = []    # (top, sub, name, attrs, opts, url)
 
-    for path in a.files:
+    for path in files:
         source = os.path.basename(path)
         with open(path, encoding="utf-8", errors="replace") as f:
             _, entries = parse_m3u(f.read())

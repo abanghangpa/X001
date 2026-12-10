@@ -1,0 +1,65 @@
+name: Arrange library (TV.m3u)
+
+# Turns the mirrored lists into the one arranged library the app plays.
+# Same pattern as copy8: download/mirror happens in the copyN workflows,
+# this runs the clean-up, refuses bad results, and commits only on change.
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "*.m3u"
+      - "*.m3u8"
+      - "scripts/arrange_map.csv"
+      - "scripts/arrange_library.py"
+      - "scripts/normalise_pluto.py"
+      - "scripts/normalise_footonsat.py"
+      - ".github/workflows/arrange.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  # shared with the copyN workflows, so arranging never races a mirror commit
+  group: auto-sync-upstream-readme
+  cancel-in-progress: false
+
+jobs:
+  arrange:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Arrange every list into TV.m3u
+        # stops with an error, and leaves TV.m3u as it was, when the result doesn't look right.
+        # The script skips TV.m3u itself among the inputs, so it never eats its own output.
+        run: |
+          set -euo pipefail
+          python3 -I scripts/arrange_library.py \
+            --map scripts/arrange_map.csv \
+            --out TV.m3u \
+            *.m3u *.m3u8
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -z "$(git status --porcelain -- TV.m3u)" ]; then
+            echo "TV.m3u is unchanged."
+            exit 0
+          fi
+
+          git add -- TV.m3u
+          git commit -m "Arrange library (refreshed)"
+          git push origin main
