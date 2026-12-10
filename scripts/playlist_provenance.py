@@ -89,7 +89,7 @@ def classify(source, group, name, target):
     if FIXTURE.search(n):
         return "event", "medium", "fixture_name_pattern"
     if (g in {"tv", "astro audio", "audio", "music", "radio"} or
-            g.startswith("pluto tv us · ") or target not in (None, "-", "=KEEP")):
+            g.startswith("pluto tv us · ") or (target and target.split(" · ", 1)[0] in {\n                "Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand", "News",\n                "Sports", "Movies & Series", "Entertainment", "Kids", "Anime",\n                "Music & Radio", "Documentary & Science", "True Crime",\n                "Religion & Lifestyle", "Chinese", "Indian", "Korean",\n                "International", "Spanish-language"})):
         return "channel", "medium", "channel_group_or_folder"
     if n and not re.search(r"\b(vs\.?|@)\b", n):
         return "unknown", "low", "no_reliable_content_signal"
@@ -121,7 +121,7 @@ def make_record(source, index, attrs, name, group, url, options, target):
         "classification_reason": reason,
         "stream_id": stream_id,
         "endpoint_host": host,
-        "endpoint_path_signature": path,
+        "endpoint_path_signature": _digest(path),
         "query_parameter_names": query_names,
         "playback_options_fingerprint": options_id,
         "has_playback_options": has_options,
