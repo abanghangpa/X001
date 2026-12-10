@@ -27,6 +27,16 @@ def _normalise_name(value):
     return " ".join(re.findall(r"[a-z0-9]+", (value or "").lower()))
 
 
+def _safe_label(value):
+    """Keep readable source labels while stripping accidentally embedded URLs/secrets."""
+    text = str(value or "")
+    text = re.sub(r"https?://[^\s,]+", "[url-redacted]", text, flags=re.IGNORECASE)
+    text = re.sub(
+        r"(?i)\b(authorization|cookie|token|key|secret|password|signature|license|auth)=([^\s&;,]+)",
+        r"\1=[redacted]", text)
+    return text
+
+
 def _endpoint_parts(url):
     raw = (url or "").split("|", 1)[0].strip()
     try:
@@ -128,8 +138,8 @@ def make_record(source, index, attrs, name, group, url, options, target):
         "row_id": row_id,
         "source_file": source,
         "source_entry": index,
-        "original_name": name,
-        "original_group": group,
+        "original_name": _safe_label(name),
+        "original_group": _safe_label(group),
         "content_id": content_id,
         "content_type": content_type,
         "confidence": confidence,
