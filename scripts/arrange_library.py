@@ -21,6 +21,8 @@ sidebar. This script gives every channel one home:
   * a group no rule matches goes to "Other · <file>" (e.g. Other · ip9) instead of
     being dropped, so a new list shows up at once; map it in arrange_map.csv later
   * rows sorted A–Z inside each folder (stable muscle memory)
+  * every row says which list it came from (x-src="ip2.m3u8"): the Worker hands that
+    on to the app, which folds one link found in two lists into one row
 
 Safety: nothing is written unless the result looks sane (enough channels, not a
 sudden drop vs the previous TV.m3u). On failure it exits with an error and the
@@ -244,6 +246,10 @@ def main():
                         dropped["same link and name already listed"] += 1
                         continue
                 best[key] = (score, len(out))
+            # which list the row came from: the Worker passes it on as x-list, so the app
+            # still treats one link in two lists as one stream (and folds it), as before
+            attrs.pop("x-src", None)
+            attrs["x-src"] = source
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]

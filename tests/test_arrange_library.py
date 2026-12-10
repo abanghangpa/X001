@@ -171,7 +171,10 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertLess(text.index(",Alpha Film"), text.index(",Zebra Film"))
         # same link + same name: one row, and the metadata-rich repeat won
         self.assertEqual(text.count(",TV1\n"), 1)
-        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV",TV1\n', text)
+        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV" x-src="playlist.m3u",TV1\n', text)
+        # every row names the list it came from
+        self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
+        self.assertEqual(text.count(' x-src="'), text.count("#EXTINF"))
         # same link under another name stays, for the app to fold (favourites kept per name)
         self.assertIn(",TV1 (Malaysia) (1080p)\n", text)
         self.assertEqual(text.count("http://x/tv1.m3u8"), 2)
@@ -179,7 +182,7 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertNotIn("Brought to you by", text)
         self.assertNotIn("http://x/ad.m3u8", text)
         # news name rule inside International
-        self.assertIn('group-title="News",ABC News Live', text)
+        self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
         # the match guide: one row per channel per match, the match in the name
         self.assertEqual(text.count("http://x/ch.m3u8"), 2)
         self.assertIn(",A vs B | Chan (10/12 22:30)\n", text)
@@ -200,7 +203,7 @@ class MainIntegrationTest(unittest.TestCase):
         finally:
             sys.argv = old
         text = open(out, encoding="utf-8").read()
-        self.assertIn('group-title="Other · ip9",Fresh TV\nhttp://y/fresh.m3u8', text)
+        self.assertIn('group-title="Other · ip9" x-src="ip9.m3u",Fresh TV\nhttp://y/fresh.m3u8', text)
         # Other comes last in the sidebar
         self.assertGreater(text.index("Other · ip9"), text.rindex("Malaysia TV"))
 
