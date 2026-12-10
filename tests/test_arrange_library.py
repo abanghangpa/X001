@@ -301,7 +301,8 @@ class MainIntegrationTest(unittest.TestCase):
 
         master = open(out, encoding="utf-8").read()
         data = json.load(open(manifest, encoding="utf-8"))
-        self.assertEqual(master.count("#EXTINF"), 1)
+        self.assertEqual(master.count("#EXTINF"), 20)
+        self.assertIn(",AI FM\n", master)
         self.assertEqual(data["summary"]["input_records"], 21)
         self.assertEqual(data["summary"]["retained_in_master"], 20)
         self.assertEqual(data["summary"]["deduplicated"], 1)
