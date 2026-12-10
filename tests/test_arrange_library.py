@@ -275,12 +275,15 @@ class MainIntegrationTest(unittest.TestCase):
                           extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
         # Distinct playback settings must produce distinct fingerprints, but raw
         # values and sensitive option values must never enter the manifest.
-        with open(my, "a", encoding="utf-8") as f:
-            f.write("#EXTVLCOPT:http-user-agent=MYTV-PRIVATE-AGENT\\n")
-            f.write("#KODIPROP:inputstream.adaptive.license_key=PRIVATE-DRM-KEY\\n")
-        with open(ip9, "a", encoding="utf-8") as f:
-            f.write("#EXTVLCOPT:http-user-agent=IP9-PRIVATE-AGENT\\n")
-            f.write("#KODIPROP:inputstream.adaptive.license_key=OTHER-PRIVATE-KEY\\n")
+        for path, agent, drm in ((my, "MYTV-PRIVATE-AGENT", "PRIVATE-DRM-KEY"),
+                                 (ip9, "IP9-PRIVATE-AGENT", "OTHER-PRIVATE-KEY")):
+            text = open(path, encoding="utf-8").read()
+            text = text.replace("https://example.test/radio.mpd",
+                "#EXTVLCOPT:http-user-agent=" + agent + "\\n"
+                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\\n"
+                + "https://example.test/radio.mpd")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
 
         out = os.path.join(self.dir, "TV.m3u")
         manifest = os.path.join(self.dir, "TV.provenance.json")
