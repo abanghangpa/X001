@@ -210,7 +210,7 @@ WATERMARK = re.compile(r"^\s*brought to you by", re.IGNORECASE)
 
 
 def load_rules(path):
-    """arrange_map.csv -> [(source, compiled group pattern, target)] in file order."""
+    """arrange_map.csv -> (source, group regex, target, optional channel-name regex)."""
     rules = []
     with open(path, encoding="utf-8", newline="") as f:
         rows = [l for l in f if l.strip() and not l.lstrip().startswith("#")]
@@ -218,24 +218,30 @@ def load_rules(path):
         src = (row.get("source") or "*").strip()
         pat = (row.get("group_pattern") or "").strip()
         tgt = (row.get("target") or "").strip()
+        name_pat = (row.get("name_pattern") or "").strip()
         if not pat or not tgt:
             continue
         if tgt not in (KEEP, DROP, MATCH) and tgt not in TOP_ORDER and tgt.split(" · ")[0] not in TOP_ORDER:
             fail(f"map line {n}: unknown target '{tgt}'")
         try:
-            rules.append((src, re.compile(pat, re.IGNORECASE), tgt))
+            group_re = re.compile(pat, re.IGNORECASE)
+            name_re = re.compile(name_pat, re.IGNORECASE) if name_pat else None
+            rules.append((src, group_re, tgt, name_re))
         except re.error as e:
-            fail(f"map line {n}: bad pattern '{pat}': {e}")
+            fail(f"map line {n}: bad pattern: {e}")
     return rules
 
 
-def map_group(rules, source, group):
-    """-> target folder, KEEP, or DROP (falls through all rules)."""
-    for src, pat, tgt in rules:
+def map_group(rules, source, group, name):
+    """-> target folder, KEEP, or DROP; optional name regex disambiguates mixed groups."""
+    for src, group_re, tgt, name_re in rules:
         if src != "*" and src != source:
             continue
-        if pat.search(group):
-            return tgt
+        if not group_re.search(group):
+            continue
+        if name_re is not None and not name_re.search(name):
+            continue
+        return tgt
     return None
 
 
@@ -390,7 +396,7 @@ def main():
             if not name or WATERMARK.match(name):
                 dropped["watermark or empty name"] += 1
                 continue
-            target = map_group(rules, source, group)
+            target = map_group(rules, source, group, name)
             if target is None:
                 # a new list (or a new group in one): place it by its words, else show it under
                 # Other rather than lose it. A rule in arrange_map.csv overrides either.
@@ -409,7 +415,7 @@ def main():
                 top, sub = group.split(" · ", 1) if " · " in group else (group, "")
             else:
                 top, sub = target.split(" · ", 1) if " · " in target else (target, "")
-                if top in PLACE_TOPS:
+                if top in PLACE_TOPS and top != "Malaysia TV":
                     genre = genre_pull(raw_name)
                     if genre:  # "Fox Sports 1" in International -> Sports
                         top, sub = genre, ""
