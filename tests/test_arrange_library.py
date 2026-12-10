@@ -45,7 +45,7 @@ class RulesTest(unittest.TestCase):
 
     def test_pass_through_and_drop(self):
         self.assertEqual(self.map("ip8.m3u", "Pluto TV US · Movies"), al.KEEP)
-        self.assertEqual(self.map("ip7.m3u", "FootOnSat · 10/12 22:30 | A vs B"), al.KEEP)
+        self.assertEqual(self.map("ip7.m3u", "Football · 10/12 22:30 | A vs B"), al.KEEP)
         self.assertEqual(self.map("ip4.m3u", "1 Pix Media"), al.DROP)
         self.assertEqual(self.map("MYTV.m3u", ""), al.DROP)
 
@@ -123,8 +123,8 @@ class MainIntegrationTest(unittest.TestCase):
         ip8 = self._write("ip8.m3u", "#EXTM3U\n"
             + self._entry("Pluto TV US · Movies", "00s Replay", "http://x/pluto.m3u8"))
         ip7 = self._write("ip7.m3u", "#EXTM3U\n"
-            + self._entry("FootOnSat · 10/12 22:30 | A vs B", "Chan", "http://x/ch.m3u8")
-            + self._entry("FootOnSat · 11/12 00:45 | C vs D", "Chan", "http://x/ch.m3u8"))
+            + self._entry("Football · 10/12 22:30 | A vs B", "Chan", "http://x/ch.m3u8")
+            + self._entry("Football · 11/12 00:45 | C vs D", "Chan", "http://x/ch.m3u8"))
         out = os.path.join(self.dir, "TV.m3u")
 
         old = sys.argv
@@ -151,8 +151,8 @@ class MainIntegrationTest(unittest.TestCase):
             "Events · Other",              # Live Events with no sport words
             "Music & Radio",               # HITZ FM
             "Pluto TV US · Movies",
-            "FootOnSat · 10/12 22:30 | A vs B",
-            "FootOnSat · 11/12 00:45 | C vs D",
+            "Football · 10/12 22:30 | A vs B",
+            "Football · 11/12 00:45 | C vs D",
         ])
 
         # A–Z inside the folder

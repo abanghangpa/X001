@@ -120,13 +120,13 @@ class MainIntegrationTest(unittest.TestCase):
 
         # one sidebar folder, date-first match labels
         groups = self._read_groups(text)
-        self.assertTrue(all(g.startswith("FootOnSat · ") for g in groups))
-        self.assertIn("FootOnSat · 10/12 22:30 | Match A", groups)
+        self.assertTrue(all(g.startswith("Football · ") for g in groups))
+        self.assertIn("Football · 10/12 22:30 | Match A", groups)
         # match order: A (10/12) -> B -> C even though the file had C first
         order = list(dict.fromkeys(groups))
-        self.assertEqual(order, ["FootOnSat · 10/12 22:30 | Match A",
-                                 "FootOnSat · 11/12 00:45 | Match B",
-                                 "FootOnSat · 11/12 03:00 | Match C"])
+        self.assertEqual(order, ["Football · 10/12 22:30 | Match A",
+                                 "Football · 11/12 00:45 | Match B",
+                                 "Football · 11/12 03:00 | Match C"])
         # channels sorted by name inside Match C: 00,01,02,03 (the dup went out)
         self.assertEqual(text.count("http://x/00.m3u8"), 2)  # kept in match A and C
         self.assertEqual(text.count("Dup In Match"), 0)

@@ -6,14 +6,14 @@ The lists are loaded into abah2jer as a single playlist, so everything shares on
 sidebar. This script gives every channel one home:
 
   * one folder grammar everywhere: "Top" or "Top · Sub" (the app's Library.SEP),
-    tops in a fixed order (Malaysia TV … Music & Radio), Pluto TV US and FootOnSat
+    tops in a fixed order (Malaysia TV … Music & Radio), Pluto TV US and Football (FootOnSat)
     pass through untouched
   * one name grammar: tidy spaces/pipes, quality suffixes kept for the app's badges,
     watermark rows ("Brought to you by …") dropped
   * Events land in Events · Football / Basketball / Hockey / Fighting / College
     Sport / Motorsport / Other, from the sport words in the group or the name
   * one link = one row: the copy with the most metadata (tvg-id, logo, quality)
-    wins, except FootOnSat where a channel airing several matches stays under each
+    wins, except Football (FootOnSat) where a channel airing several matches stays under each
     match, which is the point of that list
   * rows sorted A–Z inside each folder (stable muscle memory)
 
@@ -63,7 +63,7 @@ MIN_CHANNELS = 20
 TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
              "International", "News", "Movies & Series", "Sports", "Events",
              "Kids", "Music & Radio", "Religion & Lifestyle",
-             "Pluto TV US", "FootOnSat"]
+             "Pluto TV US", "Football"]
 
 # sub-folder order inside Events (checked top to bottom; first hit wins)
 EVENT_KEYWORDS = [
