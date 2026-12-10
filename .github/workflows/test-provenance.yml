@@ -53,6 +53,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: playlist-provenance-preview
-          path: \${{ runner.temp }}/TV.provenance.json
+          path: ${{ runner.temp }}/TV.provenance.json
           if-no-files-found: error
           retention-days: 7
