@@ -121,7 +121,8 @@ GUESS_GROUP = [
                 "soccer", "football", "futbol", "nba", "nfl", "nhl", "mlb", "ncaa", "ufc", "aew", "wwe",
                 "wrestling", "fighting", "boxing", "mma", "f1", "motogp", "nascar", "cricket", "rugby"]),
     ("Music & Radio", ["radio", "audio", "music", "fm", "music videos"]),
-    ("Kids", ["kids", "kid", "children", "cartoons", "cartoon", "anime", "animation", "family"]),
+    ("Entertainment", ["anime", "animax", "aniplus", "crunchyroll"]),
+    ("Kids", ["kids", "kid", "children", "cartoons", "cartoon", "animation", "family"]),
     ("News", ["news", "berita", "weather", "business"]),
     ("Sports", ["sports", "sport", "sukan", "olahraga"]),
     ("Religion & Lifestyle", ["religion", "religious", "religi", "islam", "islamic", "agama", "quran",
@@ -144,9 +145,10 @@ GUESS_GROUP = [
 ]
 GUESS_NAME = [
     ("Music & Radio", ["radio", "fm", "mtv", "music", "hits", "karaoke", "concert"]),
+    ("Entertainment", ["anime", "animax", "aniplus", "crunchyroll"]),
     ("Kids", ["kids", "cartoon", "cartoonito", "nick", "nickelodeon", "nick jr", "disney junior",
               "disney channel", "cbeebies", "boomerang", "baby tv", "babytv", "cocomelon", "duck tv",
-              "da vinci", "animax", "junior"]),
+              "da vinci", "junior"]),
     ("News", ["news", "berita", "awani", "bernama", "cnn", "cnbc", "bbc world", "al jazeera",
               "bloomberg", "reuters", "france 24", "dw", "sky news", "cna", "euronews", "kompas tv",
               "metro tv", "tvone", "tv one", "inews", "weather", "abc news", "nbc news", "cbs news"]),
