@@ -269,7 +269,9 @@ class MainIntegrationTest(unittest.TestCase):
 
         my = self._write("MYTV.m3u", "#EXTM3U\n"
             + self._entry("ASTRO AUDIO", "AI FM", "https://example.test/radio.mpd",
-                          extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
+                          extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" ')
+            + "".join(self._entry("MALAYSIA🇲🇾", f"Extra {i}",
+                                  f"https://example.test/extra-{i}.m3u8") for i in range(19)))
         ip9 = self._write("ip9.m3u", "#EXTM3U\n"
             + self._entry("Astro Audio", "AI FM", "https://example.test/radio.mpd",
                           extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
@@ -300,10 +302,10 @@ class MainIntegrationTest(unittest.TestCase):
         master = open(out, encoding="utf-8").read()
         data = json.load(open(manifest, encoding="utf-8"))
         self.assertEqual(master.count("#EXTINF"), 1)
-        self.assertEqual(data["summary"]["input_records"], 2)
-        self.assertEqual(data["summary"]["retained_in_master"], 1)
+        self.assertEqual(data["summary"]["input_records"], 21)
+        self.assertEqual(data["summary"]["retained_in_master"], 20)
         self.assertEqual(data["summary"]["deduplicated"], 1)
-        records = data["records"]
+        records = [r for r in data["records"] if r["original_name"] == "AI FM"]
         self.assertEqual({r["source_file"] for r in records}, {"MYTV.m3u", "ip9.m3u"})
         self.assertEqual(len({r["playback_options_fingerprint"] for r in records}), 2)
         self.assertEqual(sum(r["disposition"] == "retained_in_master" for r in records), 1)
