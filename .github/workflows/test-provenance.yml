@@ -42,11 +42,16 @@ jobs:
           with open(path, encoding="utf-8") as handle:
               data = json.load(handle)
           print(json.dumps(data["summary"], ensure_ascii=False, indent=2))
-          with open(path, encoding="utf-8") as handle:
-              manifest_text = handle.read()
-          for marker in ("http://", "https://", "PRIVATE-DRM-KEY"):
-              if marker in manifest_text:
-                  raise SystemExit("Unsafe value found in provenance manifest")
+          unsafe = []
+          for record in data["records"]:
+              for key, value in record.items():
+                  if isinstance(value, str) and any(
+                      marker in value for marker in ("http://", "https://", "PRIVATE-DRM-KEY")
+                  ):
+                      unsafe.append((record.get("source_file"), record.get("source_entry"), key))
+          if unsafe:
+              print("Unsafe manifest fields (values suppressed):", unsafe[:20])
+              raise SystemExit("Unsafe value found in provenance manifest")
           PY
 
       - name: Upload credential-safe provenance preview
