@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SOURCE_URL: https://raw.githubusercontent.com/Dropbeat-Developer-2/Dropbeaterz-TV/e0ac57c20bccae5437e96e97a60ebe2066ae7468/dropbeaterz.m3u
+  SOURCE_URL: https://raw.githubusercontent.com/Dropbeat-Developer-2/Dropbeaterz-TV/refs/heads/General/dropbeaterz.m3u
   REFERENCE_FILE: MYTV.m3u
   OUTPUT_FILE: ip9.m3u
 
@@ -84,7 +84,20 @@ jobs:
 
           source_text = source_path.read_text(encoding="utf-8-sig")
           reference_text = reference_path.read_text(encoding="utf-8-sig")
+
+          # Reject an invalid, truncated, or non-M3U upstream response before
+          # generating anything that could replace the existing output.
+          if not source_text.lstrip("\\ufeff").startswith("#EXTM3U"):
+              raise SystemExit("Downloaded source is not a valid M3U playlist; refusing to update output.")
+
           source_header, source_records = split_playlist(source_text)
+          if not source_records:
+              raise SystemExit("Downloaded source contains no active EXTINF records; refusing to update output.")
+
+          playable_source_records = sum(bool(stream_urls(record)) for record in source_records)
+          if playable_source_records == 0:
+              raise SystemExit("Downloaded source contains no playable stream URLs; refusing to update output.")
+
           _, reference_records = split_playlist(reference_text)
 
           reference_urls = set().union(
