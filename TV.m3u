@@ -3556,6 +3556,8 @@ https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8
 #EXTINF:-1 tvg-chno="1" tvg-id="WABC-DT.us_locals1" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",ABC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTY5MDU4MDM0MTc6Y2RubGl2ZXR2LnR2OjJmNzhmYTU1NjAxMThiN2MuOTEzNTFkMDcwNDZhMmZhZWM3NzhiODkyMzI5OGUwZjY0ZmZhOGM3ZDlkNzkzZjkxYWVlZGI0N2EyYzkyZDhmZQ
+#EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" group-title="Entertainment" x-src="playlist.m3u",ABC Entertains (720p)
+https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="AcapulcoShore.us@US" tvg-logo="https://i.imgur.com/D2jgGOi.png" group-title="Entertainment" x-src="ip8.m3u",Acapulco Shore
 https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
 #EXTINF:-1 tvg-chno="4" tvg-id="plex.tv.ACCDN.plex" tvg-name="ACC Digital Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s124806_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",ACC Digital Network
@@ -5853,8 +5855,6 @@ https://flv.intechmedia.net/live/ch107.m3u8
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 tvg-id="90sKidsTV2.us@SD" tvg-logo="https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png" group-title="Kids" x-src="ip8.m3u",90s Kids TV 2
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
-#EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" group-title="Entertainment" x-src="playlist.m3u",ABC Entertains (720p)
-https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/ANIMAX.png" group-title="Kids" x-src="MYTV.m3u",ANIMAX
 http://iptv12k.com:35461/live/ahlkz1175/111111/13467.ts
 #EXTINF:-1 tvg-id="AnimexHIDIVE.us@SD" tvg-logo="https://i.imgur.com/v0BlxCa.png" group-title="Kids" x-src="ip8.m3u",ANIME x HIDIVE
