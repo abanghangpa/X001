@@ -112,6 +112,8 @@ class MainIntegrationTest(unittest.TestCase):
             + self._entry("MOVIES", "Alpha Film", "http://x/a.m3u8"))
         pl = self._write("playlist.m3u", "#EXTM3U\n"
             + self._entry("General", "TV1 (Malaysia) (1080p)", "http://x/tv1.m3u8",
+                          extra='tvg-id="TV1.my" tvg-logo="http://logo" ')
+            + self._entry("General", "TV1", "http://x/tv1.m3u8",
                           extra='tvg-id="TV1.my" tvg-logo="http://logo" '))
         ip2 = self._write("ip2.m3u8", "#EXTM3U\n"
             + self._entry("TV", "ABC News Live", "http://x/abc.m3u8")
@@ -142,7 +144,8 @@ class MainIntegrationTest(unittest.TestCase):
 
         # one home per row, in sidebar order
         self.assertEqual(groups, [
-            "Malaysia TV",                 # TV1 (the copy with the best metadata)
+            "Malaysia TV",                 # TV1 (one row: the repeat with the best metadata)
+            "Malaysia TV",                 # TV1 (Malaysia) (1080p): same link, other name, kept
             "International",               # HBO
             "News",                        # ABC News Live (name rule inside International)
             "Movies & Series",             # Alpha Film, then Zebra Film (A–Z)
@@ -157,9 +160,12 @@ class MainIntegrationTest(unittest.TestCase):
 
         # A–Z inside the folder
         self.assertLess(text.index(",Alpha Film"), text.index(",Zebra Film"))
-        # the metadata-rich copy of TV1 won
-        self.assertIn("TV1 (Malaysia) (1080p)", text)
-        self.assertNotIn(",TV1\n", text)
+        # same link + same name: one row, and the metadata-rich repeat won
+        self.assertEqual(text.count(",TV1\n"), 1)
+        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV",TV1\n', text)
+        # same link under another name stays, for the app to fold (favourites kept per name)
+        self.assertIn(",TV1 (Malaysia) (1080p)\n", text)
+        self.assertEqual(text.count("http://x/tv1.m3u8"), 2)
         # watermark row dropped, its URL gone
         self.assertNotIn("Brought to you by", text)
         self.assertNotIn("http://x/ad.m3u8", text)

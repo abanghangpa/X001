@@ -12,9 +12,11 @@ sidebar. This script gives every channel one home:
     watermark rows ("Brought to you by …") dropped
   * Events land in Events · Football / Basketball / Hockey / Fighting / College
     Sport / Motorsport / Other, from the sport words in the group or the name
-  * one link = one row: the copy with the most metadata (tvg-id, logo, quality)
-    wins, except Football (FootOnSat) where a channel airing several matches stays under each
-    match, which is the point of that list
+  * exact repeats go: the same link under the same name is listed once (the copy
+    with the most metadata — tvg-id, logo, quality — wins). The same link under
+    other names stays: the app folds those copies into one row itself, and keeps
+    favourites made under either name. Football (FootOnSat) keeps a channel under
+    every match it airs, which is the point of that list
   * rows sorted A–Z inside each folder (stable muscle memory)
 
 Safety: nothing is written unless the result looks sane (enough channels, not a
@@ -212,7 +214,9 @@ def main():
                     continue
                 best[key] = True
             else:
-                key = ("row", link_key(url))
+                # same link AND same name: a repeat. Other names stay for the app to fold
+                # (its favourites, recents and status are kept per name).
+                key = ("row", link_key(url), name)
                 score = metadata_score(name, attrs)
                 if key in best:
                     prev_score, prev_i = best[key]
@@ -220,7 +224,7 @@ def main():
                         out[prev_i] = None  # replaced below
                         report["row replaced: better metadata"] += 1
                     else:
-                        dropped["same link already listed"] += 1
+                        dropped["same link and name already listed"] += 1
                         continue
                 best[key] = (score, len(out))
             out.append((top, sub, name, attrs, e["opts"], url))
