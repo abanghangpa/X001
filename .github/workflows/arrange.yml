@@ -12,6 +12,8 @@ on:
       - "Auto-sync upstream README"   # Copy2/3/4/5/6 and copy-branch (MYTV)
       - "Sync FootOnSat (ip7)"
       - "Sync Pluto TV US (ip8)"
+      - "Copy Dropbeaterz TV and exclude existing MYTV records"   # Copy9 (ip9)
+      - "Copy target and exclude existing MYTV records"           # Copy10 (ip10)
     types: [completed]
   schedule:
     - cron: "*/30 * * * *"
