@@ -1,10 +1,14 @@
-name: Auto-sync upstream README
+name: Sync Pluto TV US (ip8)
 
 on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
+    paths:
+      - "scripts/normalise_pluto.py"
+      - "scripts/pluto_groups.csv"
+      - ".github/workflows/copy8.yml"
 
 permissions:
   contents: write
@@ -12,6 +16,11 @@ permissions:
 concurrency:
   group: auto-sync-upstream-readme
   cancel-in-progress: false
+
+env:
+  # iptv-org's live list (was pinned to one old commit, so it never updated)
+  SOURCE_URL: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_pluto.m3u
+  DB_URL: https://raw.githubusercontent.com/iptv-org/database/master/data
 
 jobs:
   sync:
@@ -24,12 +33,27 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 1
 
-      - name: Download upstream README
+      - name: Download the list and the channel database
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location --retry 3 \
-            "https://raw.githubusercontent.com/iptv-org/iptv/cdac667b7cfcc8bf8242f0508cd0db2dc9946d16/streams/us_pluto.m3u" \
-            --output ip8.m3u
+          mkdir -p "$RUNNER_TEMP/in"
+          get() { curl --fail --silent --show-error --location --retry 3 "$1" --output "$2"; }
+          get "$SOURCE_URL"           "$RUNNER_TEMP/in/us_pluto.m3u"
+          get "$DB_URL/channels.csv"  "$RUNNER_TEMP/in/channels.csv"
+          get "$DB_URL/feeds.csv"     "$RUNNER_TEMP/in/feeds.csv"
+          get "$DB_URL/logos.csv"     "$RUNNER_TEMP/in/logos.csv"
+
+      - name: Clean it up into ip8.m3u
+        # stops with an error, and leaves ip8.m3u as it was, when the result doesn't look right
+        run: |
+          set -euo pipefail
+          python3 -I scripts/normalise_pluto.py \
+            --in       "$RUNNER_TEMP/in/us_pluto.m3u" \
+            --channels "$RUNNER_TEMP/in/channels.csv" \
+            --feeds    "$RUNNER_TEMP/in/feeds.csv" \
+            --logos    "$RUNNER_TEMP/in/logos.csv" \
+            --rules    scripts/pluto_groups.csv \
+            --out      ip8.m3u
 
       - name: Commit and push if changed
         run: |
@@ -39,15 +63,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           if [ -z "$(git status --porcelain -- ip8.m3u)" ]; then
-            echo "source is unchanged."
+            echo "ip8.m3u is unchanged."
             exit 0
           fi
 
           git add -- ip8.m3u
-          git diff --cached --quiet -- ip8.m3u && {
-            echo "source is unchanged."
-            exit 0
-          }
-
-          git commit -m "Sync source from target"
+          git commit -m "Sync Pluto TV US (cleaned)"
           git push origin main
