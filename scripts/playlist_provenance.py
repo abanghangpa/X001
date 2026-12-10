@@ -113,7 +113,14 @@ def make_record(source, index, attrs, name, group, url, options, target):
     content_key = ("id:" + tvg_id.lower()) if tvg_id else (
         "name:" + _normalise_name(name))
     if content_type == "event":
-        fixture = _normalise_name(name)
+        fixture_source = group
+        if " | " in fixture_source:
+            fixture_source = fixture_source.split(" | ", 1)[1]
+        elif " · " in fixture_source:
+            fixture_source = fixture_source.split(" · ", 1)[1]
+        fixture = _normalise_name(fixture_source)
+        if not FIXTURE.search(fixture_source):
+            fixture = _normalise_name(name)
         content_key = "event:" + fixture if fixture else "event-group:" + _normalise_name(group)
     content_id = _digest(content_type + "|" + content_key)
     row_id = _digest(source + "|" + str(index) + "|" + stream_id + "|" + content_id)
