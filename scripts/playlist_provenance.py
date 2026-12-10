@@ -88,8 +88,16 @@ def classify(source, group, name, target):
         return "event", "medium", "event_group_keyword"
     if FIXTURE.search(n):
         return "event", "medium", "fixture_name_pattern"
+    channel_folders = {
+        "Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand", "News",
+        "Sports", "Movies & Series", "Entertainment", "Kids", "Anime",
+        "Music & Radio", "Documentary & Science", "True Crime",
+        "Religion & Lifestyle", "Chinese", "Indian", "Korean",
+        "International", "Spanish-language",
+    }
     if (g in {"tv", "astro audio", "audio", "music", "radio"} or
-            g.startswith("pluto tv us · ") or (target and target.split(" · ", 1)[0] in {\n                "Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand", "News",\n                "Sports", "Movies & Series", "Entertainment", "Kids", "Anime",\n                "Music & Radio", "Documentary & Science", "True Crime",\n                "Religion & Lifestyle", "Chinese", "Indian", "Korean",\n                "International", "Spanish-language"})):
+            g.startswith("pluto tv us · ") or
+            (target and target.split(" · ", 1)[0] in channel_folders)):
         return "channel", "medium", "channel_group_or_folder"
     if n and not re.search(r"\b(vs\.?|@)\b", n):
         return "unknown", "low", "no_reliable_content_signal"
