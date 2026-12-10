@@ -1,0 +1,18 @@
+pattern,group
+# Edit this file to move Pluto channels between groups. It is read on every sync.
+# pattern: matched against the channel name, ignoring case (a regular expression; | means "or").
+# group: one of the groups below. The first matching line wins, and wins over the database.
+# Groups: Movies, Series, Entertainment, News & Weather, Sports, Kids, Music, True Crime,
+#         Documentary & Science, Lifestyle, En Español, Other
+# Lines starting with # are notes.
+en español|noticias|crímenes|crimen|casos de|sala de emergencias|vidas extremas|construcciones|la familia del barrio|reino infantil|íconos latinos|regional mexicano|telemundo,En Español
+stargate|x-files|lone ranger|little house|the walking dead|murder she wrote,Series
+crime|cold case|first 48|murder|law & order|live pd|criminal minds|living with evil|cheaters,True Crime
+\bnews\b|weathernation|60 minutes|^kiro|fox local,News & Weather
+\bnba\b|\bufc\b|uefa|golfpass|wrestling|dazn|top rank|women's sports,Sports
+vevo|concerts|tiktok radio,Music
+pokémon|sailor moon|boruto|inuyasha|strawberry shortcake|go go gadget|mister rogers|dinos 24,Kids
+lifetime movie|universal monsters|universal action,Movies
+ancient aliens|modern marvels|unxplained|real disaster|xtreme outdoor|wicked tuna|discovery turbo|dog whisperer,Documentary & Science
+food network|tastemade|martha stewart|property brothers|homeful|rustic retreats|feels like home|million dollar listing|ultimate builds|shop lc|no reservations|say yes to the dress|sweet escapes|growthday|tony robbins|beach day,Lifestyle
+family feud|let's make a deal|supermarket sweep|funniest home videos|hit sitcoms|always funny|bravo vault|housewives|love island|project runway|bad girls club|tyler perry|ebony tv|matched married|confess by nosey|pickers|^ion\b|el rey rebel,Entertainment
