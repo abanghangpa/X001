@@ -33,6 +33,8 @@ source,group_pattern,target,name_pattern
 
 # ── radio blocks first, so they never fall into a country folder ──
 *,AUDIO,Music & Radio
+*,.*,Malaysia TV,^(Astro Event|RTM Event)
+*,.*,Sports,^(Telewebion Sport Iran|IRIB Iran Faratar)
 *,^ASTRO AUDIO$,Music & Radio
 
 # ── MYTV.m3u: regional live TV, brand blocks ──
