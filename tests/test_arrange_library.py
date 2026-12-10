@@ -281,8 +281,8 @@ class MainIntegrationTest(unittest.TestCase):
                                  (ip9, "IP9-PRIVATE-AGENT", "OTHER-PRIVATE-KEY")):
             text = open(path, encoding="utf-8").read()
             text = text.replace("https://example.test/radio.mpd",
-                "#EXTVLCOPT:http-user-agent=" + agent + "\\n"
-                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\\n"
+                "#EXTVLCOPT:http-user-agent=" + agent + "\n"
+                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\n"
                 + "https://example.test/radio.mpd")
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
