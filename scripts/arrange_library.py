@@ -232,7 +232,7 @@ def load_rules(path):
     return rules
 
 
-def map_group(rules, source, group, name):
+def map_group(rules, source, group, name=""):
     """-> target folder, KEEP, or DROP; optional name regex disambiguates mixed groups."""
     for src, group_re, tgt, name_re in rules:
         if src != "*" and src != source:
