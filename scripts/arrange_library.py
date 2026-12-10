@@ -65,6 +65,7 @@ name_key = _pluto.name_key
 count_channels = _pluto.count_channels
 fail = _pluto.fail
 clean_name = _foot.clean_name
+_provenance = _load("playlist_provenance")
 
 KEEP = "=KEEP"
 MATCH = "=MATCH"  # a match guide: "<Folder> · <when> | <match>" groups, channels as names
@@ -351,6 +352,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--map", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--provenance", help="write a credential-safe source lineage manifest")
     ap.add_argument("--min-channels", type=int, default=MIN_CHANNELS,
                     help="refuse to write fewer than this many channels (default %(default)s)")
     ap.add_argument("--layout", help="folder merges and sidebar order "
@@ -376,21 +378,26 @@ def main():
     dropped = Counter()
     guessed = Counter()  # (source, group, folder) -> rows placed without a rule
     # global one-link-one-row bookkeeping (pass-through lists keep their own copies)
-    best = {}   # link key -> (score, index placeholder) for rows we may replace
+    best = {}   # dedupe key -> winning row metadata
     out = []    # (top, sub, name, attrs, opts, url)
+    provenance = []
 
     for path in files:
         source = os.path.basename(path)
         with open(path, encoding="utf-8", errors="replace") as f:
             _, entries = parse_m3u(f.read())
-        for e in entries:
+        for entry_index, e in enumerate(entries, 1):
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
+            target = map_group(rules, source, group)
             if not name or WATERMARK.match(name):
+                rec = _provenance.make_record(source, entry_index, attrs, raw_name, group,
+                                              e["url"], e["opts"], target)
+                rec["disposition"] = "excluded_empty_or_watermark"
+                provenance.append(rec)
                 dropped["watermark or empty name"] += 1
                 continue
-            target = map_group(rules, source, group)
             if target is None:
                 # a new list (or a new group in one): place it by its words, else show it under
                 # Other rather than lose it. A rule in arrange_map.csv overrides either.
@@ -401,7 +408,12 @@ def main():
             if target == MATCH:
                 name = match_row_name(group, name)
                 target = "Events · Football"
+            rec = _provenance.make_record(source, entry_index, attrs, raw_name, group,
+                                          e["url"], e["opts"], target)
+            provenance.append(rec)
+            provenance_index = len(provenance) - 1
             if target == DROP:
+                rec["disposition"] = "excluded_by_map_rule"
                 dropped["by map rule"] += 1
                 continue
             keep_copies = target == KEEP
@@ -422,6 +434,7 @@ def main():
             top, sub = shown_folder(layout, top, sub)
             placed = overrides.get((link_key(url), name))
             if placed == DROP:
+                rec["disposition"] = "excluded_by_manual_override"
                 dropped["removed by hand (arrange_overrides.csv)"] += 1
                 continue
             if placed:
@@ -434,27 +447,36 @@ def main():
                 # a match guide repeats a channel under every match it airs: keep those
                 key = ("keep", attrs["group-title"], link_key(url))
                 if key in best:
+                    rec["disposition"] = "deduplicated_same_folder"
+                    rec["merged_into"] = provenance[best[key]]["row_id"]
                     dropped["repeated link inside a folder"] += 1
                     continue
-                best[key] = True
+                best[key] = provenance_index
             else:
                 # same link AND same name: a repeat. Other names stay for the app to fold
                 # (its favourites, recents and status are kept per name).
                 key = ("row", link_key(url), name)
                 score = metadata_score(name, attrs)
                 if key in best:
-                    prev_score, prev_i = best[key]
+                    prev_score, prev_i, prev_prov_i = best[key]
                     if score > prev_score:
                         out[prev_i] = None  # replaced below
+                        provenance[prev_prov_i]["disposition"] = "deduplicated_replaced_by_better_metadata"
+                        provenance[prev_prov_i]["superseded_by"] = rec["row_id"]
                         report["row replaced: better metadata"] += 1
                     else:
+                        rec["disposition"] = "deduplicated_same_link_name"
+                        rec["merged_into"] = provenance[prev_prov_i]["row_id"]
                         dropped["same link and name already listed"] += 1
                         continue
-                best[key] = (score, len(out))
+                best[key] = (score, len(out), provenance_index)
             # which list the row came from: the Worker passes it on as x-list, so the app
             # still treats one link in two lists as one stream (and folds it), as before
             attrs.pop("x-src", None)
             attrs["x-src"] = source
+            rec["disposition"] = "retained_in_master"
+            rec["output_name"] = name
+            rec["output_group"] = attrs["group-title"]
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
@@ -476,6 +498,16 @@ def main():
     with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     os.replace(tmp, a.out)
+    if a.provenance:
+        summary = {
+            "input_records": len(provenance),
+            "retained_in_master": sum(r["disposition"] == "retained_in_master" for r in provenance),
+            "deduplicated": sum(r["disposition"].startswith("deduplicated_") for r in provenance),
+            "excluded": sum(r["disposition"].startswith("excluded_") for r in provenance),
+            "classification": dict(Counter(r["content_type"] for r in provenance)),
+            "sources": dict(Counter(r["source_file"] for r in provenance)),
+        }
+        _provenance.write_manifest(a.provenance, provenance, summary)
 
     # the sidebar as the app will show it
     folders = Counter((r[0], r[1]) for r in out)
