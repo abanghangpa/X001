@@ -4,7 +4,7 @@ Cleans the FootOnSat match list before it is saved as ip7.m3u, the same way
 normalise_pluto.py cleans the Pluto list into ip8.m3u.
 
 What it does:
-  * puts every channel in one folder "Football · <Match>" (the app shows "Football"
+  * puts every channel in one folder "FootOnSat · <Match>" (the app shows "FootOnSat"
     as a single sidebar folder, like the Pluto list), where <Match> is
     "<DD/MM> <HH:MM> | Team A vs Team B"
   * puts the date before the time in match labels so the app's alphabetical sort
@@ -47,7 +47,7 @@ name_key = _pluto.name_key
 count_channels = _pluto.count_channels
 fail = _pluto.fail
 
-FOLDER = "Football"
+FOLDER = "FootOnSat"
 SEP = " · "  # the app's folder separator (Library.SEP)
 
 MIN_KEEP_RATIO = 0.5   # refuse if fewer than half of the previous file's channels come out

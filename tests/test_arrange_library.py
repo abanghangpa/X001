@@ -45,7 +45,7 @@ class RulesTest(unittest.TestCase):
 
     def test_pass_through_and_drop(self):
         self.assertEqual(self.map("ip8.m3u", "Pluto TV US · Movies"), al.KEEP)
-        self.assertEqual(self.map("ip7.m3u", "Football · 10/12 22:30 | A vs B"), al.KEEP)
+        self.assertEqual(self.map("ip7.m3u", "FootOnSat · 10/12 22:30 | A vs B"), al.MATCH)
         self.assertEqual(self.map("ip4.m3u", "1 Pix Media"), al.DROP)
         self.assertEqual(self.map("MYTV.m3u", ""), al.DROP)
 
@@ -56,6 +56,15 @@ class RulesTest(unittest.TestCase):
 
     def test_unknown_group_falls_through(self):
         self.assertIsNone(self.map("MYTV.m3u", "Something Else"))
+
+
+class MatchRowNameTest(unittest.TestCase):
+    def test_match_first_then_channel_then_time(self):
+        self.assertEqual(al.match_row_name("FootOnSat · 11/12 03:00 | AC Milan vs Sunderland", "NL | HBO MAX SPORT 1"),
+                         "AC Milan vs Sunderland | NL | HBO MAX SPORT 1 (11/12 03:00)")
+
+    def test_group_without_time(self):
+        self.assertEqual(al.match_row_name("FootOnSat · A vs B", "Chan"), "A vs B | Chan")
 
 
 class EventSubTest(unittest.TestCase):
@@ -125,8 +134,8 @@ class MainIntegrationTest(unittest.TestCase):
         ip8 = self._write("ip8.m3u", "#EXTM3U\n"
             + self._entry("Pluto TV US · Movies", "00s Replay", "http://x/pluto.m3u8"))
         ip7 = self._write("ip7.m3u", "#EXTM3U\n"
-            + self._entry("Football · 10/12 22:30 | A vs B", "Chan", "http://x/ch.m3u8")
-            + self._entry("Football · 11/12 00:45 | C vs D", "Chan", "http://x/ch.m3u8"))
+            + self._entry("FootOnSat · 10/12 22:30 | A vs B", "Chan", "http://x/ch.m3u8")
+            + self._entry("FootOnSat · 11/12 00:45 | C vs D", "Chan", "http://x/ch.m3u8"))
         out = os.path.join(self.dir, "TV.m3u")
 
         old = sys.argv
@@ -151,11 +160,11 @@ class MainIntegrationTest(unittest.TestCase):
             "Movies & Series",             # Alpha Film, then Zebra Film (A–Z)
             "Movies & Series",
             "Events · Basketball",         # NBA RS
+            "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
+            "Events · Football",           # FootOnSat: C vs D | Chan (11/12 00:45)
             "Events · Other",              # Live Events with no sport words
             "Music & Radio",               # HITZ FM
             "Pluto TV US · Movies",
-            "Football · 10/12 22:30 | A vs B",
-            "Football · 11/12 00:45 | C vs D",
         ])
 
         # A–Z inside the folder
@@ -171,8 +180,29 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertNotIn("http://x/ad.m3u8", text)
         # news name rule inside International
         self.assertIn('group-title="News",ABC News Live', text)
-        # FootOnSat keeps one row per match
+        # the match guide: one row per channel per match, the match in the name
         self.assertEqual(text.count("http://x/ch.m3u8"), 2)
+        self.assertIn(",A vs B | Chan (10/12 22:30)\n", text)
+        self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
+        self.assertNotIn("FootOnSat", text)
+
+    def test_unmapped_list_shown_under_other(self):
+        my = self._write("MYTV.m3u", "#EXTM3U\n"
+            + "".join(self._entry("MALAYSIA🇲🇾", f"Ch {i}", f"http://x/{i}.m3u8") for i in range(5)))
+        new = self._write("ip9.m3u", "#EXTM3U\n"
+            + self._entry("BRAND NEW GROUP", "Fresh TV", "http://y/fresh.m3u8"))
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--out", out, "--min-channels", "5", my, new]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+        text = open(out, encoding="utf-8").read()
+        self.assertIn('group-title="Other · ip9",Fresh TV\nhttp://y/fresh.m3u8', text)
+        # Other comes last in the sidebar
+        self.assertGreater(text.index("Other · ip9"), text.rindex("Malaysia TV"))
 
     def test_only_the_output_as_input_refused(self):
         out = os.path.join(self.dir, "TV.m3u")

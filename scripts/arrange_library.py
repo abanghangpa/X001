@@ -6,8 +6,8 @@ The lists are loaded into abah2jer as a single playlist, so everything shares on
 sidebar. This script gives every channel one home:
 
   * one folder grammar everywhere: "Top" or "Top · Sub" (the app's Library.SEP),
-    tops in a fixed order (Malaysia TV … Music & Radio), Pluto TV US and Football (FootOnSat)
-    pass through untouched
+    tops in a fixed order (Malaysia TV … Music & Radio), Pluto TV US passes through
+    untouched
   * one name grammar: tidy spaces/pipes, quality suffixes kept for the app's badges,
     watermark rows ("Brought to you by …") dropped
   * Events land in Events · Football / Basketball / Hockey / Fighting / College
@@ -15,8 +15,11 @@ sidebar. This script gives every channel one home:
   * exact repeats go: the same link under the same name is listed once (the copy
     with the most metadata — tvg-id, logo, quality — wins). The same link under
     other names stays: the app folds those copies into one row itself, and keeps
-    favourites made under either name. Football (FootOnSat) keeps a channel under
-    every match it airs, which is the point of that list
+    favourites made under either name
+  * the FootOnSat match guide (target "=MATCH") goes to Events · Football, one row per
+    channel per match, named like the other match rows: "A vs B | CHANNEL (10/12 22:30)"
+  * a group no rule matches goes to "Other · <file>" (e.g. Other · ip9) instead of
+    being dropped, so a new list shows up at once; map it in arrange_map.csv later
   * rows sorted A–Z inside each folder (stable muscle memory)
 
 Safety: nothing is written unless the result looks sane (enough channels, not a
@@ -57,6 +60,7 @@ fail = _pluto.fail
 clean_name = _foot.clean_name
 
 KEEP = "=KEEP"
+MATCH = "=MATCH"  # a match guide: "<Folder> · <when> | <match>" groups, channels as names
 DROP = "-"
 MIN_KEEP_RATIO = 0.5
 MIN_CHANNELS = 20
@@ -65,7 +69,7 @@ MIN_CHANNELS = 20
 TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
              "International", "News", "Movies & Series", "Sports", "Events",
              "Kids", "Music & Radio", "Religion & Lifestyle",
-             "Pluto TV US", "Football"]
+             "Pluto TV US", "Other"]
 
 # sub-folder order inside Events (checked top to bottom; first hit wins)
 EVENT_KEYWORDS = [
@@ -96,7 +100,7 @@ def load_rules(path):
         tgt = (row.get("target") or "").strip()
         if not pat or not tgt:
             continue
-        if tgt not in (KEEP, DROP) and tgt not in TOP_ORDER and tgt.split(" · ")[0] not in TOP_ORDER:
+        if tgt not in (KEEP, DROP, MATCH) and tgt not in TOP_ORDER and tgt.split(" · ")[0] not in TOP_ORDER:
             fail(f"map line {n}: unknown target '{tgt}'")
         try:
             rules.append((src, re.compile(pat, re.IGNORECASE), tgt))
@@ -122,6 +126,15 @@ def event_sub(group, name):
         if any(k in words for k in keys):
             return "Events · " + sub
     return "Events · Other"
+
+
+def match_row_name(group, channel):
+    """'FootOnSat · 10/12 22:30 | A vs B' + 'NL | HBO 1' -> 'A vs B | NL | HBO 1 (10/12 22:30)'."""
+    rest = group.split(" · ", 1)[1] if " · " in group else group
+    when, sep, match = rest.partition(" | ")
+    if not sep:
+        return f"{rest} | {channel}" if rest else channel
+    return f"{match.strip()} | {channel} ({when.strip()})"
 
 
 def metadata_score(name, attrs):
@@ -189,8 +202,12 @@ def main():
                 continue
             target = map_group(rules, source, group)
             if target is None:
-                dropped[f"{source}: no rule for group '{group}'"] += 1
-                continue
+                # a new list (or a new group in one): show it rather than lose it
+                target = "Other · " + os.path.splitext(source)[0]
+                report[f"no rule, shown under {target}: '{group}'"] += 1
+            if target == MATCH:
+                name = match_row_name(group, name)
+                target = "Events · Football"
             if target == DROP:
                 dropped["by map rule"] += 1
                 continue
@@ -201,7 +218,7 @@ def main():
                 if target == "International" and "news" in name_key(name):
                     target = "News"  # news channels inside big country groups
                 top, sub = target.split(" · ", 1) if " · " in target else (target, "")
-                if top == "Events":
+                if top == "Events" and not sub:
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
                 attrs["group-title"] = top + (" · " + sub if sub else "")
 

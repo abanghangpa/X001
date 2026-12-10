@@ -3,10 +3,14 @@
 # First match wins. Target "Folder · Sub" is the app's two-level folder form (Library.SEP).
 # A target of "-" drops the row. Targets under "Events" get a sport sub-folder from the keywords
 # in arrange_library.py (EVENT_KEYWORDS). Group "*" rows fall through to the name rules there.
+# "=KEEP" passes the group through as it is; "=MATCH" turns a match guide's "<Folder> · <when> |
+# <match>" groups into Events · Football rows named "<match> | <channel> (<when>)".
+# A group no rule matches is not lost: it shows under "Other · <file>" (e.g. Other · ip9) until
+# a rule here gives it a proper folder.
 #
 source,group_pattern,target
 *,^Pluto TV US · ,=KEEP
-*,^Football · ,=KEEP
+*,^FootOnSat · ,=MATCH
 *,^1 Pix Media$,-
 *,^$,-
 
