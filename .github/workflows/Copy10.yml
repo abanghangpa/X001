@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "Test1.txt"
+      - "ip2.m3u"
       - ".github/workflows/Copy10.yml"
 
 permissions:
@@ -18,9 +18,9 @@ concurrency:
 
 env:
   # Replace this placeholder with the raw URL of the file to copy.
-  SOURCE_URL: https://raw.githubusercontent.com/OWNER/REPOSITORY/refs/heads/BRANCH/PATH/FILE.txt
-  REFERENCE_FILE: Test1.txt
-  OUTPUT_FILE: test2.txt
+  SOURCE_URL: https://raw.githubusercontent.com/adg-cloud/astro/refs/heads/main/astro.m3u
+  REFERENCE_FILE: ip2.m3u
+  OUTPUT_FILE: ip10.m3u
 
 jobs:
   copy-and-filter:
@@ -51,7 +51,7 @@ jobs:
           from pathlib import Path
           import os
 
-          source_path = Path(os.environ["RUNNER_TEMP"]) / "input" / "source.txt"
+          source_path = Path(os.environ["RUNNER_TEMP"]) / "input" / "astro.m3u"
           reference_path = Path(os.environ["REFERENCE_FILE"])
           output_path = Path(os.environ["OUTPUT_FILE"])
 
