@@ -1,0 +1,11 @@
+{
+  "_comment": "Corrections applied to MYTV.m3u after every sync (the sync downloads a fresh copy every 30 minutes, so edits made straight in MYTV.m3u are lost). Each rule finds the channel whose link contains 'link_contains' and sets the name and/or tags given.",
+  "rules": [
+    {
+      "link_contains": "/linear/9984/",
+      "name": "DW English (1080p)",
+      "tvg-id": "DW.de@English",
+      "tvg-name": "DW English"
+    }
+  ]
+}
