@@ -1,4 +1,4 @@
-name: Copy target and exclude existing MYTV data
+name: Copy target and exclude existing MYTV records
 
 on:
   schedule:
@@ -43,7 +43,7 @@ jobs:
           test -s "$RUNNER_TEMP/input/astro.m3u"
           test -f "$REFERENCE_FILE"
 
-      - name: Keep only lines not present in MYTV.m3u
+      - name: Keep only new M3U records
         run: |
           set -euo pipefail
           python3 -I - <<'PY'
@@ -54,22 +54,85 @@ jobs:
           reference_path = Path(os.environ["REFERENCE_FILE"])
           output_path = Path(os.environ["OUTPUT_FILE"])
 
-          # Exact, case-sensitive line comparison; preserve source order.
-          reference = {
-              line.rstrip("\\r\\n")
-              for line in reference_path.read_text(encoding="utf-8-sig").splitlines()
-              if line.rstrip("\\r\\n")
-          }
+          def split_playlist(text):
+              header = []
+              records = []
+              current = None
 
-          source_lines = source_path.read_text(encoding="utf-8-sig").splitlines(keepends=True)
-          new_lines = [
-              line for line in source_lines
-              if line.rstrip("\\r\\n") and line.rstrip("\\r\\n") not in reference
-          ]
+              for line in text.lstrip("\\ufeff").splitlines(keepends=True):
+                  # Only active EXTINF lines begin records; ###EXTINF comments do not.
+                  if line.startswith("#EXTINF:"):
+                      if current is not None:
+                          records.append(current)
+                      current = [line]
+                  elif current is None:
+                      header.append(line)
+                  else:
+                      current.append(line)
 
-          output_path.write_text("".join(new_lines), encoding="utf-8")
-          print(f"Reference lines: {len(reference)}")
-          print(f"New lines written: {len(new_lines)}")
+              if current is not None:
+                  records.append(current)
+
+              return header, records
+
+          def stream_urls(record):
+              return {
+                  line.strip()
+                  for line in record
+                  if line.strip().lower().startswith(("http://", "https://"))
+              }
+
+          source_text = source_path.read_text(encoding="utf-8-sig")
+          reference_text = reference_path.read_text(encoding="utf-8-sig")
+          source_header, source_records = split_playlist(source_text)
+          _, reference_records = split_playlist(reference_text)
+
+          reference_urls = set().union(
+              *(stream_urls(record) for record in reference_records)
+          ) if reference_records else set()
+
+          # Keep each complete channel record, removing only stream URLs that
+          # already exist in MYTV. This also handles records with multiple feeds.
+          output_records = []
+          duplicate_urls_removed = 0
+          records_without_urls = 0
+
+          for record in source_records:
+              urls = stream_urls(record)
+              if not urls:
+                  records_without_urls += 1
+                  continue
+
+              kept_record = []
+              for line in record:
+                  stripped = line.strip()
+                  if stripped.lower().startswith(("http://", "https://")):
+                      if stripped in reference_urls:
+                          duplicate_urls_removed += 1
+                          continue
+                  kept_record.append(line)
+
+              if stream_urls(kept_record):
+                  output_records.append(kept_record)
+
+          # The source contains two #EXTM3U header lines. Keep the last one,
+          # which carries the EPG metadata, so the output has one valid header.
+          m3u_headers = [line for line in source_header if line.startswith("#EXTM3U")]
+          if not m3u_headers:
+              raise SystemExit("Source playlist has no #EXTM3U header.")
+
+          output_text = m3u_headers[-1].rstrip("\\r\\n") + "\\n\\n"
+          output_text += "".join("".join(record) for record in output_records)
+
+          if not output_records:
+              raise SystemExit("Filtering produced no playable records; refusing to replace output.")
+
+          output_path.write_text(output_text, encoding="utf-8")
+          print(f"Source records: {len(source_records)}")
+          print(f"Reference stream URLs: {len(reference_urls)}")
+          print(f"Output records: {len(output_records)}")
+          print(f"Duplicate stream URLs removed: {duplicate_urls_removed}")
+          print(f"Records without stream URLs skipped: {records_without_urls}")
           PY
 
       - name: Commit and push if output changed
