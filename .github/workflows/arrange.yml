@@ -21,7 +21,10 @@ on:
       - "*.m3u"
       - "*.m3u8"
       - "scripts/arrange_map.csv"
+      - "scripts/arrange_layout.csv"
+      - "scripts/arrange_overrides.csv"
       - "scripts/arrange_library.py"
+      - "scripts/learn_arrangement.py"
       - "scripts/normalise_pluto.py"
       - "scripts/normalise_footonsat.py"
       - ".github/workflows/arrange.yml"
@@ -46,9 +49,12 @@ jobs:
         with:
           ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
-          fetch-depth: 1
+          fetch-depth: 50   # enough to find a hand edit of TV.m3u and the version before it
 
       - name: Arrange every list into TV.m3u and push if changed
+        # If someone arranged TV.m3u by hand since the last rebuild, first learn that
+        # arrangement (folder order, merged folders, channels moved or removed) into
+        # scripts/arrange_layout.csv and arrange_overrides.csv, so the rebuild keeps it.
         # The script stops with an error, and leaves TV.m3u as it was, when the result doesn't
         # look right. It skips TV.m3u itself among the inputs. A sync may push to main while
         # this runs: then start again from the new main (only this workflow writes TV.m3u).
@@ -57,20 +63,36 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          SETTINGS="scripts/arrange_layout.csv scripts/arrange_overrides.csv"
 
           for attempt in 1 2 3 4 5; do
+            message="Arrange library (refreshed)"
+            # the last change to TV.m3u: a person's hand edit, or this workflow's own rebuild?
+            last=$(git log -1 --format='%H%x09%an' -- TV.m3u || true)
+            sha=${last%%$'\t'*}; author=${last#*$'\t'}
+            if [ -n "$sha" ] && [ "$author" != "github-actions[bot]" ] \
+               && git cat-file -e "$sha^:TV.m3u" 2>/dev/null \
+               && [ -z "$(git diff --name-only "$sha^" "$sha" -- scripts/arrange_map.csv scripts/arrange_library.py)" ]; then
+              echo "TV.m3u was arranged by hand ($author, ${sha:0:7}): learning it"
+              git show "$sha^:TV.m3u" > "$RUNNER_TEMP/before.m3u"
+              python3 -I scripts/learn_arrangement.py \
+                --before "$RUNNER_TEMP/before.m3u" --after TV.m3u \
+                --layout scripts/arrange_layout.csv --overrides scripts/arrange_overrides.csv
+              message="Keep $author's arrangement of TV.m3u (learned from ${sha:0:7})"
+            fi
+
             python3 -I scripts/arrange_library.py \
               --map scripts/arrange_map.csv \
               --out TV.m3u \
               *.m3u *.m3u8
 
-            if [ -z "$(git status --porcelain -- TV.m3u)" ]; then
+            if [ -z "$(git status --porcelain -- TV.m3u $SETTINGS)" ]; then
               echo "TV.m3u is unchanged."
               exit 0
             fi
 
-            git add -- TV.m3u
-            git commit -q -m "Arrange library (refreshed)"
+            git add -- TV.m3u $SETTINGS
+            git commit -q -m "$message"
             if git push origin HEAD:main; then
               exit 0
             fi

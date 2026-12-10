@@ -1,4 +1,7 @@
 # Arrangement rules for TV.m3u (the one library).
+# These rules come first. Your own arrangement goes on top of them: arrange_layout.csv (folder
+# merges/renames and the sidebar order) and arrange_overrides.csv (channels placed or removed by
+# hand). Both are written for you when you arrange TV.m3u by hand (see learn_arrangement.py).
 # Columns: source file (or * for any), regex matched against the channel's group, target folder.
 # First match wins. Target "Folder · Sub" is the app's two-level folder form (Library.SEP).
 # A target of "-" drops the row. Targets under "Events" get a sport sub-folder from the keywords
