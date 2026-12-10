@@ -41,10 +41,16 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(self.map("MYTV.m3u", "MALAYSIA🇲🇾"), "Malaysia TV")
         self.assertEqual(self.map("MYTV.m3u", "SOOKA"), "Malaysia TV · Sooka")
         self.assertEqual(self.map("MYTV.m3u", "INDONESIA🇮🇩"), "Indonesia TV")
-        self.assertEqual(self.map("MYTV.m3u", "CHINESE"), "International · Chinese")
+        self.assertEqual(self.map("MYTV.m3u", "CHINESE"), "Chinese")
+        self.assertEqual(self.map("MYTV.m3u", "INDIAN"), "Indian")
+        self.assertEqual(self.map("MYTV.m3u", "DOCUMENTARY"), "Documentary & Science")
 
     def test_pass_through_and_drop(self):
-        self.assertEqual(self.map("ip8.m3u", "Pluto TV US · Movies"), al.KEEP)
+        # Pluto TV US categories join the shared genre folders
+        self.assertEqual(self.map("ip8.m3u", "Pluto TV US · Movies"), "Movies & Series")
+        self.assertEqual(self.map("ip8.m3u", "Pluto TV US · News & Weather"), "News")
+        self.assertEqual(self.map("ip8.m3u", "Pluto TV US · En Español"), "Spanish-language")
+        self.assertEqual(self.map("ip8.m3u", "Pluto TV US · Something New"), "Entertainment")
         self.assertEqual(self.map("ip7.m3u", "FootOnSat · 10/12 22:30 | A vs B"), al.MATCH)
         self.assertEqual(self.map("ip4.m3u", "1 Pix Media"), al.DROP)
         self.assertEqual(self.map("MYTV.m3u", ""), al.DROP)
@@ -78,6 +84,10 @@ class GuessFolderTest(unittest.TestCase):
         self.assertEqual(al.guess_folder("Kids Zone", "Some Toon"), "Kids")
         self.assertEqual(al.guess_folder("Live Events", "Anything"), "Events")
         self.assertEqual(al.guess_folder("USA", "WABC"), "International")
+        self.assertEqual(al.guess_folder("TAMIL", "Kalaignar"), "Indian")
+        self.assertEqual(al.guess_folder("Hong Kong", "TVB Jade"), "Chinese")
+        self.assertEqual(al.guess_folder("Documentaries", "Planet X"), "Documentary & Science")
+        self.assertEqual(al.guess_folder("Canales en Español", "Telemundo"), "Spanish-language")
         self.assertEqual(al.guess_folder("AEW Wrestling", "AEW Dynamite"), "Events")
         self.assertEqual(al.guess_folder("SOCCER RS", "A - B"), "Events")
         self.assertEqual(al.guess_folder("SPORTS", "Astro Arena"), "Sports")  # channels, not matches
@@ -99,6 +109,29 @@ class GuessFolderTest(unittest.TestCase):
 
     def test_no_idea(self):
         self.assertIsNone(al.guess_folder("Group 7", "Channel 42"))
+
+
+class GenrePullTest(unittest.TestCase):
+    """Channels in country/language folders whose names plainly name a genre."""
+
+    def test_plain_genre_names_move(self):
+        self.assertEqual(al.genre_pull("Fox Sports 1"), "Sports")
+        self.assertEqual(al.genre_pull("Sky Sports Premier League"), "Sports")
+        self.assertEqual(al.genre_pull("Bloomberg"), "News")
+        self.assertEqual(al.genre_pull("PHOENIX INFO NEWS"), "News")
+        self.assertEqual(al.genre_pull("Cinemax Hits"), "Movies & Series")
+        self.assertEqual(al.genre_pull("CELESTIAL MOVIES"), "Movies & Series")
+        self.assertEqual(al.genre_pull("Cartoon Network"), "Kids")
+        self.assertEqual(al.genre_pull("SUN MUSIC"), "Music & Radio")
+
+    def test_joined_words(self):
+        self.assertEqual(al.genre_pull("News24 World"), "News")
+        self.assertEqual(al.genre_pull("INEWS"), "News")
+        self.assertEqual(al.genre_pull("SportsNet New York"), "Sports")
+
+    def test_general_channels_stay(self):
+        for name in ("TV3", "Drama Hebat", "Filem Mantap", "AL HIJRAH", "8TV", "ASTRO RIA", "ABC"):
+            self.assertIsNone(al.genre_pull(name), name)
 
 
 class EventSubTest(unittest.TestCase):
@@ -190,16 +223,16 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertEqual(groups, [
             "Malaysia TV",                 # TV1 (one row: the repeat with the best metadata)
             "Malaysia TV",                 # TV1 (Malaysia) (1080p): same link, other name, kept
-            "International",               # HBO
-            "News",                        # ABC News Live (name rule inside International)
-            "Movies & Series",             # Alpha Film, then Zebra Film (A–Z)
-            "Movies & Series",
+            "News",                        # ABC News Live: a news name leaves International
             "Events · Basketball",         # NBA RS
             "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
             "Events · Football",           # FootOnSat: C vs D | Chan (11/12 00:45)
             "Events · Other",              # Live Events with no sport words
+            "Movies & Series",             # 00s Replay (Pluto TV US · Movies), then A–Z
+            "Movies & Series",             # Alpha Film
+            "Movies & Series",             # Zebra Film
             "Music & Radio",               # HITZ FM
-            "Pluto TV US · Movies",
+            "International",               # HBO
         ])
 
         # A–Z inside the folder

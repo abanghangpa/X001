@@ -10,7 +10,19 @@
 # group placed that way; add a rule here wherever the guess is wrong.
 #
 source,group_pattern,target
-*,^Pluto TV US · ,=KEEP
+# ── Pluto TV US (ip8): its categories go to the genre folders everyone shares ──
+*,^Pluto TV US · Documentary & Science$,Documentary & Science
+*,^Pluto TV US · En Español$,Spanish-language
+*,^Pluto TV US · Entertainment$,Entertainment
+*,^Pluto TV US · Series$,Entertainment
+*,^Pluto TV US · Kids$,Kids
+*,^Pluto TV US · Lifestyle$,Religion & Lifestyle
+*,^Pluto TV US · Movies$,Movies & Series
+*,^Pluto TV US · Music$,Music & Radio
+*,^Pluto TV US · News & Weather$,News
+*,^Pluto TV US · Sports$,Sports
+*,^Pluto TV US · True Crime$,True Crime
+*,^Pluto TV US · ,Entertainment
 *,^FootOnSat · ,=MATCH
 *,^1 Pix Media$,-
 *,^$,-
@@ -26,13 +38,13 @@ MYTV.m3u,^INDONESIA,Indonesia TV
 MYTV.m3u,^SINGAPURA,Singapore & Brunei
 MYTV.m3u,^BRUNEI,Singapore & Brunei
 MYTV.m3u,^THAILAND,Thailand
-MYTV.m3u,^CHINESE,International · Chinese
-MYTV.m3u,^KOREA,International · Korean
-MYTV.m3u,^INDIAN,International · Indian
+MYTV.m3u,^CHINESE,Chinese
+MYTV.m3u,^KOREA,Korean
+MYTV.m3u,^INDIAN,Indian
 MYTV.m3u,^RTM SPECIAL,Malaysia TV · RTM Special
 MYTV.m3u,^KIDS,Kids
 MYTV.m3u,^NEWS,News
-MYTV.m3u,^DOCUMENTARY,Movies & Series
+MYTV.m3u,^DOCUMENTARY,Documentary & Science
 MYTV.m3u,^MOVIES,Movies & Series
 MYTV.m3u,^SPORTS,Sports
 MYTV.m3u,^LIFESTYLE,Religion & Lifestyle
