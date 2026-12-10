@@ -1,6 +1,7 @@
 name: Arrange library (TV.m3u)
 
 # Turns the mirrored lists into the one arranged library the app plays.
+# Source-aware group and channel-name rules in scripts/arrange_map.csv control country placement.
 # The sync workflows download/mirror each list; this runs straight after any of
 # them finishes (and every 30 minutes as a backstop), refuses bad results, and
 # commits only when TV.m3u changes.
