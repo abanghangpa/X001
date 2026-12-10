@@ -31,6 +31,9 @@ jobs:
             "https://raw.githubusercontent.com/PuteraPerlis74/Tv/25905c6eb9c56a7887e865c8bfd058b2c84055bc/MYTV.m3u" \
             --output MYTV.m3u
 
+      - name: Apply our corrections (fixes/MYTV.json)
+        run: python3 fixes/apply.py MYTV.m3u
+
       - name: Commit and push if changed
         run: |
           set -euo pipefail
