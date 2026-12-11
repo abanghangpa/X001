@@ -339,8 +339,8 @@ MALAYSIA_GUIDE_NUMBERS = {
 
 def canonical_malaysia_name(name):
     """Fold only known alternate labels for the 17 Astro channels in Malaysia."""
-    base = re.sub(r"\\s+(?:Feed\\s+\\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
-    base = re.sub(r"\\s+\\([A-Z]\\)$", "", base, flags=re.IGNORECASE).strip()
+    base = re.sub(r"\s+(?:Feed\s+\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
+    base = re.sub(r"\s+\([A-Z]\)$", "", base, flags=re.IGNORECASE).strip()
     return ASTRO_ALTERNATE_NAMES.get(base.casefold(), name)
 
 # Sidebar order actually used: arrange_layout.csv's order first, then TOP_ORDER for the rest.
