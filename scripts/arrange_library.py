@@ -430,6 +430,10 @@ def main():
                 continue
             if placed:
                 top, sub = tuple(placed.split(" · ", 1)) if " · " in placed else (placed, "")
+            # ip10 is Astro's numbered channel lineup: keep the channel number out of
+            # the display name, while retaining meaningful suffixes such as "2" or "Feed 3".
+            if source == "ip10.m3u":
+                name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
