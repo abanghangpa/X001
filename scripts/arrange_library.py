@@ -523,6 +523,12 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
+            # This MYTV/ip10 stream is labelled Astro Ria upstream, but is
+            # actually Astro Prima. Correct its identity before channel metadata
+            # normalization so it joins the Prima alternatives, not Ria.
+            if "_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf" in url:
+                name = "Astro Prima"
+                top, sub = "Malaysia", ""
             # ip10 is Astro's numbered channel lineup: remove the source channel
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
             if source == "ip10.m3u":
