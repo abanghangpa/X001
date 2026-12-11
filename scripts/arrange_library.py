@@ -540,6 +540,13 @@ def main():
             # your own arrangement on top of the rules: folders merged or renamed, then
             # channels you placed (or removed) by hand
             top, sub = shown_folder(layout, top, sub)
+            # Keep eligible abbreviated ip9 Astro entries in the same canonical
+            # Malaysia folder as the existing Astro channels. The later host
+            # quarantine still moves suspect hosts to Other and strips identity.
+            if (source == "ip9.m3u" and
+                    group.casefold() == "malaysian satellite channels" and
+                    astro_id and name in ASTRO_CHANNEL_METADATA):
+                top, sub = "Malaysia", ""
             placed = overrides.get((link_key(url), name))
             if placed == DROP:
                 dropped["removed by hand (arrange_overrides.csv)"] += 1
