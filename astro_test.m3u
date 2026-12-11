@@ -1,13 +1,15 @@
 #EXTM3U
-# Astro Ceria and Astro Citra - additional playback candidates
-# All entries are unverified. Some endpoints may require an active provider account or may have expired.
-#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia",Astro Ceria - TVKU candidate
-http://tvku.live:8888/Tamtowi/mY6WYb498C/37399
-#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia",Astro Ceria - Lemm movie candidate
-http://ts.lemmovie.com/ec85b2d2-8539-4d40-bfc2-64abcf7e8984.m3u8
-#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia",Astro Ceria - 1Mill candidate
-http://1milltvbox.loginto.me:25461/M4uzYQ1cuG/rYPeX9wRwT/10342
-#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra - 1Mill candidate
-http://1milltvbox.loginto.me:25461/M4uzYQ1cuG/rYPeX9wRwT/11380
-#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra - IPTV12K candidate
-http://iptv12k.com:35461/test163/123456011/13610
+# Astro Ceria and Astro Citra - playback test candidates
+# Unverified sources. Official Astro MPD endpoints may require valid subscription/DRM support.
+# Astro Ceria - alternate HLS source
+#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia",Astro Ceria - HLS candidate
+http://172.96.160.37:9138/stream/live/c20494.m3u8
+# Astro Ceria - official Astro DASH endpoint
+#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia",Astro Ceria - Astro DASH candidate
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2606/default_primary.mpd
+# Astro Citra - alternate HLS source
+#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra - HLS candidate
+http://66.90.99.154:8278/Citra/playlist.m3u8
+# Astro Citra - official Astro DASH endpoint
+#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra - Astro DASH candidate
+https://linearjitp-playback.astro.com.my/dash-wv/linear/603/default_primary.mpd
