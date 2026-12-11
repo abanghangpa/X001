@@ -1,7 +1,0 @@
-#EXTM3U
-# Candidate test feeds for Astro Ceria and Astro Citra.
-# Added for user-side playback verification; availability is not yet confirmed.
-#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia",Astro Ceria
-http://50.7.161.82:8278/streams/d/Ceria/playlist.m3u8
-#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra
-http://50.7.161.82:8278/streams/d/Citra/playlist.m3u8
