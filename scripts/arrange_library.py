@@ -320,6 +320,27 @@ ASTRO_ALTERNATE_ORDER = [
     "Astro Rania", "Astro Ria", "Astro Showcase", "Astro Sports Plus",
     "Astro Stadium", "Astro Tutor TV",
 ]
+# Canonical stream identity for the 17 Malaysia Astro channels. Use the
+# corresponding ip10 Astro service metadata for every upstream, including MYTV/ip9.
+ASTRO_CHANNEL_METADATA = {
+    "Astro Arena": ("astro235", "http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png"),
+    "Astro Ceria": ("astro386", "http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png"),
+    "Astro Arena Bola": ("astro486", "http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png"),
+    "Astro Arena Bola 2": ("astro487", "https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png"),
+    "Astro Aura": ("astro400", "http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png"),
+    "Astro Awani": ("astro436", "http://linear-poster.astro.com.my/prod/logo/AstroAwani_2025.png"),
+    "Astro Citra": ("astro301", "http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png"),
+    "Astro Football": ("astro539", "http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png"),
+    "Astro Premier League": ("astro536", "http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png"),
+    "Astro Premier League 2": ("astro537", "http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png"),
+    "Astro Prima": ("astro316", "http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png"),
+    "Astro Rania": ("astro401", "http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png"),
+    "Astro Ria": ("astro193", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png"),
+    "Astro Showcase": ("astro454", "http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png"),
+    "Astro Sports Plus": ("astro542", "http://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png"),
+    "Astro Stadium": ("astro457", "https://linear-poster.astro.com.my/prod/logo/AstroStadium.png"),
+    "Astro Tutor TV": ("astro411", "http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png"),
+}
 MALAYSIA_GUIDE_NUMBERS = {
     "Astro30": 100, "TV1": 101, "TV2": 102, "TV3": 103, "Astro Ria": 104,
     "Astro Prima": 105, "Astro Oasis": 106, "Astro Citra": 108,
@@ -496,17 +517,10 @@ def main():
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             if top == "Malaysia":
                 name = canonical_malaysia_name(name)
-                # Astro Ria must have one channel identity across MYTV and ip10
-                # sources; the app uses tvg-id when folding alternate stream links.
-                if name == "Astro Ria":
-                    attrs["tvg-id"] = "astro193"
-                    attrs["tvg-logo"] = ("https://raw.githubusercontent.com/PuteraPerlis74/"
-                                         "MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png")
-                    attrs["x-src"] = "TV.m3u"
-                elif name == "Astro Prima":
-                    attrs["tvg-id"] = "astro316"
-                    attrs["tvg-logo"] = "http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png"
-                    attrs["x-src"] = "TV.m3u"
+                # Normalize channel identity metadata across every upstream.
+                # The app folds alternative URLs by the shared tvg-id and list identity.
+                if name in ASTRO_CHANNEL_METADATA:
+                    attrs["tvg-id"], attrs["tvg-logo"] = ASTRO_CHANNEL_METADATA[name]
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
@@ -535,10 +549,10 @@ def main():
             # which list the row came from: the Worker passes it on as x-list, so the app
             # still treats one link in two lists as one stream (and folds it), as before
             attrs.pop("x-src", None)
-            # Astro Ria and Astro Prima alternatives are emitted in the consolidated
-            # TV.m3u; give every upstream the same list identity so the app folds links.
+            # All 17 canonical Astro channels are emitted in consolidated TV.m3u;
+            # keep their source/list identity uniform across MYTV, ip9 and ip10.
             attrs["x-src"] = ("TV.m3u" if top == "Malaysia" and
-                              name in ("Astro Ria", "Astro Prima") else source)
+                              name in ASTRO_CHANNEL_METADATA else source)
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
