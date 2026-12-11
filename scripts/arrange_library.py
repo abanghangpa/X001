@@ -523,6 +523,14 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
+            # MYTV labels this stream Astro Citra, but it is HubSport 6.
+            # Keep the correction in the generator so upstream refreshes cannot
+            # restore the incorrect Astro channel identity.
+            if "x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4" in url:
+                name = "HubSport 6"
+                top, sub = "Sports", ""
+                attrs.pop("tvg-id", None)
+                attrs.pop("tvg-logo", None)
             # This MYTV/ip10 stream is labelled Astro Ria upstream, but is
             # actually Astro Prima. Correct its identity before channel metadata
             # normalization so it joins the Prima alternatives, not Ria.
