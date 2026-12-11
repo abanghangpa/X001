@@ -1,15 +1,15 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 10, 2026 at 09:00 PM EST
+#PLAYLIST: The TV App - December 10, 2026 at 09:30 PM EST
 # Total categories: 7
 # Total events: 45
 # Working streams: 43
 
 
-#EXTINF:-1 tvg-id="Boxing___Diaz_vs_Chaves___CH_1" tvg-name="Boxing : Diaz vs Chaves - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="Boxing",Boxing : Diaz vs Chaves - CH 1 [9:00 PM ET]
-http://193.47.62.55/hls/dddd.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Boxing___Diaz_vs_Chaves___CH_2" tvg-name="Boxing : Diaz vs Chaves - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="Boxing",Boxing : Diaz vs Chaves - CH 2 [9:00 PM ET]
 https://temp.formaturamaxi.com.br/ppv2.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Boxing___Diaz_vs_Chaves___CH_1" tvg-name="Boxing : Diaz vs Chaves - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="Boxing",Boxing : Diaz vs Chaves - CH 1 [9:00 PM ET]
+http://193.47.62.55/hls/dddd.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Australia_vs_New_Zealand" tvg-name="Australia vs New Zealand" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket",Australia vs New Zealand [9:30 PM ET]
 http://193.47.62.41/hls/A333Q.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -29,11 +29,11 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8efaa3
 #EXTINF:-1 tvg-id="Philadelphia_76ers_vs_Detroit_Pistons___CH_1" tvg-name="Philadelphia 76ers vs Detroit Pistons - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Philadelphia 76ers vs Detroit Pistons - CH 1 [8:00 PM ET]
 http://193.47.62.59/hls/IHHH.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Washington_Wizards_vs_Indiana_Pacers___CH_1" tvg-name="Washington Wizards vs Indiana Pacers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Indiana Pacers - CH 1 [8:00 PM ET]
-http://193.47.62.41/hls/JMMMA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Philadelphia_76ers_vs_Detroit_Pistons___CH_2" tvg-name="Philadelphia 76ers vs Detroit Pistons - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Philadelphia 76ers vs Detroit Pistons - CH 2 [8:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a15584de-d3e3-42e5-bbd4-d125c7d4d784/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Washington_Wizards_vs_Indiana_Pacers___CH_1" tvg-name="Washington Wizards vs Indiana Pacers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Indiana Pacers - CH 1 [8:00 PM ET]
+http://193.47.62.41/hls/JMMMA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Washington_Wizards_vs_Indiana_Pacers___CH_2" tvg-name="Washington Wizards vs Indiana Pacers - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Indiana Pacers - CH 2 [8:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/621d9cd4-ffd9-4f4e-a8ec-9acea60a36dc/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -50,20 +50,20 @@ http://193.47.62.59/hls/IHHHA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Miami_Heat_vs_Cleveland_Cavaliers___CH_2" tvg-name="Miami Heat vs Cleveland Cavaliers - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Miami Heat vs Cleveland Cavaliers - CH 2 [8:30 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/7f0c878f-b1b5-4758-bc83-4066d2c7066e/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Brooklyn_Nets_vs_New_Orleans_Pelicans___CH_1" tvg-name="Brooklyn Nets vs New Orleans Pelicans - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Brooklyn Nets vs New Orleans Pelicans - CH 1 [8:30 PM ET]
-http://193.47.62.44/hls/OMMMA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Brooklyn_Nets_vs_New_Orleans_Pelicans___CH_2" tvg-name="Brooklyn Nets vs New Orleans Pelicans - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Brooklyn Nets vs New Orleans Pelicans - CH 2 [8:30 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/39f048a7-6626-4fe5-9892-c26955510eb5/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Brooklyn_Nets_vs_New_Orleans_Pelicans___CH_1" tvg-name="Brooklyn Nets vs New Orleans Pelicans - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Brooklyn Nets vs New Orleans Pelicans - CH 1 [8:30 PM ET]
+http://193.47.62.44/hls/OMMMA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Milwaukee_Bucks_vs_Toronto_Raptors___CH_1" tvg-name="Milwaukee Bucks vs Toronto Raptors - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Milwaukee Bucks vs Toronto Raptors - CH 1 [9:00 PM ET]
 http://193.47.62.44/hls/OMMMAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Dallas_Mavericks_vs_Portland_Trail_Blazers___CH_1" tvg-name="Dallas Mavericks vs Portland Trail Blazers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Dallas Mavericks vs Portland Trail Blazers - CH 1 [9:00 PM ET]
-http://193.47.62.41/hls/JMMMAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Milwaukee_Bucks_vs_Toronto_Raptors___CH_2" tvg-name="Milwaukee Bucks vs Toronto Raptors - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Milwaukee Bucks vs Toronto Raptors - CH 2 [9:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3a68da09-4f35-4ef5-af70-2e5c2b4a2fd5/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Dallas_Mavericks_vs_Portland_Trail_Blazers___CH_1" tvg-name="Dallas Mavericks vs Portland Trail Blazers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Dallas Mavericks vs Portland Trail Blazers - CH 1 [9:00 PM ET]
+http://193.47.62.41/hls/JMMMAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Dallas_Mavericks_vs_Portland_Trail_Blazers___CH_2" tvg-name="Dallas Mavericks vs Portland Trail Blazers - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Dallas Mavericks vs Portland Trail Blazers - CH 2 [9:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89d2a6e2-ec7f-4e49-b365-99d187fa8a6b/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -83,11 +83,11 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/446008
 #EXTINF:-1 tvg-id="Los_Angeles_Lakers_vs_Utah_Jazz___CH_1" tvg-name="Los Angeles Lakers vs Utah Jazz - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Los Angeles Lakers vs Utah Jazz - CH 1 [11:00 PM ET]
 http://193.47.62.44/hls/OMMMAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Golden_State_Warriors_vs_Denver_Nuggets___CH_1" tvg-name="Golden State Warriors vs Denver Nuggets - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Golden State Warriors vs Denver Nuggets - CH 1 [11:00 PM ET]
-http://193.47.62.41/hls/JMMMAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Los_Angeles_Lakers_vs_Utah_Jazz___CH_2" tvg-name="Los Angeles Lakers vs Utah Jazz - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Los Angeles Lakers vs Utah Jazz - CH 2 [11:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1a2b10cb-113c-4691-9f0a-a18ee1c0d5eemaster.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Golden_State_Warriors_vs_Denver_Nuggets___CH_1" tvg-name="Golden State Warriors vs Denver Nuggets - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Golden State Warriors vs Denver Nuggets - CH 1 [11:00 PM ET]
+http://193.47.62.41/hls/JMMMAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Golden_State_Warriors_vs_Denver_Nuggets___CH_2" tvg-name="Golden State Warriors vs Denver Nuggets - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Golden State Warriors vs Denver Nuggets - CH 2 [11:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ec6374ca-98c8-4a40-9915-3a4525f2f118master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
