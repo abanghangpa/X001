@@ -494,7 +494,7 @@ def main():
             name = clean_name(raw_name)
             # ip9's abbreviated Astro labels identify the service by the original
             # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
-            astro_id = re.fullmatch(r"(\\d+)\\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
+            astro_id = re.fullmatch(r"(\d+)\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
             if (source == "ip9.m3u" and
                     group.casefold() == "malaysian satellite channels" and astro_id):
                 astro_number = int(astro_id.group(1))
