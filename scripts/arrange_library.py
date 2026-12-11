@@ -539,6 +539,10 @@ def main():
             if "/linear/5118/" in url:
                 name = "Astro Badminton 2"
                 top, sub = "Malaysia", ""
+            # Astro Premier League 5 entries from ip9/ip10 are intentionally
+            # kept in the single miscellaneous folder, regardless of endpoint.
+            if re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE):
+                top, sub = "Other", ""
             # Quarantine every stream from hosts whose channel identity has
             # proved unstable. Apply by hostname across all input playlists,
             # not by source file or individual URL, so future syncs stay covered.
