@@ -84,10 +84,17 @@ jobs:
               message="Keep $author's arrangement of TV.m3u (learned from ${sha:0:7})"
             fi
 
+            # Keep the manual playback-test playlist out of the generated library.
+            files=( *.m3u *.m3u8 )
+            inputs=()
+            for file in "${files[@]}"; do
+              [ "$file" = "astro_test.m3u" ] || inputs+=( "$file" )
+            done
+
             python3 -I scripts/arrange_library.py \
               --map scripts/arrange_map.csv \
               --out TV.m3u \
-              *.m3u *.m3u8
+              "${inputs[@]}"
 
             if [ -z "$(git status --porcelain -- TV.m3u $SETTINGS)" ]; then
               echo "TV.m3u is unchanged."
