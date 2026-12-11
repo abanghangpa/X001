@@ -500,10 +500,11 @@ def main():
                 # sources; the app uses tvg-id when folding alternate stream links.
                 if name == "Astro Ria":
                     attrs["tvg-id"] = "astro193"
-                    # Keep the channel's identity metadata identical across MYTV
-                    # and ip10 entries so the player can fold all alternate links.
+                    # Keep identity and list metadata identical across sources so
+                    # the player sees one channel with four alternative streams.
                     attrs["tvg-logo"] = ("https://raw.githubusercontent.com/PuteraPerlis74/"
                                          "MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png")
+                    attrs["x-src"] = "TV.m3u"
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
