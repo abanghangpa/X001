@@ -536,7 +536,7 @@ def main():
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             # This backup-labelled Astro Premier League endpoint carries Astro Badminton 2.
             # Keep the URL as an alternate feed under the verified channel identity.
-            if source == "ip10.m3u" and "/linear/5118/" in url:
+            if "/linear/5118/" in url:
                 name = "Astro Badminton 2"
                 top, sub = "Malaysia", ""
             # Quarantine every stream from hosts whose channel identity has
