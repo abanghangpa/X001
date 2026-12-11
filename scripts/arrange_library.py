@@ -496,6 +496,10 @@ def main():
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             if top == "Malaysia":
                 name = canonical_malaysia_name(name)
+                # Astro Ria must have one channel identity across MYTV and ip10
+                # sources; the app uses tvg-id when folding alternate stream links.
+                if name == "Astro Ria":
+                    attrs["tvg-id"] = "astro193"
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
