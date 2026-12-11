@@ -545,6 +545,10 @@ def main():
                 top, sub = "Other", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
+            # Keep every miscellaneous channel in one sidebar folder. This also
+            # flattens legacy/source-specific "Other · <source>" subfolders.
+            if top.casefold() in {"other", "others"}:
+                top, sub = "Other", ""
             if top == "Malaysia":
                 name = canonical_malaysia_name(name)
                 # Normalize channel identity metadata across every upstream.
