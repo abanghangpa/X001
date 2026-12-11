@@ -10,6 +10,7 @@ on:
   workflow_run:
     workflows:
       - "Sync FootOnSat (ip7)"
+      - "Auto-sync upstream README"                         # Copy2 and copy-branch (ip2 and MYTV)
       - "Sync Pluto TV US (ip8)"
       - "Copy Dropbeaterz TV and exclude existing MYTV records"   # Copy9 (ip9)
       - "Copy target and exclude existing MYTV records"           # Copy10 (ip10)
