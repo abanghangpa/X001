@@ -351,11 +351,8 @@ def sort_key(top, sub, name):
     def pos(order, v):
         return order.index(v) if v in order else len(order)
     if top == "Malaysia":
-        astro_pos = ASTRO_ALTERNATE_ORDER.index(name) if name in ASTRO_ALTERNATE_ORDER else len(ASTRO_ALTERNATE_ORDER)
         guide_no = MALAYSIA_GUIDE_NUMBERS.get(name, 10000)
-        return (pos(FOLDER_ORDER, top), 0 if name in ASTRO_ALTERNATE_ORDER else 1,
-                astro_pos if name in ASTRO_ALTERNATE_ORDER else guide_no,
-                name_key(name), name)
+        return (pos(FOLDER_ORDER, top), guide_no, name_key(name), name)
     return (pos(FOLDER_ORDER, top), pos(EVENT_SUB_ORDER, sub) if top == "Events" else 0,
             sub, name_key(name), name)
 
