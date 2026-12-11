@@ -530,6 +530,14 @@ def main():
                 top, sub = "Others", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
+
+            # This Astro Premier League 2 alternative is also carrying Star Sports 2.
+            # Keep this stream-specific correction in the generator.
+            if "VIP011271736758320301/7e83554f9796/34534" in url:
+                name = "Star Sports 2"
+                top, sub = "Others", ""
+                attrs.pop("tvg-id", None)
+                attrs.pop("tvg-logo", None)
             # MYTV labels this stream Astro Citra, but it is HubSport 6.
             # Keep the correction in the generator so upstream refreshes cannot
             # restore the incorrect Astro channel identity.
