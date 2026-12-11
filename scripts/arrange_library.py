@@ -533,7 +533,10 @@ def main():
             # which list the row came from: the Worker passes it on as x-list, so the app
             # still treats one link in two lists as one stream (and folds it), as before
             attrs.pop("x-src", None)
-            attrs["x-src"] = source
+            # All Astro Ria alternatives are emitted in the consolidated TV.m3u,
+            # so give them one list identity rather than splitting MYTV/ip10 groups.
+            attrs["x-src"] = ("TV.m3u" if top == "Malaysia" and name == "Astro Ria"
+                              else source)
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
