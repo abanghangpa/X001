@@ -523,27 +523,22 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-            # MYTV labels this cloudcdn stream Astro Premier League 2, but it
-            # is Star Sports 2. Apply this URL-based correction during generation.
+            # These streams have been observed carrying different channels at
+            # different times. Keep them in Others with source-specific neutral
+            # names; do not assert a permanent channel identity.
             if "channelId=93740&uid=10223" in url:
-                name = "Star Sports 2"
+                name = "Unverified Stream - MYTV 93740"
                 top, sub = "Others", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-
-            # This Astro Premier League 2 alternative is also carrying Star Sports 2.
-            # Keep this stream-specific correction in the generator.
             if "VIP011271736758320301/7e83554f9796/34534" in url:
-                name = "Star Sports 2"
+                name = "Unverified Stream - ip9 34534"
                 top, sub = "Others", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-            # MYTV labels this stream Astro Citra, but it is HubSport 6.
-            # Keep the correction in the generator so upstream refreshes cannot
-            # restore the incorrect Astro channel identity.
             if "x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4" in url:
-                name = "HubSport 6"
-                top, sub = "Sports", ""
+                name = "Unverified Stream - MYTV Citra"
+                top, sub = "Others", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
             # This MYTV/ip10 stream is labelled Astro Ria upstream, but is
