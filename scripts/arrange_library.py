@@ -514,6 +514,15 @@ def main():
                 continue
             if placed:
                 top, sub = tuple(placed.split(" · ", 1)) if " · " in placed else (placed, "")
+            # ip10 labels this third feed as Astro Premier League, but its stream
+            # endpoint is a Now Sports Hong Kong feed. Classify by both source label
+            # and host so it cannot inherit Astro's Malaysia channel identity.
+            if (source == "ip10.m3u" and "Feed 3" in raw_name and
+                    "caonima.898757.xyz" in url.lower()):
+                name = "Now Sports Hong Kong"
+                top, sub = "Sports", ""
+                attrs.pop("tvg-id", None)
+                attrs.pop("tvg-logo", None)
             # ip10 is Astro's numbered channel lineup: remove the source channel
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
             if source == "ip10.m3u":
