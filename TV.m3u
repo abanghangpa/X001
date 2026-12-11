@@ -4968,6 +4968,10 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5170/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_key=72ad6eaa1904540138487fffa3ad6510:17c19ad670a557e6882419d6923fad27
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; AndroidTV Build/V3.2025; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5172/default_primary.mpd
+#EXTINF:-1 tvg-id="astro386" tvg-name="Astro Ceria" group-title="Malaysia" x-src="astro_test.m3u",Astro Ceria - Candidate 3
+http://us.huanqiuzhibo.cn/huanqiusmart.php?id=Ceria/playlist.m3u8
+#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia" x-src="astro_test.m3u",Astro Citra - Candidate 3
+http://66.90.99.154:8278/Citra/playlist.m3u8
 #EXTINF:-1 tvg-id="astro609" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroDaebak.png" x-src="ip10.m3u",Astro Daebak
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
