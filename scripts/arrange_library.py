@@ -501,7 +501,6 @@ def main():
                 astro_name = ASTRO_GUIDE_NUMBER_NAMES.get(astro_number)
                 if astro_name and astro_name.startswith("Astro "):
                     name = astro_name
-                    target = "Malaysia"
             # Collapse source-specific 8TV labels (e.g. Chinese name / backup suffix)
             # to one canonical display name so all source entries sit together.
             if re.match(r"^8TV(?:\s|$)", name, re.IGNORECASE):
@@ -510,6 +509,8 @@ def main():
                 dropped["watermark or empty name"] += 1
                 continue
             target = map_group(rules, source, group, name)
+            if source == "ip9.m3u" and group.casefold() == "malaysian satellite channels" and astro_id and name.startswith("Astro "):
+                target = "Malaysia"
             if target is None:
                 # a new list (or a new group in one): place it by its words, else show it under
                 # Other rather than lose it. A rule in arrange_map.csv overrides either.
