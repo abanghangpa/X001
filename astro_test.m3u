@@ -13,3 +13,6 @@ http://66.90.99.154:8278/Citra/playlist.m3u8
 # Astro Citra - official Astro DASH endpoint
 #EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra - Astro DASH candidate
 https://linearjitp-playback.astro.com.my/dash-wv/linear/603/default_primary.mpd
+# Astro Citra - user-provided HLS test source
+#EXTINF:-1 tvg-id="astro301" tvg-name="Astro Citra" group-title="Malaysia",Astro Citra - HLS test candidate 2
+http://104.238.221.63:9138/stream/live/c20425.m3u8
