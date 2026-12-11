@@ -362,6 +362,26 @@ MALAYSIA_GUIDE_NUMBERS = {
     "ASTRO PREMIER LEAGUE 3": 813, "ASTRO PREMIER LEAGUE 4": 814,
 }
 
+# ip9's "Malaysian Satellite Channels" uses the original Astro channel number
+# as its tvg-id (for example 106.Astro), while its display labels are abbreviated.
+# Reverse only unambiguous numbers from the original Malaysia channel guide.
+_astro_number_names = {}
+_astro_ambiguous_numbers = set()
+for _astro_name, _astro_number in MALAYSIA_GUIDE_NUMBERS.items():
+    if _astro_number in _astro_number_names and _astro_number_names[_astro_number] != _astro_name:
+        _astro_ambiguous_numbers.add(_astro_number)
+    else:
+        _astro_number_names[_astro_number] = _astro_name
+ASTRO_GUIDE_NUMBER_NAMES = {
+    number: name for number, name in _astro_number_names.items()
+    if number not in _astro_ambiguous_numbers
+}
+# Align these additional services with the canonical ip10 metadata.
+ASTRO_CHANNEL_METADATA.update({
+    "Astro Oasis": ("astro315", "http://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png"),
+    "Astro Boo": ("astro251", "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png"),
+})
+
 def canonical_malaysia_name(name):
     """Fold only known alternate labels for the 17 Astro channels in Malaysia."""
     base = re.sub(r"\s+(?:Feed\s+\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
@@ -472,6 +492,16 @@ def main():
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
+            # ip9's abbreviated Astro labels identify the service by the original
+            # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
+            astro_id = re.fullmatch(r"(\\d+)\\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
+            if (source == "ip9.m3u" and
+                    group.casefold() == "malaysian satellite channels" and astro_id):
+                astro_number = int(astro_id.group(1))
+                astro_name = ASTRO_GUIDE_NUMBER_NAMES.get(astro_number)
+                if astro_name and astro_name.startswith("Astro "):
+                    name = astro_name
+                    target = "Malaysia"
             # Collapse source-specific 8TV labels (e.g. Chinese name / backup suffix)
             # to one canonical display name so all source entries sit together.
             if re.match(r"^8TV(?:\s|$)", name, re.IGNORECASE):
