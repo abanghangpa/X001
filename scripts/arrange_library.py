@@ -290,6 +290,59 @@ def link_key(url):
     return host + rest.rstrip("/")
 
 
+# Canonical Malaysia names for the 17 Astro services that have alternate upstreams.
+# Source-specific feed/backup labels are folded into one channel identity; URLs and
+# per-stream playback options remain separate so the app can expose them as alternatives.
+ASTRO_ALTERNATE_NAMES = {
+    "astro arena": "Astro Arena",
+    "astro ceria": "Astro Ceria",
+    "astro arena bola": "Astro Arena Bola",
+    "astro arena bola 2": "Astro Arena Bola 2",
+    "astro aura": "Astro Aura",
+    "astro awani": "Astro Awani",
+    "astro citra": "Astro Citra",
+    "astro football": "Astro Football",
+    "astro premier league": "Astro Premier League",
+    "astro premier league 2": "Astro Premier League 2",
+    "astro prima": "Astro Prima",
+    "astro rania": "Astro Rania",
+    "astro ria": "Astro Ria",
+    "astro showcase": "Astro Showcase",
+    "astro sports plus": "Astro Sports Plus",
+    "astro stadium": "Astro Stadium",
+    "stadium astro": "Astro Stadium",
+    "astro tutor tv": "Astro Tutor TV",
+}
+ASTRO_ALTERNATE_ORDER = [
+    "Astro Arena", "Astro Ceria", "Astro Arena Bola", "Astro Arena Bola 2",
+    "Astro Aura", "Astro Awani", "Astro Citra", "Astro Football",
+    "Astro Premier League", "Astro Premier League 2", "Astro Prima",
+    "Astro Rania", "Astro Ria", "Astro Showcase", "Astro Sports Plus",
+    "Astro Stadium", "Astro Tutor TV",
+]
+MALAYSIA_GUIDE_NUMBERS = {
+    "Astro30": 100, "TV1": 101, "TV2": 102, "TV3": 103, "Astro Ria": 104,
+    "Astro Prima": 105, "Astro Oasis": 106, "Astro Citra": 108,
+    "Astro Rania": 112, "Astro Aura": 113, "AL HIJRAH": 114,
+    "TV Sarawak": 122, "TV OKEY": 146, "8TV": 148, "TV9": 149,
+    "Astro Showcase": 413, "Astro Showtime": 411, "Astro FAM Time": 412,
+    "Astro Boo": 404, "HITS MOVIES HD": 401, "Astro Awani": 501,
+    "BERNAMA": 502, "BERITA RTM": 505, "Astro Tutor TV": 603,
+    "Astro Ceria": 611, "Astro Arena": 801, "Astro Stadium": 802,
+    "Astro Arena Bola": 803, "Astro Arena Bola 2": 804,
+    "Astro Premier League": 811, "Astro Premier League 2": 812,
+    "Astro Football": 814, "Astro Sports Plus": 817,
+    "Astro Badminton": 815, "Astro Golf": 831,
+    "Astro Grandstand": 810, "Astro Sports UHD": 805,
+    "ASTRO PREMIER LEAGUE 3": 813, "ASTRO PREMIER LEAGUE 4": 814,
+}
+
+def canonical_malaysia_name(name):
+    """Fold only known alternate labels for the 17 Astro channels in Malaysia."""
+    base = re.sub(r"\\s+(?:Feed\\s+\\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
+    base = re.sub(r"\\s+\\([A-Z]\\)$", "", base, flags=re.IGNORECASE).strip()
+    return ASTRO_ALTERNATE_NAMES.get(base.casefold(), name)
+
 # Sidebar order actually used: arrange_layout.csv's order first, then TOP_ORDER for the rest.
 FOLDER_ORDER = list(TOP_ORDER)
 
@@ -297,6 +350,12 @@ FOLDER_ORDER = list(TOP_ORDER)
 def sort_key(top, sub, name):
     def pos(order, v):
         return order.index(v) if v in order else len(order)
+    if top == "Malaysia":
+        astro_pos = ASTRO_ALTERNATE_ORDER.index(name) if name in ASTRO_ALTERNATE_ORDER else len(ASTRO_ALTERNATE_ORDER)
+        guide_no = MALAYSIA_GUIDE_NUMBERS.get(name, 10000)
+        return (pos(FOLDER_ORDER, top), 0 if name in ASTRO_ALTERNATE_ORDER else 1,
+                astro_pos if name in ASTRO_ALTERNATE_ORDER else guide_no,
+                name_key(name), name)
     return (pos(FOLDER_ORDER, top), pos(EVENT_SUB_ORDER, sub) if top == "Events" else 0,
             sub, name_key(name), name)
 
@@ -434,6 +493,8 @@ def main():
                 continue
             if placed:
                 top, sub = tuple(placed.split(" · ", 1)) if " · " in placed else (placed, "")
+            if top == "Malaysia":
+                name = canonical_malaysia_name(name)
             # ip10 is Astro's numbered channel lineup: keep the channel number out of
             # the display name, while retaining meaningful suffixes such as "2" or "Feed 3".
             if source == "ip10.m3u":
