@@ -329,6 +329,7 @@ ASTRO_CHANNEL_METADATA = {
     "Astro Arena Bola 2": ("astro487", "https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png"),
     "Astro Aura": ("astro400", "http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png"),
     "Astro Awani": ("astro436", "http://linear-poster.astro.com.my/prod/logo/AstroAwani_2025.png"),
+    "Astro Badminton 2": ("astro541", "https://linear-poster.astro.com.my/prod/logo/AstroBadminton2_2024.png"),
     "Astro Citra": ("astro301", "http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png"),
     "Astro Football": ("astro539", "http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png"),
     "Astro Premier League": ("astro536", "http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png"),
@@ -356,7 +357,7 @@ MALAYSIA_GUIDE_NUMBERS = {
     "Astro Arena Bola": 803, "Astro Arena Bola 2": 804,
     "Astro Premier League": 811, "Astro Premier League 2": 812,
     "Astro Football": 814, "Astro Sports Plus": 817,
-    "Astro Badminton": 815, "Astro Golf": 831,
+    "Astro Badminton": 815, "Astro Badminton 2": 816, "Astro Golf": 831,
     "Astro Grandstand": 810, "Astro Sports UHD": 805,
     "ASTRO PREMIER LEAGUE 3": 813, "ASTRO PREMIER LEAGUE 4": 814,
 }
@@ -533,6 +534,11 @@ def main():
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
             if source == "ip10.m3u":
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
+            # This backup-labelled Astro Premier League endpoint carries Astro Badminton 2.
+            # Keep the URL as an alternate feed under the verified channel identity.
+            if source == "ip10.m3u" and "/linear/5118/" in url:
+                name = "Astro Badminton 2"
+                top, sub = "Malaysia", ""
             # Quarantine every stream from hosts whose channel identity has
             # proved unstable. Apply by hostname across all input playlists,
             # not by source file or individual URL, so future syncs stay covered.
