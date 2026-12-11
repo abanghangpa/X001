@@ -484,7 +484,7 @@ def main():
                 # Other rather than lose it. A rule in arrange_map.csv overrides either.
                 target = guess_folder(group, raw_name)
                 if target is None:
-                    target = "Other · " + os.path.splitext(source)[0]
+                    target = "Other"
                 guessed[(source, group, target.split(" · ")[0])] += 1
             if target == MATCH:
                 name = match_row_name(group, name)
@@ -542,7 +542,7 @@ def main():
             if stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}:
                 if not name.lower().startswith("unverified - "):
                     name = "Unverified - " + name
-                top, sub = "Others", ""
+                top, sub = "Other", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
             if top == "Malaysia":
