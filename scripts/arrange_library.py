@@ -527,7 +527,7 @@ def main():
             # is Star Sports 2. Apply this URL-based correction during generation.
             if "channelId=93740&uid=10223" in url:
                 name = "Star Sports 2"
-                top, sub = "Sports", ""
+                top, sub = "Others", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
             # MYTV labels this stream Astro Citra, but it is HubSport 6.
