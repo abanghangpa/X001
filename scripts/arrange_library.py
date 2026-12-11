@@ -523,24 +523,6 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-            # These streams have been observed carrying different channels at
-            # different times. Keep them in Others with source-specific neutral
-            # names; do not assert a permanent channel identity.
-            if "channelId=93740&uid=10223" in url:
-                name = "Unverified Stream - MYTV 93740"
-                top, sub = "Others", ""
-                attrs.pop("tvg-id", None)
-                attrs.pop("tvg-logo", None)
-            if "VIP011271736758320301/7e83554f9796/34534" in url:
-                name = "Unverified Stream - ip9 34534"
-                top, sub = "Others", ""
-                attrs.pop("tvg-id", None)
-                attrs.pop("tvg-logo", None)
-            if "x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4" in url:
-                name = "Unverified Stream - MYTV Citra"
-                top, sub = "Others", ""
-                attrs.pop("tvg-id", None)
-                attrs.pop("tvg-logo", None)
             # This MYTV/ip10 stream is labelled Astro Ria upstream, but is
             # actually Astro Prima. Correct its identity before channel metadata
             # normalization so it joins the Prima alternatives, not Ria.
@@ -551,6 +533,18 @@ def main():
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
             if source == "ip10.m3u":
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
+            # Quarantine every stream from hosts whose channel identity has
+            # proved unstable. Apply by hostname across all input playlists,
+            # not by source file or individual URL, so future syncs stay covered.
+            stream_url = url.split("|", 1)[0].strip()
+            host_match = re.match(r"^https?://([^/:?#]+)", stream_url, re.IGNORECASE)
+            stream_host = host_match.group(1).lower() if host_match else ""
+            if stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}:
+                if not name.lower().startswith("unverified - "):
+                    name = "Unverified - " + name
+                top, sub = "Others", ""
+                attrs.pop("tvg-id", None)
+                attrs.pop("tvg-logo", None)
             if top == "Malaysia":
                 name = canonical_malaysia_name(name)
                 # Normalize channel identity metadata across every upstream.
