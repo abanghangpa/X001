@@ -9777,7 +9777,9 @@ http://linearjitp-playback.astro.com.my/dash-wv/linear/2702/default_ott.mpd
 http://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_ott.mpd
 #EXTINF:-1 tvg-id="astro190" group-title="Korean" tvg-logo="http://linear-poster.astro.com.my/prod/logo/tvN_2021.png" x-src="ip10.m3u",tvN HD
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_primary.mpd
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - 8TV
+#EXTINF:-1 tvg-chno="169" tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s75176_dark_360w_270h.png" group-title="Football" x-src="ip2.m3u8",TUDN
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - 8TV
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9785,18 +9787,18 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_primary.mpd
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34619
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO ARENA BOLA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO ARENA BOLA
 http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO ARENA BOLA 2
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO ARENA BOLA 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO AURA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO AURA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=132149&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO AURA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO AURA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://caonima.898757.xyz/l/yrruPgbidmacT578NEmL-tus8ziNd8w03-hse3Q0htaVrHNjOe8N4xhvXCqYuGET/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Astro Ceria Feed 2
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Astro Ceria Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -9806,13 +9808,13 @@ http://caonima.898757.xyz/l/yrruPgbidmacT578NEmL-tus8ziNd8w03-hse3Q0htaVrHNjOe8N
 #EXTVLCOPT:http-continuous=true
 ###http://bestiptvgo.net:80/live/2E3LJPJ/WNSMMKF/1052390.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO CITRA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO CITRA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO CITRA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO CITRA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Astro First (PPV)
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -9821,24 +9823,24 @@ https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=133127&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Astro First (PPV)
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93753&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Astro First (PPV)
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 ###http://103.155.18.184:8000/play/a06r/index.m3u8
 ###https://play-drm.aliiptv.com/live/dsyp.m3u8?verify=1790055742-nUiApG2-yy5wpOcVZw5t_wVHbI7BHUYCVCdWMP-w0M8
 http://tv.cloudcdn.me/live.ts?channelId=93752&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO GRANDSTAND
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO GRANDSTAND
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO PREMIER LEAGUE
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO PREMIER LEAGUE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO PREMIER LEAGUE 2
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO PREMIER LEAGUE 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Astro Premier League 2 (D)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Astro Premier League 2 (D)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9846,16 +9848,16 @@ http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-reconnect=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO PRIMA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO PRIMA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO PRIMA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO PRIMA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - Astro Prima
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - Astro Prima
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Astro Prima Feed 2
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Astro Prima Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -9865,7 +9867,7 @@ https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzAB
 #EXTVLCOPT:http-continuous=true
 ###http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Astro QJ Feed 4
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Astro QJ Feed 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -9874,23 +9876,23 @@ http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNh
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO RANIA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO RANIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://caonima.898757.xyz/l/oi0hDfG1h3wi4ceA2VVgo64vpu66fYXOVoMx5Hd4T24FhB2WIGKLKkFqy00UX6p3/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO RANIA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO RANIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=132151&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - ASTRO RIA
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - ASTRO RIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - beIN SPORTS 1 (Indonesia Feed)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - beIN SPORTS 1 (Indonesia Feed)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 https://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095YnxbVSFEKVh85a/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - beIN SPORTS 1 (Malaysia Feed 2)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - beIN SPORTS 1 (Malaysia Feed 2)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9898,7 +9900,7 @@ https://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095Y
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - beIN SPORTS 2 (Indonesia Feed)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - beIN SPORTS 2 (Indonesia Feed)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -9907,7 +9909,7 @@ http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVBtMDBCt8bjR3Q/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - beIN SPORTS 2 (Malaysia Feed 2)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - beIN SPORTS 2 (Malaysia Feed 2)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9915,12 +9917,12 @@ http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVB
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - beIN SPORTS 2 Feed 2
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - beIN SPORTS 2 Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 ###http://best-8k.org:80/live/jjyw70ss4w/ek5ui8ithc/288372.ts
 ###http://bestiptvgo.net:80/live/2E3LJPJ/WNSMMKF/78138.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - beIN SPORTS Feed 2
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - beIN SPORTS Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -9929,7 +9931,7 @@ http://tv.cloudcdn.me/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095YnxbVSFEKVh85a/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - beIN SPORTS Feed 3
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - beIN SPORTS Feed 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -9938,7 +9940,7 @@ https://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095Y
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Channel 5 (A)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Channel 5 (A)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -9947,7 +9949,7 @@ http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34776
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - CinemaWorld (Indonesia)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - CinemaWorld (Indonesia)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9955,7 +9957,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34776
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34428
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - DidikTV KPM (B)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - DidikTV KPM (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9963,7 +9965,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34428
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34621
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Global Trekker
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Global Trekker
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=yadif
@@ -9972,10 +9974,10 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34621
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-name="HBO HD" group-title="Others" x-src="MYTV.m3u",Unverified - HBO
+#EXTINF:-1 tvg-name="HBO HD" group-title="Other" x-src="MYTV.m3u",Unverified - HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - HBO Family (B) (UNSTABLE)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - HBO Family (B) (UNSTABLE)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9983,12 +9985,12 @@ http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34348
-#EXTINF:-1 tvg-name="HBO Family" group-title="Others" x-src="MYTV.m3u",Unverified - HBO FAMILY HD
+#EXTINF:-1 tvg-name="HBO Family" group-title="Other" x-src="MYTV.m3u",Unverified - HBO FAMILY HD
 http://tv.cloudcdn.me/live.ts?channelId=93779&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-name="HBO Family" group-title="Others" x-src="MYTV.m3u",Unverified - HBO FAMILY HD
+#EXTINF:-1 tvg-name="HBO Family" group-title="Other" x-src="MYTV.m3u",Unverified - HBO FAMILY HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://caonima.898757.xyz/l/1GZf1MSRHZR8claNKdxxSNaU-9YUxnDDwRFbg7wYCjBMHsbVXY-F6Yx3FNDqjc8P/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - HBO Hits (B) (UNSTABLE)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - HBO Hits (B) (UNSTABLE)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -9996,12 +9998,12 @@ https://caonima.898757.xyz/l/1GZf1MSRHZR8claNKdxxSNaU-9YUxnDDwRFbg7wYCjBMHsbVXY-
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34540
-#EXTINF:-1 tvg-name="HBO Hits" group-title="Others" x-src="MYTV.m3u",Unverified - HBO HITS HD
+#EXTINF:-1 tvg-name="HBO Hits" group-title="Other" x-src="MYTV.m3u",Unverified - HBO HITS HD
 http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-name="HBO Hits" group-title="Others" x-src="MYTV.m3u",Unverified - HBO HITS HD
+#EXTINF:-1 tvg-name="HBO Hits" group-title="Other" x-src="MYTV.m3u",Unverified - HBO HITS HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://caonima.898757.xyz/l/R1UffU1eCG8IgQw36079EIJGKeLVzZ40bfEGM9HXKEB9_OnZBAorZrSV15qluycA/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - HBO Signature (B) (UNSTABLE)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - HBO Signature (B) (UNSTABLE)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10009,7 +10011,7 @@ https://caonima.898757.xyz/l/R1UffU1eCG8IgQw36079EIJGKeLVzZ40bfEGM9HXKEB9_OnZBAo
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34353
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - HBO Signature (C) (UNSTABLE)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - HBO Signature (C) (UNSTABLE)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10017,10 +10019,10 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34353
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34647
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - HBO SIGNATURE HD
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - HBO SIGNATURE HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Indosiar (D)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Indosiar (D)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10029,7 +10031,7 @@ http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=VLC/3.0.23 LibVLC/3.0.23
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - MCRA-611 (B)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - MCRA-611 (B)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -10038,7 +10040,7 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - MCTR-108 (D)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - MCTR-108 (D)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -10047,7 +10049,7 @@ http://tv.cloudcdn.me/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://caonima.898757.xyz/l/FrFMRSLhtTVLvDoLhxK71UpwTMe7ewCYF6taT6MyxZ2NuLdIhut0VOBkrm3fXAyn/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - MCTR-108 (E)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - MCTR-108 (E)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -10056,7 +10058,7 @@ https://caonima.898757.xyz/l/FrFMRSLhtTVLvDoLhxK71UpwTMe7ewCYF6taT6MyxZ2NuLdIhut
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34538
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - MNC TV (B)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - MNC TV (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10065,7 +10067,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34538
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=VLC/3.0.23 LibVLC/3.0.23
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34326
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - MPRM-105 (D)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - MPRM-105 (D)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -10074,7 +10076,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34326
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34542
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - MRIA-104 (D)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - MRIA-104 (D)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10083,7 +10085,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34542
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://caonima.898757.xyz/l/GVYFhuC0rdSW-7OHdeOz1uqG1DDZI-p-OqIgCLyKr7JbakOnw07C_kicrjEYg_3X/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -10092,7 +10094,7 @@ https://caonima.898757.xyz/l/GVYFhuC0rdSW-7OHdeOz1uqG1DDZI-p-OqIgCLyKr7JbakOnw07
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://caonima.898757.xyz/l/GZb_Cg0zWT9N-9Bawx9_uBxhdtULp0_Q3RY4YwqW84ozsivHAkuYoVTN93zBAaci/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -10101,10 +10103,10 @@ https://caonima.898757.xyz/l/GZb_Cg0zWT9N-9Bawx9_uBxhdtULp0_Q3RY4YwqW84ozsivHAku
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVBtMDBCt8bjR3Q/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip10.m3u",Unverified - Sky News HD Feed 2
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Sky News HD Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 ###http://iptv12k.com:35461/m260807962950028/111111/13447
 #EXTVLCOPT:network-caching=10000
@@ -10114,7 +10116,7 @@ http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVB
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=133101&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Sky Sports Football
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Sky Sports Football
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10123,7 +10125,7 @@ http://tv.cloudcdn.me/live.ts?channelId=133101&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/1671
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Sky Sports Main Event
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Sky Sports Main Event
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10132,7 +10134,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/1671
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/1677
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Sky Sports News
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Sky Sports News
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10141,7 +10143,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/1677
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/147024
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - Sky Sports Premier League
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Sky Sports Premier League
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10150,10 +10152,10 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/147024
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/1672
-#EXTINF:-1 group-title="Others" x-src="MYTV.m3u",Unverified - SPOTV
+#EXTINF:-1 group-title="Other" x-src="MYTV.m3u",Unverified - SPOTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - SPOTV (A)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - SPOTV (A)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10161,7 +10163,7 @@ http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://caonima.898757.xyz/l/hxySLTGgVvE6gtk0BeccoD0xZXLJtfWNVgHcPRSPV0QV8-3fjm7aiWGxLbfZs5_R/index.m3u8
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - SPOTV (B)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - SPOTV (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10169,10 +10171,10 @@ https://caonima.898757.xyz/l/hxySLTGgVvE6gtk0BeccoD0xZXLJtfWNVgHcPRSPV0QV8-3fjm7
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34406
-#EXTINF:-1 tvg-name="SPOTV2" group-title="Others" x-src="MYTV.m3u",Unverified - SPOTV2
+#EXTINF:-1 tvg-name="SPOTV2" group-title="Other" x-src="MYTV.m3u",Unverified - SPOTV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - TEST CENTRE 10 (skysp-4k1)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TEST CENTRE 10 (skysp-4k1)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10180,7 +10182,7 @@ http://tv.cloudcdn.me/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/146593
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - TEST CENTRE 11 (skysp-4k2)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TEST CENTRE 11 (skysp-4k2)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10188,7 +10190,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/146593
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/146592
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - TEST CENTRE 14 (digi-w-ro)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TEST CENTRE 14 (digi-w-ro)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10196,7 +10198,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/146592
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/3213
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - TV3 (B)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TV3 (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10204,7 +10206,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/3213
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me:80/live.ts?channelId=93776&uid=4621&deviceMac=00:1A:79:4A:02:91
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - TV3 (C)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TV3 (C)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10212,7 +10214,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=93776&uid=4621&deviceMac=00:1A:79:4A:
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34537
-#EXTINF:-1 group-title="Others" x-src="ip9.m3u",Unverified - TV9 (B)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TV9 (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
@@ -10220,8 +10222,6 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34537
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34620
-#EXTINF:-1 tvg-chno="169" tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s75176_dark_360w_270h.png" group-title="Football" x-src="ip2.m3u8",TUDN
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other · Test Centre" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 1 (salam-utd-exp)
 #EXTVLCOPT:http-referrer=https://unifitv.com.my/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
