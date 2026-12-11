@@ -391,6 +391,10 @@ def main():
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
+            # Collapse source-specific 8TV labels (e.g. Chinese name / backup suffix)
+            # to one canonical display name so all source entries sit together.
+            if re.match(r"^8TV(?:\s|$)", name, re.IGNORECASE):
+                name = "8TV"
             if not name or WATERMARK.match(name):
                 dropped["watermark or empty name"] += 1
                 continue
