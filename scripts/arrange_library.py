@@ -341,6 +341,9 @@ ASTRO_CHANNEL_METADATA = {
     "Astro Stadium": ("astro457", "https://linear-poster.astro.com.my/prod/logo/AstroStadium.png"),
     "Astro Tutor TV": ("astro411", "http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png"),
 }
+# One canonical identity for the two existing 8TV upstreams (MYTV and ip9).
+# Keep both stream URLs; the library app combines them as alternatives.
+EIGHT_TV_METADATA = ("108.Unifi", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/8TV.png")
 MALAYSIA_GUIDE_NUMBERS = {
     "Astro30": 100, "TV1": 101, "TV2": 102, "TV3": 103, "Astro Ria": 104,
     "Astro Prima": 105, "Astro Oasis": 106, "Astro Citra": 108,
@@ -521,6 +524,8 @@ def main():
                 # The app folds alternative URLs by the shared tvg-id and list identity.
                 if name in ASTRO_CHANNEL_METADATA:
                     attrs["tvg-id"], attrs["tvg-logo"] = ASTRO_CHANNEL_METADATA[name]
+                elif name == "8TV":
+                    attrs["tvg-id"], attrs["tvg-logo"] = EIGHT_TV_METADATA
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
@@ -549,10 +554,10 @@ def main():
             # which list the row came from: the Worker passes it on as x-list, so the app
             # still treats one link in two lists as one stream (and folds it), as before
             attrs.pop("x-src", None)
-            # All 17 canonical Astro channels are emitted in consolidated TV.m3u;
-            # keep their source/list identity uniform across MYTV, ip9 and ip10.
+            # Canonical Astro channels and 8TV are emitted in consolidated TV.m3u;
+            # give all their upstream alternatives one shared list identity.
             attrs["x-src"] = ("TV.m3u" if top == "Malaysia" and
-                              name in ASTRO_CHANNEL_METADATA else source)
+                              (name in ASTRO_CHANNEL_METADATA or name == "8TV") else source)
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
