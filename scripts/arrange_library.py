@@ -101,9 +101,11 @@ EVENT_KEYWORDS = [
     ("Fighting", (
         "ufc", "mma", "boxing", "boxeo", "wwe", "aew", "wrestling", "pfl",
         "bkfc", "glory collision", "kickboxing", "fight night", "bare knuckle", "fighting rs",
+        "one championship", "one friday fights",
     )),
     ("Ice Hockey", (
-        "ice hockey", "nhl", "shl", "khl", "liiga", "hockey", "stanley cup", "nhl rs",
+        "ice hockey", "nhl", "shl", "khl", "liiga", "hockey", "hockeyallsvenskan",
+        "stanley cup", "nhl rs",
     )),
     ("Field Hockey", ("fih", "field hockey", "fih pro league")),
     ("Basketball", (
@@ -125,9 +127,16 @@ EVENT_KEYWORDS = [
     )),
     ("Darts", ("darts", "pdc")),
     ("Skiing", ("skiing", "alpine skiing", "ski cross", "ski world cup")),
+    # These are distinct event types but share the app's broad Other Sports folder.
+    ("Other Sports", ("padel", "handball", "ehf", "snooker")),
     ("Football", (
         "soccer", "football", "futbol", "fútbol", "uefa", "champions league",
         "europa league", "conference league", "a league", "efbet league",
+        "eng 2", "eng 3", "eng 4", "eng w 1", "eng w fa", "ita 2", "esp 2",
+        "esp w 1", "fra 2", "ger 2", "tur 1", "ned w knvb cup", "knvb cup",
+        "czech chance liga", "club friendly", "india isl league",
+        "spanish segunda liga", "german 3 liga", "cyprus league",
+        "hungary nb 1 liga", "poland ekstraklasa", "scottish premiership",
         "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
         "serie a", "serie b", "premier league", "english championship",
         "league one", "league two", "eredivisie", "super lig", "superliga",
