@@ -340,11 +340,11 @@ def main():
     if len(fixture_map) < len(keys) and os.environ.get("FOOTBALLDATA_KEY"):
         try:
             fixtures = football_data_fixtures()
-            for teams, hint in keys:
-                if (teams, hint) not in fixture_map:
-                    hit = match_fixture(teams, fixtures, hint)
+            for teams, hint, clock in keys:
+                if (teams, hint, clock) not in fixture_map:
+                    hit = match_fixture(teams, fixtures, hint, clock)
                     if hit:
-                        fixture_map[(teams, hint)] = hit
+                        fixture_map[(teams, hint, clock)] = hit
             print(f"football-data.org fallback: {len(fixtures)} fixtures; {len(fixture_map)} verified")
         except Exception as exc:
             print(f"football-data.org unavailable: {exc}", file=sys.stderr)
