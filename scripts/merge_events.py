@@ -226,8 +226,8 @@ def main():
         if group.casefold().startswith("events") and group not in event_groups:
             event_groups.append(group)
     generic_football = "Events · Football"
+    order_changed = False
     if generic_football in event_groups:
-        football_index = event_groups.index(generic_football)
         comp_groups = [g for g in event_groups
                        if g.startswith("Events · Football - ")]
         if comp_groups:
@@ -240,16 +240,26 @@ def main():
                      if "Events · Unclassified" in event_groups else [])
             ordered = before + comp_groups + [generic_football] + after
             rank = {g: i for i, g in enumerate(ordered)}
-            indexed = list(enumerate(entries))
-            indexed.sort(key=lambda pair: (
-                rank.get(split_extinf(pair[1]["extinf"])[0].get("group-title", "").strip(), 10**6),
-                pair[0]
-            ))
-            # Non-event entries are already outside the Events block in the
-            # arranged playlist; the stable rank keeps each folder contiguous.
-            entries = [entry for _, entry in indexed]
+            event_positions = []
+            event_entries = []
+            for i, entry in enumerate(entries):
+                group = split_extinf(entry["extinf"])[0].get("group-title", "").strip()
+                if group.casefold().startswith("events"):
+                    event_positions.append(i)
+                    event_entries.append(entry)
+            sorted_event_entries = sorted(
+                enumerate(event_entries),
+                key=lambda pair: (
+                    rank.get(split_extinf(pair[1]["extinf"])[0].get("group-title", "").strip(), 10**6),
+                    pair[0]
+                )
+            )
+            sorted_event_entries = [entry for _, entry in sorted_event_entries]
+            order_changed = sorted_event_entries != event_entries
+            for position, entry in zip(event_positions, sorted_event_entries):
+                entries[position] = entry
 
-    if not clusters and entries == parse_m3u(open(args.playlist, encoding="utf-8", errors="replace").read())[1]:
+    if not clusters and not order_changed:
         print("No duplicate event clusters or folder-order changes; playlist unchanged.")
         return
     lines = [header]
