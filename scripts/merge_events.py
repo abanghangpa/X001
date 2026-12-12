@@ -214,8 +214,43 @@ def main():
     with open(args.playlist, encoding="utf-8", errors="replace") as f:
         header, entries = parse_m3u(f.read())
     entries, clusters, normalized = merge_event_entries(entries)
-    if not clusters:
-        print("No duplicate event clusters found; playlist unchanged.")
+
+    # Event competition folders are assigned by the merge pass, after the
+    # arranger's initial sort. Reorder only the event rows here so newly
+    # classified Football competitions appear before the generic Football
+    # catch-all, while preserving row order within every folder.
+    event_groups = []
+    for entry in entries:
+        attrs, _ = split_extinf(entry["extinf"])
+        group = attrs.get("group-title", "").strip()
+        if group.casefold().startswith("events") and group not in event_groups:
+            event_groups.append(group)
+    generic_football = "Events · Football"
+    if generic_football in event_groups:
+        football_index = event_groups.index(generic_football)
+        comp_groups = [g for g in event_groups
+                       if g.startswith("Events · Football - ")]
+        if comp_groups:
+            other_groups = [g for g in event_groups
+                            if g not in comp_groups and g != generic_football]
+            # Keep all other event categories in their existing order, then
+            # classified football competitions, then generic Football, then Unclassified.
+            before = [g for g in other_groups if g != "Events · Unclassified"]
+            after = (["Events · Unclassified"]
+                     if "Events · Unclassified" in event_groups else [])
+            ordered = before + comp_groups + [generic_football] + after
+            rank = {g: i for i, g in enumerate(ordered)}
+            indexed = list(enumerate(entries))
+            indexed.sort(key=lambda pair: (
+                rank.get(split_extinf(pair[1]["extinf"])[0].get("group-title", "").strip(), 10**6),
+                pair[0]
+            ))
+            # Non-event entries are already outside the Events block in the
+            # arranged playlist; the stable rank keeps each folder contiguous.
+            entries = [entry for _, entry in indexed]
+
+    if not clusters and entries == parse_m3u(open(args.playlist, encoding="utf-8", errors="replace").read())[1]:
+        print("No duplicate event clusters or folder-order changes; playlist unchanged.")
         return
     lines = [header]
     for entry in entries:
