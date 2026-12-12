@@ -32,6 +32,32 @@ class MergeEventsTests(unittest.TestCase):
         self.assertEqual(rows[0]["url"], "https://one.example/live.m3u8")
         self.assertEqual(rows[1]["url"], "https://two.example/live.m3u8")
 
+    def test_preclassified_other_sports_folder_survives_merge(self):
+        rows = [
+            entry("[Premier Padel] Barcelona Finals (Semifinales)",
+                  "Events · Other Sports", "https://one.example/padel1"),
+            entry("[Premier Padel] Barcelona Finals (Semifinales)",
+                  "Events · Other Sports", "https://two.example/padel2"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 2))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual({p["group-title"] for p in parsed}, {"Events · Other Sports"})
+        self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
+
+    def test_preclassified_competition_folder_survives_unclassified_variant(self):
+        rows = [
+            entry("Delfin vs Tecnico U", "Events · Football - Ecuador Liga Pro",
+                  "https://one.example/delfin"),
+            entry("Delfin vs Tecnico U", "Events · Unclassified",
+                  "https://two.example/delfin"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 2))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual({p["group-title"] for p in parsed},
+                         {"Events · Football - Ecuador Liga Pro"})
+
     def test_stoke_west_brom_variants_merge_reversed_and_reclassify(self):
         rows = [
             entry("Stoke City vs West Bromwich Albion 1", "Events · Football", "https://one.example/1"),
