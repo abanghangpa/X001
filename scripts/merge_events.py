@@ -56,6 +56,8 @@ TEAM_ALIASES = {
     "west bromwich": "west bromwich albion",
     "levante ud": "levante",
     "deportivo alaves": "alaves",
+    "borussia dortmund": "dortmund",
+    "fc augsburg": "augsburg",
 }
 SPORT_ALIASES = {
     "fighting": "Fighting", "football": "Football", "soccer": "Football",
@@ -75,6 +77,8 @@ def event_label(name):
     value = SOURCE_SUFFIX.sub("", value)
     value = re.sub(r"\s*[—–-]\s*(?:CH|BA|RS|PK)\s*$", "", value, flags=re.I)
     value = re.sub(r"\s*[—–-]\s*Dec\s+\d{1,2}.*$", "", value, flags=re.I)
+    # Some feeds append a kickoff time followed by a truncated month label.
+    value = re.sub(r"\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:AM|PM)\s*(?:ET|EST|EDT|UTC)?\s+Dec(?:\s+\d{1,2})?\s*$", "", value, flags=re.I)
     value = re.sub(r"\s*\(\d{1,2}:\d{2}\s*(?:AM|PM)(?:\s+[A-Z]{2,4})?\)\s*(?:EST|EDT|ET)?\s*$", "", value, flags=re.I)
     value = re.sub(r"\s*\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\]\s*$", "", value, flags=re.I)
     value = TIME_SUFFIX.sub("", value)

@@ -79,6 +79,20 @@ class MergeEventsTests(unittest.TestCase):
                          {"Events · Football - LaLiga"})
         self.assertEqual(len({row["url"] for row in rows}), 13)
 
+    def test_dortmund_augsburg_variants_merge_all_team_aliases_and_time_suffixes(self):
+        rows = [
+            entry("Borussia Dortmund vs Augsburg", "Events · Football - Bundesliga", "https://one.example/1"),
+            entry("Borussia Dortmund vs. FC Augsburg", "Events · Football - Bundesliga", "https://two.example/2"),
+            entry("Dortmund vs Augsburg - Dec 12 (9:30 AM EST) EST", "Events · Football", "https://three.example/3"),
+            entry("Borussia Dortmund vs FC Augsburg — 9:30 AM ET Dec", "Events · Football", "https://four.example/4"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 4))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
+        self.assertEqual({p["group-title"] for p in parsed},
+                         {"Events · Football - Bundesliga"})
+        self.assertEqual(len({row["url"] for row in rows}), 4)
     def test_different_opponents_do_not_merge(self):
         rows = [
             entry("Stoke City vs West Bromwich Albion", "Events · Football", "https://one.example/1"),
