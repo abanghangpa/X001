@@ -51,7 +51,7 @@ def main():
         1 for before, after in zip(body, redacted)
         if before != after
     )
-    playlist = "\n".join(["#EXTM3U"] + redacted) + "\n"
+    playlist = "\n".join([header] + redacted) + "\n"
 
     target.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=str(target.parent), suffix=".tmp")
