@@ -432,7 +432,8 @@ FOLDER_ORDER = list(TOP_ORDER)
 
 SPORTS_SUB_ORDER = [
     "General", "Combat Sport", "Other Sports", "Ice Hockey", "Cricket",
-    "Motorsport", "Sport News", "Basketball", "Golf",
+    "Motorsport", "Sport News", "Basketball", "Golf", "Football", "Tennis",
+    "Baseball", "American Football", "Rugby", "Darts", "Skiing",
 ]
 
 
