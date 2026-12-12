@@ -141,7 +141,7 @@ EVENT_KEYWORDS = [
         "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
         "serie a", "serie b", "premier league", "english championship",
         "league one", "league two", "eredivisie", "super lig", "superliga",
-        "super league", "pro league", "primeira liga", "liga portugal", "liga 2", "lig 1", "uae league", "liga argentina",
+        "super league", "pro league", "liga pro", "primeira liga", "liga portugal", "liga 2", "lig 1", "uae league", "liga argentina",
         # Current live-event feeds use a mix of full competition names and short labels.
         "caf confederation cup", "ned 1", "sco 2", "fra w 1", "aut 1", "por 1",
         "liga nacional", "france premiere ligue women", "premiere ligue",
