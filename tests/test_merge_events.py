@@ -32,6 +32,33 @@ class MergeEventsTests(unittest.TestCase):
         self.assertEqual(rows[0]["url"], "https://one.example/live.m3u8")
         self.assertEqual(rows[1]["url"], "https://two.example/live.m3u8")
 
+    def test_stoke_west_brom_variants_merge_reversed_and_reclassify(self):
+        rows = [
+            entry("Stoke City vs West Bromwich Albion 1", "Events · Football", "https://one.example/1"),
+            entry("Stoke City vs West Bromwich Albion 2", "Events · Football", "https://two.example/2"),
+            entry("Stoke City vs West Bromwich Albion 3", "Events · Football", "https://three.example/3"),
+            entry("Stoke City vs West Bromwich Albion | Disney+", "Events · Football", "https://four.example/4"),
+            entry("Stoke City vs West Bromwich Albion | ESPN 5", "Events · Football", "https://five.example/5"),
+            entry("Stoke vs West Bromwich", "Events · Football", "https://six.example/6"),
+            entry("[English Championship] Stoke City vs West Bromwich", "Events · Football", "https://seven.example/7"),
+            entry("West Bromwich Albion vs Stoke City", "Events · Unclassified", "https://eight.example/8"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 8))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
+        self.assertEqual({p["group-title"] for p in parsed},
+                         {"Events · Football - English Championship"})
+        self.assertEqual(len({row["url"] for row in rows}), 8)
+
+    def test_different_opponents_do_not_merge(self):
+        rows = [
+            entry("Stoke City vs West Bromwich Albion", "Events · Football", "https://one.example/1"),
+            entry("Stoke City vs Norwich City", "Events · Football", "https://two.example/2"),
+        ]
+        rows, clusters, _ = module.merge_event_entries(rows)
+        self.assertEqual(clusters, 0)
+
     def test_wwe_brand_and_time_variants_merge(self):
         rows = [
             entry("WWE Wrestlepalooza [8:00 AM ET]", url="https://one.example/wwe.m3u8"),
@@ -41,6 +68,8 @@ class MergeEventsTests(unittest.TestCase):
         self.assertEqual(clusters, 1)
         self.assertEqual(module.split_extinf(rows[0]["extinf"])[0]["tvg-id"],
                          module.split_extinf(rows[1]["extinf"])[0]["tvg-id"])
+        self.assertEqual(module.split_extinf(rows[0]["extinf"])[0]["group-title"],
+                         "Events · Fighting - WWE")
 
     def test_different_fights_do_not_merge(self):
         rows = [
