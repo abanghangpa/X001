@@ -27,6 +27,7 @@ on:
       - "scripts/arrange_layout.csv"
       - "scripts/arrange_overrides.csv"
       - "scripts/arrange_library.py"
+      - "scripts/playlist_provenance.py"
       - "scripts/learn_arrangement.py"
       - "scripts/normalise_pluto.py"
       - "scripts/normalise_footonsat.py"
@@ -45,7 +46,7 @@ concurrency:
 jobs:
   arrange:
     # after a sync, only when it succeeded (a failed sync changed nothing)
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     steps:
       - name: Check out destination repository
@@ -95,6 +96,7 @@ jobs:
             python3 -I scripts/arrange_library.py \
               --map scripts/arrange_map.csv \
               --out TV.m3u \
+              --provenance TV.provenance.json \
               "${inputs[@]}"
 
             # Filter only Events · Football using external kickoff verification.
@@ -103,12 +105,12 @@ jobs:
             FOOTBALLDATA_KEY="${{ secrets.FOOTBALLDATA_KEY }}" \
               python3 -I scripts/filter_football_window.py TV.m3u
 
-            if [ -z "$(git status --porcelain -- TV.m3u $SETTINGS)" ]; then
-              echo "TV.m3u is unchanged."
+            if [ -z "$(git status --porcelain -- TV.m3u TV.provenance.json $SETTINGS)" ]; then
+              echo "TV.m3u, provenance manifest, and arrangement settings are unchanged."
               exit 0
             fi
 
-            git add -- TV.m3u $SETTINGS
+            git add -- TV.m3u TV.provenance.json $SETTINGS
             git commit -q -m "$message"
             if git push origin HEAD:main; then
               exit 0
