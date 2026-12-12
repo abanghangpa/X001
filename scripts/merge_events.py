@@ -64,6 +64,7 @@ def event_label(name):
     value = QUALITY_PREFIX.sub("", value)
     value = re.sub(r"^\s*\[(?:UFC(?:\s+\d+)?|WWE(?:\s+WRESTLING)?|NHL|BOXEO|NBA|NFL|PFL|MMA)\]\s*", "", value, flags=re.I)
     value = COMPETITION_PREFIX.sub("", value)
+    value = FEED_PREFIX.sub("", value)
     # Broadcaster/source decorations are not part of the event identity.
     value = re.sub(r"\s*\|\s*[^|]+$", "", value)
     value = SOURCE_SUFFIX.sub("", value)
