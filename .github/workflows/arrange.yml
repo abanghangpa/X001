@@ -1,6 +1,7 @@
 name: Arrange library (TV.m3u)
 
 # Turns the mirrored lists into the one arranged library the app plays.
+# Source-aware group and channel-name rules in scripts/arrange_map.csv control country placement.
 # The sync workflows download/mirror each list; this runs straight after any of
 # them finishes (and every 30 minutes as a backstop), refuses bad results, and
 # commits only when TV.m3u changes.
@@ -8,9 +9,11 @@ name: Arrange library (TV.m3u)
 on:
   workflow_run:
     workflows:
-      - "Auto-sync upstream README"   # Copy2/3/4/5/6 and copy-branch (MYTV)
       - "Sync FootOnSat (ip7)"
+      - "Auto-sync upstream README"                         # Copy2 and copy-branch (ip2 and MYTV)
       - "Sync Pluto TV US (ip8)"
+      - "Copy Dropbeaterz TV and exclude existing MYTV records"   # Copy9 (ip9)
+      - "Copy target and exclude existing MYTV records"           # Copy10 (ip10)
     types: [completed]
   schedule:
     - cron: "*/30 * * * *"
@@ -28,6 +31,7 @@ on:
       - "scripts/learn_arrangement.py"
       - "scripts/normalise_pluto.py"
       - "scripts/normalise_footonsat.py"
+      - "scripts/filter_football_window.py"
       - ".github/workflows/arrange.yml"
 
 permissions:
@@ -82,11 +86,24 @@ jobs:
               message="Keep $author's arrangement of TV.m3u (learned from ${sha:0:7})"
             fi
 
+            # Keep the manual playback-test playlist out of the generated library.
+            files=( *.m3u *.m3u8 )
+            inputs=()
+            for file in "${files[@]}"; do
+              [ "$file" = "astro_test.m3u" ] || inputs+=( "$file" )
+            done
+
             python3 -I scripts/arrange_library.py \
               --map scripts/arrange_map.csv \
               --out TV.m3u \
               --provenance TV.provenance.json \
-              *.m3u *.m3u8
+              "${inputs[@]}"
+
+            # Filter only Events · Football using external kickoff verification.
+            # No-key sources run first; API keys are fallbacks for unresolved fixtures.
+            APIFOOTBALL_KEY="${{ secrets.APIFOOTBALL_KEY }}" \
+            FOOTBALLDATA_KEY="${{ secrets.FOOTBALLDATA_KEY }}" \
+              python3 -I scripts/filter_football_window.py TV.m3u
 
             if [ -z "$(git status --porcelain -- TV.m3u TV.provenance.json $SETTINGS)" ]; then
               echo "TV.m3u, provenance manifest, and arrangement settings are unchanged."
