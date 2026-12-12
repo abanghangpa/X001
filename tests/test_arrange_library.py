@@ -137,20 +137,26 @@ class GenrePullTest(unittest.TestCase):
 
 
 class EventSubTest(unittest.TestCase):
-    def test_sport_words_win(self):
+    def test_source_and_competition_metadata_classify_events(self):
         self.assertEqual(al.event_sub("UEFA Champions League", "A vs B"), "Events · Football")
         self.assertEqual(al.event_sub("NBA RS", "A vs B"), "Events · Basketball")
         self.assertEqual(al.event_sub("NFL RS", "Vikings vs Patriots"), "Events · American Football")
-        self.assertEqual(al.event_sub("NHL RS", "A vs B"), "Events · Hockey")
+        self.assertEqual(al.event_sub("NHL RS", "A vs B"), "Events · Ice Hockey")
         self.assertEqual(al.event_sub("", "AEW Dynamite"), "Events · Fighting")
-        self.assertEqual(al.event_sub("NCAA Men", "BYU vs Utah"), "Events · College Sport")
+        self.assertEqual(al.event_sub("NCAA Men", "BYU vs Utah"), "Events · Basketball")
+        self.assertEqual(al.event_sub("Cricket BBL", "Team A vs Team B"), "Events · Cricket")
+        self.assertEqual(al.event_sub("Next Gen ATP Finals", "Round Robin"), "Events · Tennis")
+        self.assertEqual(al.event_sub("FIH Pro League", "Team A vs Team B"), "Events · Field Hockey")
+        self.assertEqual(al.event_sub("Darts", "PDC World Championship"), "Events · Darts")
+        self.assertEqual(al.event_sub("Golf", "Mauritius Open"), "Events · Golf")
         self.assertEqual(al.event_sub("", "Monaco Grand Prix"), "Events · Motorsport")
 
-    def test_college_beats_football_championship(self):
-        self.assertEqual(al.event_sub("NCAA Men", "Title Game Championship"), "Events · College Sport")
+    def test_footsat_group_is_authoritative(self):
+        self.assertEqual(al.event_sub("FootOnSat · 12/12 20:00 | Team A vs Team B", "Sky Sports 1"),
+                         "Events · Football")
 
-    def test_nothing_known_is_other(self):
-        self.assertEqual(al.event_sub("Live Events", "Lakers vs Celtics"), "Events · Other")
+    def test_unknown_event_is_unclassified(self):
+        self.assertEqual(al.event_sub("Live Events", "Lakers vs Celtics"), "Events · Unclassified")
 
 
 class HelpersTest(unittest.TestCase):
@@ -229,7 +235,7 @@ class MainIntegrationTest(unittest.TestCase):
             "Events · Basketball",         # NBA RS
             "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
             "Events · Football",           # FootOnSat: C vs D | Chan (11/12 00:45)
-            "Events · Other",              # Live Events with no sport words
+            "Events · Unclassified",       # Live Events with no sport words
             "Movies & Series",             # 00s Replay (Pluto TV US · Movies), then A–Z
             "Movies & Series",             # Alpha Film
             "Movies & Series",             # Zebra Film
@@ -259,30 +265,22 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
         self.assertNotIn("FootOnSat", text)
 
-    def test_provenance_keeps_duplicate_lineage_without_changing_master(self):
-        import importlib.util
-        prov_spec = importlib.util.spec_from_file_location(
-            "playlist_provenance",
-            os.path.join(REPO, "scripts", "playlist_provenance.py"))
-        prov = importlib.util.module_from_spec(prov_spec)
-        prov_spec.loader.exec_module(prov)
 
-        my = self._write("MYTV.m3u", "#EXTM3U\n"
+    def test_provenance_keeps_duplicate_lineage_without_changing_master(self):
+        my = self._write("MYTV.m3u", "#EXTM3U\\n"
             + self._entry("ASTRO AUDIO", "AI FM", "https://example.test/radio.mpd",
                           extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" ')
             + "".join(self._entry("MALAYSIA🇲🇾", f"Extra {i}",
                                   f"https://example.test/extra-{i}.m3u8") for i in range(19)))
-        ip9 = self._write("ip9.m3u", "#EXTM3U\n"
+        ip9 = self._write("ip9.m3u", "#EXTM3U\\n"
             + self._entry("Astro Audio", "AI FM", "https://example.test/radio.mpd",
                           extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
-        # Distinct playback settings must produce distinct fingerprints, but raw
-        # values and sensitive option values must never enter the manifest.
         for path, agent, drm in ((my, "MYTV-PRIVATE-AGENT", "PRIVATE-DRM-KEY"),
                                  (ip9, "IP9-PRIVATE-AGENT", "OTHER-PRIVATE-KEY")):
             text = open(path, encoding="utf-8").read()
             text = text.replace("https://example.test/radio.mpd",
-                "#EXTVLCOPT:http-user-agent=" + agent + "\n"
-                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\n"
+                "#EXTVLCOPT:http-user-agent=" + agent + "\\n"
+                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\\n"
                 + "https://example.test/radio.mpd")
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
@@ -302,7 +300,7 @@ class MainIntegrationTest(unittest.TestCase):
         master = open(out, encoding="utf-8").read()
         data = json.load(open(manifest, encoding="utf-8"))
         self.assertEqual(master.count("#EXTINF"), 20)
-        self.assertIn(",AI FM\n", master)
+        self.assertIn(",AI FM\\n", master)
         self.assertEqual(data["summary"]["input_records"], 21)
         self.assertEqual(data["summary"]["retained_in_master"], 20)
         self.assertEqual(data["summary"]["deduplicated"], 1)
@@ -333,9 +331,9 @@ class MainIntegrationTest(unittest.TestCase):
         finally:
             sys.argv = old
         text = open(out, encoding="utf-8").read()
-        self.assertIn('group-title="Other · ip9" x-src="ip9.m3u",Fresh TV\nhttp://y/fresh.m3u8', text)
-        # Other comes last in the sidebar
-        self.assertGreater(text.index("Other · ip9"), text.rindex("Malaysia TV"))
+        self.assertIn('group-title="Other" x-src="ip9.m3u",Fresh TV\nhttp://y/fresh.m3u8', text)
+        # Other remains the single miscellaneous folder and comes last in the sidebar
+        self.assertGreater(text.index('group-title="Other"'), text.rindex("Malaysia TV"))
 
     def test_only_the_output_as_input_refused(self):
         out = os.path.join(self.dir, "TV.m3u")
