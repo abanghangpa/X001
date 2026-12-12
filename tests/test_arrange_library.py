@@ -226,12 +226,12 @@ class MainIntegrationTest(unittest.TestCase):
         return f'#EXTINF:-1 {extra}group-title="{group}",{name}\n{url}\n'
 
     def test_manual_events_override_still_runs_sport_classifier(self):
-        playlist = self._write("ip2.m3u8", "#EXTM3U\\n"
+        playlist = self._write("ip2.m3u8", "#EXTM3U\n"
             + self._entry("Live Events", "[Premier Padel] Barcelona Finals",
                           "http://x/padel.m3u8"))
         overrides = self._write("overrides.csv",
-            "link,name,folder\\n"
-            "x/padel.m3u8,[Premier Padel] Barcelona Finals,Events\\n")
+            "link,name,folder\n"
+            "x/padel.m3u8,[Premier Padel] Barcelona Finals,Events\n")
         out = os.path.join(self.dir, "TV.m3u")
         old = sys.argv
         sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE,
