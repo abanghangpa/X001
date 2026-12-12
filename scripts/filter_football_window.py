@@ -33,8 +33,9 @@ def norm(s):
     s = unicodedata.normalize("NFKD", (s or "").lower())
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     s = s.replace("&", " and ")
+    s = re.sub(r"women's|womens'", " women ", s)
     # Preserve gender identity so a women's side cannot match the men's team.
-    s = re.sub(r"\b(women|woman|womens|femenina|femenino|feminin|feminine|femmes|ladies|wfc)\b", " w ", s)
+    s = re.sub(r"\b(women|woman|womens|femenina|femenino|femenil|femeni|feminin|feminine|femminile|femminili|femmes|ladies|wfc)\b", " w ", s)
     s = re.sub(r"\b(fc|cf|sc|afc|ud)\b", " ", s)
     value = re.sub(r"[^a-z0-9]+", "", s)
     # Common feed-language and abbreviation variants; keep meaningful words
