@@ -99,21 +99,21 @@ GENRE_PULL = [
 # such as "league", "championship" or "world cup".
 EVENT_KEYWORDS = [
     ("Fighting", (
-        "ufc", "mma", "boxing", "boxeo", "wwe", "aew", "wrestling", "pflug", "pfl",
-        "bkfc", "glory collision", "kickboxing", "fight night", "bare knuckle",
+        "ufc", "mma", "boxing", "boxeo", "wwe", "aew", "wrestling", "pfl",
+        "bkfc", "glory collision", "kickboxing", "fight night", "bare knuckle", "fighting rs",
     )),
     ("Ice Hockey", (
-        "ice hockey", "nhl", "shl", "khl", "liiga", "hockey", "stanley cup",
+        "ice hockey", "nhl", "shl", "khl", "liiga", "hockey", "stanley cup", "nhl rs",
     )),
     ("Field Hockey", ("fih", "field hockey", "fih pro league")),
     ("Basketball", (
         "basketball", "nba", "nba cup", "nbl", "wnba", "euroleague", "fiba",
-        "ncaa men", "ncaa women", "college basketball",
+        "ncaa men", "ncaa women", "college basketball", "nba rs",
     )),
     ("American Football", (
         "american football", "nfl", "cfb", "ncaa football", "college football",
         "super bowl", "monday night football", "sunday night football",
-        "thursday night football",
+        "thursday night football", "nfl rs",
     )),
     ("Cricket", ("cricket", "icc", "ashes", "t20", "odi", "test match", "bbl", "ipl")),
     ("Tennis", ("tennis", "atp", "wta", "grand slam", "next gen atp", "davis cup", "billie jean king cup")),
@@ -131,12 +131,12 @@ EVENT_KEYWORDS = [
         "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
         "serie a", "serie b", "premier league", "english championship",
         "league one", "league two", "eredivisie", "super lig", "superliga",
-        "super league", "primeira liga", "liga portugal", "liga argentina",
+        "super league", "primeira liga", "liga portugal", "liga 2", "lig 1", "uae league", "liga argentina",
         "liga mx", "liga profesional", "liga ecuador", "liga saudita",
         "saudi premier league", "malaysia super league", "thai league",
         "v league", "1 hnl", "copa", "betplay", "primera division",
         "division profesional", "apertura", "clausura", "mls",
-        "australia a league", "english women super league",
+        "australia a league", "english women super league", "soccer rs", "championship", "mundial femenino", "liga arabia saudita",
     )),
 ]
 EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Unclassified"]
