@@ -342,9 +342,11 @@ def main():
         ("OpenFootball", openfootball_fixtures),
     ]
     fixture_map = {}
+    all_fixtures = []
     for label, fetch in providers:
         try:
             fixtures = fetch()
+            all_fixtures.extend(fixtures)
             for teams, hint, clock in keys:
                 if (teams, hint, clock) not in fixture_map:
                     hit = match_fixture(teams, fixtures, hint, clock)
@@ -359,6 +361,7 @@ def main():
     if len(fixture_map) < len(keys) and os.environ.get("APIFOOTBALL_KEY"):
         try:
             fixtures = apifootball_fixtures()
+            all_fixtures.extend(fixtures)
             for teams, hint, clock in keys:
                 if (teams, hint, clock) not in fixture_map:
                     hit = match_fixture(teams, fixtures, hint, clock)
@@ -371,6 +374,7 @@ def main():
     if len(fixture_map) < len(keys) and os.environ.get("FOOTBALLDATA_KEY"):
         try:
             fixtures = football_data_fixtures()
+            all_fixtures.extend(fixtures)
             for teams, hint, clock in keys:
                 if (teams, hint, clock) not in fixture_map:
                     hit = match_fixture(teams, fixtures, hint, clock)
@@ -445,6 +449,33 @@ def main():
     # unmatched matchup there, with row and title-variant counts for diagnosis.
     ip7 = unmatched_by_source.get("ip7.m3u", {})
     print(f"ip7 unmatched matchup detail ({len(ip7)} groups):")
+    # Explain why candidates failed without changing the conservative match decision.
+    # Rank by team-name similarity first, then show date/time context for manual review.
+    for key, item in sorted(ip7.items(), key=lambda pair: (pair[0][1] or datetime.max.date(), pair[1]["titles"][0].lower())):
+        teams, hint, clock = key
+        if not teams:
+            continue
+        a, b = teams
+        ranked = []
+        for candidate in all_fixtures:
+            direct = min(similarity(a, candidate["home"]), similarity(b, candidate["away"]))
+            reverse = min(similarity(a, candidate["away"]), similarity(b, candidate["home"]))
+            score = max(direct, reverse)
+            if score >= 0.45:
+                day_gap = abs((candidate["kickoff"].date() - hint).days) if hint else None
+                ranked.append((score, day_gap, candidate))
+        ranked.sort(key=lambda row: (row[0], -(row[1] if row[1] is not None else 0)), reverse=True)
+        best = ranked[:3]
+        if best:
+            for score, day_gap, candidate in best:
+                print("  IP7_CANDIDATE | " + item["titles"][0][:100]
+                      + f" | score={score:.3f} | date_gap_days={day_gap}"
+                      + f" | {candidate['home']} vs {candidate['away']}"
+                      + f" | kickoff={candidate['kickoff'].isoformat()}"
+                      + f" | provider={candidate['provider']}")
+        else:
+            print("  IP7_CANDIDATE | " + item["titles"][0][:100]
+                  + " | no candidate with team similarity >= 0.45")
     for key, item in sorted(ip7.items(), key=lambda pair: (pair[0][1] or datetime.max.date(), pair[1]["titles"][0].lower())):
         title = item["titles"][0]
         print(f"  UNMATCHED_SOURCE ip7.m3u | rows={item['rows']} | title_variants={len(item['titles'])} | {title[:220]}")
