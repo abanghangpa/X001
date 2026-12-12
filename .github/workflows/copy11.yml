@@ -1,0 +1,65 @@
+name: Sync Jstore7 playlist (ip11)
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/normalise_jstore7.py"
+      - ".github/workflows/copy11.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-ip11-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SOURCE_URL: https://raw.githubusercontent.com/Jstore7/playlist-files/main/Jp.txt
+  OUTPUT_FILE: ip11.m3u
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Download source playlist
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/in"
+          curl --fail --silent --show-error --location --retry 3 \
+            "$SOURCE_URL" --output "$RUNNER_TEMP/in/jstore7.m3u"
+          test -s "$RUNNER_TEMP/in/jstore7.m3u"
+
+      - name: Normalize into ip11.m3u
+        run: |
+          set -euo pipefail
+          python3 -I scripts/normalise_jstore7.py \
+            --in "$RUNNER_TEMP/in/jstore7.m3u" \
+            --out "$OUTPUT_FILE"
+
+      - name: Validate playlist structure
+        run: |
+          set -euo pipefail
+          python3 -I scripts/check_playlists.py "$OUTPUT_FILE"
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- "$OUTPUT_FILE")" ]; then
+            echo "$OUTPUT_FILE is unchanged."
+            exit 0
+          fi
+          git add -- "$OUTPUT_FILE"
+          git commit -m "Sync Jstore7 playlist (ip11)"
+          git push origin "$GITHUB_REF_NAME"
