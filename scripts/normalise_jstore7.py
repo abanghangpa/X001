@@ -25,12 +25,13 @@ def main():
 
     source = Path(args.source).read_text(encoding="utf-8-sig", errors="replace")
     lines = source.splitlines()
-    if not lines or not any(line.strip().startswith("#EXTM3U") for line in lines[:5]):
+    header_index = next((i for i, line in enumerate(lines[:5]) if line.strip().startswith("#EXTM3U")), None)
+    if header_index is None:
         raise SystemExit("Invalid M3U source; output unchanged.")
 
-    # Keep all source lines (header comments, EXTINF entries, options, URLs and
-    # other metadata); normalize only the header and redact licence values.
-    body = [line for line in lines if line.strip() and not line.strip().startswith("#EXTM3U")]
+    # Keep every source line, including original header attributes and metadata.
+    header = lines[header_index]
+    body = [line for i, line in enumerate(lines) if i != header_index and line.strip()]
     channel_count = sum(1 for line in body if line.startswith("#EXTINF:"))
     if channel_count < MIN_CHANNELS:
         raise SystemExit(f"Only {channel_count} channel records; minimum {MIN_CHANNELS}. Output unchanged.")
