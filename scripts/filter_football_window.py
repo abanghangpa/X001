@@ -78,12 +78,13 @@ def dt(value):
     except (ValueError, TypeError):
         return None
 
-def fixture(home, away, kickoff, provider):
+def fixture(home, away, kickoff, provider, state=None):
     when = dt(kickoff)
     a, b = norm(home), norm(away)
     if not a or not b or not when:
         return None
-    return {"home": a, "away": b, "kickoff": when, "provider": provider}
+    return {"home": a, "away": b, "kickoff": when, "provider": provider,
+            "state": state}
 
 def espn_fixtures(date_hints=None):
     leagues = [
@@ -118,7 +119,9 @@ def espn_fixtures(date_hints=None):
                                  if x.get("homeAway") == "home"), None)
                     away = next((x.get("team", {}).get("displayName") for x in competitors
                                  if x.get("homeAway") == "away"), None)
-                    f = fixture(home, away, event.get("date"), "ESPN")
+                    status = (event.get("status") or {}).get("type") or {}
+                    f = fixture(home, away, event.get("date"), "ESPN",
+                                (status.get("state") or "").lower() or None)
                     if f:
                         found.append(f)
             except Exception as exc:
@@ -320,6 +323,56 @@ def match_fixture(teams, candidates, date_hint=None, time_hint=None):
         return None
     return ranked[0][1]
 
+def sort_football_entries(lines, fixture_map):
+    """Sort only Events · Football entries: live, upcoming, recently started/finished, unknown."""
+    chunks, prefix, current = [], [], []
+    for line in lines:
+        if line.startswith("#EXTINF:"):
+            if current:
+                chunks.append(current)
+            current = [line]
+        elif current:
+            current.append(line)
+        else:
+            prefix.append(line)
+    if current:
+        chunks.append(current)
+
+    football_positions = []
+    football_chunks = []
+    for index, chunk in enumerate(chunks):
+        extinf = chunk[0]
+        if 'group-title="Events · Football"' in extinf:
+            football_positions.append(index)
+            football_chunks.append(chunk)
+
+    def sort_key(chunk):
+        name = extinf_name(chunk[0])
+        teams = event_teams(name)
+        key = (teams, event_date(name), event_time_hint(name))
+        hit = fixture_map.get(key) if teams else None
+        if not hit:
+            return (3, datetime.max.replace(tzinfo=timezone.utc), "", "")
+        kickoff = hit["kickoff"]
+        state = (hit.get("state") or "").lower()
+        if state in {"in", "live"}:
+            bucket = 0
+            time_key = kickoff
+        elif kickoff > NOW and state not in {"post", "finished"}:
+            bucket = 1
+            time_key = kickoff
+        else:
+            bucket = 2
+            # Most recently started/finished first, after live and upcoming.
+            time_key = -kickoff.timestamp()
+        return (bucket, time_key, hit["home"], hit["away"])
+
+    football_chunks.sort(key=sort_key)
+    for position, chunk in zip(football_positions, football_chunks):
+        chunks[position] = chunk
+    return prefix + [line for chunk in chunks for line in chunk]
+
+
 def main():
     with open(PLAYLIST, encoding="utf-8", errors="replace") as fh:
         lines = fh.readlines()
@@ -415,8 +468,11 @@ def main():
 
     # Avoid corrupting M3U structure; keep all non-football categories untouched.
     filtered = [line for idx, line in enumerate(lines) if idx not in remove_lines]
+    # Sort verified football events live-first. ESPN supplies an explicit live state;
+    # kickoff timestamps order upcoming fixtures. Unmatched rows remain at the bottom.
+    filtered = sort_football_entries(filtered, fixture_map)
     removed_entries = sum(1 for idx in remove_lines if lines[idx].startswith("#EXTINF:"))
-    if removed_entries:
+    if removed_entries or filtered != lines:
         with open(PLAYLIST, "w", encoding="utf-8", newline="") as fh:
             fh.writelines(filtered)
     print(f"Football window: {NOW.isoformat()} | verified stream rows: {matched} | "
