@@ -15,19 +15,20 @@ build_extinf, parse_m3u, split_extinf = _pluto.build_extinf, _pluto.parse_m3u, _
 
 QUALITY_PREFIX = re.compile(r"^\s*\[(?:HD|FHD|UHD|4K|LIVE)\]\s*", re.I)
 COMPETITION_PREFIX = re.compile(
-    r"^\s*\[(?:English\s+Championship|Championship|Premier\s+League|"
-    r"UEFA\s+Champions?\s+League|Champions?\s+League|Europa\s+League|"
-    r"Conference\s+League|La\s*Liga|Bundesliga|Serie\s+[AB]|Ligue\s+[12]|MLS)\]\s*",
+    r"^\\s*\\[(?:English\\s+Championship|Championship|Premier\\s+League|"
+    r"UEFA\\s+Champions?\\s+League|Champions?\\s+League|Europa\\s+League|"
+    r"Conference\\s+League|Spanish\\s+La\\s*Liga|La\\s*Liga|Football|"
+    r"Bundesliga|Serie\\s+[AB]|Ligue\\s+[12]|MLS)\\]\\s*",
     re.I,
 )
-FEED_PREFIX = re.compile(r"^\s*\[ENG\s*\d+\]\s*", re.I)
+FEED_PREFIX = re.compile(r"^\\s*\\[ENG\\s*\\d+\\]\\s*", re.I)
 SOURCE_SUFFIX = re.compile(
-    r"\s*\((?:source\s*\d+|strmx[^)]*|fawa|webcast|istrm[^)]*|espn|paramount[^)]*)\)\s*$", re.I
+    r"\\s*\\((?:source\\s*\\d+|strmx[^)]*|fawa|webcast|istrm[^)]*|espn|paramount[^)]*|sprtsbite|strmgate|futbolx)\\)\\s*$", re.I
 )
 TIME_SUFFIX = re.compile(
-    r"\s*(?:[—–-]\s*)?(?:\d{1,2}:\d{2}\s*(?:AM|PM)\s*(?:ET|EST|EDT|UTC)?"
-    r"(?:\s+[A-Z]{2,4})?|(?:In Progress|Upcoming|Live Now)|"
-    r"Dec\s+\d{1,2}\s*\([^)]*\)\s*(?:EST|ET)?(?:\s+EST|\s+ET)?)\s*$", re.I
+    r"\\s*(?:[—–-]\\s*)?(?:\\d{1,2}:\\d{2}\\s*(?:AM|PM)\\s*(?:ET|EST|EDT|UTC)?"
+    r"(?:\\s+[A-Z]{2,4})?|(?:In Progress|Upcoming|Live Now)|"
+    r"Dec\\s+\\d{1,2}\\s*\\([^)]*\\)\\s*(?:EST|ET)?(?:\\s+EST|\\s+ET)?)\\s*$", re.I
 )
 COMPETITIONS = [
     ("English Championship", (r"\benglish championship\b", r"\bchampionship\b")),
@@ -63,138 +64,19 @@ SPORT_ALIASES = {
 def event_label(name):
     value = (name or "").strip()
     value = QUALITY_PREFIX.sub("", value)
-    value = re.sub(r"^\s*\[(?:UFC(?:\s+\d+)?|WWE(?:\s+WRESTLING)?|NHL|BOXEO|NBA|NFL|PFL|MMA)\]\s*", "", value, flags=re.I)
+    value = re.sub(r"^\\s*\\[(?:UFC(?:\\s+\\d+)?|WWE(?:\\s+WRESTLING)?|NHL|BOXEO|NBA|NFL|PFL|MMA)\\]\\s*", "", value, flags=re.I)
     value = COMPETITION_PREFIX.sub("", value)
     value = FEED_PREFIX.sub("", value)
-    # Broadcaster/source decorations are not part of the event identity.
-    value = re.sub(r"\s*\|\s*[^|]+$", "", value)
-    value = SOURCE_SUFFIX.sub("", value)\n    value = re.sub(r"\\s*[—–-]\\s*(?:CH|BA|RS|PK)\\s*$", "", value, flags=re.I)\n    value = re.sub(r"\\s*[—–-]\\s*Dec\\s+\\d{1,2}.*$", "", value, flags=re.I)\n    value = re.sub(r"\\s*\\(\\d{1,2}:\\d{2}\\s*(?:AM|PM)(?:\\s+[A-Z]{2,4})?\\)\\s*(?:EST|EDT|ET)?\\s*$", "", value, flags=re.I)
-    value = re.sub(r"\s*\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\]\s*$", "", value, flags=re.I)
+    # Pipe-delimited provider and broadcaster labels are decorations, not event names.
+    value = re.sub(r"\\s*\\|.*$", "", value)
+    value = SOURCE_SUFFIX.sub("", value)
+    value = re.sub(r"\\s*[—–-]\\s*(?:CH|BA|RS|PK)\\s*$", "", value, flags=re.I)
+    value = re.sub(r"\\s*[—–-]\\s*Dec\\s+\\d{1,2}.*$", "", value, flags=re.I)
+    value = re.sub(r"\\s*\\(\\d{1,2}:\\d{2}\\s*(?:AM|PM)(?:\\s+[A-Z]{2,4})?\\)\\s*(?:EST|EDT|ET)?\\s*$", "", value, flags=re.I)
+    value = re.sub(r"\\s*\\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\\]\\s*$", "", value, flags=re.I)
     value = TIME_SUFFIX.sub("", value)
-    value = re.sub(r"\s*[—–-]\s*(?:In Progress|Upcoming|Live Now)\s*$", "", value, flags=re.I)
-    value = re.sub(r"^WWE\s+", "", value, flags=re.I)
-    # A terminal integer after a complete fixture label is a feed number.
-    value = re.sub(r"(?<=\b)(?:\s+)(?:feed\s*)?\d{1,2}\s*$", "", value, flags=re.I)
-    return re.sub(r"\s+", " ", value).strip(" -–—|")
+    value = re.sub(r"\\s*[—–-]\\s*(?:In Progress|Upcoming|Live Now)\\s*$", "", value, flags=re.I)
+    value = re.sub(r"^WWE\\s+", "", value, flags=re.I)
+    value = re.sub(r"(?<=\\b)(?:\\s+)(?:feed\\s*)?\\d{1,2}\\s*$", "", value, flags=re.I)
+    return re.sub(r"\\s+", " ", value).strip(" -–—|")
 
-def _sport(group, name):
-    text = (group + " " + name).casefold()
-    for needle, label in SPORT_ALIASES.items():
-        if re.search(r"\b" + re.escape(needle) + r"\b", text):
-            return label
-    if re.search(r"\b(?:ufc|wwe|mma|boxing|wrestling|pfl|aew)\b", text):
-        return "Fighting"
-    return "Unclassified"
-
-def _competition(group, name, sport):
-    text = (group + " " + name).casefold()
-    for label, patterns in COMPETITIONS:
-        if any(re.search(pattern, text, re.I) for pattern in patterns):
-            return label
-    # Known source group names can identify non-football competitions too.
-    if sport == "Fighting":
-        if re.search(r"\bufc\b", text): return "UFC"
-        if re.search(r"\bwwe\b", text): return "WWE"
-        if re.search(r"\baew\b", text): return "AEW"
-        if re.search(r"\bpfl\b", text): return "PFL"
-        if re.search(r"\bbox(?:ing|eo)\b", text): return "Boxing"
-    return None
-
-def _fixture(name):
-    # Accept the common fixture separators but not arbitrary single-letter 'v' in words.
-    m = re.search(r"(.+?)\s+(?:vs\.?|v\.?|versus)\s+(.+)", name, re.I)
-    if not m:
-        return None
-    def team_key(team):
-        team = re.sub(r"\s+", " ", team.casefold()).strip(" .-")
-        team = re.sub(r"\s+\d{1,2}$", "", team)
-        return TEAM_ALIASES.get(team, team)
-    a, b = team_key(m.group(1)), team_key(m.group(2))
-    if not a or not b or a == b:
-        return None
-    return tuple(sorted((a, b)))
-
-def event_key(group, name):
-    label = event_label(name)
-    fixture = _fixture(label)
-    if fixture:
-        return ("fixture",) + fixture
-    normal = re.sub(r"[^a-z0-9]+", " ", label.casefold())
-    normal = " ".join(normal.split())
-    sport = _sport(group, name)
-    return ("named", sport, normal) if normal else None
-
-def event_id(key):
-    digest = hashlib.sha1(("x001-event|" + "|".join(key)).encode("utf-8")).hexdigest()[:16]
-    return "x001.event." + digest
-
-def _target_group(members):
-    # Prefer a verified sport classification from any matching row; do not guess one
-    # from a broadcaster name. Then attach a competition only when the title/group says so.
-    sports = [_sport(group, name) for _, _, group, name in members]
-    sport = next((s for s in sports if s != "Unclassified"), "Unclassified")
-    competitions = [_competition(group, name, _sport(group, name))
-                    for _, _, group, name in members]
-    competition = next((c for c in competitions if c), None)
-    if sport == "Unclassified" and competition:
-        if competition in ("UFC", "WWE", "AEW", "PFL", "Boxing"):
-            sport = "Fighting"
-        else:
-            sport = "Football"
-    if competition:
-        return "Events · " + sport + " - " + competition
-    return "Events · " + sport
-
-def merge_event_entries(entries):
-    clusters = {}
-    for index, entry in enumerate(entries):
-        attrs, name = split_extinf(entry["extinf"])
-        group = attrs.get("group-title", "").strip()
-        if not group.casefold().startswith("events"):
-            continue
-        key = event_key(group, name)
-        if key:
-            clusters.setdefault(key, []).append((index, attrs, group, name))
-
-    merged_clusters = normalized = 0
-    for key, members in clusters.items():
-        urls = {(entries[index].get("url") or "").strip() for index, _, _, _ in members
-                if (entries[index].get("url") or "").strip().lower().startswith(("http://", "https://"))}
-        if len(urls) < 2:
-            continue
-        merged_clusters += 1
-        labels = [event_label(name) for _, _, _, name in members]
-        label = sorted(set(labels), key=lambda s: (-len(s), s.casefold()))[0]
-        identity = event_id(key)
-        target = _target_group(members)
-        for index, attrs, _, _ in members:
-            attrs["tvg-id"] = identity
-            attrs["tvg-name"] = label
-            attrs["group-title"] = target
-            entries[index]["extinf"] = build_extinf(attrs, label)
-            normalized += 1
-    return entries, merged_clusters, normalized
-
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("playlist", nargs="?", default="TV.m3u")
-    args = ap.parse_args()
-    with open(args.playlist, encoding="utf-8", errors="replace") as f:
-        header, entries = parse_m3u(f.read())
-    entries, clusters, normalized = merge_event_entries(entries)
-    if not clusters:
-        print("No duplicate event clusters found; playlist unchanged.")
-        return
-    lines = [header]
-    for entry in entries:
-        lines.append(entry["extinf"])
-        lines.extend(entry["opts"])
-        if entry.get("url"):
-            lines.append(entry["url"])
-    with open(args.playlist, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(lines) + "\n")
-    print(f"Duplicate event clusters merged: {clusters}")
-    print(f"Event stream entries assigned a shared identity: {normalized}")
-
-if __name__ == "__main__":
-    main()
