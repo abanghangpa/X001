@@ -146,11 +146,33 @@ def event_id(key):
     digest = hashlib.sha1(("x001-event|" + "|".join(key)).encode("utf-8")).hexdigest()[:16]
     return "x001.event." + digest
 
+def _existing_event_folder(group):
+    """Return a sport/competition already assigned by arrange_library, if present."""
+    prefix = "Events · "
+    if not group.casefold().startswith(prefix.casefold()):
+        return None, None
+    sub = group[len(prefix):].strip()
+    if not sub or sub.casefold() == "unclassified":
+        return None, None
+    sport, sep, competition = sub.partition(" - ")
+    return sport.strip(), competition.strip() if sep and competition.strip() else None
+
+
 def _target_group(members):
-    sports = [_sport(group, name) for _, _, group, name in members]
-    sport = next((s for s in sports if s != "Unclassified"), "Unclassified")
-    competitions = [_competition(group, name, _sport(group, name)) for _, _, group, name in members]
+    # arrange_library.py has the richer Events-only classifier. Do not let this
+    # event-merging pass downgrade a known folder (e.g. Other Sports / Padel) just
+    # because this script's smaller alias list cannot independently infer it.
+    existing = [_existing_event_folder(group) for _, _, group, _ in members]
+    sport = next((s for s, _ in existing if s), None)
+    if not sport:
+        sports = [_sport(group, name) for _, _, group, name in members]
+        sport = next((s for s in sports if s != "Unclassified"), "Unclassified")
+
+    competitions = [_competition(group, name, _sport(group, name))
+                    for _, _, group, name in members]
     competition = next((c for c in competitions if c), None)
+    if not competition:
+        competition = next((c for _, c in existing if c), None)
     if sport == "Unclassified" and competition:
         sport = "Fighting" if competition in ("UFC", "WWE", "AEW", "PFL", "Boxing") else "Football"
     return "Events · " + sport + (" - " + competition if competition else "")
