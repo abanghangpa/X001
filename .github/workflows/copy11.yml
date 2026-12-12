@@ -62,7 +62,7 @@ jobs:
               raise SystemExit(f"Unexpectedly low channel count: {channels}")
           exposed = [
               line for line in lines
-              if re.search(r"(?i)license[_-](?:type|key)\\s*[=:]\\s*(?!PLACEHOLDER(?:$|\\s))", line)
+              if re.search("license[-_](type|key)[=:](?!PLACEHOLDER)", line, re.I)
           ]
           if exposed:
               raise SystemExit(f"Unredacted licence values found on {len(exposed)} line(s)")
