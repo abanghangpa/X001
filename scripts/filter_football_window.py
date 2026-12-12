@@ -274,11 +274,13 @@ def match_fixture(teams, candidates, date_hint=None, time_hint=None):
             continue
         if not date_hint and abs((f["kickoff"].date() - NOW.date()).days) > 2:
             continue
-        if time_hint and date_hint:
+        if time_hint:
             hour, minute, tz = time_hint
-            expected = datetime(date_hint.year, date_hint.month, date_hint.day,
+            # If the title has no date, use the candidate fixture's local calendar
+            # date to interpret its clock label. External kickoff remains authoritative.
+            local_day = date_hint or f["kickoff"].astimezone(tz).date()
+            expected = datetime(local_day.year, local_day.month, local_day.day,
                                 hour, minute, tzinfo=tz).astimezone(timezone.utc)
-            # Playlist clock is a corroborating hint, not the authoritative kickoff.
             if abs((f["kickoff"] - expected).total_seconds()) > 3 * 3600:
                 continue
         ranked.append((score, f))
