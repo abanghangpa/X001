@@ -17,8 +17,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # pinned commit of the source list, same as before
-  SOURCE_URL: https://raw.githubusercontent.com/BuiCong1403/BuiCong1403/1b1ac4a6cd0e1a9c51813373233486ad3b10b28a/footonsat.m3u
+  # Follow the latest published FootOnSat playlist; its own workflow refreshes
+  # this file using the current Love4vn/Stalker2M3U reference playlist.
+  SOURCE_URL: https://raw.githubusercontent.com/BuiCong1403/BuiCong1403/refs/heads/main/footonsat.m3u
 
 jobs:
   sync:
@@ -27,7 +28,7 @@ jobs:
       - name: Check out destination repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 1
 
@@ -60,4 +61,4 @@ jobs:
 
           git add -- ip7.m3u
           git commit -m "Sync FootOnSat (cleaned)"
-          git push origin main
+          git push origin "$GITHUB_REF_NAME"

@@ -32,6 +32,8 @@ import os
 import re
 import sys
 import tempfile
+import ipaddress
+from urllib.parse import urlsplit
 from collections import Counter
 
 # reuse the battle-tested playlist helpers next to this file
@@ -85,6 +87,21 @@ def group_sort_key(label):
     return (mo, dd, hh, mm, label)
 
 
+def is_local_endpoint(url):
+    """Reject loopback/unspecified hosts that only work on the source machine."""
+    try:
+        host = (urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return True
+    if not host or host == "localhost" or host.endswith(".localhost"):
+        return True
+    try:
+        address = ipaddress.ip_address(host)
+        return address.is_loopback or address.is_unspecified
+    except ValueError:
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--in", dest="src", required=True)
@@ -106,6 +123,9 @@ def main():
         url = e["url"]
         if not re.match(r"^https?://", url):
             report["dropped: not a web link"] += 1
+            continue
+        if is_local_endpoint(url):
+            report["dropped: local-only URL"] += 1
             continue
         raw_group = attrs.get("group-title", "").strip()
         if not raw_group:
