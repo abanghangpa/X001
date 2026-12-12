@@ -29,6 +29,18 @@ class FootballWindowHelpersTest(unittest.TestCase):
         self.assertEqual(fw.event_date(dated).month, 12)
         self.assertEqual(fw.event_date(dated).day, 12)
 
+    def test_womens_team_identity_and_timezones(self):
+        self.assertEqual(fw.norm("AC Milan W"), fw.norm("AC Milan Women"))
+        self.assertEqual(fw.norm("Fiorentina W"), fw.norm("Fiorentina Femminile"))
+        self.assertNotEqual(fw.norm("Arsenal W"), fw.norm("Arsenal"))
+        clock = fw.event_time_hint("AC Milan W vs Fiorentina W [7:30 AM ET]")
+        self.assertEqual(clock[0:2], (7, 30))
+        self.assertEqual(clock[2].key, "America/New_York")
+        est = fw.event_time_hint("Team A vs Team B [7:30 AM EST]")
+        self.assertEqual(est[2].utcoffset(None).total_seconds(), -18000)
+        edt = fw.event_time_hint("Team A vs Team B [7:30 AM EDT]")
+        self.assertEqual(edt[2].utcoffset(None).total_seconds(), -14400)
+
     def test_normalizes_accents_and_known_aliases(self):
         self.assertEqual(fw.norm("Málaga"), "malaga")
         self.assertEqual(fw.norm("Hamburgo"), "hamburg")
