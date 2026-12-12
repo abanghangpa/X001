@@ -12,7 +12,7 @@ MIN_KEEP_RATIO = 0.50
 def redact_drm(line):
     # Preserve DRM property names and layout, never copy original licence values.
     return re.sub(
-        r"(?i)(license[_-](?:type|key)\\s*[=:]).*$",
+        r"(?i)(license[_-](?:type|key)\s*[=:]).*$",
         r"\1PLACEHOLDER",
         line,
     )
