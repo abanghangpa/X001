@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: auto-sync-upstream-readme
+  group: sync-ip7-${{ github.ref }}
   cancel-in-progress: false
 
 env:
