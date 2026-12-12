@@ -30,6 +30,7 @@ on:
       - "scripts/learn_arrangement.py"
       - "scripts/normalise_pluto.py"
       - "scripts/normalise_footonsat.py"
+      - "scripts/filter_football_window.py"
       - ".github/workflows/arrange.yml"
 
 permissions:
@@ -95,6 +96,12 @@ jobs:
               --map scripts/arrange_map.csv \
               --out TV.m3u \
               "${inputs[@]}"
+
+            # Filter only Events · Football using external kickoff verification.
+            # No-key sources run first; API keys are fallbacks for unresolved fixtures.
+            APIFOOTBALL_KEY="${{ secrets.APIFOOTBALL_KEY }}" \
+            FOOTBALLDATA_KEY="${{ secrets.FOOTBALLDATA_KEY }}" \
+              python3 -I scripts/filter_football_window.py TV.m3u
 
             if [ -z "$(git status --porcelain -- TV.m3u $SETTINGS)" ]; then
               echo "TV.m3u is unchanged."
