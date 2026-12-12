@@ -611,6 +611,11 @@ def main():
                 continue
             if placed:
                 top, sub = tuple(placed.split(" · ", 1)) if " · " in placed else (placed, "")
+                # A flat manual override is still a source folder name. Apply its
+                # curated layout mapping too, so old hand placements (e.g. Tennis)
+                # cannot bypass a later folder merge into Sports subcategories.
+                if not sub and top in layout:
+                    top, sub = tuple(layout[top].split(" · ", 1)) if " · " in layout[top] else (layout[top], "")
             # ip10 labels this third feed as Astro Premier League, but its stream
             # endpoint is a Now Sports Hong Kong feed. Classify by both source label
             # and host so it cannot inherit Astro's Malaysia channel identity.
