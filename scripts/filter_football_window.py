@@ -14,6 +14,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from difflib import SequenceMatcher
 
 PLAYLIST = sys.argv[1] if len(sys.argv) > 1 else "TV.m3u"
@@ -29,7 +30,7 @@ def get_json(url, headers=None, timeout=18):
 
 def norm(s):
     s = (s or "").lower().replace("&", " and ")
-    s = re.sub(r"\b(fc|cf|sc|afc|club|football club|city|united)\b", " ", s)
+    s = re.sub(r"\b(fc|cf|sc|afc)\b", " ", s)
     s = re.sub(r"[^a-z0-9]+", "", s)
     return s
 
@@ -94,6 +95,39 @@ def openligadb_fixtures():
                     found.append(f)
         except Exception as exc:
             print("source OpenLigaDB/" + league + " unavailable: " + str(exc)[:180], file=sys.stderr)
+    return found
+
+def openfootball_fixtures():
+    # OpenFootball publishes public-domain fixtures daily. Times are local to
+    # each competition; convert them using the league's IANA timezone.
+    leagues = {
+        "en.1": "Europe/London", "en.2": "Europe/London",
+        "en.3": "Europe/London", "en.4": "Europe/London",
+        "de.1": "Europe/Berlin", "de.2": "Europe/Berlin", "de.3": "Europe/Berlin",
+        "es.1": "Europe/Madrid", "es.2": "Europe/Madrid",
+        "it.1": "Europe/Rome", "it.2": "Europe/Rome",
+        "fr.1": "Europe/Paris", "fr.2": "Europe/Paris",
+        "nl.1": "Europe/Amsterdam", "pt.1": "Europe/Lisbon",
+    }
+    found = []
+    for league, zone in leagues.items():
+        try:
+            data = get_json("https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/"
+                            + league + ".json")
+            for item in data.get("matches", []):
+                date_text, time_text = item.get("date"), item.get("time")
+                if not date_text or not time_text:
+                    continue
+                try:
+                    local = datetime.fromisoformat(date_text + "T" + time_text).replace(
+                        tzinfo=ZoneInfo(zone))
+                except (ValueError, KeyError):
+                    continue
+                f = fixture(item.get("team1"), item.get("team2"), local.isoformat(), "OpenFootball")
+                if f:
+                    found.append(f)
+        except Exception as exc:
+            print("source OpenFootball/" + league + " unavailable: " + str(exc)[:180], file=sys.stderr)
     return found
 
 def apifootball_fixtures():
@@ -207,6 +241,7 @@ def main():
     providers = [
         ("ESPN", espn_fixtures),
         ("OpenLigaDB", openligadb_fixtures),
+        ("OpenFootball", openfootball_fixtures),
     ]
     fixture_map = {}
     for label, fetch in providers:
