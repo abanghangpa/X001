@@ -136,20 +136,26 @@ class GenrePullTest(unittest.TestCase):
 
 
 class EventSubTest(unittest.TestCase):
-    def test_sport_words_win(self):
+    def test_source_and_competition_metadata_classify_events(self):
         self.assertEqual(al.event_sub("UEFA Champions League", "A vs B"), "Events · Football")
         self.assertEqual(al.event_sub("NBA RS", "A vs B"), "Events · Basketball")
         self.assertEqual(al.event_sub("NFL RS", "Vikings vs Patriots"), "Events · American Football")
-        self.assertEqual(al.event_sub("NHL RS", "A vs B"), "Events · Hockey")
+        self.assertEqual(al.event_sub("NHL RS", "A vs B"), "Events · Ice Hockey")
         self.assertEqual(al.event_sub("", "AEW Dynamite"), "Events · Fighting")
-        self.assertEqual(al.event_sub("NCAA Men", "BYU vs Utah"), "Events · College Sport")
+        self.assertEqual(al.event_sub("NCAA Men", "BYU vs Utah"), "Events · Basketball")
+        self.assertEqual(al.event_sub("Cricket BBL", "Team A vs Team B"), "Events · Cricket")
+        self.assertEqual(al.event_sub("Next Gen ATP Finals", "Round Robin"), "Events · Tennis")
+        self.assertEqual(al.event_sub("FIH Pro League", "Team A vs Team B"), "Events · Field Hockey")
+        self.assertEqual(al.event_sub("Darts", "PDC World Championship"), "Events · Darts")
+        self.assertEqual(al.event_sub("Golf", "Mauritius Open"), "Events · Golf")
         self.assertEqual(al.event_sub("", "Monaco Grand Prix"), "Events · Motorsport")
 
-    def test_college_beats_football_championship(self):
-        self.assertEqual(al.event_sub("NCAA Men", "Title Game Championship"), "Events · College Sport")
+    def test_footsat_group_is_authoritative(self):
+        self.assertEqual(al.event_sub("FootOnSat · 12/12 20:00 | Team A vs Team B", "Sky Sports 1"),
+                         "Events · Football")
 
-    def test_nothing_known_is_other(self):
-        self.assertEqual(al.event_sub("Live Events", "Lakers vs Celtics"), "Events · Other")
+    def test_unknown_event_is_unclassified(self):
+        self.assertEqual(al.event_sub("Live Events", "Lakers vs Celtics"), "Events · Unclassified")
 
 
 class HelpersTest(unittest.TestCase):
@@ -228,7 +234,7 @@ class MainIntegrationTest(unittest.TestCase):
             "Events · Basketball",         # NBA RS
             "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
             "Events · Football",           # FootOnSat: C vs D | Chan (11/12 00:45)
-            "Events · Other",              # Live Events with no sport words
+            "Events · Unclassified",       # Live Events with no sport words
             "Movies & Series",             # 00s Replay (Pluto TV US · Movies), then A–Z
             "Movies & Series",             # Alpha Film
             "Movies & Series",             # Zebra Film
