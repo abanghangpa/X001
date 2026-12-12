@@ -29,7 +29,7 @@ def get_json(url, headers=None, timeout=18):
 
 def norm(s):
     s = (s or "").lower().replace("&", " and ")
-    s = re.sub(r"\\b(fc|cf|sc|afc|club|football club|city|united)\\b", " ", s)
+    s = re.sub(r"\b(fc|cf|sc|afc|club|football club|city|united)\b", " ", s)
     s = re.sub(r"[^a-z0-9]+", "", s)
     return s
 
@@ -134,7 +134,7 @@ def football_data_fixtures():
 def event_date(name):
     # Playlist labels use DD/MM HH:MM. Treat this as a date hint only;
     # the external fixture remains authoritative for the actual kickoff time.
-    m = re.search(r"\\((\\d{1,2})/(\\d{1,2})\\s+\\d{1,2}:\\d{2}\\)", name)
+    m = re.search(r"\((\d{1,2})/(\d{1,2})\s+\d{1,2}:\d{2}\)", name)
     if not m:
         return None
     day, month = map(int, m.groups())
@@ -149,8 +149,8 @@ def event_date(name):
 def event_teams(name):
     # Strip channel suffix and feed time; keep the team matchup only.
     head = name.split("|", 1)[0].strip()
-    head = re.sub(r"\\s*\\([^)]*\\)\\s*$", "", head).strip()
-    m = re.split(r"\\s+(?:vs?\\.?|v)\\s+", head, maxsplit=1, flags=re.I)
+    head = re.sub(r"\s*\([^)]*\)\s*$", "", head).strip()
+    m = re.split(r"\s+(?:vs?\.?|v)\s+", head, maxsplit=1, flags=re.I)
     if len(m) != 2:
         return None
     a, b = norm(m[0]), norm(m[1])
