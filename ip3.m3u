@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 12, 2026 at 06:30 AM EST
+#PLAYLIST: The TV App - December 12, 2026 at 07:00 AM EST
 # Total categories: 28
 # Total events: 46
 # Working streams: 45
@@ -38,11 +38,11 @@ http://193.47.62.44/hls/F666Q.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Stoke_City_vs_West_Bromwich" tvg-name="Stoke City vs West Bromwich" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Stoke City vs West Bromwich [8:30 AM ET]
 http://193.47.62.44/hls/JYYYAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Preston_vs_Middlesbrough" tvg-name="Preston vs Middlesbrough" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Preston vs Middlesbrough [8:30 AM ET]
-http://193.47.62.44/hls/JYYYAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="QPR_vs_Watford" tvg-name="QPR vs Watford" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",QPR vs Watford [8:30 AM ET]
 http://193.47.62.44/hls/JYYYAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Preston_vs_Middlesbrough" tvg-name="Preston vs Middlesbrough" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Preston vs Middlesbrough [8:30 AM ET]
+http://193.47.62.44/hls/JYYYAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Stevenage_vs_Stockport_County" tvg-name="Stevenage vs Stockport County" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Stevenage vs Stockport County [8:30 AM ET]
 http://193.47.62.44/hls/JYYYAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -62,11 +62,11 @@ http://193.47.62.44/hls/JRRRAAAQQAA.m3u8|referer=http://www.fawanews.sc/|user-ag
 #EXTINF:-1 tvg-id="Chelsea_W_vs_London_City_Lionesses_W" tvg-name="Chelsea W vs London City Lionesses W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="English Women Super League",Chelsea W vs London City Lionesses W [8:45 AM ET]
 http://193.47.62.44/hls/HRRRAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Hertha_Berlin_vs_Darmstadt" tvg-name="Hertha Berlin vs Darmstadt" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Hertha Berlin vs Darmstadt [8:00 AM ET]
-http://193.47.62.41/hls/HOOOAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Holstein_Kiel_vs_Hannover" tvg-name="Holstein Kiel vs Hannover" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Holstein Kiel vs Hannover [8:00 AM ET]
 http://193.47.62.41/hls/HOOOAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Hertha_Berlin_vs_Darmstadt" tvg-name="Hertha Berlin vs Darmstadt" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Hertha Berlin vs Darmstadt [8:00 AM ET]
+http://193.47.62.41/hls/HOOOAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Braunschweig_vs_Karlsruher_SC" tvg-name="Braunschweig vs Karlsruher SC" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Braunschweig vs Karlsruher SC [8:00 AM ET]
 http://193.47.62.41/hls/HOOOAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -110,11 +110,11 @@ http://193.47.62.41/hls/HOOOAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="Ayutthaya_Utd_vs_Buriram" tvg-name="Ayutthaya Utd vs Buriram" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Thailand Thai league 1",Ayutthaya Utd vs Buriram [8:30 AM ET]
 http://193.47.62.41/hls/QUUU.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Keciorengucu_vs_Mardin_1969" tvg-name="Keciorengucu vs Mardin 1969" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Lig 1",Keciorengucu vs Mardin 1969 [6:30 AM ET]
-http://193.47.62.41/hls/JUJUJUAQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Sivasspor_vs_Karagumruk" tvg-name="Sivasspor vs Karagumruk" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Lig 1",Sivasspor vs Karagumruk [6:30 AM ET]
 http://193.47.62.41/hls/JUJUJUAQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Keciorengucu_vs_Mardin_1969" tvg-name="Keciorengucu vs Mardin 1969" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Lig 1",Keciorengucu vs Mardin 1969 [6:30 AM ET]
+http://193.47.62.41/hls/JUJUJUAQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Erzurumspor_vs_Kasimpasa" tvg-name="Erzurumspor vs Kasimpasa" tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg" group-title="Turkey Super Lig",Erzurumspor vs Kasimpasa [6:30 AM ET]
 http://193.47.62.41/hls/JUJUJUAQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -134,8 +134,8 @@ http://193.47.62.41/hls/UVVVAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTINF:-1 tvg-id="Truong_Tuoi_Dong_Nai_vs_Phu_Dong_Ninh_Binh" tvg-name="Truong Tuoi Dong Nai vs Phu Dong Ninh Binh" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Vietnam V League",Truong Tuoi Dong Nai vs Phu Dong Ninh Binh [7:00 AM ET]
 http://193.47.62.41/hls/UVVVAAAQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Hai_Phong_vs_Bac_Ninh" tvg-name="Hai Phong vs Bac Ninh" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Vietnam V League",Hai Phong vs Bac Ninh [7:00 AM ET]
-http://193.47.62.41/hls/UVVVAAAQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Hong_Linh_Ha_Tinh_vs_Da_Nang" tvg-name="Hong Linh Ha Tinh vs Da Nang" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Vietnam V League",Hong Linh Ha Tinh vs Da Nang [7:00 AM ET]
 http://193.47.62.41/hls/UVVVAAAQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Hai_Phong_vs_Bac_Ninh" tvg-name="Hai Phong vs Bac Ninh" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Vietnam V League",Hai Phong vs Bac Ninh [7:00 AM ET]
+http://193.47.62.41/hls/UVVVAAAQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
