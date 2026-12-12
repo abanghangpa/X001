@@ -58,6 +58,9 @@ TEAM_ALIASES = {
     "deportivo alaves": "alaves",
     "borussia dortmund": "dortmund",
     "fc augsburg": "augsburg",
+    "vfb stuttgart": "stuttgart",
+    "1 fc union berlin": "union berlin",
+    "fc union berlin": "union berlin",
 }
 SPORT_ALIASES = {
     "fighting": "Fighting", "football": "Football", "soccer": "Football",
