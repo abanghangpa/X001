@@ -141,7 +141,13 @@ EVENT_KEYWORDS = [
         "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
         "serie a", "serie b", "premier league", "english championship",
         "league one", "league two", "eredivisie", "super lig", "superliga",
-        "super league", "primeira liga", "liga portugal", "liga 2", "lig 1", "uae league", "liga argentina",
+        "super league", "pro league", "primeira liga", "liga portugal", "liga 2", "lig 1", "uae league", "liga argentina",
+        # Current live-event feeds use a mix of full competition names and short labels.
+        "caf confederation cup", "ned 1", "sco 2", "fra w 1", "aut 1", "por 1",
+        "liga nacional", "france premiere ligue women", "premiere ligue",
+        "fifa intercontinental cup", "slovakia nike liga", "nike liga",
+        "israel ligat ha al", "switzerland challenge league", "challenge league",
+        "denmark cup", "primera división",
         "liga mx", "liga profesional", "liga ecuador", "liga saudita",
         "saudi premier league", "malaysia super league", "thai league",
         "v league", "1 hnl", "copa", "betplay", "primera division",
@@ -601,11 +607,6 @@ def main():
                     # group and event title before retaining genuinely unknown rows.
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
 
-            # Keep an Events-only audit trail so newly introduced/unknown event types
-            # are visible after each refresh, without changing any non-Events folders.
-            if top == "Events" and sub == "Unclassified":
-                events_unclassified[(source, group, raw_name)] += 1
-
             url = e["url"]
             # your own arrangement on top of the rules: folders merged or renamed, then
             # channels you placed (or removed) by hand
@@ -685,6 +686,15 @@ def main():
                     attrs["tvg-id"], attrs["tvg-logo"] = ASTRO_CHANNEL_METADATA[name]
                 elif name == "8TV":
                     attrs["tvg-id"], attrs["tvg-logo"] = EIGHT_TV_METADATA
+            # Manual link overrides are applied after the initial map classifier.
+            # Re-run the Events fallback here so an override to the root "Events"
+            # folder cannot bypass sport classification. Explicit sport subfolders
+            # remain authoritative; only root/Unclassified targets are inferred.
+            if top == "Events" and sub in ("", "Unclassified"):
+                top, sub = event_sub(group, raw_name).split(" · ", 1)
+            # Keep the audit trail after every mapping/override has been applied.
+            if top == "Events" and sub == "Unclassified":
+                events_unclassified[(source, group, raw_name)] += 1
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else

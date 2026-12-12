@@ -175,7 +175,14 @@ class EventSubTest(unittest.TestCase):
         for label in ("[NED W KNVB CUP]", "[ITA 2]", "[ESP 2]", "[FRA 2]",
                       "[ENG 4]", "[GER 2]", "[TUR 1]", "[ENG W FA]",
                       "[Czech Chance Liga]", "[German 3 liga]",
-                      "[Poland Ekstraklasa]", "[India ISL League]"):
+                      "[Poland Ekstraklasa]", "[India ISL League]",
+                      "[Belgium Pro League]", "[Belgium Challenger Pro League]",
+                      "[CAF Confederation Cup]", "[NED 1]", "[SCO 2]",
+                      "[FRA W 1]", "[AUT 1]", "[POR 1]", "[Liga Nacional]",
+                      "[France Premiere Ligue Women]", "[FIFA Intercontinental Cup]",
+                      "[Slovakia Nike liga]", "[Israel Ligat ha'Al]",
+                      "[Switzerland Challenge League]", "[Denmark Cup]",
+                      "[Primera División]"):
             with self.subTest(label=label):
                 self.assertEqual(al.event_sub("", label + " Team A vs Team B"),
                                  "Events · Football")
@@ -217,6 +224,27 @@ class MainIntegrationTest(unittest.TestCase):
 
     def _entry(self, group, name, url, extra=""):
         return f'#EXTINF:-1 {extra}group-title="{group}",{name}\n{url}\n'
+
+    def test_manual_events_override_still_runs_sport_classifier(self):
+        playlist = self._write("ip2.m3u8", "#EXTM3U\n"
+            + self._entry("Live Events", "[Premier Padel] Barcelona Finals",
+                          "http://x/padel.m3u8"))
+        overrides = self._write("overrides.csv",
+            "link,name,folder\n"
+            "x/padel.m3u8,[Premier Padel] Barcelona Finals,Events\n")
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE,
+                    "--overrides", overrides, "--out", out, "--min-channels", "1",
+                    playlist]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+        text = open(out, encoding="utf-8").read()
+        self.assertIn('group-title="Events · Other Sports"', text)
+        self.assertNotIn('group-title="Events · Unclassified"', text)
 
     def test_arrangement(self):
         my = self._write("MYTV.m3u", "#EXTM3U\n"
