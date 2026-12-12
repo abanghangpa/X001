@@ -87,8 +87,6 @@ TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
 PLACE_TOPS = {"Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
               "Chinese", "Indian", "Korean", "International"}
 GENRE_PULL = [
-    ("Sports", ["sport", "sports", "golf", "tennis", "racing", "floracing", "nba tv", "nfl network",
-                "nhl network", "mlb network", "espn", "bein", "eurosport", "dazn", "willow", "spotv"]),
     ("News", ["news", "bloomberg", "france 24", "nhk world", "cnbc", "cnn", "al jazeera", "euronews",
               "dw", "sky news"]),
     ("Movies & Series", ["movie", "movies", "cinema", "cinemax"]),
@@ -96,22 +94,53 @@ GENRE_PULL = [
     ("Music & Radio", ["music", "mtv"]),
 ]
 
-# sub-folder order inside Events (checked top to bottom; first hit wins)
+# Events-only classification. Match the source's event/competition metadata first,
+# then the event title. Do not classify from broadcaster names (ESPN, Sky, DAZN, etc.).
+# More specific sports precede football because some competitions use generic words
+# such as "league", "championship" or "world cup".
 EVENT_KEYWORDS = [
-    ("College Sport", "ncaa", "college"),
-    ("Fighting", "aew", "ufc", "boxing", "wwe", "fight", "mma", "wrestling", "impact wrestling"),
-    ("Hockey", "hockey", "nhl", "shl", "khl", "liiga"),
-    ("Basketball", "nba", "basketball", "euroleague", "fiba"),
-    ("American Football", "nfl", "american football", "super bowl", "monday night football",
-     "sunday night football", "thursday night football"),
-    ("Football", "soccer", "football", "futbol", "fútbol", "uefa", "champions league", "europa",
-     "conference league", "la liga", "liga", "betplay", "primera", "división", "division",
-     "mundial", "league one", "apertura", "clausura", "serie a", "serie b", "bundesliga",
-     "ligue", "premier", "championship", "segunda", "eredivisie", "super lig", "copa",
-     "world cup", "mls"),
-    ("Motorsport", "formula", "f1", "f2", "f3", "nascar", "motogp", "indy", "rally", "grand prix"),
+    ("Fighting", (
+        "ufc", "mma", "boxing", "boxeo", "wwe", "aew", "wrestling", "pfl",
+        "bkfc", "glory collision", "kickboxing", "fight night", "bare knuckle", "fighting rs",
+    )),
+    ("Ice Hockey", (
+        "ice hockey", "nhl", "shl", "khl", "liiga", "hockey", "stanley cup", "nhl rs",
+    )),
+    ("Field Hockey", ("fih", "field hockey", "fih pro league")),
+    ("Basketball", (
+        "basketball", "nba", "nba cup", "nbl", "wnba", "euroleague", "fiba",
+        "ncaa men", "ncaa women", "college basketball", "nba rs",
+    )),
+    ("American Football", (
+        "american football", "nfl", "cfb", "ncaa football", "college football",
+        "super bowl", "monday night football", "sunday night football",
+        "thursday night football", "nfl rs",
+    )),
+    ("Cricket", ("cricket", "icc", "ashes", "t20", "odi", "test match", "bbl", "ipl")),
+    ("Tennis", ("tennis", "atp", "wta", "grand slam", "next gen atp", "davis cup", "billie jean king cup")),
+    ("Golf", ("golf", "pga", "lpga", "dp world tour", "ryder cup", "mauritius open")),
+    ("Rugby", ("rugby", "six nations", "super rugby", "rugby league", "rugby union")),
+    ("Motorsport", (
+        "motorsport", "formula", "f1", "f2", "f3", "nascar", "motogp", "indycar",
+        "rally", "grand prix", "wrc",
+    )),
+    ("Darts", ("darts", "pdc")),
+    ("Skiing", ("skiing", "alpine skiing", "ski cross", "ski world cup")),
+    ("Football", (
+        "soccer", "football", "futbol", "fútbol", "uefa", "champions league",
+        "europa league", "conference league", "a league", "efbet league",
+        "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
+        "serie a", "serie b", "premier league", "english championship",
+        "league one", "league two", "eredivisie", "super lig", "superliga",
+        "super league", "primeira liga", "liga portugal", "liga 2", "lig 1", "uae league", "liga argentina",
+        "liga mx", "liga profesional", "liga ecuador", "liga saudita",
+        "saudi premier league", "malaysia super league", "thai league",
+        "v league", "1 hnl", "copa", "betplay", "primera division",
+        "division profesional", "apertura", "clausura", "mls",
+        "australia a league", "english women super league", "soccer rs", "championship", "mundial femenino", "liga arabia saudita",
+    )),
 ]
-EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Other"]
+EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Unclassified"]
 
 # Groups no rule in arrange_map.csv covers (a new list, or a new group in one) are placed by
 # these words, matched as whole words: first the group's own words (its label is the best hint),
@@ -211,7 +240,7 @@ WATERMARK = re.compile(r"^\s*brought to you by", re.IGNORECASE)
 
 
 def load_rules(path):
-    """arrange_map.csv -> [(source, compiled group pattern, target)] in file order."""
+    """arrange_map.csv -> (source, group regex, target, optional channel-name regex)."""
     rules = []
     with open(path, encoding="utf-8", newline="") as f:
         rows = [l for l in f if l.strip() and not l.lstrip().startswith("#")]
@@ -219,34 +248,47 @@ def load_rules(path):
         src = (row.get("source") or "*").strip()
         pat = (row.get("group_pattern") or "").strip()
         tgt = (row.get("target") or "").strip()
+        name_pat = (row.get("name_pattern") or "").strip()
         if not pat or not tgt:
             continue
         if tgt not in (KEEP, DROP, MATCH) and tgt not in TOP_ORDER and tgt.split(" · ")[0] not in TOP_ORDER:
             fail(f"map line {n}: unknown target '{tgt}'")
         try:
-            rules.append((src, re.compile(pat, re.IGNORECASE), tgt))
+            group_re = re.compile(pat, re.IGNORECASE)
+            name_re = re.compile(name_pat, re.IGNORECASE) if name_pat else None
+            rules.append((src, group_re, tgt, name_re))
         except re.error as e:
-            fail(f"map line {n}: bad pattern '{pat}': {e}")
+            fail(f"map line {n}: bad pattern: {e}")
     return rules
 
 
-def map_group(rules, source, group):
-    """-> target folder, KEEP, or DROP (falls through all rules)."""
-    for src, pat, tgt in rules:
+def map_group(rules, source, group, name=""):
+    """-> target folder, KEEP, or DROP; optional name regex disambiguates mixed groups."""
+    for src, group_re, tgt, name_re in rules:
         if src != "*" and src != source:
             continue
-        if pat.search(group):
-            return tgt
+        if not group_re.search(group):
+            continue
+        if name_re is not None and not name_re.search(name):
+            continue
+        return tgt
     return None
 
 
 def event_sub(group, name):
-    """'Events · Football' … 'Events · Other' from the sport words in group + name."""
-    words = (group + " " + name).lower()
-    for sub, *keys in EVENT_KEYWORDS:
-        if any(k in words for k in keys):
+    """Classify an Events row from source group/competition metadata, then event title."""
+    # FootOnSat is a football fixture feed; its group is stronger evidence than
+    # the broadcaster label in the row name.
+    if group.casefold().startswith("footonsat · "):
+        return "Events · Football"
+
+    # Source group names often identify the sport more reliably than team names.
+    # Use whole-word/phrase matching to avoid accidental hits (e.g. "f1" in a word).
+    words = _words(group + " " + name)
+    for sub, keys in EVENT_KEYWORDS:
+        if _hit(words, keys):
             return "Events · " + sub
-    return "Events · Other"
+    return "Events · Unclassified"
 
 
 def match_row_name(group, channel):
@@ -287,6 +329,104 @@ def link_key(url):
     return host + rest.rstrip("/")
 
 
+# Canonical Malaysia names for the 17 Astro services that have alternate upstreams.
+# Source-specific feed/backup labels are folded into one channel identity; URLs and
+# per-stream playback options remain separate so the app can expose them as alternatives.
+ASTRO_ALTERNATE_NAMES = {
+    "astro arena": "Astro Arena",
+    "astro ceria": "Astro Ceria",
+    "astro arena bola": "Astro Arena Bola",
+    "astro arena bola 2": "Astro Arena Bola 2",
+    "astro aura": "Astro Aura",
+    "astro awani": "Astro Awani",
+    "astro citra": "Astro Citra",
+    "astro football": "Astro Football",
+    "astro premier league": "Astro Premier League",
+    "astro premier league 2": "Astro Premier League 2",
+    "astro prima": "Astro Prima",
+    "astro rania": "Astro Rania",
+    "astro ria": "Astro Ria",
+    "astro showcase": "Astro Showcase",
+    "astro sports plus": "Astro Sports Plus",
+    "astro stadium": "Astro Stadium",
+    "stadium astro": "Astro Stadium",
+    "astro tutor tv": "Astro Tutor TV",
+}
+ASTRO_ALTERNATE_ORDER = [
+    "Astro Arena", "Astro Ceria", "Astro Arena Bola", "Astro Arena Bola 2",
+    "Astro Aura", "Astro Awani", "Astro Citra", "Astro Football",
+    "Astro Premier League", "Astro Premier League 2", "Astro Prima",
+    "Astro Rania", "Astro Ria", "Astro Showcase", "Astro Sports Plus",
+    "Astro Stadium", "Astro Tutor TV",
+]
+# Canonical stream identity for the 17 Malaysia Astro channels. Use the
+# corresponding ip10 Astro service metadata for every upstream, including MYTV/ip9.
+ASTRO_CHANNEL_METADATA = {
+    "Astro Arena": ("astro235", "http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png"),
+    "Astro Ceria": ("astro386", "http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png"),
+    "Astro Arena Bola": ("astro486", "http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png"),
+    "Astro Arena Bola 2": ("astro487", "https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png"),
+    "Astro Aura": ("astro400", "http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png"),
+    "Astro Awani": ("astro436", "http://linear-poster.astro.com.my/prod/logo/AstroAwani_2025.png"),
+    "Astro Badminton 2": ("astro541", "https://linear-poster.astro.com.my/prod/logo/AstroBadminton2_2024.png"),
+    "Astro Citra": ("astro301", "http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png"),
+    "Astro Football": ("astro539", "http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png"),
+    "Astro Premier League": ("astro536", "http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png"),
+    "Astro Premier League 2": ("astro537", "http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png"),
+    "Astro Prima": ("astro316", "http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png"),
+    "Astro Rania": ("astro401", "http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png"),
+    "Astro Ria": ("astro193", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png"),
+    "Astro Showcase": ("astro454", "http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png"),
+    "Astro Sports Plus": ("astro542", "http://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png"),
+    "Astro Stadium": ("astro457", "https://linear-poster.astro.com.my/prod/logo/AstroStadium.png"),
+    "Astro Tutor TV": ("astro411", "http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png"),
+}
+# One canonical identity for the two existing 8TV upstreams (MYTV and ip9).
+# Keep both stream URLs; the library app combines them as alternatives.
+EIGHT_TV_METADATA = ("108.Unifi", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/8TV.png")
+MALAYSIA_GUIDE_NUMBERS = {
+    "Astro30": 100, "TV1": 101, "TV2": 102, "TV3": 103, "Astro Ria": 104,
+    "Astro Prima": 105, "Astro Oasis": 106, "Astro Citra": 108,
+    "Astro Rania": 112, "Astro Aura": 113, "AL HIJRAH": 114,
+    "TV Sarawak": 122, "TV OKEY": 146, "8TV": 148, "TV9": 149,
+    "Astro Showcase": 413, "Astro Showtime": 411, "Astro FAM Time": 412,
+    "Astro Boo": 404, "HITS MOVIES HD": 401, "Astro Awani": 501,
+    "BERNAMA": 502, "BERITA RTM": 505, "Astro Tutor TV": 603,
+    "Astro Ceria": 611, "Astro Arena": 801, "Astro Stadium": 802,
+    "Astro Arena Bola": 803, "Astro Arena Bola 2": 804,
+    "Astro Premier League": 811, "Astro Premier League 2": 812,
+    "Astro Football": 814, "Astro Sports Plus": 817,
+    "Astro Badminton": 815, "Astro Badminton 2": 816, "Astro Golf": 831,
+    "Astro Grandstand": 810, "Astro Sports UHD": 805,
+    "ASTRO PREMIER LEAGUE 3": 813, "ASTRO PREMIER LEAGUE 4": 814,
+}
+
+# ip9's "Malaysian Satellite Channels" uses the original Astro channel number
+# as its tvg-id (for example 106.Astro), while its display labels are abbreviated.
+# Reverse only unambiguous numbers from the original Malaysia channel guide.
+_astro_number_names = {}
+_astro_ambiguous_numbers = set()
+for _astro_name, _astro_number in MALAYSIA_GUIDE_NUMBERS.items():
+    if _astro_number in _astro_number_names and _astro_number_names[_astro_number] != _astro_name:
+        _astro_ambiguous_numbers.add(_astro_number)
+    else:
+        _astro_number_names[_astro_number] = _astro_name
+ASTRO_GUIDE_NUMBER_NAMES = {
+    number: name for number, name in _astro_number_names.items()
+    if number not in _astro_ambiguous_numbers
+}
+# Align these additional services with the canonical ip10 metadata.
+ASTRO_CHANNEL_METADATA.update({
+    "Astro Oasis": ("astro315", "http://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png"),
+    "Astro Boo": ("astro251", "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png"),
+})
+
+def canonical_malaysia_name(name):
+    """Fold only known alternate labels for the 17 Astro channels in Malaysia."""
+    base = re.sub(r"\s+(?:Feed\s+\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
+    base = re.sub(r"\s+\([A-Z]\)$", "", base, flags=re.IGNORECASE).strip()
+    return ASTRO_ALTERNATE_NAMES.get(base.casefold(), name)
+
 # Sidebar order actually used: arrange_layout.csv's order first, then TOP_ORDER for the rest.
 FOLDER_ORDER = list(TOP_ORDER)
 
@@ -294,6 +434,9 @@ FOLDER_ORDER = list(TOP_ORDER)
 def sort_key(top, sub, name):
     def pos(order, v):
         return order.index(v) if v in order else len(order)
+    if top == "Malaysia":
+        guide_no = MALAYSIA_GUIDE_NUMBERS.get(name, 10000)
+        return (pos(FOLDER_ORDER, top), guide_no, name_key(name), name)
     return (pos(FOLDER_ORDER, top), pos(EVENT_SUB_ORDER, sub) if top == "Events" else 0,
             sub, name_key(name), name)
 
@@ -377,6 +520,7 @@ def main():
     report = Counter()
     dropped = Counter()
     guessed = Counter()  # (source, group, folder) -> rows placed without a rule
+    events_unclassified = Counter()  # (source, group, event name) -> rows needing a new rule
     # global one-link-one-row bookkeeping (pass-through lists keep their own copies)
     best = {}   # dedupe key -> winning row metadata
     out = []    # (top, sub, name, attrs, opts, url)
@@ -390,20 +534,35 @@ def main():
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
-            target = map_group(rules, source, group)
+            # ip9's abbreviated Astro labels identify the service by the original
+            # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
+            astro_id = re.fullmatch(r"(\d+)\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
+            if (source == "ip9.m3u" and
+                    group.casefold() == "malaysian satellite channels" and astro_id):
+                astro_number = int(astro_id.group(1))
+                astro_name = ASTRO_GUIDE_NUMBER_NAMES.get(astro_number)
+                if astro_name and astro_name.startswith("Astro "):
+                    name = astro_name
+            # Collapse source-specific 8TV labels (e.g. Chinese name / backup suffix)
+            # to one canonical display name so all source entries sit together.
+            if re.match(r"^8TV(?:\s|$)", name, re.IGNORECASE):
+                name = "8TV"
             if not name or WATERMARK.match(name):
                 rec = _provenance.make_record(source, entry_index, attrs, raw_name, group,
-                                              e["url"], e["opts"], target)
+                                              e["url"], e["opts"], None)
                 rec["disposition"] = "excluded_empty_or_watermark"
                 provenance.append(rec)
                 dropped["watermark or empty name"] += 1
                 continue
+            target = map_group(rules, source, group, name)
+            if source == "ip9.m3u" and group.casefold() == "malaysian satellite channels" and astro_id and name.startswith("Astro "):
+                target = "Malaysia"
             if target is None:
                 # a new list (or a new group in one): place it by its words, else show it under
                 # Other rather than lose it. A rule in arrange_map.csv overrides either.
                 target = guess_folder(group, raw_name)
                 if target is None:
-                    target = "Other · " + os.path.splitext(source)[0]
+                    target = "Other"
                 guessed[(source, group, target.split(" · ")[0])] += 1
             if target == MATCH:
                 name = match_row_name(group, name)
@@ -421,17 +580,34 @@ def main():
                 top, sub = group.split(" · ", 1) if " · " in group else (group, "")
             else:
                 top, sub = target.split(" · ", 1) if " · " in target else (target, "")
-                if top in PLACE_TOPS:
+                if top in PLACE_TOPS and top != "Malaysia TV":
                     genre = genre_pull(raw_name)
                     if genre:  # "Fox Sports 1" in International -> Sports
                         top, sub = genre, ""
                 if top == "Events" and not sub:
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
 
+            # Keep an Events-only audit trail so newly introduced/unknown event types
+            # are visible after each refresh, without changing any non-Events folders.
+            if top == "Events" and sub == "Unclassified":
+                events_unclassified[(source, group, raw_name)] += 1
+
             url = e["url"]
             # your own arrangement on top of the rules: folders merged or renamed, then
             # channels you placed (or removed) by hand
             top, sub = shown_folder(layout, top, sub)
+            # Final Events-only safeguard: KEEP rows preserve their source group, so
+            # a source group named exactly "Events" must still receive a sport subfolder.
+            # Run after layout mapping so no root-level Events row can leak into TV.m3u.
+            if top == "Events" and not sub:
+                top, sub = event_sub(group, raw_name).split(" · ", 1)
+            # Keep eligible abbreviated ip9 Astro entries in the same canonical
+            # Malaysia folder as the existing Astro channels. The later host
+            # quarantine still moves suspect hosts to Other and strips identity.
+            if (source == "ip9.m3u" and
+                    group.casefold() == "malaysian satellite channels" and
+                    astro_id and name in ASTRO_CHANNEL_METADATA):
+                top, sub = "Malaysia", ""
             placed = overrides.get((link_key(url), name))
             if placed == DROP:
                 rec["disposition"] = "excluded_by_manual_override"
@@ -439,6 +615,58 @@ def main():
                 continue
             if placed:
                 top, sub = tuple(placed.split(" · ", 1)) if " · " in placed else (placed, "")
+            # ip10 labels this third feed as Astro Premier League, but its stream
+            # endpoint is a Now Sports Hong Kong feed. Classify by both source label
+            # and host so it cannot inherit Astro's Malaysia channel identity.
+            if (source == "ip10.m3u" and "Feed 3" in raw_name and
+                    "caonima.898757.xyz" in url.lower()):
+                name = "Now Sports Hong Kong"
+                top, sub = "Sports", ""
+                attrs.pop("tvg-id", None)
+                attrs.pop("tvg-logo", None)
+            # This MYTV/ip10 stream is labelled Astro Ria upstream, but is
+            # actually Astro Prima. Correct its identity before channel metadata
+            # normalization so it joins the Prima alternatives, not Ria.
+            if "_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf" in url:
+                name = "Astro Prima"
+                top, sub = "Malaysia", ""
+            # ip10 is Astro's numbered channel lineup: remove the source channel
+            # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
+            if source == "ip10.m3u":
+                name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
+            # This backup-labelled Astro Premier League endpoint carries Astro Badminton 2.
+            # Keep the URL as an alternate feed under the verified channel identity.
+            if "/linear/5118/" in url:
+                name = "Astro Badminton 2"
+                top, sub = "Malaysia", ""
+            # Astro Premier League 5 entries from ip9/ip10 are intentionally
+            # kept in the single miscellaneous folder, regardless of endpoint.
+            if re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE):
+                top, sub = "Other", ""
+            # Quarantine every stream from hosts whose channel identity has
+            # proved unstable. Apply by hostname across all input playlists,
+            # not by source file or individual URL, so future syncs stay covered.
+            stream_url = url.split("|", 1)[0].strip()
+            host_match = re.match(r"^https?://([^/:?#]+)", stream_url, re.IGNORECASE)
+            stream_host = host_match.group(1).lower() if host_match else ""
+            if stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}:
+                if not name.lower().startswith("unverified - "):
+                    name = "Unverified - " + name
+                top, sub = "Other", ""
+                attrs.pop("tvg-id", None)
+                attrs.pop("tvg-logo", None)
+            # Keep every miscellaneous channel in one sidebar folder. This also
+            # flattens legacy/source-specific "Other · <source>" subfolders.
+            if top.casefold() in {"other", "others"}:
+                top, sub = "Other", ""
+            if top == "Malaysia":
+                name = canonical_malaysia_name(name)
+                # Normalize channel identity metadata across every upstream.
+                # The app folds alternative URLs by the shared tvg-id and list identity.
+                if name in ASTRO_CHANNEL_METADATA:
+                    attrs["tvg-id"], attrs["tvg-logo"] = ASTRO_CHANNEL_METADATA[name]
+                elif name == "8TV":
+                    attrs["tvg-id"], attrs["tvg-logo"] = EIGHT_TV_METADATA
             attrs["group-title"] = top + (" · " + sub if sub else "")
             if top not in FOLDER_ORDER:
                 FOLDER_ORDER.insert(len(FOLDER_ORDER) - 1 if FOLDER_ORDER[-1] == "Other" else
@@ -473,7 +701,10 @@ def main():
             # which list the row came from: the Worker passes it on as x-list, so the app
             # still treats one link in two lists as one stream (and folds it), as before
             attrs.pop("x-src", None)
-            attrs["x-src"] = source
+            # Canonical Astro channels and 8TV are emitted in consolidated TV.m3u;
+            # give all their upstream alternatives one shared list identity.
+            attrs["x-src"] = ("TV.m3u" if top == "Malaysia" and
+                              (name in ASTRO_CHANNEL_METADATA or name == "8TV") else source)
             rec["disposition"] = "retained_in_master"
             rec["output_name"] = _provenance._safe_label(name)
             rec["output_group"] = _provenance._safe_label(attrs["group-title"])
@@ -526,6 +757,12 @@ def main():
             print(f"    {src}: '{grp}' -> {folder} ({n})")
     for k in sorted(dropped):
         print(f"  dropped — {k}: {dropped[k]}")
+    if events_unclassified:
+        print("  Events needing classification (review and add a sport rule):")
+        for (src, grp, event_name), n in sorted(events_unclassified.items()):
+            print(f"    {src}: group='{grp}' | event='{event_name}' ({n} stream(s))")
+    else:
+        print("  Events needing classification: none")
 
 
 if __name__ == "__main__":
