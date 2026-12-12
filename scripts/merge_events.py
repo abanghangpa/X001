@@ -20,6 +20,7 @@ COMPETITION_PREFIX = re.compile(
     r"Conference\s+League|La\s*Liga|Bundesliga|Serie\s+[AB]|Ligue\s+[12]|MLS)\]\s*",
     re.I,
 )
+FEED_PREFIX = re.compile(r"^\\s*\\[ENG\\s*\\d+\\]\\s*", re.I)
 SOURCE_SUFFIX = re.compile(
     r"\s*\((?:source\s*\d+|strmx[^)]*|fawa|webcast|istrm[^)]*|espn|paramount[^)]*)\)\s*$", re.I
 )
