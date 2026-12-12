@@ -58,6 +58,9 @@ TEAM_ALIASES = {
     "deportivo alaves": "alaves",
     "borussia dortmund": "dortmund",
     "fc augsburg": "augsburg",
+    "vfb stuttgart": "stuttgart",
+    "1 fc union berlin": "union berlin",
+    "fc union berlin": "union berlin",
 }
 SPORT_ALIASES = {
     "fighting": "Fighting", "football": "Football", "soccer": "Football",
@@ -115,8 +118,12 @@ def _fixture(name):
         return None
     def team_key(team):
         team = unicodedata.normalize("NFKD", team).encode("ascii", "ignore").decode("ascii").casefold()
-        team = re.sub(r"\s+", " ", team).strip(" .-")
+        team = re.sub(r"[^a-z0-9 ]+", " ", team)
+        team = re.sub(r"\s+", " ", team).strip()
         team = re.sub(r"\s+\d{1,2}$", "", team)
+        # Normalize common German club prefixes before applying team aliases.
+        team = re.sub(r"^(?:1\s+)?fc\s+", "", team)
+        team = re.sub(r"^vfb\s+", "", team)
         return TEAM_ALIASES.get(team, team)
     a, b = team_key(m.group(1)), team_key(m.group(2))
     if not a or not b or a == b:

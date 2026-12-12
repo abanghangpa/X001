@@ -93,6 +93,21 @@ class MergeEventsTests(unittest.TestCase):
         self.assertEqual({p["group-title"] for p in parsed},
                          {"Events · Football - Bundesliga"})
         self.assertEqual(len({row["url"] for row in rows}), 4)
+    def test_stuttgart_union_berlin_variants_merge_across_feeds(self):
+        rows = [
+            entry("VfB Stuttgart vs. 1. FC Union Berlin", "Events · Football - Bundesliga", "https://one.example/1"),
+            entry("Stuttgart vs Union Berlin", "Events · Football - Bundesliga", "https://two.example/2"),
+            entry("Stuttgart vs Union Berlin", "Events · Football", "https://three.example/3"),
+            entry("1. FC Union Berlin vs VfB Stuttgart", "Events · Football", "https://four.example/4"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 4))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
+        self.assertEqual({p["group-title"] for p in parsed},
+                         {"Events · Football - Bundesliga"})
+        self.assertEqual(len({row["url"] for row in rows}), 4)
+
     def test_different_opponents_do_not_merge(self):
         rows = [
             entry("Stoke City vs West Bromwich Albion", "Events · Football", "https://one.example/1"),
