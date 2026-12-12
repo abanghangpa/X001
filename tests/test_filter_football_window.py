@@ -17,6 +17,22 @@ class FootballWindowHelpersTest(unittest.TestCase):
         self.assertEqual(fw.event_date(name).month, 12)
         self.assertEqual(fw.event_date(name).day, 12)
 
+    def test_parses_competition_prefix_and_stream_suffix(self):
+        name = "[Bundesliga] Borussia Dortmund vs Augsburg | Disney + (STRMXHD)"
+        self.assertEqual(fw.event_teams(name), ("borussiadortmund", "augsburg"))
+
+    def test_parses_square_bracket_time_and_month_date(self):
+        name = "AC Milan W vs Fiorentina W [7:30 AM ET]"
+        self.assertEqual(fw.event_teams(name), ("acmilanw", "fiorentinaw"))
+        dated = "Liverpool vs Leeds United - Dec 12 (10:00 AM EST) EST"
+        self.assertEqual(fw.event_teams(dated), ("liverpool", "leedsunited"))
+        self.assertEqual(fw.event_date(dated).month, 12)
+        self.assertEqual(fw.event_date(dated).day, 12)
+
+    def test_normalizes_accents_and_known_aliases(self):
+        self.assertEqual(fw.norm("Málaga"), "malaga")
+        self.assertEqual(fw.norm("Hamburgo"), "hamburg")
+
     def test_keeps_distinguishing_team_words(self):
         self.assertEqual(fw.norm("Manchester City FC"), "manchestercity")
         self.assertEqual(fw.norm("Manchester United"), "manchesterunited")
