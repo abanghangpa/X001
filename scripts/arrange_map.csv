@@ -5,8 +5,9 @@
 # Columns: source file (or *), group regex, target folder, optional channel-name regex. Name regex
 # lets mixed upstream groups split into country/language/genre folders without changing the source.
 # First match wins. Target "Folder · Sub" is the app's two-level folder form (Library.SEP).
-# A target of "-" drops the row. Targets under "Events" get a sport sub-folder from the keywords
-# in arrange_library.py (EVENT_KEYWORDS). Group "*" rows fall through to the name rules there.
+# A target of "-" drops the row. Targets under "Events" get a sport sub-folder from the
+# Events-only classifier in arrange_library.py: source group/competition metadata first,
+# then event-title keywords. Unknown event types are isolated in Events · Unclassified.
 # "=KEEP" passes the group through as it is; "=MATCH" turns a match guide's "<Folder> · <when> |
 # <match>" groups into Events · Football rows named "<match> | <channel> (<when>)".
 # A group no rule matches is placed by keywords (GUESS_GROUP / GUESS_NAME in arrange_library.py),
