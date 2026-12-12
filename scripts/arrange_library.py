@@ -430,13 +430,21 @@ def canonical_malaysia_name(name):
 FOLDER_ORDER = list(TOP_ORDER)
 
 
+SPORTS_SUB_ORDER = [
+    "General", "Combat Sport", "Other Sports", "Ice Hockey", "Cricket",
+    "Motorsport", "Sport News", "Basketball", "Golf",
+]
+
+
 def sort_key(top, sub, name):
     def pos(order, v):
         return order.index(v) if v in order else len(order)
     if top == "Malaysia":
         guide_no = MALAYSIA_GUIDE_NUMBERS.get(name, 10000)
         return (pos(FOLDER_ORDER, top), guide_no, name_key(name), name)
-    return (pos(FOLDER_ORDER, top), pos(EVENT_SUB_ORDER, sub) if top == "Events" else 0,
+    sub_order = (EVENT_SUB_ORDER if top == "Events" else
+                 SPORTS_SUB_ORDER if top == "Sports" else [])
+    return (pos(FOLDER_ORDER, top), pos(sub_order, sub) if sub_order else 0,
             sub, name_key(name), name)
 
 
