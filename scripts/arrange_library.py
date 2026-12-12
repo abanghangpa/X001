@@ -93,22 +93,53 @@ GENRE_PULL = [
     ("Music & Radio", ["music", "mtv"]),
 ]
 
-# sub-folder order inside Events (checked top to bottom; first hit wins)
+# Events-only classification. Match the source's event/competition metadata first,
+# then the event title. Do not classify from broadcaster names (ESPN, Sky, DAZN, etc.).
+# More specific sports precede football because some competitions use generic words
+# such as "league", "championship" or "world cup".
 EVENT_KEYWORDS = [
-    ("College Sport", "ncaa", "college"),
-    ("Fighting", "aew", "ufc", "boxing", "wwe", "fight", "mma", "wrestling", "impact wrestling"),
-    ("Hockey", "hockey", "nhl", "shl", "khl", "liiga"),
-    ("Basketball", "nba", "basketball", "euroleague", "fiba"),
-    ("American Football", "nfl", "american football", "super bowl", "monday night football",
-     "sunday night football", "thursday night football"),
-    ("Football", "soccer", "football", "futbol", "fútbol", "uefa", "champions league", "europa",
-     "conference league", "la liga", "liga", "betplay", "primera", "división", "division",
-     "mundial", "league one", "apertura", "clausura", "serie a", "serie b", "bundesliga",
-     "ligue", "premier", "championship", "segunda", "eredivisie", "super lig", "copa",
-     "world cup", "mls"),
-    ("Motorsport", "formula", "f1", "f2", "f3", "nascar", "motogp", "indy", "rally", "grand prix"),
+    ("Fighting", (
+        "ufc", "mma", "boxing", "boxeo", "wwe", "aew", "wrestling", "pflug", "pfl",
+        "bkfc", "glory collision", "kickboxing", "fight night", "bare knuckle",
+    )),
+    ("Ice Hockey", (
+        "ice hockey", "nhl", "shl", "khl", "liiga", "hockey", "stanley cup",
+    )),
+    ("Field Hockey", ("fih", "field hockey", "fih pro league")),
+    ("Basketball", (
+        "basketball", "nba", "nba cup", "nbl", "wnba", "euroleague", "fiba",
+        "ncaa men", "ncaa women", "college basketball",
+    )),
+    ("American Football", (
+        "american football", "nfl", "cfb", "ncaa football", "college football",
+        "super bowl", "monday night football", "sunday night football",
+        "thursday night football",
+    )),
+    ("Cricket", ("cricket", "icc", "ashes", "t20", "odi", "test match", "bbl", "ipl")),
+    ("Tennis", ("tennis", "atp", "wta", "grand slam", "next gen atp", "davis cup", "billie jean king cup")),
+    ("Golf", ("golf", "pga", "lpga", "dp world tour", "ryder cup", "mauritius open")),
+    ("Rugby", ("rugby", "six nations", "super rugby", "rugby league", "rugby union")),
+    ("Motorsport", (
+        "motorsport", "formula", "f1", "f2", "f3", "nascar", "motogp", "indycar",
+        "rally", "grand prix", "wrc",
+    )),
+    ("Darts", ("darts", "pdc")),
+    ("Skiing", ("skiing", "alpine skiing", "ski cross", "ski world cup")),
+    ("Football", (
+        "soccer", "football", "futbol", "fútbol", "uefa", "champions league",
+        "europa league", "conference league", "a league", "efbet league",
+        "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
+        "serie a", "serie b", "premier league", "english championship",
+        "league one", "league two", "eredivisie", "super lig", "superliga",
+        "super league", "primeira liga", "liga portugal", "liga argentina",
+        "liga mx", "liga profesional", "liga ecuador", "liga saudita",
+        "saudi premier league", "malaysia super league", "thai league",
+        "v league", "1 hnl", "copa", "betplay", "primera division",
+        "division profesional", "apertura", "clausura", "mls",
+        "australia a league", "english women super league",
+    )),
 ]
-EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Other"]
+EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Unclassified"]
 
 # Groups no rule in arrange_map.csv covers (a new list, or a new group in one) are placed by
 # these words, matched as whole words: first the group's own words (its label is the best hint),
@@ -244,12 +275,19 @@ def map_group(rules, source, group, name=""):
 
 
 def event_sub(group, name):
-    """'Events · Football' … 'Events · Other' from the sport words in group + name."""
-    words = (group + " " + name).lower()
-    for sub, *keys in EVENT_KEYWORDS:
-        if any(k in words for k in keys):
+    """Classify an Events row from source group/competition metadata, then event title."""
+    # FootOnSat is a football fixture feed; its group is stronger evidence than
+    # the broadcaster label in the row name.
+    if group.casefold().startswith("footonsat · "):
+        return "Events · Football"
+
+    # Source group names often identify the sport more reliably than team names.
+    # Use whole-word/phrase matching to avoid accidental hits (e.g. "f1" in a word).
+    words = _words(group + " " + name)
+    for sub, keys in EVENT_KEYWORDS:
+        if _hit(words, keys):
             return "Events · " + sub
-    return "Events · Other"
+    return "Events · Unclassified"
 
 
 def match_row_name(group, channel):
@@ -536,6 +574,11 @@ def main():
                 if top == "Events" and not sub:
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
 
+            # Keep an Events-only audit trail so newly introduced/unknown event types
+            # are visible after each refresh, without changing any non-Events folders.
+            if top == "Events" and sub == "Unclassified":
+                events_unclassified[(source, group, raw_name)] += 1
+
             url = e["url"]
             # your own arrangement on top of the rules: folders merged or renamed, then
             # channels you placed (or removed) by hand
@@ -676,6 +719,12 @@ def main():
             print(f"    {src}: '{grp}' -> {folder} ({n})")
     for k in sorted(dropped):
         print(f"  dropped — {k}: {dropped[k]}")
+    if events_unclassified:
+        print("  Events needing classification (review and add a sport rule):")
+        for (src, grp, event_name), n in sorted(events_unclassified.items()):
+            print(f"    {src}: group='{grp}' | event='{event_name}' ({n} stream(s))")
+    else:
+        print("  Events needing classification: none")
 
 
 if __name__ == "__main__":
