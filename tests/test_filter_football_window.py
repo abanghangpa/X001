@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+import importlib.util
+import os
+import unittest
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PATH = os.path.join(ROOT, "scripts", "filter_football_window.py")
+spec = importlib.util.spec_from_file_location("filter_football_window", PATH)
+fw = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(fw)
+
+class FootballWindowHelpersTest(unittest.TestCase):
+    def test_extracts_teams_and_date_hint(self):
+        name = "AC Milan vs Sunderland | AT | SKY SPORT AUSTRIA 4 FHD (12/12 03:00)"
+        self.assertEqual(fw.event_teams(name), ("acmilan", "sunderland"))
+        self.assertEqual(fw.event_date(name).month, 12)
+        self.assertEqual(fw.event_date(name).day, 12)
+
+    def test_keeps_distinguishing_team_words(self):
+        self.assertEqual(fw.norm("Manchester City FC"), "manchestercity")
+        self.assertEqual(fw.norm("Manchester United"), "manchesterunited")
+
+    def test_fixture_match_requires_both_teams_and_date(self):
+        kickoff = datetime(2026, 12, 12, 15, 0, tzinfo=timezone.utc)
+        candidate = fw.fixture("Manchester City FC", "Chelsea FC", kickoff.isoformat(), "test")
+        hint = kickoff.date()
+        self.assertIsNotNone(fw.match_fixture(("manchestercity", "chelsea"), [candidate], hint))
+        self.assertIsNone(fw.match_fixture(("manchestercity", "arsenal"), [candidate], hint))
+
+if __name__ == "__main__":
+    unittest.main()
