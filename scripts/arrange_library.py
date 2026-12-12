@@ -463,8 +463,20 @@ def sort_key(top, sub, name):
     if top == "Malaysia":
         guide_no = MALAYSIA_GUIDE_NUMBERS.get(name, 10000)
         return (pos(FOLDER_ORDER, top), guide_no, name_key(name), name)
-    sub_order = (EVENT_SUB_ORDER if top == "Events" else
-                 SPORTS_SUB_ORDER if top == "Sports" else [])
+    if top == "Events":
+        # Competition-classified football folders must precede the large generic
+        # Football catch-all folder. Keep Unclassified last within Events.
+        if sub.startswith("Football - "):
+            event_sub_key = (pos(EVENT_SUB_ORDER, "Football"), 0, sub)
+        elif sub == "Football":
+            event_sub_key = (pos(EVENT_SUB_ORDER, "Football"), 1, sub)
+        elif sub == "Unclassified":
+            event_sub_key = (len(EVENT_SUB_ORDER) + 1, 0, sub)
+        else:
+            event_sub_key = (pos(EVENT_SUB_ORDER, sub), 0, sub)
+        return (pos(FOLDER_ORDER, top), event_sub_key,
+                name_key(name), name)
+    sub_order = SPORTS_SUB_ORDER if top == "Sports" else []
     return (pos(FOLDER_ORDER, top), pos(sub_order, sub) if sub_order else 0,
             sub, name_key(name), name)
 
