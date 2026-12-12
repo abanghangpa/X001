@@ -16,6 +16,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from difflib import SequenceMatcher
+import unicodedata
 
 PLAYLIST = sys.argv[1] if len(sys.argv) > 1 else "TV.m3u"
 NOW = datetime.now(timezone.utc)
@@ -29,10 +30,23 @@ def get_json(url, headers=None, timeout=18):
         return json.loads(response.read().decode("utf-8", "replace"))
 
 def norm(s):
-    s = (s or "").lower().replace("&", " and ")
-    s = re.sub(r"\b(fc|cf|sc|afc)\b", " ", s)
-    s = re.sub(r"[^a-z0-9]+", "", s)
-    return s
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.replace("&", " and ")
+    s = re.sub(r"\\b(fc|cf|sc|afc|ud)\\b", " ", s)
+    value = re.sub(r"[^a-z0-9]+", "", s)
+    # Common feed-language and abbreviation variants; keep meaningful words
+    # such as City and United intact.
+    aliases = {
+        "hamburgo": "hamburg",
+        "koln": "koln", "colonia": "koln",
+        "mgladbach": "borussiamonchengladbach",
+        "parisstgermain": "parissaintgermain",
+        "psg": "parissaintgermain",
+        "brightonha": "brightonandhovealbion",
+        "brightonhovealbion": "brightonandhovealbion",
+    }
+    return aliases.get(value, value)
 
 def dt(value):
     if not value:
@@ -168,12 +182,25 @@ def football_data_fixtures():
     return found
 
 def event_date(name):
-    # Playlist labels use DD/MM HH:MM. Treat this as a date hint only;
-    # the external fixture remains authoritative for the actual kickoff time.
-    m = re.search(r"\((\d{1,2})/(\d{1,2})\s+\d{1,2}:\d{2}\)", name)
-    if not m:
+    # Dates in feeds appear as DD/MM, "Dec 12", or "December 12".
+    # This is only a date hint; external kickoff timestamps remain authoritative.
+    patterns = [
+        r"\\((\\d{1,2})/(\\d{1,2})\\s+\\d{1,2}:\\d{2}\\)",
+        r"\\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\\.?\\s+(\\d{1,2})\\b",
+    ]
+    day = month = None
+    m = re.search(patterns[0], name, re.I)
+    if m:
+        day, month = map(int, m.groups())
+    else:
+        m = re.search(patterns[1], name, re.I)
+        if m:
+            months = {v.lower(): i for i, v in enumerate(
+                ("Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"), 1)}
+            month = months[m.group(1)[:3].lower()]
+            day = int(m.group(2))
+    if not day or not month:
         return None
-    day, month = map(int, m.groups())
     candidates = []
     for year in (NOW.year - 1, NOW.year, NOW.year + 1):
         try:
@@ -183,10 +210,14 @@ def event_date(name):
     return min(candidates, key=lambda d: abs((d - NOW.date()).days)) if candidates else None
 
 def event_teams(name):
-    # Strip channel suffix and feed time; keep the team matchup only.
+    # Remove source/channel labels, competition prefixes and common feed time suffixes.
     head = name.split("|", 1)[0].strip()
-    head = re.sub(r"\s*\([^)]*\)\s*$", "", head).strip()
-    m = re.split(r"\s+(?:vs?\.?|v)\s+", head, maxsplit=1, flags=re.I)
+    head = re.sub(r"^\\[[^]]+\\]\\s*", "", head)
+    head = re.sub(r"\\s*\\[[0-9]{1,2}:[0-9]{2}\\s*(?:AM|PM)?\\s*(?:ET|EST|EDT|UTC)?\\]\\s*$", "", head, flags=re.I)
+    head = re.sub(r"\\s*[-–—]\\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\\.?\\s+\\d{1,2}.*$", "", head, flags=re.I)
+    head = re.sub(r"\\s*\\([^)]*\\)\\s*$", "", head).strip()
+    head = re.sub(r"\\s+\\d+\\s*$", "", head).strip()
+    m = re.split(r"\\s+(?:vs?\\.?|v)\\s+", head, maxsplit=1, flags=re.I)
     if len(m) != 2:
         return None
     a, b = norm(m[0]), norm(m[1])
@@ -319,6 +350,20 @@ def main():
             fh.writelines(filtered)
     print(f"Football window: {NOW.isoformat()} | verified stream rows: {matched} | "
           f"removed rows: {removed_entries} | unmatched/uncertain retained: {retained_unknown}")
+    # Emit a compact sample of unmatched titles so parser/provider gaps are visible in CI.
+    unknown_titles = []
+    seen_titles = set()
+    for line in lines:
+        if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
+            name = extinf_name(line)
+            key = (event_teams(name), event_date(name))
+            if key not in fixture_map and name not in seen_titles:
+                seen_titles.add(name)
+                unknown_titles.append(name)
+    print("Unmatched title samples (" + str(min(40, len(unknown_titles))) + "/" +
+          str(len(unknown_titles)) + "):")
+    for name in unknown_titles[:40]:
+        print("  UNMATCHED: " + name[:220])
 
 if __name__ == "__main__":
     main()
