@@ -146,7 +146,7 @@ EVENT_KEYWORDS = [
         "caf confederation cup", "ned 1", "sco 2", "fra w 1", "aut 1", "por 1",
         "liga nacional", "france premiere ligue women", "premiere ligue",
         "fifa intercontinental cup", "slovakia nike liga", "nike liga",
-        "israel ligat ha'al", "switzerland challenge league", "challenge league",
+        "israel ligat ha al", "switzerland challenge league", "challenge league",
         "denmark cup", "primera división",
         "liga mx", "liga profesional", "liga ecuador", "liga saudita",
         "saudi premier league", "malaysia super league", "thai league",
