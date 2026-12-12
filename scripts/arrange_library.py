@@ -128,7 +128,7 @@ EVENT_KEYWORDS = [
     ("Darts", ("darts", "pdc")),
     ("Skiing", ("skiing", "alpine skiing", "ski cross", "ski world cup")),
     # These are distinct event types but share the app's broad Other Sports folder.
-    ("Other Sports", ("padel", "handball", "ehf", "snooker")),
+    ("Other Sports", ("padel", "premier padel", "handball", "ehf", "snooker")),
     ("Football", (
         "soccer", "football", "futbol", "fútbol", "uefa", "champions league",
         "europa league", "conference league", "a league", "efbet league",
@@ -137,6 +137,7 @@ EVENT_KEYWORDS = [
         "czech chance liga", "club friendly", "india isl league",
         "spanish segunda liga", "german 3 liga", "cyprus league",
         "hungary nb 1 liga", "poland ekstraklasa", "scottish premiership",
+        "sco 1", "bel 1", "gre 1", "saudi pro league", "spanish liga f women",
         "bundesliga", "2 bundesliga", "laliga", "la liga", "ligue 1", "ligue 2",
         "serie a", "serie b", "premier league", "english championship",
         "league one", "league two", "eredivisie", "super lig", "superliga",
@@ -594,7 +595,10 @@ def main():
                     genre = genre_pull(raw_name)
                     if genre:  # "Fox Sports 1" in International -> Sports
                         top, sub = genre, ""
-                if top == "Events" and not sub:
+                if top == "Events" and sub in ("", "Unclassified"):
+                    # An explicit Unclassified map target is a fallback, not a
+                    # command to skip sport detection. Classify from the source
+                    # group and event title before retaining genuinely unknown rows.
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
 
             # Keep an Events-only audit trail so newly introduced/unknown event types
@@ -609,7 +613,7 @@ def main():
             # Final Events-only safeguard: KEEP rows preserve their source group, so
             # a source group named exactly "Events" must still receive a sport subfolder.
             # Run after layout mapping so no root-level Events row can leak into TV.m3u.
-            if top == "Events" and not sub:
+            if top == "Events" and sub in ("", "Unclassified"):
                 top, sub = event_sub(group, raw_name).split(" · ", 1)
             # Keep eligible abbreviated ip9 Astro entries in the same canonical
             # Malaysia folder as the existing Astro channels. The later host

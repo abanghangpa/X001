@@ -157,6 +157,16 @@ class EventSubTest(unittest.TestCase):
                          "Events · Other Sports")
         self.assertEqual(al.event_sub("", "[Premier Padel] Barcelona Finals"),
                          "Events · Other Sports")
+        self.assertEqual(al.event_sub("", "[SCO 1] Aberdeen vs Falkirk"),
+                         "Events · Football")
+        self.assertEqual(al.event_sub("", "[BEL 1] Antwerp vs RAAL La Louvière"),
+                         "Events · Football")
+        self.assertEqual(al.event_sub("", "[GRE 1] Aris vs Iraklis"),
+                         "Events · Football")
+        self.assertEqual(al.event_sub("", "[Saudi Pro League] Al-Nassr vs Al-Shabab"),
+                         "Events · Football")
+        self.assertEqual(al.event_sub("", "[Spanish Liga F Women] Alaves W vs Real Madrid W"),
+                         "Events · Football")
         self.assertEqual(al.event_sub("", "[Snooker] Snooker Shoot-Out"),
                          "Events · Other Sports")
         self.assertEqual(al.event_sub("", "ONE Friday Fights 182 Dedduanglek vs Dotsenko"),
