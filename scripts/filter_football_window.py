@@ -48,6 +48,21 @@ def norm(s):
         "psg": "parissaintgermain",
         "brightonha": "brightonandhovealbion",
         "brightonhovealbion": "brightonandhovealbion",
+        # Official feeds use shorter or regional names for the same clubs.
+        "agfaarhus": "aarhus",
+        "sportingbraga": "braga",
+        "sinttruiden": "sinttruidense",
+        "boracbanjaluka": "borac",
+        "dinamozagreb": "gnkdinamo",
+        "gnkdinamozagreb": "gnkdinamo",
+        "spartaprague": "spartapraha",
+        "jagielloniabialystok": "jagiellonia",
+        "ajauxerre": "auxerre",
+        "hamburgersv": "hamburg",
+        "vfbstuttgart": "stuttgart",
+        "paderborn07": "paderborn",
+        "svelversberg": "elversberg",
+        "1unionberlin": "unionberlin",
     }
     return aliases.get(value, value)
 
@@ -70,32 +85,45 @@ def fixture(home, away, kickoff, provider):
         return None
     return {"home": a, "away": b, "kickoff": when, "provider": provider}
 
-def espn_fixtures():
+def espn_fixtures(date_hints=None):
     leagues = [
         "eng.1", "eng.2", "esp.1", "ita.1", "ger.1", "fra.1", "ned.1",
         "por.1", "sco.1", "tur.1", "usa.1", "mex.1", "bra.1", "arg.1",
         "uefa.champions", "uefa.europa", "uefa.europa.conf",
         "eng.w.1", "usa.nwsl", "uefa.w.champions"
     ]
+    # ESPN's scoreboard defaults to the current day. Query the actual event
+    # dates from the playlist as well; event labels may use UTC+7 calendar dates
+    # while ESPN stores kickoffs in UTC (often the previous date).
+    dates = set()
+    for hint in (date_hints or []):
+        dates.add(hint)
+        dates.add(hint - timedelta(days=1))
+    if not dates:
+        dates.add(NOW.date())
+
     found = []
     for league in leagues:
-        try:
-            data = get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/"
-                            + league + "/scoreboard")
-            for event in data.get("events", []):
-                comps = event.get("competitions") or []
-                if not comps:
-                    continue
-                competitors = comps[0].get("competitors") or []
-                home = next((x.get("team", {}).get("displayName") for x in competitors
-                             if x.get("homeAway") == "home"), None)
-                away = next((x.get("team", {}).get("displayName") for x in competitors
-                             if x.get("homeAway") == "away"), None)
-                f = fixture(home, away, event.get("date"), "ESPN")
-                if f:
-                    found.append(f)
-        except Exception as exc:
-            print("source ESPN/" + league + " unavailable: " + str(exc)[:180], file=sys.stderr)
+        for day in sorted(dates):
+            url = ("https://site.api.espn.com/apis/site/v2/sports/soccer/"
+                   + league + "/scoreboard?dates=" + day.strftime("%Y%m%d"))
+            try:
+                data = get_json(url)
+                for event in data.get("events", []):
+                    comps = event.get("competitions") or []
+                    if not comps:
+                        continue
+                    competitors = comps[0].get("competitors") or []
+                    home = next((x.get("team", {}).get("displayName") for x in competitors
+                                 if x.get("homeAway") == "home"), None)
+                    away = next((x.get("team", {}).get("displayName") for x in competitors
+                                 if x.get("homeAway") == "away"), None)
+                    f = fixture(home, away, event.get("date"), "ESPN")
+                    if f:
+                        found.append(f)
+            except Exception as exc:
+                print("source ESPN/" + league + "/" + day.isoformat()
+                      + " unavailable: " + str(exc)[:180], file=sys.stderr)
     return found
 
 def openligadb_fixtures():
@@ -309,7 +337,7 @@ def main():
             keys.add((teams, hint, clock))
 
     providers = [
-        ("ESPN", espn_fixtures),
+        ("ESPN", lambda: espn_fixtures({hint for _, _, hint, _ in rows if hint})),
         ("OpenLigaDB", openligadb_fixtures),
         ("OpenFootball", openfootball_fixtures),
     ]
