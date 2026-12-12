@@ -6465,12 +6465,6 @@ http://193.47.62.44/hls/F666Q.m3u8
 http://193.47.62.44/hls/syyyaAAAA.m3u8
 #EXTINF:-1 tvg-id="Cross_Country_Skiing_World_Cup" tvg-name="Cross Country Skiing World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Events · Skiing" x-src="ip3.m3u",Cross Country Skiing World Cup [9:30 AM ET]
 http://193.47.62.44/hls/syyyaAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Chelsea_W_vs_London_City_Lionesses_W" tvg-name="Chelsea W vs London City Lionesses W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="Events · Football" x-src="ip3.m3u",Chelsea W vs London City Lionesses W [8:45 AM ET]
-http://193.47.62.44/hls/HRRRAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="302" tvg-id="Soccer.Dummy.us" tvg-name="[English Women Super League] Chelsea W vs London City Lionesses W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png" group-title="Events · Football" x-src="ip2.m3u8",[English Women Super League] Chelsea W vs London City Lionesses W (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/HRRRAQ.m3u8
 #EXTINF:-1 tvg-id="Alanyaspor_vs_Samsunspor" tvg-name="Alanyaspor vs Samsunspor" tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Alanyaspor vs Samsunspor [9:00 AM ET]
 http://193.47.62.44/hls/AAAAQQQQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="665" tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Super Lig] Alanyaspor vs Samsunspor (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Events · Football" x-src="ip2.m3u8",[Turkey Super Lig] Alanyaspor vs Samsunspor (FAWA)
@@ -7206,6 +7200,12 @@ http://localhost/ch/559017_
 #EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn2_nl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://10.ftlly.com:443/espn2_nl/mono.m3u8?token=af0d35b844aa9a08e1f53aaade50487b72f7d663-49-1797097529-1797079529
+#EXTINF:-1 tvg-id="Chelsea_W_vs_London_City_Lionesses_W" tvg-name="Chelsea W vs London City Lionesses W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="Events · Football" x-src="ip3.m3u",Chelsea W vs London City Lionesses W [8:45 AM ET]
+http://193.47.62.44/hls/HRRRAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="302" tvg-id="Soccer.Dummy.us" tvg-name="[English Women Super League] Chelsea W vs London City Lionesses W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png" group-title="Events · Football" x-src="ip2.m3u8",[English Women Super League] Chelsea W vs London City Lionesses W (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/HRRRAQ.m3u8
 #EXTINF:-1 tvg-chno="348" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Women Serie A] AC Milan W vs Fiorentina W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Italy Women Serie A] AC Milan W vs Fiorentina W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
