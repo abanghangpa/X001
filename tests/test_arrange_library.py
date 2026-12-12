@@ -278,8 +278,8 @@ class MainIntegrationTest(unittest.TestCase):
         finally:
             sys.argv = old
         text = open(out, encoding="utf-8").read()
-        self.assertIn('group-title="Other · ip9" x-src="ip9.m3u",Fresh TV\nhttp://y/fresh.m3u8', text)
-        # Other comes last in the sidebar
+        self.assertIn('group-title="Other" x-src="ip9.m3u",Fresh TV\nhttp://y/fresh.m3u8', text)
+        # Other remains the single miscellaneous folder and comes last in the sidebar
         self.assertGreater(text.index("Other · ip9"), text.rindex("Malaysia TV"))
 
     def test_only_the_output_as_input_refused(self):
