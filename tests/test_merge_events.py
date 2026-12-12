@@ -55,6 +55,30 @@ class MergeEventsTests(unittest.TestCase):
                          {"Events · Football - English Championship"})
         self.assertEqual(len({row["url"] for row in rows}), 11)
 
+    def test_alaves_levante_variants_merge_across_sources_and_aliases(self):
+        rows = [
+            entry("[La Liga] Alavés vs Levante | English (STRMGATE)", "Events · Football", "https://one.example/1"),
+            entry("[Spanish La Liga] Levante vs Alaves", "Events · Football - LaLiga", "https://two.example/2"),
+            entry("[Football] Levante vs. Alavés 1 (SPRTSBITE)", "Events · Football", "https://three.example/3"),
+            entry("[Football] Levante vs. Alavés 2 (SPRTSBITE)", "Events · Football", "https://four.example/4"),
+            entry("[Football] Levante vs. Alavés 3 (SPRTSBITE)", "Events · Football", "https://five.example/5"),
+            entry("Levante vs Alavés | BA | ARENA SPORT PREMIUM 2 HD (12/12 20:00)", "Events · Football", "https://six.example/6"),
+            entry("Levante vs Alavés | PK | FAST SPORTS (12/12 20:00)", "Events · Football", "https://seven.example/7"),
+            entry("[La Liga] Levante vs Alaves | Main Feed (FUTBOLX)", "Events · Football", "https://eight.example/8"),
+            entry("Levante UD vs Deportivo Alavés", "Events · Football - LaLiga", "https://nine.example/9"),
+            entry("Levante UD vs Deportivo Alavés", "Events · Football - LaLiga", "https://ten.example/10"),
+            entry("Levante vs Deportivo Alavés | ESPN AR", "Events · Football - LaLiga", "https://eleven.example/11"),
+            entry("Levante vs Deportivo Alavés - CH", "Events · Football", "https://twelve.example/12"),
+            entry("Levante vs Deportivo Alavés - Dec 12 (8:00 AM EST) EST", "Events · Football", "https://thirteen.example/13"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 13))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
+        self.assertEqual({p["group-title"] for p in parsed},
+                         {"Events · Football - LaLiga"})
+        self.assertEqual(len({row["url"] for row in rows}), 13)
+
     def test_different_opponents_do_not_merge(self):
         rows = [
             entry("Stoke City vs West Bromwich Albion", "Events · Football", "https://one.example/1"),
