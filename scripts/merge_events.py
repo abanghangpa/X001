@@ -214,8 +214,53 @@ def main():
     with open(args.playlist, encoding="utf-8", errors="replace") as f:
         header, entries = parse_m3u(f.read())
     entries, clusters, normalized = merge_event_entries(entries)
-    if not clusters:
-        print("No duplicate event clusters found; playlist unchanged.")
+
+    # Event competition folders are assigned by the merge pass, after the
+    # arranger's initial sort. Reorder only the event rows here so newly
+    # classified Football competitions appear before the generic Football
+    # catch-all, while preserving row order within every folder.
+    event_groups = []
+    for entry in entries:
+        attrs, _ = split_extinf(entry["extinf"])
+        group = attrs.get("group-title", "").strip()
+        if group.casefold().startswith("events") and group not in event_groups:
+            event_groups.append(group)
+    generic_football = "Events · Football"
+    order_changed = False
+    if generic_football in event_groups:
+        comp_groups = [g for g in event_groups
+                       if g.startswith("Events · Football - ")]
+        if comp_groups:
+            other_groups = [g for g in event_groups
+                            if g not in comp_groups and g != generic_football]
+            # Keep all other event categories in their existing order, then
+            # classified football competitions, then generic Football, then Unclassified.
+            before = [g for g in other_groups if g != "Events · Unclassified"]
+            after = (["Events · Unclassified"]
+                     if "Events · Unclassified" in event_groups else [])
+            ordered = before + comp_groups + [generic_football] + after
+            rank = {g: i for i, g in enumerate(ordered)}
+            event_positions = []
+            event_entries = []
+            for i, entry in enumerate(entries):
+                group = split_extinf(entry["extinf"])[0].get("group-title", "").strip()
+                if group.casefold().startswith("events"):
+                    event_positions.append(i)
+                    event_entries.append(entry)
+            sorted_event_entries = sorted(
+                enumerate(event_entries),
+                key=lambda pair: (
+                    rank.get(split_extinf(pair[1]["extinf"])[0].get("group-title", "").strip(), 10**6),
+                    pair[0]
+                )
+            )
+            sorted_event_entries = [entry for _, entry in sorted_event_entries]
+            order_changed = sorted_event_entries != event_entries
+            for position, entry in zip(event_positions, sorted_event_entries):
+                entries[position] = entry
+
+    if not clusters and not order_changed:
+        print("No duplicate event clusters or folder-order changes; playlist unchanged.")
         return
     lines = [header]
     for entry in entries:
