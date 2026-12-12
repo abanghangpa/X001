@@ -15,20 +15,20 @@ build_extinf, parse_m3u, split_extinf = _pluto.build_extinf, _pluto.parse_m3u, _
 
 QUALITY_PREFIX = re.compile(r"^\s*\[(?:HD|FHD|UHD|4K|LIVE)\]\s*", re.I)
 COMPETITION_PREFIX = re.compile(
-    r"^\\s*\\[(?:English\\s+Championship|Championship|Premier\\s+League|"
-    r"UEFA\\s+Champions?\\s+League|Champions?\\s+League|Europa\\s+League|"
-    r"Conference\\s+League|Spanish\\s+La\\s*Liga|La\\s*Liga|Football|"
-    r"Bundesliga|Serie\\s+[AB]|Ligue\\s+[12]|MLS)\\]\\s*",
+    r"^\s*\[(?:English\s+Championship|Championship|Premier\s+League|"
+    r"UEFA\s+Champions?\s+League|Champions?\s+League|Europa\s+League|"
+    r"Conference\s+League|Spanish\s+La\s*Liga|La\s*Liga|Football|"
+    r"Bundesliga|Serie\s+[AB]|Ligue\s+[12]|MLS)\]\s*",
     re.I,
 )
-FEED_PREFIX = re.compile(r"^\\s*\\[ENG\\s*\\d+\\]\\s*", re.I)
+FEED_PREFIX = re.compile(r"^\s*\[ENG\s*\d+\]\s*", re.I)
 SOURCE_SUFFIX = re.compile(
-    r"\\s*\\((?:source\\s*\\d+|strmx[^)]*|fawa|webcast|istrm[^)]*|espn|paramount[^)]*|sprtsbite|strmgate|futbolx)\\)\\s*$", re.I
+    r"\s*\((?:source\s*\d+|strmx[^)]*|fawa|webcast|istrm[^)]*|espn|paramount[^)]*|sprtsbite|strmgate|futbolx)\)\s*$", re.I
 )
 TIME_SUFFIX = re.compile(
-    r"\\s*(?:[—–-]\\s*)?(?:\\d{1,2}:\\d{2}\\s*(?:AM|PM)\\s*(?:ET|EST|EDT|UTC)?"
-    r"(?:\\s+[A-Z]{2,4})?|(?:In Progress|Upcoming|Live Now)|"
-    r"Dec\\s+\\d{1,2}\\s*\\([^)]*\\)\\s*(?:EST|ET)?(?:\\s+EST|\\s+ET)?)\\s*$", re.I
+    r"\s*(?:[—–-]\s*)?(?:\d{1,2}:\d{2}\s*(?:AM|PM)\s*(?:ET|EST|EDT|UTC)?"
+    r"(?:\s+[A-Z]{2,4})?|(?:In Progress|Upcoming|Live Now)|"
+    r"Dec\s+\d{1,2}\s*\([^)]*\)\s*(?:EST|ET)?(?:\s+EST|\s+ET)?)\s*$", re.I
 )
 COMPETITIONS = [
     ("English Championship", (r"\benglish championship\b", r"\bchampionship\b")),
@@ -64,19 +64,19 @@ SPORT_ALIASES = {
 def event_label(name):
     value = (name or "").strip()
     value = QUALITY_PREFIX.sub("", value)
-    value = re.sub(r"^\\s*\\[(?:UFC(?:\\s+\\d+)?|WWE(?:\\s+WRESTLING)?|NHL|BOXEO|NBA|NFL|PFL|MMA)\\]\\s*", "", value, flags=re.I)
+    value = re.sub(r"^\s*\[(?:UFC(?:\s+\d+)?|WWE(?:\s+WRESTLING)?|NHL|BOXEO|NBA|NFL|PFL|MMA)\]\s*", "", value, flags=re.I)
     value = COMPETITION_PREFIX.sub("", value)
     value = FEED_PREFIX.sub("", value)
     # Pipe-delimited provider and broadcaster labels are decorations, not event names.
-    value = re.sub(r"\\s*\\|.*$", "", value)
+    value = re.sub(r"\s*\|.*$", "", value)
     value = SOURCE_SUFFIX.sub("", value)
-    value = re.sub(r"\\s*[—–-]\\s*(?:CH|BA|RS|PK)\\s*$", "", value, flags=re.I)
-    value = re.sub(r"\\s*[—–-]\\s*Dec\\s+\\d{1,2}.*$", "", value, flags=re.I)
-    value = re.sub(r"\\s*\\(\\d{1,2}:\\d{2}\\s*(?:AM|PM)(?:\\s+[A-Z]{2,4})?\\)\\s*(?:EST|EDT|ET)?\\s*$", "", value, flags=re.I)
-    value = re.sub(r"\\s*\\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\\]\\s*$", "", value, flags=re.I)
+    value = re.sub(r"\s*[—–-]\s*(?:CH|BA|RS|PK)\s*$", "", value, flags=re.I)
+    value = re.sub(r"\s*[—–-]\s*Dec\s+\d{1,2}.*$", "", value, flags=re.I)
+    value = re.sub(r"\s*\(\d{1,2}:\d{2}\s*(?:AM|PM)(?:\s+[A-Z]{2,4})?\)\s*(?:EST|EDT|ET)?\s*$", "", value, flags=re.I)
+    value = re.sub(r"\s*\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\]\s*$", "", value, flags=re.I)
     value = TIME_SUFFIX.sub("", value)
-    value = re.sub(r"\\s*[—–-]\\s*(?:In Progress|Upcoming|Live Now)\\s*$", "", value, flags=re.I)
-    value = re.sub(r"^WWE\\s+", "", value, flags=re.I)
-    value = re.sub(r"(?<=\\b)(?:\\s+)(?:feed\\s*)?\\d{1,2}\\s*$", "", value, flags=re.I)
-    return re.sub(r"\\s+", " ", value).strip(" -–—|")
+    value = re.sub(r"\s*[—–-]\s*(?:In Progress|Upcoming|Live Now)\s*$", "", value, flags=re.I)
+    value = re.sub(r"^WWE\s+", "", value, flags=re.I)
+    value = re.sub(r"(?<=\b)(?:\s+)(?:feed\s*)?\d{1,2}\s*$", "", value, flags=re.I)
+    return re.sub(r"\s+", " ", value).strip(" -–—|")
 
