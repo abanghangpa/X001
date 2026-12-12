@@ -149,6 +149,26 @@ class EventSubTest(unittest.TestCase):
         self.assertEqual(al.event_sub("Darts", "PDC World Championship"), "Events · Darts")
         self.assertEqual(al.event_sub("Golf", "Mauritius Open"), "Events · Golf")
         self.assertEqual(al.event_sub("", "Monaco Grand Prix"), "Events · Motorsport")
+        # Real-world unmatched samples: distinguish hockey, handball, padel,
+        # snooker and ONE Friday Fights from football fixtures.
+        self.assertEqual(al.event_sub("", "[Sweden HockeyAllsvenskan] AIK vs Sodertalje"),
+                         "Events · Ice Hockey")
+        self.assertEqual(al.event_sub("", "[Handball EHF Euro Women] Montenegro W vs Spain W"),
+                         "Events · Other Sports")
+        self.assertEqual(al.event_sub("", "[Premier Padel] Barcelona Finals"),
+                         "Events · Other Sports")
+        self.assertEqual(al.event_sub("", "[Snooker] Snooker Shoot-Out"),
+                         "Events · Other Sports")
+        self.assertEqual(al.event_sub("", "ONE Friday Fights 182 Dedduanglek vs Dotsenko"),
+                         "Events · Fighting")
+        # Explicit competition labels from the current Unclassified audit.
+        for label in ("[NED W KNVB CUP]", "[ITA 2]", "[ESP 2]", "[FRA 2]",
+                      "[ENG 4]", "[GER 2]", "[TUR 1]", "[ENG W FA]",
+                      "[Czech Chance Liga]", "[German 3 liga]",
+                      "[Poland Ekstraklasa]", "[India ISL League]"):
+            with self.subTest(label=label):
+                self.assertEqual(al.event_sub("", label + " Team A vs Team B"),
+                                 "Events · Football")
 
     def test_footsat_group_is_authoritative(self):
         self.assertEqual(al.event_sub("FootOnSat · 12/12 20:00 | Team A vs Team B", "Sky Sports 1"),
