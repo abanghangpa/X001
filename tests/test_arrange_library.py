@@ -267,20 +267,20 @@ class MainIntegrationTest(unittest.TestCase):
 
 
     def test_provenance_keeps_duplicate_lineage_without_changing_master(self):
-        my = self._write("MYTV.m3u", "#EXTM3U\\n"
+        my = self._write("MYTV.m3u", "#EXTM3U\n"
             + self._entry("ASTRO AUDIO", "AI FM", "https://example.test/radio.mpd",
                           extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" ')
             + "".join(self._entry("MALAYSIA🇲🇾", f"Extra {i}",
                                   f"https://example.test/extra-{i}.m3u8") for i in range(19)))
-        ip9 = self._write("ip9.m3u", "#EXTM3U\\n"
+        ip9 = self._write("ip9.m3u", "#EXTM3U\n"
             + self._entry("Astro Audio", "AI FM", "https://example.test/radio.mpd",
                           extra='tvg-id="874.astro" tvg-logo="https://logo.test/a.png" '))
         for path, agent, drm in ((my, "MYTV-PRIVATE-AGENT", "PRIVATE-DRM-KEY"),
                                  (ip9, "IP9-PRIVATE-AGENT", "OTHER-PRIVATE-KEY")):
             text = open(path, encoding="utf-8").read()
             text = text.replace("https://example.test/radio.mpd",
-                "#EXTVLCOPT:http-user-agent=" + agent + "\\n"
-                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\\n"
+                "#EXTVLCOPT:http-user-agent=" + agent + "\n"
+                + "#KODIPROP:inputstream.adaptive.license_key=" + drm + "\n"
                 + "https://example.test/radio.mpd")
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
@@ -300,7 +300,7 @@ class MainIntegrationTest(unittest.TestCase):
         master = open(out, encoding="utf-8").read()
         data = json.load(open(manifest, encoding="utf-8"))
         self.assertEqual(master.count("#EXTINF"), 20)
-        self.assertIn(",AI FM\\n", master)
+        self.assertIn(",AI FM\n", master)
         self.assertEqual(data["summary"]["input_records"], 21)
         self.assertEqual(data["summary"]["retained_in_master"], 20)
         self.assertEqual(data["summary"]["deduplicated"], 1)
