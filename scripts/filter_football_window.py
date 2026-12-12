@@ -131,6 +131,21 @@ def football_data_fixtures():
             found.append(f)
     return found
 
+def event_date(name):
+    # Playlist labels use DD/MM HH:MM. Treat this as a date hint only;
+    # the external fixture remains authoritative for the actual kickoff time.
+    m = re.search(r"\\((\\d{1,2})/(\\d{1,2})\\s+\\d{1,2}:\\d{2}\\)", name)
+    if not m:
+        return None
+    day, month = map(int, m.groups())
+    candidates = []
+    for year in (NOW.year - 1, NOW.year, NOW.year + 1):
+        try:
+            candidates.append(datetime(year, month, day, tzinfo=timezone.utc).date())
+        except ValueError:
+            pass
+    return min(candidates, key=lambda d: abs((d - NOW.date()).days)) if candidates else None
+
 def event_teams(name):
     # Strip channel suffix and feed time; keep the team matchup only.
     head = name.split("|", 1)[0].strip()
@@ -149,7 +164,7 @@ def similarity(a, b):
         return 1.0
     return SequenceMatcher(None, a, b).ratio()
 
-def match_fixture(teams, candidates):
+def match_fixture(teams, candidates, date_hint=None):
     if not teams:
         return None
     a, b = teams
@@ -161,7 +176,9 @@ def match_fixture(teams, candidates):
         score = max(direct, reverse)
         if score < 0.91:
             continue
-        if abs((f["kickoff"].date() - NOW.date()).days) > 12:
+        if date_hint and abs((f["kickoff"].date() - date_hint).days) > 1:
+            continue
+        if not date_hint and abs((f["kickoff"].date() - NOW.date()).days) > 2:
             continue
         ranked.append((score, f))
     ranked.sort(key=lambda x: x[0], reverse=True)
@@ -183,8 +200,9 @@ def main():
             continue
         teams = event_teams(extinf_name(line))
         if teams:
-            rows.append((i, teams))
-            keys.add(teams)
+            hint = event_date(extinf_name(line))
+            rows.append((i, teams, hint))
+            keys.add((teams, hint))
 
     providers = [
         ("ESPN", espn_fixtures),
@@ -194,11 +212,11 @@ def main():
     for label, fetch in providers:
         try:
             fixtures = fetch()
-            for teams in keys:
-                if teams not in fixture_map:
-                    hit = match_fixture(teams, fixtures)
+            for teams, hint in keys:
+                if (teams, hint) not in fixture_map:
+                    hit = match_fixture(teams, fixtures, hint)
                     if hit:
-                        fixture_map[teams] = hit
+                        fixture_map[(teams, hint)] = hit
             print(f"{label}: {len(fixtures)} fixtures; {len(fixture_map)} playlist matchups verified")
 
         except Exception as exc:
@@ -208,11 +226,11 @@ def main():
     if len(fixture_map) < len(keys) and os.environ.get("APIFOOTBALL_KEY"):
         try:
             fixtures = apifootball_fixtures()
-            for teams in keys:
-                if teams not in fixture_map:
-                    hit = match_fixture(teams, fixtures)
+            for teams, hint in keys:
+                if (teams, hint) not in fixture_map:
+                    hit = match_fixture(teams, fixtures, hint)
                     if hit:
-                        fixture_map[teams] = hit
+                        fixture_map[(teams, hint)] = hit
             print(f"API-Football fallback: {len(fixtures)} fixtures; {len(fixture_map)} verified")
         except Exception as exc:
             print(f"API-Football unavailable: {exc}", file=sys.stderr)
@@ -220,11 +238,11 @@ def main():
     if len(fixture_map) < len(keys) and os.environ.get("FOOTBALLDATA_KEY"):
         try:
             fixtures = football_data_fixtures()
-            for teams in keys:
-                if teams not in fixture_map:
-                    hit = match_fixture(teams, fixtures)
+            for teams, hint in keys:
+                if (teams, hint) not in fixture_map:
+                    hit = match_fixture(teams, fixtures, hint)
                     if hit:
-                        fixture_map[teams] = hit
+                        fixture_map[(teams, hint)] = hit
             print(f"football-data.org fallback: {len(fixtures)} fixtures; {len(fixture_map)} verified")
         except Exception as exc:
             print(f"football-data.org unavailable: {exc}", file=sys.stderr)
@@ -236,7 +254,8 @@ def main():
         line = lines[i]
         if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
             teams = event_teams(extinf_name(line))
-            hit = fixture_map.get(teams) if teams else None
+            hint = event_date(extinf_name(line))
+            hit = fixture_map.get((teams, hint)) if teams else None
             if hit:
                 matched += 1
                 start = hit["kickoff"] - timedelta(hours=1)
