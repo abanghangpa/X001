@@ -33,6 +33,8 @@ def norm(s):
     s = unicodedata.normalize("NFKD", (s or "").lower())
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     s = s.replace("&", " and ")
+    # Preserve gender identity so a women's side cannot match the men's team.
+    s = re.sub(r"\b(women|woman|womens|femenina|femenino|feminin|feminine|femmes|ladies|wfc)\b", " w ", s)
     s = re.sub(r"\b(fc|cf|sc|afc|ud)\b", " ", s)
     value = re.sub(r"[^a-z0-9]+", "", s)
     # Common feed-language and abbreviation variants; keep meaningful words
@@ -71,7 +73,8 @@ def espn_fixtures():
     leagues = [
         "eng.1", "eng.2", "esp.1", "ita.1", "ger.1", "fra.1", "ned.1",
         "por.1", "sco.1", "tur.1", "usa.1", "mex.1", "bra.1", "arg.1",
-        "uefa.champions", "uefa.europa", "uefa.europa.conf"
+        "uefa.champions", "uefa.europa", "uefa.europa.conf",
+        "eng.w.1", "usa.nwsl", "uefa.w.champions"
     ]
     found = []
     for league in leagues:
@@ -209,11 +212,34 @@ def event_date(name):
             pass
     return min(candidates, key=lambda d: abs((d - NOW.date()).days)) if candidates else None
 
+def event_time_hint(name):
+    # IPTV labels commonly use [7:30 AM ET], [7:30 AM EST], or [19:30 UTC].
+    m = re.search(r"\[\s*(\d{1,2}):(\d{2})\s*(AM|PM)?\s*(ET|EST|EDT|UTC|GMT)\s*\]", name, re.I)
+    if not m:
+        return None
+    hour, minute = int(m.group(1)), int(m.group(2))
+    meridiem, zone = (m.group(3) or "").upper(), m.group(4).upper()
+    if meridiem:
+        if not 1 <= hour <= 12:
+            return None
+        hour = hour % 12 + (12 if meridiem == "PM" else 0)
+    elif hour > 23:
+        return None
+    if minute > 59:
+        return None
+    tz = {
+        "ET": ZoneInfo("America/New_York"),
+        "EST": timezone(timedelta(hours=-5)),
+        "EDT": timezone(timedelta(hours=-4)),
+        "UTC": timezone.utc, "GMT": timezone.utc,
+    }[zone]
+    return (hour, minute, tz)
+
 def event_teams(name):
     # Remove source/channel labels, competition prefixes and common feed time suffixes.
     head = name.split("|", 1)[0].strip()
     head = re.sub(r"^\[[^]]+\]\s*", "", head)
-    head = re.sub(r"\s*\[[0-9]{1,2}:[0-9]{2}\s*(?:AM|PM)?\s*(?:ET|EST|EDT|UTC)?\]\s*$", "", head, flags=re.I)
+    head = re.sub(r"\s*\[[0-9]{1,2}:[0-9]{2}\s*(?:AM|PM)?\s*(?:ET|EST|EDT|UTC|GMT)\]\s*$", "", head, flags=re.I)
     head = re.sub(r"\s*[-–—]\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}.*$", "", head, flags=re.I)
     head = re.sub(r"\s*\([^)]*\)\s*$", "", head).strip()
     head = re.sub(r"\s+\d+\s*$", "", head).strip()
@@ -231,7 +257,7 @@ def similarity(a, b):
         return 1.0
     return SequenceMatcher(None, a, b).ratio()
 
-def match_fixture(teams, candidates, date_hint=None):
+def match_fixture(teams, candidates, date_hint=None, time_hint=None):
     if not teams:
         return None
     a, b = teams
@@ -247,6 +273,13 @@ def match_fixture(teams, candidates, date_hint=None):
             continue
         if not date_hint and abs((f["kickoff"].date() - NOW.date()).days) > 2:
             continue
+        if time_hint and date_hint:
+            hour, minute, tz = time_hint
+            expected = datetime(date_hint.year, date_hint.month, date_hint.day,
+                                hour, minute, tzinfo=tz).astimezone(timezone.utc)
+            # Playlist clock is a corroborating hint, not the authoritative kickoff.
+            if abs((f["kickoff"] - expected).total_seconds()) > 3 * 3600:
+                continue
         ranked.append((score, f))
     ranked.sort(key=lambda x: x[0], reverse=True)
     if not ranked:
@@ -268,8 +301,9 @@ def main():
         teams = event_teams(extinf_name(line))
         if teams:
             hint = event_date(extinf_name(line))
-            rows.append((i, teams, hint))
-            keys.add((teams, hint))
+            clock = event_time_hint(extinf_name(line))
+            rows.append((i, teams, hint, clock))
+            keys.add((teams, hint, clock))
 
     providers = [
         ("ESPN", espn_fixtures),
@@ -280,11 +314,11 @@ def main():
     for label, fetch in providers:
         try:
             fixtures = fetch()
-            for teams, hint in keys:
-                if (teams, hint) not in fixture_map:
-                    hit = match_fixture(teams, fixtures, hint)
+            for teams, hint, clock in keys:
+                if (teams, hint, clock) not in fixture_map:
+                    hit = match_fixture(teams, fixtures, hint, clock)
                     if hit:
-                        fixture_map[(teams, hint)] = hit
+                        fixture_map[(teams, hint, clock)] = hit
             print(f"{label}: {len(fixtures)} fixtures; {len(fixture_map)} playlist matchups verified")
 
         except Exception as exc:
@@ -294,11 +328,11 @@ def main():
     if len(fixture_map) < len(keys) and os.environ.get("APIFOOTBALL_KEY"):
         try:
             fixtures = apifootball_fixtures()
-            for teams, hint in keys:
-                if (teams, hint) not in fixture_map:
-                    hit = match_fixture(teams, fixtures, hint)
+            for teams, hint, clock in keys:
+                if (teams, hint, clock) not in fixture_map:
+                    hit = match_fixture(teams, fixtures, hint, clock)
                     if hit:
-                        fixture_map[(teams, hint)] = hit
+                        fixture_map[(teams, hint, clock)] = hit
             print(f"API-Football fallback: {len(fixtures)} fixtures; {len(fixture_map)} verified")
         except Exception as exc:
             print(f"API-Football unavailable: {exc}", file=sys.stderr)
@@ -321,9 +355,11 @@ def main():
     while i < len(lines):
         line = lines[i]
         if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
-            teams = event_teams(extinf_name(line))
-            hint = event_date(extinf_name(line))
-            hit = fixture_map.get((teams, hint)) if teams else None
+            name = extinf_name(line)
+            teams = event_teams(name)
+            hint = event_date(name)
+            clock = event_time_hint(name)
+            hit = fixture_map.get((teams, hint, clock)) if teams else None
             if hit:
                 matched += 1
                 start = hit["kickoff"] - timedelta(hours=1)
@@ -356,7 +392,7 @@ def main():
     for line in lines:
         if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
             name = extinf_name(line)
-            key = (event_teams(name), event_date(name))
+            key = (event_teams(name), event_date(name), event_time_hint(name))
             if key not in fixture_map and name not in seen_titles:
                 seen_titles.add(name)
                 unknown_titles.append(name)
