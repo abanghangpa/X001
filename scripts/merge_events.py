@@ -5,6 +5,7 @@ import hashlib
 import importlib.util
 import os
 import re
+import unicodedata
 
 _spec = importlib.util.spec_from_file_location(
     "normalise_pluto", os.path.join(os.path.dirname(os.path.abspath(__file__)), "normalise_pluto.py")
@@ -53,6 +54,8 @@ TEAM_ALIASES = {
     "stoke": "stoke city",
     "west brom": "west bromwich albion",
     "west bromwich": "west bromwich albion",
+    "levante ud": "levante",
+    "deportivo alaves": "alaves",
 }
 SPORT_ALIASES = {
     "fighting": "Fighting", "football": "Football", "soccer": "Football",
@@ -80,3 +83,115 @@ def event_label(name):
     value = re.sub(r"(?<=\b)(?:\s+)(?:feed\s*)?\d{1,2}\s*$", "", value, flags=re.I)
     return re.sub(r"\s+", " ", value).strip(" -–—|")
 
+def _sport(group, name):
+    text = (group + " " + name).casefold()
+    for needle, label in SPORT_ALIASES.items():
+        if re.search(r"\b" + re.escape(needle) + r"\b", text):
+            return label
+    if re.search(r"\b(?:ufc|wwe|mma|boxing|wrestling|pfl|aew)\b", text):
+        return "Fighting"
+    return "Unclassified"
+
+def _competition(group, name, sport):
+    text = (group + " " + name).casefold()
+    for label, patterns in COMPETITIONS:
+        if any(re.search(pattern, text, re.I) for pattern in patterns):
+            return label
+    if sport == "Fighting":
+        if re.search(r"\bufc\b", text): return "UFC"
+        if re.search(r"\bwwe\b", text): return "WWE"
+        if re.search(r"\baew\b", text): return "AEW"
+        if re.search(r"\bpfl\b", text): return "PFL"
+        if re.search(r"\bbox(?:ing|eo)\b", text): return "Boxing"
+    return None
+
+def _fixture(name):
+    m = re.search(r"(.+?)\s+(?:vs\.?|v\.?|versus)\s+(.+)", name, re.I)
+    if not m:
+        return None
+    def team_key(team):
+        team = unicodedata.normalize("NFKD", team).encode("ascii", "ignore").decode("ascii").casefold()
+        team = re.sub(r"\s+", " ", team).strip(" .-")
+        team = re.sub(r"\s+\d{1,2}$", "", team)
+        return TEAM_ALIASES.get(team, team)
+    a, b = team_key(m.group(1)), team_key(m.group(2))
+    if not a or not b or a == b:
+        return None
+    return tuple(sorted((a, b)))
+
+def event_key(group, name):
+    label = event_label(name)
+    fixture = _fixture(label)
+    if fixture:
+        return ("fixture",) + fixture
+    normal = re.sub(r"[^a-z0-9]+", " ", label.casefold())
+    normal = " ".join(normal.split())
+    sport = _sport(group, name)
+    return ("named", sport, normal) if normal else None
+
+def event_id(key):
+    digest = hashlib.sha1(("x001-event|" + "|".join(key)).encode("utf-8")).hexdigest()[:16]
+    return "x001.event." + digest
+
+def _target_group(members):
+    sports = [_sport(group, name) for _, _, group, name in members]
+    sport = next((s for s in sports if s != "Unclassified"), "Unclassified")
+    competitions = [_competition(group, name, _sport(group, name)) for _, _, group, name in members]
+    competition = next((c for c in competitions if c), None)
+    if sport == "Unclassified" and competition:
+        sport = "Fighting" if competition in ("UFC", "WWE", "AEW", "PFL", "Boxing") else "Football"
+    return "Events · " + sport + (" - " + competition if competition else "")
+
+def merge_event_entries(entries):
+    clusters = {}
+    for index, entry in enumerate(entries):
+        attrs, name = split_extinf(entry["extinf"])
+        group = attrs.get("group-title", "").strip()
+        if not group.casefold().startswith("events"):
+            continue
+        key = event_key(group, name)
+        if key:
+            clusters.setdefault(key, []).append((index, attrs, group, name))
+
+    merged_clusters = normalized = 0
+    for key, members in clusters.items():
+        urls = {(entries[index].get("url") or "").strip() for index, _, _, _ in members
+                if (entries[index].get("url") or "").strip().lower().startswith(("http://", "https://"))}
+        if len(urls) < 2:
+            continue
+        merged_clusters += 1
+        labels = [event_label(name) for _, _, _, name in members]
+        label = sorted(set(labels), key=lambda value: (-len(value), value.casefold()))[0]
+        identity = event_id(key)
+        target = _target_group(members)
+        for index, attrs, _, _ in members:
+            attrs["tvg-id"] = identity
+            attrs["tvg-name"] = label
+            attrs["group-title"] = target
+            entries[index]["extinf"] = build_extinf(attrs, label)
+            normalized += 1
+    return entries, merged_clusters, normalized
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("playlist", nargs="?", default="TV.m3u")
+    args = ap.parse_args()
+    with open(args.playlist, encoding="utf-8", errors="replace") as f:
+        header, entries = parse_m3u(f.read())
+    entries, clusters, normalized = merge_event_entries(entries)
+    if not clusters:
+        print("No duplicate event clusters found; playlist unchanged.")
+        return
+    lines = [header]
+    for entry in entries:
+        lines.append(entry["extinf"])
+        lines.extend(entry["opts"])
+        if entry.get("url"):
+            lines.append(entry["url"])
+    with open(args.playlist, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"Duplicate event clusters merged: {clusters}")
+    print(f"Event stream entries assigned a shared identity: {normalized}")
+
+if __name__ == "__main__":
+    main()
