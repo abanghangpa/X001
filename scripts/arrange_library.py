@@ -139,7 +139,11 @@ EVENT_KEYWORDS = [
         "australia a league", "english women super league", "soccer rs", "championship", "mundial femenino", "liga arabia saudita",
     )),
 ]
-EVENT_SUB_ORDER = [s for s, *_ in EVENT_KEYWORDS] + ["Unclassified"]
+EVENT_SUB_ORDER = [
+    s for s, *_ in EVENT_KEYWORDS
+]
+# Keep the general football event folder immediately before its first competition folder.
+EVENT_SUB_ORDER += ["Football - English Championship", "Unclassified"]
 
 # Groups no rule in arrange_map.csv covers (a new list, or a new group in one) are placed by
 # these words, matched as whole words: first the group's own words (its label is the best hint),
