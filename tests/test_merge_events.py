@@ -42,14 +42,18 @@ class MergeEventsTests(unittest.TestCase):
             entry("Stoke vs West Bromwich", "Events · Football", "https://six.example/6"),
             entry("[English Championship] Stoke City vs West Bromwich", "Events · Football", "https://seven.example/7"),
             entry("West Bromwich Albion vs Stoke City", "Events · Unclassified", "https://eight.example/8"),
+            entry("Stoke City vs West Bromwich [8:30 AM ET]", "Events · Football", "https://nine.example/9"),
+            entry("Stoke vs West Bromwich - Dec 12 (7:30 AM EST) EST", "Events · Football", "https://ten.example/10"),
+            entry("[ENG 2] West Bromwich Albion vs Stoke City | English (STRMGATE)",
+                  "Events · Unclassified", "https://eleven.example/11"),
         ]
         rows, clusters, normalized = module.merge_event_entries(rows)
-        self.assertEqual((clusters, normalized), (1, 8))
+        self.assertEqual((clusters, normalized), (1, 11))
         parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
         self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
         self.assertEqual({p["group-title"] for p in parsed},
                          {"Events · Football - English Championship"})
-        self.assertEqual(len({row["url"] for row in rows}), 8)
+        self.assertEqual(len({row["url"] for row in rows}), 11)
 
     def test_different_opponents_do_not_merge(self):
         rows = [
