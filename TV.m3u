@@ -6505,14 +6505,6 @@ http://193.47.62.44/hls/nrrraQQa.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/TTTTAAA.m3u8
-#EXTINF:-1 tvg-id="Estoril_vs_Santa_Clara" tvg-name="Estoril vs Santa Clara" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Estoril vs Santa Clara [11:30 AM ET]
-http://193.47.62.44/hls/gtgtgtaAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="FC_Utrecht_vs_Fortuna_Sittard" tvg-name="FC Utrecht vs Fortuna Sittard" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",FC Utrecht vs Fortuna Sittard [11:30 AM ET]
-http://193.47.62.44/hls/J000AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="309" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie] Utrecht vs Fortuna Sittard | ESPN 2 NL (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Events · Football" x-src="ip2.m3u8",[Eredivisie] Utrecht vs Fortuna Sittard | ESPN 2 NL (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn2_nl
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://10.ftlly.com:443/espn2_nl/mono.m3u8?token=af0d35b844aa9a08e1f53aaade50487b72f7d663-49-1797097529-1797079529
 #EXTINF:-1 tvg-chno="651" tvg-id="x001.event.b2b1daab436c31c4" tvg-name="[Super Lig] Eyüpspor vs Galatasaray" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Events · Football" x-src="ip2.m3u8",[Super Lig] Eyüpspor vs Galatasaray
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7020,110 +7012,14 @@ https://12.ftlly.com:443/espn1_nl/mono.m3u8?token=c80d2fba1d6ea66fe387a649595604
 #EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn1_nl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://6.ftlly.com:443/espn1_nl/mono.m3u8?token=980db5810813829c8005bac643c5f74c5cc10db3-d1-1797097515-1797079515
-#EXTINF:-1 group-title="Events · Football - LaLiga" x-src="ip5.m3u" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-https:\/\/chatgpt.hereisman.net\/playlist\/62401\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="414" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=dsportscl
+#EXTINF:-1 tvg-id="Estoril_vs_Santa_Clara" tvg-name="Estoril vs Santa Clara" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Estoril vs Santa Clara [11:30 AM ET]
+http://193.47.62.44/hls/gtgtgtaAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="FC_Utrecht_vs_Fortuna_Sittard" tvg-name="FC Utrecht vs Fortuna Sittard" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",FC Utrecht vs Fortuna Sittard [11:30 AM ET]
+http://193.47.62.44/hls/J000AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="309" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie] Utrecht vs Fortuna Sittard | ESPN 2 NL (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Events · Football" x-src="ip2.m3u8",[Eredivisie] Utrecht vs Fortuna Sittard | ESPN 2 NL (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn2_nl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/dsportscl/mono.m3u8?token=59a93d5bfed89b5d9f39bee9535fe9e4bf92f014-df-1797097509-1797079509
-#EXTINF:-1 tvg-chno="415" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=dsportsar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/dsportsar/mono.m3u8?token=2c7ce747cc31ec9a24faa9f59dc06c672e4b3130-99-1797097509-1797079509
-#EXTINF:-1 tvg-chno="416" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espndeportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espndeportes/mono.m3u8?token=2e8d8316053529d6028734f95b52a49e97cb5fae-1b-1797097509-1797079509
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=559144&extension=ts&play_token=OhOM2RU41r
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ca944d261941bafa.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1084671&extension=ts&play_token=DE8mT1mU3B
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Events · Football - LaLiga" x-src="ip3.m3u",Villarreal vs Rayo Vallecano
-http://193.47.62.44/hls/gtgtgtaAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Events · Football - LaLiga" x-src="ip3.m3u",Villarreal vs Rayo Vallecano
-https://hlsdemo2.furcaloid.com/live/00586094.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football - LaLiga" x-src="ip4.m3u",Villarreal vs Rayo Vallecano
-https://admin2.formaturamaxi.com.br/dep.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-chno="417" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsports/index.m3u8?token=d79c4805ad959cadbc92eadec33a2ada5001ac8b-97-1797125411-1797071411
-#EXTINF:-1 tvg-chno="418" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=dsports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://14.ftlly.com:443/dsports/mono.m3u8?token=79e875cffd6573b8466256564e53bd3075e9a64e-d6-1797097534-1797079534
-#EXTINF:-1 tvg-chno="420" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=dsports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://8.ftlly.com:443/dsports/mono.m3u8?token=34098d0a351c02627f04dac4e608737dcc16a7ef-20-1797097535-1797079535
-#EXTINF:-1 tvg-chno="421" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=dsports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://8.ftlly.com:443/dsports/mono.m3u8?token=e4d16a409d0b47dabe79381c3281b4b6bda1021d-25-1797097535-1797079535
-#EXTINF:-1 tvg-chno="419" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=bce444feafc34f6c74fab26092653c5783988cfe-be-1797125411-1797071411
-#EXTINF:-1 tvg-chno="427" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnplus2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espnplus2/mono.m3u8?token=07ff1527744a6a70a74305af3265cc12ad7be240-76-1797097509-1797079509
-#EXTINF:-1 tvg-chno="422" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnplus1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=02cf5e7e2f3ca5a52a73fe06dfdb8b4903431c11-1a-1797125411-1797071411
-#EXTINF:-1 tvg-chno="425" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espndeportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=e3ffea73f0737f78b5a5e6e83e878f338225faec-a3-1797125411-1797071411
-#EXTINF:-1 tvg-chno="426" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espndeportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://10.ftlly.com:443/espndeportes/mono.m3u8?token=a4d83cd26b706f93de0a93627acc0348e1528eff-d0-1797097535-1797079535
-#EXTINF:-1 tvg-chno="423" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espndeportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://3.ftlly.com:443/espndeportes/mono.m3u8?token=35d2db83c0a46a93a6970071bcc5773d6d24078a-cc-1797097535-1797079535
-#EXTINF:-1 tvg-chno="424" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espndeportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://3.ftlly.com:443/espndeportes/mono.m3u8?token=009f674155b1bdb783feaf56681f0d8e48b6d0e2-4d-1797097535-1797079535
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_605c22199decd76e.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=548066&extension=ts&play_token=lCX9o9eFcz
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b117ac0114ccc9c.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=911323&extension=ts&play_token=V1Zr7MYNmf
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af11a7222db57b24.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1444101&extension=ts&play_token=2D822dIB7F
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af11a7222db57b24.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1444102&extension=ts&play_token=jB7GGbHZOn
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af11a7222db57b24.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1444103&extension=ts&play_token=KAtauUXmcZ
-#EXTINF:-1 tvg-id="x001.event.1ce92e6e7706cbb0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 21CC85DF4BA0A9E7F31367EAA15140DF
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=559017&extension=ts&play_token=LoJ4cf5mF0
+https://10.ftlly.com:443/espn2_nl/mono.m3u8?token=af0d35b844aa9a08e1f53aaade50487b72f7d663-49-1797097529-1797079529
 #EXTINF:-1 tvg-chno="348" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Women Serie A] AC Milan W vs Fiorentina W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Italy Women Serie A] AC Milan W vs Fiorentina W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -8389,9 +8285,9 @@ http://193.47.62.44/hls/JRRRAAA.m3u8
 https://chatgpt.hereisman.net/playlist/62397/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.e1dee6fa5cd893c5" tvg-name="VfB Stuttgart vs 1. FC Union Berlin",VfB Stuttgart vs 1. FC Union Berlin
 https://pl.playlist6.space/playlist/62397/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - LaLiga" x-src="ip6.m3u" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
 https://chatgpt.hereisman.net/playlist/62401/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - LaLiga" x-src="ip6.m3u" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.1ce92e6e7706cbb0" tvg-name="Villarreal vs Rayo Vallecano",Villarreal vs Rayo Vallecano
 https://pl.playlist6.space/playlist/62401/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="336" tvg-id="Soccer.Dummy.us" tvg-name="[German 3 liga] Wehen vs Stuttgart II (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest" group-title="Events · Football" x-src="ip2.m3u8",[German 3 liga] Wehen vs Stuttgart II (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
