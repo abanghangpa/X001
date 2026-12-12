@@ -38,9 +38,9 @@ permissions:
   contents: write
 
 concurrency:
-  # its own queue: joining the sync workflows' queue would push their waiting runs out.
-  # Only the newest waiting rebuild is kept, which is the one that sees the latest lists.
-  group: arrange-library
+  # Each source-sync completion gets its own run; a burst of upstream syncs must not
+  # cancel the rebuild that will publish the newest combined playlist.
+  group: arrange-library-${{ github.run_id }}
   cancel-in-progress: false
 
 jobs:
