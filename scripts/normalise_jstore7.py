@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize Jstore7's mixed-channel M3U into ip11.m3u; omit DRM/licence records."""
+"""Normalize Jstore7's mixed-channel M3U into ip11.m3u; omit records carrying DRM licence data."""
 import argparse, ipaddress, os, re, tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -49,7 +49,7 @@ def main():
         raise SystemExit("No active EXTINF records; output unchanged.")
 
     output = []
-    stats = {"no_url": 0, "non_http": 0, "local_url": 0, "protected_metadata": 0}
+    stats = {"no_url": 0, "non_http": 0, "local_url": 0, "protected_licence_records": 0}
     for record in records:
         if any(re.search(r"KODIPROP|license_(?:type|key)", line, re.I) for line in record):
             stats["protected_metadata"] += 1
