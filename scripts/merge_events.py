@@ -85,6 +85,8 @@ def event_label(name):
     value = re.sub(r"\s*\(\d{1,2}:\d{2}\s*(?:AM|PM)(?:\s+[A-Z]{2,4})?\)\s*(?:EST|EDT|ET)?\s*$", "", value, flags=re.I)
     value = re.sub(r"\s*\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\]\s*$", "", value, flags=re.I)
     value = TIME_SUFFIX.sub("", value)
+    # Feed channel labels such as "- CH 1" / "- CH 2" follow the kickoff time.
+    value = re.sub(r"\s*[—–-]\s*(?:CH|BA|RS|PK)(?:\s*\d+)?\s*$", "", value, flags=re.I)
     value = re.sub(r"\s*[—–-]\s*(?:In Progress|Upcoming|Live Now)\s*$", "", value, flags=re.I)
     value = re.sub(r"^WWE\s+", "", value, flags=re.I)
     value = re.sub(r"(?<=\b)(?:\s+)(?:feed\s*)?\d{1,2}\s*$", "", value, flags=re.I)
