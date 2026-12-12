@@ -389,20 +389,37 @@ def main():
             fh.writelines(filtered)
     print(f"Football window: {NOW.isoformat()} | verified stream rows: {matched} | "
           f"removed rows: {removed_entries} | unmatched/uncertain retained: {retained_unknown}")
-    # Emit a compact sample of unmatched titles so parser/provider gaps are visible in CI.
-    unknown_titles = []
-    seen_titles = set()
+    # Report unmatched football rows and distinct fixture groups by source.
+    # This is diagnostics-only: it does not alter playlist filtering or retention.
+    unmatched_by_source = {}
     for line in lines:
-        if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
-            name = extinf_name(line)
-            key = (event_teams(name), event_date(name), event_time_hint(name))
-            if key not in fixture_map and name not in seen_titles:
-                seen_titles.add(name)
-                unknown_titles.append(name)
-    print("Unmatched title samples (" + str(min(40, len(unknown_titles))) + "/" +
-          str(len(unknown_titles)) + "):")
-    for name in unknown_titles[:40]:
-        print("  UNMATCHED: " + name[:220])
+        if not line.startswith("#EXTINF:") or 'group-title="Events · Football"' not in line:
+            continue
+        name = extinf_name(line)
+        key = (event_teams(name), event_date(name), event_time_hint(name))
+        if key in fixture_map:
+            continue
+        source_match = re.search(r'\\bx-src="([^"]+)"', line)
+        source = source_match.group(1) if source_match else "(no x-src)"
+        bucket = unmatched_by_source.setdefault(source, {})
+        group = bucket.setdefault(key, {"rows": 0, "titles": []})
+        group["rows"] += 1
+        if name not in group["titles"]:
+            group["titles"].append(name)
+
+    print("Unmatched football by source (stream rows / distinct matchup groups):")
+    for source in sorted(unmatched_by_source):
+        groups = unmatched_by_source[source]
+        row_count = sum(item["rows"] for item in groups.values())
+        print(f"  SOURCE {source}: {row_count} rows / {len(groups)} matchup groups")
+
+    # ip7 has the largest number of broadcaster variants; emit every distinct
+    # unmatched matchup there, with row and title-variant counts for diagnosis.
+    ip7 = unmatched_by_source.get("ip7.m3u", {})
+    print(f"ip7 unmatched matchup detail ({len(ip7)} groups):")
+    for key, item in sorted(ip7.items(), key=lambda pair: (pair[0][1] or datetime.max.date(), pair[1]["titles"][0].lower())):
+        title = item["titles"][0]
+        print(f"  UNMATCHED_SOURCE ip7.m3u | rows={item['rows']} | title_variants={len(item['titles'])} | {title[:220]}")
 
 if __name__ == "__main__":
     main()
