@@ -110,10 +110,12 @@ def openfootball_fixtures():
         "nl.1": "Europe/Amsterdam", "pt.1": "Europe/Lisbon",
     }
     found = []
+    season_start = NOW.year if NOW.month >= 7 else NOW.year - 1
+    season = f"{season_start}-{str(season_start + 1)[-2:]}"
     for league, zone in leagues.items():
         try:
-            data = get_json("https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/"
-                            + league + ".json")
+            data = get_json("https://raw.githubusercontent.com/openfootball/football.json/master/"
+                            + season + "/" + league + ".json")
             for item in data.get("matches", []):
                 date_text, time_text = item.get("date"), item.get("time")
                 if not date_text or not time_text:
