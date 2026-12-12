@@ -399,7 +399,7 @@ def main():
         key = (event_teams(name), event_date(name), event_time_hint(name))
         if key in fixture_map:
             continue
-        source_match = re.search(r'\\bx-src="([^"]+)"', line)
+        source_match = re.search(r'\bx-src="([^"]+)"', line)
         source = source_match.group(1) if source_match else "(no x-src)"
         bucket = unmatched_by_source.setdefault(source, {})
         group = bucket.setdefault(key, {"rows": 0, "titles": []})
