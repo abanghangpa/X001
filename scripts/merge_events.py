@@ -20,13 +20,14 @@ COMPETITION_PREFIX = re.compile(
     r"Conference\s+League|La\s*Liga|Bundesliga|Serie\s+[AB]|Ligue\s+[12]|MLS)\]\s*",
     re.I,
 )
+FEED_PREFIX = re.compile(r"^\s*\[ENG\s*\d+\]\s*", re.I)
 SOURCE_SUFFIX = re.compile(
     r"\s*\((?:source\s*\d+|strmx[^)]*|fawa|webcast|istrm[^)]*|espn|paramount[^)]*)\)\s*$", re.I
 )
 TIME_SUFFIX = re.compile(
     r"\s*(?:[—–-]\s*)?(?:\d{1,2}:\d{2}\s*(?:AM|PM)\s*(?:ET|EST|EDT|UTC)?"
     r"(?:\s+[A-Z]{2,4})?|(?:In Progress|Upcoming|Live Now)|"
-    r"Dec\s+\d{1,2}\s*\([^)]*\)\s*(?:EST|ET)?)\s*$", re.I
+    r"Dec\s+\d{1,2}\s*\([^)]*\)\s*(?:EST|ET)?(?:\s+EST|\s+ET)?)\s*$", re.I
 )
 COMPETITIONS = [
     ("English Championship", (r"\benglish championship\b", r"\bchampionship\b")),
@@ -64,6 +65,7 @@ def event_label(name):
     value = QUALITY_PREFIX.sub("", value)
     value = re.sub(r"^\s*\[(?:UFC(?:\s+\d+)?|WWE(?:\s+WRESTLING)?|NHL|BOXEO|NBA|NFL|PFL|MMA)\]\s*", "", value, flags=re.I)
     value = COMPETITION_PREFIX.sub("", value)
+    value = FEED_PREFIX.sub("", value)
     # Broadcaster/source decorations are not part of the event identity.
     value = re.sub(r"\s*\|\s*[^|]+$", "", value)
     value = SOURCE_SUFFIX.sub("", value)
