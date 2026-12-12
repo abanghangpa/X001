@@ -45,6 +45,26 @@ class FootballWindowHelpersTest(unittest.TestCase):
         self.assertEqual(fw.norm("Málaga"), "malaga")
         self.assertEqual(fw.norm("Hamburgo"), "hamburg")
 
+    def test_normalizes_ip7_european_fixture_aliases(self):
+        aliases = [
+            ("AGF Aarhus", "Aarhus"),
+            ("Sporting Braga", "Braga"),
+            ("Sint-Truiden", "Sint-Truidense"),
+            ("Borac Banja Luka", "Borac"),
+            ("Dinamo Zagreb", "GNK Dinamo"),
+            ("Sparta Prague", "Sparta Praha"),
+            ("Jagiellonia Bialystok", "Jagiellonia"),
+            ("AJ Auxerre", "Auxerre"),
+            ("Hamburger SV", "Hamburg"),
+            ("VfB Stuttgart", "Stuttgart"),
+            ("SC Paderborn 07", "Paderborn"),
+            ("SV Elversberg", "Elversberg"),
+            ("1. FC Union Berlin", "Union Berlin"),
+        ]
+        for source_name, provider_name in aliases:
+            with self.subTest(source_name=source_name):
+                self.assertEqual(fw.norm(source_name), fw.norm(provider_name))
+
     def test_keeps_distinguishing_team_words(self):
         self.assertEqual(fw.norm("Manchester City FC"), "manchestercity")
         self.assertEqual(fw.norm("Manchester United"), "manchesterunited")
