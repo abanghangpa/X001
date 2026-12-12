@@ -108,6 +108,20 @@ class MergeEventsTests(unittest.TestCase):
                          {"Events · Football - Bundesliga"})
         self.assertEqual(len({row["url"] for row in rows}), 4)
 
+    def test_numbered_channel_suffixes_after_kickoff_merge_with_fixture(self):
+        rows = [
+            entry("VfB Stuttgart vs. 1. FC Union Berlin", "Events · Football - Bundesliga", "https://one.example/1"),
+            entry("Stuttgart vs Union Berlin - CH 1 [10:30 AM ET]", "Events · Football", "https://two.example/2"),
+            entry("Stuttgart vs Union Berlin - CH 2 [10:30 AM ET]", "Events · Football", "https://three.example/3"),
+        ]
+        rows, clusters, normalized = module.merge_event_entries(rows)
+        self.assertEqual((clusters, normalized), (1, 3))
+        parsed = [module.split_extinf(row["extinf"])[0] for row in rows]
+        self.assertEqual(len({p["tvg-id"] for p in parsed}), 1)
+        self.assertEqual({p["group-title"] for p in parsed},
+                         {"Events · Football - Bundesliga"})
+        self.assertEqual(len({row["url"] for row in rows}), 3)
+
     def test_different_opponents_do_not_merge(self):
         rows = [
             entry("Stoke City vs West Bromwich Albion", "Events · Football", "https://one.example/1"),
