@@ -584,6 +584,11 @@ def main():
             # your own arrangement on top of the rules: folders merged or renamed, then
             # channels you placed (or removed) by hand
             top, sub = shown_folder(layout, top, sub)
+            # Final Events-only safeguard: KEEP rows preserve their source group, so
+            # a source group named exactly "Events" must still receive a sport subfolder.
+            # Run after layout mapping so no root-level Events row can leak into TV.m3u.
+            if top == "Events" and not sub:
+                top, sub = event_sub(group, raw_name).split(" · ", 1)
             # Keep eligible abbreviated ip9 Astro entries in the same canonical
             # Malaysia folder as the existing Astro channels. The later host
             # quarantine still moves suspect hosts to Other and strips identity.
