@@ -33,7 +33,7 @@ def norm(s):
     s = unicodedata.normalize("NFKD", (s or "").lower())
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     s = s.replace("&", " and ")
-    s = re.sub(r"\\b(fc|cf|sc|afc|ud)\\b", " ", s)
+    s = re.sub(r"\b(fc|cf|sc|afc|ud)\b", " ", s)
     value = re.sub(r"[^a-z0-9]+", "", s)
     # Common feed-language and abbreviation variants; keep meaningful words
     # such as City and United intact.
@@ -185,8 +185,8 @@ def event_date(name):
     # Dates in feeds appear as DD/MM, "Dec 12", or "December 12".
     # This is only a date hint; external kickoff timestamps remain authoritative.
     patterns = [
-        r"\\((\\d{1,2})/(\\d{1,2})\\s+\\d{1,2}:\\d{2}\\)",
-        r"\\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\\.?\\s+(\\d{1,2})\\b",
+        r"\((\d{1,2})/(\d{1,2})\s+\d{1,2}:\d{2}\)",
+        r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})\b",
     ]
     day = month = None
     m = re.search(patterns[0], name, re.I)
@@ -212,12 +212,12 @@ def event_date(name):
 def event_teams(name):
     # Remove source/channel labels, competition prefixes and common feed time suffixes.
     head = name.split("|", 1)[0].strip()
-    head = re.sub(r"^\\[[^]]+\\]\\s*", "", head)
-    head = re.sub(r"\\s*\\[[0-9]{1,2}:[0-9]{2}\\s*(?:AM|PM)?\\s*(?:ET|EST|EDT|UTC)?\\]\\s*$", "", head, flags=re.I)
-    head = re.sub(r"\\s*[-–—]\\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\\.?\\s+\\d{1,2}.*$", "", head, flags=re.I)
-    head = re.sub(r"\\s*\\([^)]*\\)\\s*$", "", head).strip()
-    head = re.sub(r"\\s+\\d+\\s*$", "", head).strip()
-    m = re.split(r"\\s+(?:vs?\\.?|v)\\s+", head, maxsplit=1, flags=re.I)
+    head = re.sub(r"^\[[^]]+\]\s*", "", head)
+    head = re.sub(r"\s*\[[0-9]{1,2}:[0-9]{2}\s*(?:AM|PM)?\s*(?:ET|EST|EDT|UTC)?\]\s*$", "", head, flags=re.I)
+    head = re.sub(r"\s*[-–—]\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}.*$", "", head, flags=re.I)
+    head = re.sub(r"\s*\([^)]*\)\s*$", "", head).strip()
+    head = re.sub(r"\s+\d+\s*$", "", head).strip()
+    m = re.split(r"\s+(?:vs?\.?|v)\s+", head, maxsplit=1, flags=re.I)
     if len(m) != 2:
         return None
     a, b = norm(m[0]), norm(m[1])
