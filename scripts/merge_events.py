@@ -68,7 +68,7 @@ def event_label(name):
     value = FEED_PREFIX.sub("", value)
     # Broadcaster/source decorations are not part of the event identity.
     value = re.sub(r"\s*\|\s*[^|]+$", "", value)
-    value = SOURCE_SUFFIX.sub("", value)
+    value = SOURCE_SUFFIX.sub("", value)\n    value = re.sub(r"\\s*[—–-]\\s*(?:CH|BA|RS|PK)\\s*$", "", value, flags=re.I)\n    value = re.sub(r"\\s*[—–-]\\s*Dec\\s+\\d{1,2}.*$", "", value, flags=re.I)\n    value = re.sub(r"\\s*\\(\\d{1,2}:\\d{2}\\s*(?:AM|PM)(?:\\s+[A-Z]{2,4})?\\)\\s*(?:EST|EDT|ET)?\\s*$", "", value, flags=re.I)
     value = re.sub(r"\s*\[[^]]*(?:ET|EST|EDT|UTC)[^]]*\]\s*$", "", value, flags=re.I)
     value = TIME_SUFFIX.sub("", value)
     value = re.sub(r"\s*[—–-]\s*(?:In Progress|Upcoming|Live Now)\s*$", "", value, flags=re.I)
