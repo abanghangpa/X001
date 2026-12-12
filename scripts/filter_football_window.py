@@ -1,0 +1,268 @@
+#!/usr/bin/env python3
+"""Conservatively hide out-of-window Events · Football streams using external fixtures.
+
+Provider order: no-key feeds (ESPN, OpenLigaDB), then API-Football, then
+football-data.org. A fixture is filtered only when both teams and its date
+match confidently. Unmatched rows are deliberately retained.
+"""
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
+
+PLAYLIST = sys.argv[1] if len(sys.argv) > 1 else "TV.m3u"
+NOW = datetime.now(timezone.utc)
+FROM = (NOW - timedelta(days=1)).date()
+TO = (NOW + timedelta(days=10)).date()
+UA = "X001-Fixture-Window/1.0"
+
+def get_json(url, headers=None, timeout=18):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8", "replace"))
+
+def norm(s):
+    s = (s or "").lower().replace("&", " and ")
+    s = re.sub(r"\\b(fc|cf|sc|afc|club|football club|city|united)\\b", " ", s)
+    s = re.sub(r"[^a-z0-9]+", "", s)
+    return s
+
+def dt(value):
+    if not value:
+        return None
+    try:
+        v = str(value).replace("Z", "+00:00")
+        out = datetime.fromisoformat(v)
+        if out.tzinfo is None:
+            out = out.replace(tzinfo=timezone.utc)
+        return out.astimezone(timezone.utc)
+    except (ValueError, TypeError):
+        return None
+
+def fixture(home, away, kickoff, provider):
+    when = dt(kickoff)
+    a, b = norm(home), norm(away)
+    if not a or not b or not when:
+        return None
+    return {"home": a, "away": b, "kickoff": when, "provider": provider}
+
+def espn_fixtures():
+    leagues = [
+        "eng.1", "eng.2", "esp.1", "ita.1", "ger.1", "fra.1", "ned.1",
+        "por.1", "sco.1", "tur.1", "usa.1", "mex.1", "bra.1", "arg.1",
+        "uefa.champions", "uefa.europa", "uefa.europa.conf"
+    ]
+    found = []
+    for league in leagues:
+        try:
+            data = get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/"
+                            + league + "/scoreboard")
+            for event in data.get("events", []):
+                comps = event.get("competitions") or []
+                if not comps:
+                    continue
+                competitors = comps[0].get("competitors") or []
+                home = next((x.get("team", {}).get("displayName") for x in competitors
+                             if x.get("homeAway") == "home"), None)
+                away = next((x.get("team", {}).get("displayName") for x in competitors
+                             if x.get("homeAway") == "away"), None)
+                f = fixture(home, away, event.get("date"), "ESPN")
+                if f:
+                    found.append(f)
+        except Exception as exc:
+            print("source ESPN/" + league + " unavailable: " + str(exc)[:180], file=sys.stderr)
+    return found
+
+def openligadb_fixtures():
+    found = []
+    # Public no-key endpoints. League shortcuts are best-effort; missing leagues are skipped.
+    for league in ("bl1", "bl2", "bl3", "dfb", "pl", "la1", "it1", "fl1", "ded", "cl"):
+        try:
+            data = get_json("https://api.openligadb.de/getmatchdata/" +
+                            league + "/" + str(NOW.year))
+            for item in data if isinstance(data, list) else []:
+                home = (item.get("team1") or {}).get("teamName")
+                away = (item.get("team2") or {}).get("teamName")
+                f = fixture(home, away, item.get("matchDateTimeUTC"), "OpenLigaDB")
+                if f:
+                    found.append(f)
+        except Exception as exc:
+            print("source OpenLigaDB/" + league + " unavailable: " + str(exc)[:180], file=sys.stderr)
+    return found
+
+def apifootball_fixtures():
+    key = os.environ.get("APIFOOTBALL_KEY", "").strip()
+    if not key:
+        return []
+    url = "https://v3.football.api-sports.io/fixtures?" + urllib.parse.urlencode({
+        "from": FROM.isoformat(), "to": TO.isoformat(), "timezone": "UTC"
+    })
+    data = get_json(url, {"x-apisports-key": key})
+    found = []
+    for item in data.get("response", []):
+        teams = item.get("teams") or {}
+        fx = item.get("fixture") or {}
+        f = fixture((teams.get("home") or {}).get("name"),
+                    (teams.get("away") or {}).get("name"), fx.get("date"), "API-Football")
+        if f:
+            found.append(f)
+    return found
+
+def football_data_fixtures():
+    key = os.environ.get("FOOTBALLDATA_KEY", "").strip()
+    if not key:
+        return []
+    url = "https://api.football-data.org/v4/matches?" + urllib.parse.urlencode({
+        "dateFrom": FROM.isoformat(), "dateTo": TO.isoformat()
+    })
+    data = get_json(url, {"X-Auth-Token": key})
+    found = []
+    for item in data.get("matches", []):
+        f = fixture((item.get("homeTeam") or {}).get("name"),
+                    (item.get("awayTeam") or {}).get("name"),
+                    item.get("utcDate"), "football-data.org")
+        if f:
+            found.append(f)
+    return found
+
+def event_teams(name):
+    # Strip channel suffix and feed time; keep the team matchup only.
+    head = name.split("|", 1)[0].strip()
+    head = re.sub(r"\\s*\\([^)]*\\)\\s*$", "", head).strip()
+    m = re.split(r"\\s+(?:vs?\\.?|v)\\s+", head, maxsplit=1, flags=re.I)
+    if len(m) != 2:
+        return None
+    a, b = norm(m[0]), norm(m[1])
+    return (a, b) if a and b else None
+
+def extinf_name(line):
+    return line.split(",", 1)[1].strip() if "," in line else ""
+
+def similarity(a, b):
+    if a == b:
+        return 1.0
+    return SequenceMatcher(None, a, b).ratio()
+
+def match_fixture(teams, candidates):
+    if not teams:
+        return None
+    a, b = teams
+    ranked = []
+    for f in candidates:
+        # Same orientation, or swapped orientation; avoid fuzzy cross-team matches.
+        direct = min(similarity(a, f["home"]), similarity(b, f["away"]))
+        reverse = min(similarity(a, f["away"]), similarity(b, f["home"]))
+        score = max(direct, reverse)
+        if score < 0.91:
+            continue
+        if abs((f["kickoff"].date() - NOW.date()).days) > 12:
+            continue
+        ranked.append((score, f))
+    ranked.sort(key=lambda x: x[0], reverse=True)
+    if not ranked:
+        return None
+    if len(ranked) > 1 and ranked[0][0] - ranked[1][0] < 0.025:
+        # Multiple plausible matches: do not filter.
+        return None
+    return ranked[0][1]
+
+def main():
+    with open(PLAYLIST, encoding="utf-8", errors="replace") as fh:
+        lines = fh.readlines()
+
+    # Build unique matchup list first; one fixture match controls every stream variant.
+    rows, keys = [], set()
+    for i, line in enumerate(lines):
+        if not line.startswith("#EXTINF:") or 'group-title="Events · Football"' not in line:
+            continue
+        teams = event_teams(extinf_name(line))
+        if teams:
+            rows.append((i, teams))
+            keys.add(teams)
+
+    providers = [
+        ("ESPN", espn_fixtures),
+        ("OpenLigaDB", openligadb_fixtures),
+    ]
+    fixture_map = {}
+    for label, fetch in providers:
+        try:
+            fixtures = fetch()
+            for teams in keys:
+                if teams not in fixture_map:
+                    hit = match_fixture(teams, fixtures)
+                    if hit:
+                        fixture_map[teams] = hit
+            print(f"{label}: {len(fixtures)} fixtures; {len(fixture_map)} playlist matchups verified")
+
+        except Exception as exc:
+            print(f"{label} provider error: {exc}", file=sys.stderr)
+
+    # Paid-key services are used only for still-unmatched matchups.
+    if len(fixture_map) < len(keys) and os.environ.get("APIFOOTBALL_KEY"):
+        try:
+            fixtures = apifootball_fixtures()
+            for teams in keys:
+                if teams not in fixture_map:
+                    hit = match_fixture(teams, fixtures)
+                    if hit:
+                        fixture_map[teams] = hit
+            print(f"API-Football fallback: {len(fixtures)} fixtures; {len(fixture_map)} verified")
+        except Exception as exc:
+            print(f"API-Football unavailable: {exc}", file=sys.stderr)
+
+    if len(fixture_map) < len(keys) and os.environ.get("FOOTBALLDATA_KEY"):
+        try:
+            fixtures = football_data_fixtures()
+            for teams in keys:
+                if teams not in fixture_map:
+                    hit = match_fixture(teams, fixtures)
+                    if hit:
+                        fixture_map[teams] = hit
+            print(f"football-data.org fallback: {len(fixtures)} fixtures; {len(fixture_map)} verified")
+        except Exception as exc:
+            print(f"football-data.org unavailable: {exc}", file=sys.stderr)
+
+    # Keep a row unless its fixture is externally verified and outside [kickoff-1h, kickoff+2h).
+    remove_lines, matched, retained_unknown = set(), 0, 0
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
+            teams = event_teams(extinf_name(line))
+            hit = fixture_map.get(teams) if teams else None
+            if hit:
+                matched += 1
+                start = hit["kickoff"] - timedelta(hours=1)
+                end = hit["kickoff"] + timedelta(hours=2)
+                if not (start <= NOW < end):
+                    # Remove EXTINF, VLC options and stream URL as one playlist entry.
+                    remove_lines.add(i)
+                    j = i + 1
+                    while j < len(lines) and not lines[j].startswith("#EXTINF:"):
+                        if lines[j].strip() and not lines[j].startswith("#EXTVLCOPT:"):
+                            remove_lines.add(j)
+                            break
+                        remove_lines.add(j)
+                        j += 1
+            else:
+                retained_unknown += 1
+        i += 1
+
+    # Avoid corrupting M3U structure; keep all non-football categories untouched.
+    filtered = [line for idx, line in enumerate(lines) if idx not in remove_lines]
+    removed_entries = sum(1 for idx in remove_lines if lines[idx].startswith("#EXTINF:"))
+    if removed_entries:
+        with open(PLAYLIST, "w", encoding="utf-8", newline="") as fh:
+            fh.writelines(filtered)
+    print(f"Football window: {NOW.isoformat()} | verified stream rows: {matched} | "
+          f"removed rows: {removed_entries} | unmatched/uncertain retained: {retained_unknown}")
+
+if __name__ == "__main__":
+    main()
