@@ -518,6 +518,7 @@ def main():
     report = Counter()
     dropped = Counter()
     guessed = Counter()  # (source, group, folder) -> rows placed without a rule
+    events_unclassified = Counter()  # (source, group, event name) -> rows needing a new rule
     # global one-link-one-row bookkeeping (pass-through lists keep their own copies)
     best = {}   # link key -> (score, index placeholder) for rows we may replace
     out = []    # (top, sub, name, attrs, opts, url)
