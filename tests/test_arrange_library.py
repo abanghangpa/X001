@@ -380,9 +380,9 @@ class MainIntegrationTest(unittest.TestCase):
 
     def test_malaysia_review_rows_are_quarantined_or_reclassified(self):
         playlist = self._write("ip10.m3u", "#EXTM3U\n"
-            + self._entry("PPV", "Astro First (PPV)",
+            + self._entry("PPV", "795 Astro First (PPV)",
                           "https://linearjitp-playback.astro.com.my/dash-wv/linear/5601/default_primary.mpd")
-            + self._entry("PPV", "Astro First (PPV)", "https://unknown.test/first.mpd")
+            + self._entry("PPV", "808 Astro First (PPV)", "https://unknown.test/first.mpd")
             + self._entry("Sports", "beIN SPORTS 3 AU", "https://au.test/bein3.m3u8")
             + self._entry("Malaysia", "Awesome TV (Redirect to YouTube/Not reachable for Tivimate users)",
                           "https://www.youtube.com/watch?v=example")
