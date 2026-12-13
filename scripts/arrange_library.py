@@ -711,13 +711,22 @@ def main():
             stream_url = url.split("|", 1)[0].strip()
             host_match = re.match(r"^https?://([^/:?#]+)", stream_url, re.IGNORECASE)
             stream_host = host_match.group(1).lower() if host_match else ""
-            # An Astro channel's link on such a host still joins that channel, as one of its
-            # links; only the Astro First (PPV) feeds and other channels are quarantined.
-            quarantined_astro = LINEUP.channel(name) if name.startswith("Astro ") else None
-            if (quarantined_astro and stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}
-                    and top != "Other"):
-                name = quarantined_astro
-                top, sub = shown_folder(layout, LINEUP.folder[name], "")
+            # A link on such a host still joins its channel when the channel is known: Astro
+            # and other Malaysian channels, beIN, HBO, SPOTV, Sky Sports and Sky News. Astro
+            # First (PPV), test centres and other channels stay quarantined under Other.
+            quarantined_host = stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}
+            rescued = rescued_folder = None
+            if quarantined_host and top != "Other" and not name.lower().startswith("unverified - "):
+                known = LINEUP.channel(name)
+                if known and (known.startswith(("Astro ", "beIN SPORTS", "HBO", "SPOTV")) or
+                              known == "Sky News" or LINEUP.folder[known] == "Malaysia TV"):
+                    rescued, rescued_folder = known, LINEUP.folder[known]
+                elif re.match(r"(beIN SPORTS|Sky Sports)\b", name, re.IGNORECASE):
+                    rescued = name
+                    rescued_folder = "Sports News" if re.search(r"\bnews\b", name, re.I) else "Sports"
+            if rescued:
+                name = rescued
+                top, sub = shown_folder(layout, rescued_folder, "")
             elif (stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"} and
                     link_key(url) not in verified):
                 if not name.lower().startswith("unverified - "):
@@ -768,7 +777,7 @@ def main():
             attrs.pop("x-src", None)
             # A lineup channel's links share one list identity (and, below, one logo and
             # guide id), so the app shows them as one channel with alternative links.
-            attrs["x-src"] = "TV.m3u" if name in LINEUP.order else source
+            attrs["x-src"] = "TV.m3u" if source in LINEUP_SOURCES and name in LINEUP.order else source
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
