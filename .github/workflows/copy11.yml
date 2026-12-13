@@ -66,21 +66,20 @@ jobs:
           ]
           if exposed:
               raise SystemExit(f"Unredacted licence values found on {len(exposed)} line(s)")
-          structural = 0
-          pending = False
-          for line in lines[1:]:
-              if line.startswith("#EXTINF:"):
-                  if pending:
-                      structural += 1
-                  pending = True
-              elif line and not line.startswith("#"):
-                  if pending:
-                      pending = False
-          if pending:
-              structural += 1
-          print(f"Validated UTF-8 M3U: {channels} source entries retained.")
-          print(f"Source structural anomalies retained for fidelity: {structural} (not silently dropped).")
-          print("DRM licence fields use PLACEHOLDER values.")
+          headers = [i for i, line in enumerate(lines) if line.startswith("#EXTINF:")]
+          missing = []
+          for pos, start in enumerate(headers):
+              end = headers[pos + 1] if pos + 1 < len(headers) else len(lines)
+              if not any(re.match(r"^https?://", line.strip(), re.I) for line in lines[start + 1:end]):
+                  missing.append(start + 1)
+          if missing:
+              raise SystemExit(f"Active channel headers without their own URL: {missing[:20]}")
+          orphaned = sum(line.startswith("# SOURCE-ANOMALY") for line in lines)
+          licence_fields = [line for line in lines if re.search(r"license[-_](type|key)[=:]", line, re.I)]
+          print(f"Validated UTF-8 M3U: {channels} active channel entries.")
+          print(f"Preserved source anomalies safely as comments: {orphaned}.")
+          print(f"DRM licence fields placeholdered: {len(licence_fields)}.")
+          print("Every active channel has its own URL before the next channel header.")
           PY
 
       - name: Commit and push if changed
