@@ -53,6 +53,7 @@ MYTV.m3u,^KIDS,Kids
 MYTV.m3u,^NEWS,News
 MYTV.m3u,^DOCUMENTARY,Documentary & Science
 MYTV.m3u,^MOVIES,Movies & Series
+MYTV.m3u,^SPORTS$,Malaysia TV,^(Astro |Stadium Astro|beIN SPORTS|Unifi Sports)
 MYTV.m3u,^SPORTS,Sports
 MYTV.m3u,^LIFESTYLE,Religion & Lifestyle
 MYTV.m3u,^RELIGI,Religion & Lifestyle
@@ -133,3 +134,5 @@ ip10.m3u,^Sports$,Malaysia TV,^\s*\d*\s*(Astro |Stadium Astro|beIN SPORTS|Unifi 
 ip10.m3u,^Sports$,Sports
 ip10.m3u,^PPV$,Malaysia TV
 ip10.m3u,^Mediacorp SG$,Singapore & Brunei
+
+ip11.m3u,^SPORTS$,Malaysia TV,^(Astro |Stadium Astro|beIN SPORTS|Unifi Sports)
