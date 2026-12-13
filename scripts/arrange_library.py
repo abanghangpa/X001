@@ -440,8 +440,69 @@ ASTRO_CHANNEL_METADATA.update({
     "Astro Boo": ("astro251", "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png"),
 })
 
+MALAYSIA_CHANNEL_ALIASES = {
+    # Public / terrestrial channels
+    "101 tv1 hd": "TV1",
+    "tv1 (astro)": "TV1",
+    "tv1 (malaysia) (1080p)": "TV1",
+    "tv1 (rtmklik)": "TV1",
+    "tv1 hd": "TV1",
+    "102 tv2 a": "TV2",
+    "102 tv2 b": "TV2",
+    "tv2 (astro)": "TV2",
+    "tv2 (malaysia) (1080p)": "TV2",
+    "tv2 (rtmklik)": "TV2",
+    "tv2 hd": "TV2",
+    "103 tv3 sd": "TV3",
+    "114 tv alhijrah": "TV AlHijrah",
+    "al hijrah": "TV AlHijrah",
+    "122 tvs sarawak": "TVS",
+    "tv sarawak": "TVS",
+    "tv sarawak (tvs)": "TVS",
+    "tv sarawak+ (tvs+)": "TVS+",
+    "146 okey hd": "TV OKEY",
+    "tv okey": "TV OKEY",
+    "okey (1080p)": "TV OKEY",
+    "tv okey (rtmklik)": "TV OKEY",
+    "147 didik tv": "Didik TV",
+    "didiktv kpm": "Didik TV",
+    "148 8tv sd": "8TV",
+    "149 tv9": "TV9",
+    "501 astro awani": "Astro Awani",
+    "astro awani hd": "Astro Awani",
+    "603 tutor tv smk": "Astro Tutor TV",
+    "astro oasis hd": "Astro Oasis",
+    # Astro sports and entertainment variants
+    "astro grandstand (a)": "Astro Grandstand",
+    "astro grandstand (c)": "Astro Grandstand",
+    "astro badminton 2 (l/e)": "Astro Badminton 2",
+    "astro golf (main)": "Astro Golf",
+    "astro golf+": "Astro Golf+",
+    "astro golf plus": "Astro Golf+",
+    "astro sports plus 2": "Astro Sports Plus 2",
+    "astro sports plus/tennis 2 (l/e) (a)": "Astro Tennis 2",
+    "astro sports plus/tennis 2 (l/e) (b)": "Astro Tennis 2",
+    "astro premier league": "Astro Premier League 1",
+    "astro premier league 2": "Astro Premier League 2",
+    "astro premier league 3": "Astro Premier League 3",
+    "astro premier league 4": "Astro Premier League 4",
+    "astro arena bola": "Astro Arena Bola 1",
+    "astro arena bola 2": "Astro Arena Bola 2",
+    # Other confirmed label variants
+    "bernama": "Bernama TV",
+    "filem mantap": "Filem Mantap",
+    "lawak sentral": "Lawak Sentral",
+    "oh my ceria": "Oh My Ceria!",
+    "oh my ceria!": "Oh My Ceria!",
+    "unifi sports": "Unifi Sports",
+}
+
+
 def canonical_malaysia_name(name):
-    """Fold only known alternate labels for the 17 Astro channels in Malaysia."""
+    """Fold verified Malaysian channel aliases without merging their stream URLs."""
+    direct = MALAYSIA_CHANNEL_ALIASES.get(name.casefold())
+    if direct:
+        return direct
     base = re.sub(r"\s+(?:Feed\s+\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
     base = re.sub(r"\s+\([A-Z]\)$", "", base, flags=re.IGNORECASE).strip()
     return ASTRO_ALTERNATE_NAMES.get(base.casefold(), name)
@@ -576,9 +637,9 @@ def main():
             # Malaysian public channels. Keep A/B as separate URLs, but give
             # both TV2 feeds the same display identity so the player can fold them.
             if source == "ip11.m3u":
-                if re.fullmatch(r"101\\s+TV1\\s+HD", name, re.IGNORECASE):
+                if re.fullmatch(r"101\s+TV1\s+HD", name, re.IGNORECASE):
                     name = "TV1"
-                elif re.fullmatch(r"102\\s+TV2\\s+[AB]", name, re.IGNORECASE):
+                elif re.fullmatch(r"102\s+TV2\s+[AB]", name, re.IGNORECASE):
                     name = "TV2"
             # ip9's abbreviated Astro labels identify the service by the original
             # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
