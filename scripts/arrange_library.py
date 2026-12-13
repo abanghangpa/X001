@@ -547,6 +547,8 @@ def main():
                     "(default: arrange_layout.csv next to --map, if there)")
     ap.add_argument("--overrides", help="channels placed by hand "
                     "(default: arrange_overrides.csv next to --map, if there)")
+    ap.add_argument("--verified", help="links on quarantined hosts that you checked "
+                    "(default: verified_links.csv next to --map, if there)")
     ap.add_argument("--lineup", help="Malaysian channel lineup "
                     "(default: malaysia_lineup.csv next to --map, if there)")
     ap.add_argument("files", nargs="+")
@@ -558,6 +560,8 @@ def main():
     overrides = load_overrides(a.overrides or os.path.join(here, "arrange_overrides.csv"))
     global LINEUP
     LINEUP = load_lineup(a.lineup or os.path.join(here, "malaysia_lineup.csv"))
+    verified = {r["link"].strip() for r in _csv_rows(a.verified or os.path.join(here, "verified_links.csv"))
+                if (r.get("link") or "").strip()}
     FOLDER_ORDER[:] = layout_order + [t for t in TOP_ORDER if t not in layout_order]
     out_real = os.path.realpath(a.out)
     out_name = os.path.basename(out_real)
@@ -692,6 +696,11 @@ def main():
             if (re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE) or
                     name == "Astro Premier League 5"):
                 top, sub = "Other", ""
+            # ip10's "Astro 5601".."Astro 5605" are the five Astro Event streams (same links).
+            event_no = re.fullmatch(r"Astro 560([1-5])", name.strip(), re.IGNORECASE)
+            if source == "ip10.m3u" and event_no:
+                name = "Astro Event CH" + event_no.group(1)
+                top, sub = "Malaysia", ""
             # ip10's bare Astro service numbers ("Astro 5101") name no channel yet.
             # Keep them visible under Other until each is identified.
             if source == "ip10.m3u" and re.fullmatch(r"Astro 5\d{3}", name, re.IGNORECASE):
@@ -702,7 +711,15 @@ def main():
             stream_url = url.split("|", 1)[0].strip()
             host_match = re.match(r"^https?://([^/:?#]+)", stream_url, re.IGNORECASE)
             stream_host = host_match.group(1).lower() if host_match else ""
-            if stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}:
+            # An Astro channel's link on such a host still joins that channel, as one of its
+            # links; only the Astro First (PPV) feeds and other channels are quarantined.
+            quarantined_astro = LINEUP.channel(name) if name.startswith("Astro ") else None
+            if (quarantined_astro and stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}
+                    and top != "Other"):
+                name = quarantined_astro
+                top, sub = shown_folder(layout, LINEUP.folder[name], "")
+            elif (stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"} and
+                    link_key(url) not in verified):
                 if not name.lower().startswith("unverified - "):
                     name = "Unverified - " + name
                 top, sub = "Other", ""
