@@ -56,6 +56,10 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(self.map("ip7.m3u", "FootOnSat · 10/12 22:30 | A vs B"), al.MATCH)
         self.assertEqual(self.map("ip4.m3u", "1 Pix Media"), al.DROP)
         self.assertEqual(self.map("MYTV.m3u", ""), al.DROP)
+        # Astro's Self Service channel is blocked from every list, under any group
+        self.assertEqual(self.map("ip10.m3u", "Astro", "200 SELF SERVICE"), al.DROP)
+        self.assertEqual(self.map("MYTV.m3u", "MALAYSIA🇲🇾", "Astro Self Service"), al.DROP)
+        self.assertNotEqual(self.map("ip10.m3u", "Astro", "Astro Ria"), al.DROP)
 
     def test_events_sources(self):
         self.assertEqual(self.map("ip3.m3u", "UEFA Champions League"), "Events")
