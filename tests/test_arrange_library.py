@@ -56,6 +56,10 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(self.map("ip7.m3u", "FootOnSat · 10/12 22:30 | A vs B"), al.MATCH)
         self.assertEqual(self.map("ip4.m3u", "1 Pix Media"), al.DROP)
         self.assertEqual(self.map("MYTV.m3u", ""), al.DROP)
+        # Astro's Self Service channel is blocked from every list, under any group
+        self.assertEqual(self.map("ip10.m3u", "Astro", "200 SELF SERVICE"), al.DROP)
+        self.assertEqual(self.map("MYTV.m3u", "MALAYSIA🇲🇾", "Astro Self Service"), al.DROP)
+        self.assertNotEqual(self.map("ip10.m3u", "Astro", "Astro Ria"), al.DROP)
 
     def test_events_sources(self):
         self.assertEqual(self.map("ip3.m3u", "UEFA Champions League"), "Events")
@@ -64,7 +68,7 @@ class RulesTest(unittest.TestCase):
 
     def test_malaysian_sports_channels_stay_in_malaysia(self):
         self.assertEqual(self.map("MYTV.m3u", "SPORTS", "Astro Arena"), "Malaysia TV")
-        self.assertEqual(self.map("MYTV.m3u", "SPORTS", "BEIN SPORTS 3"), "Malaysia TV")
+        self.assertEqual(self.map("MYTV.m3u", "SPORTS", "BEIN SPORTS 3"), "Sports")
         self.assertEqual(self.map("MYTV.m3u", "SPORTS", "Unifi Sports"), "Malaysia TV")
         self.assertEqual(self.map("ip11.m3u", "SPORTS", "Astro Premier League 3"), "Malaysia TV")
 
@@ -493,7 +497,11 @@ class LineupTest(unittest.TestCase):
             ("ip9.m3u", "Sports", "beIN SPORTS 1 (Malaysia Feed 1)"): "beIN SPORTS 1",
             ("ip9.m3u", "Malaysia", "Berita RTM/RTM World (RTMKLIK)"): "Berita RTM",
             ("ip10.m3u", "Astro", "109 Astro Ria Feed 3"): "Astro Ria",
-            ("ip10.m3u", "Sports", "807 Astro Premier League (Backup)"): "Astro Premier League",
+            # slot 807 is a pop-up channel (Astro service 5118), not the main Premier League (601)
+            ("ip10.m3u", "Sports", "807 Astro Premier League (Backup)"): "Astro Premier League 807",
+            ("ip9.m3u", "Sports", "Astro Premier League 807 (L/E)"): "Astro Premier League 807",
+            ("ip9.m3u", "Sports", "Astro Premier League (A)"): "Astro Premier League",
+            ("ip10.m3u", "Sports", "811 Astro Premier League Feed 3"): "Astro Premier League",
             ("MYTV.m3u", "RTM SPECIAL", "FITRAH"): "RTM Fitrah",
             ("MYTV.m3u", "RTM SPECIAL", "AURA"): "RTM Aura",
             ("MYTV.m3u", "MALAYSIA🇲🇾", "RTM WORLD"): "Berita RTM",
@@ -541,7 +549,8 @@ class LineupTest(unittest.TestCase):
                      ("RTM SPECIAL", "FITRAH", "http://x/fitrah.m3u8"),
                      ("SPORTS", "ASTRO PREMIER LEAGUE", "http://x/pl-b.m3u8"),
                      ("MALAYSIA🇲🇾", "ASTRO RIA", "http://x/ria-b.m3u8"),
-                     ("MALAYSIA🇲🇾", "TV1", "http://x/tv1.m3u8"))
+                     ("MALAYSIA🇲🇾", "TV1", "http://x/tv1.m3u8"),
+                     ("SPORTS", "BEIN SPORTS 3", "http://x/bein3.m3u8"))
         ip10 = write("ip10.m3u", ("Live Events", "Astro 5101", "http://x/5101.mpd"))
         out = os.path.join(tmp, "TV.m3u")
         old = sys.argv
@@ -562,6 +571,7 @@ class LineupTest(unittest.TestCase):
         self.assertIn(("Indian", "Astro Vaanavil"), rows)
         self.assertIn(("Other", "Astro Premier League 5"), rows)
         self.assertIn(("Other", "Astro 5101"), rows)
+        self.assertIn(("Sports · General", "beIN SPORTS 3"), rows)
 
 
 if __name__ == "__main__":

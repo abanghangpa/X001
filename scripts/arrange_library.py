@@ -365,7 +365,8 @@ def lineup_keys(label):
     """Keys a label is looked up by: with its channel number first, then without.
     '811 Premier League HD (Not 24H)' -> ['811 premier league', 'premier league']."""
     text = _FLAGS.sub("", label)
-    text = re.sub(r"\s+", " ", _LINEUP_NOISE.sub("", text)).strip(" -").casefold()
+    text = re.sub(r"\(\s*\)", "", _LINEUP_NOISE.sub("", text))  # '(Backup)' leaves '()'
+    text = re.sub(r"\s+", " ", text).strip(" -").casefold()
     bare = re.sub(r"^\d{2,4}\s+", "", text)
     return [text, bare] if bare != text else [text]
 
@@ -378,9 +379,10 @@ class Lineup:
         for i, (number, channel, folder, aliases) in enumerate(rows):
             self.order[channel] = (0, number, i) if number is not None else (1, 0, i)
             self.folder[channel], self.number[channel] = folder, number
+            # A label is registered as written: a numbered alias ('113 Aura') only with
+            # its number, so it cannot claim the bare name ('aura') from another channel.
             for label in [channel, *aliases]:
-                for key in lineup_keys(label):
-                    self.by_key.setdefault(key, channel)
+                self.by_key.setdefault(lineup_keys(label)[0], channel)
 
     def channel(self, label):
         for key in lineup_keys(label):
