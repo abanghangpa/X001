@@ -698,7 +698,7 @@ def main():
             # Five Astro First aliases are exact copies of the five numbered Astro Event
             # streams. Give them the event identity so same-URL/same-name deduplication
             # removes only the redundant alias row.
-            if top == "Malaysia" and name.casefold() == "astro first (ppv)":
+            if top in ("Malaysia", "Malaysia TV") and name.casefold() == "astro first (ppv)":
                 event_match = re.search(r"/linear/(560[1-5])/", url, re.IGNORECASE)
                 if event_match:
                     name = "Astro Event CH" + str(int(event_match.group(1)) - 5600)
