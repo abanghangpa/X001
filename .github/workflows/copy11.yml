@@ -50,22 +50,46 @@ jobs:
         run: |
           set -euo pipefail
           python3 -I - <<'PY'
+          import ast
           import re
           from pathlib import Path
+
+          config = ast.parse(Path("scripts/normalise_jstore7.py").read_text(encoding="utf-8"))
+          redact_drm = next(
+              ast.literal_eval(node.value)
+              for node in config.body
+              if isinstance(node, ast.Assign)
+              and any(isinstance(target, ast.Name) and target.id == "REDACT_DRM" for target in node.targets)
+          )
+
           path = Path("ip11.m3u")
           text = path.read_text(encoding="utf-8")
           lines = text.splitlines()
           if not lines or not lines[0].startswith("#EXTM3U"):
               raise SystemExit("Missing M3U header")
+
           channels = sum(line.startswith("#EXTINF:") for line in lines)
           if channels < 20:
               raise SystemExit(f"Unexpectedly low channel count: {channels}")
-          exposed_keys = [
-              line for line in lines
-              if re.search(r"license[-_]key\s*[=:](?!PLACEHOLDER)", line, re.I)
+
+          licence_pattern = re.compile(r"license[-_](key|type)\s*[=:]\s*(.*)$", re.I)
+          licence_fields = [
+              (line, match.group(1).lower(), match.group(2).strip())
+              for line in lines
+              if (match := licence_pattern.search(line))
           ]
-          if exposed_keys:
-              raise SystemExit(f"Unredacted licence keys found on {len(exposed_keys)} line(s)")
+
+          if redact_drm:
+              unredacted = [
+                  (line, field)
+                  for line, field, value in licence_fields
+                  if value.upper() != "PLACEHOLDER"
+              ]
+              if unredacted:
+                  raise SystemExit(
+                      f"Unredacted DRM licence fields found on {len(unredacted)} line(s)"
+                  )
+
           headers = [i for i, line in enumerate(lines) if line.startswith("#EXTINF:")]
           missing = []
           for pos, start in enumerate(headers):
@@ -74,11 +98,12 @@ jobs:
                   missing.append(start + 1)
           if missing:
               raise SystemExit(f"Active channel headers without their own URL: {missing[:20]}")
+
           orphaned = sum(line.startswith("# SOURCE-ANOMALY") for line in lines)
-          licence_fields = [line for line in lines if re.search(r"license[-_](type|key)[=:]", line, re.I)]
           print(f"Validated UTF-8 M3U: {channels} active channel entries.")
           print(f"Preserved source anomalies safely as comments: {orphaned}.")
-          print(f"DRM licence fields processed: {len(licence_fields)}.")
+          print(f"DRM licence fields found: {len(licence_fields)}.")
+          print(f"DRM redaction enabled: {redact_drm}.")
           print("Every active channel has its own URL before the next channel header.")
           PY
 
