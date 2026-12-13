@@ -112,10 +112,30 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           if [ -z "$(git status --porcelain -- "$OUTPUT_FILE")" ]; then
             echo "$OUTPUT_FILE is unchanged."
             exit 0
           fi
+
           git add -- "$OUTPUT_FILE"
           git commit -m "Sync Jstore7 playlist (ip11)"
-          git push origin "$GITHUB_REF_NAME"
+
+          # Another workflow may update main while this job is running.
+          # Rebase onto the latest branch and retry the push instead of failing
+          # on a stale branch reference.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Playlist committed and pushed successfully."
+              exit 0
+            fi
+
+            echo "Push attempt $attempt failed; refreshing branch before retry."
+            sleep "$attempt"
+          done
+
+          echo "Unable to push playlist after 5 attempts." >&2
+          exit 1
