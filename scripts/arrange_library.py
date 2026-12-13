@@ -572,6 +572,14 @@ def main():
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
+            # ip11's numbered RTM entries are alternate feeds of the canonical
+            # Malaysian public channels. Keep A/B as separate URLs, but give
+            # both TV2 feeds the same display identity so the player can fold them.
+            if source == "ip11.m3u":
+                if re.fullmatch(r"101\\s+TV1\\s+HD", name, re.IGNORECASE):
+                    name = "TV1"
+                elif re.fullmatch(r"102\\s+TV2\\s+[AB]", name, re.IGNORECASE):
+                    name = "TV2"
             # ip9's abbreviated Astro labels identify the service by the original
             # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
             astro_id = re.fullmatch(r"(\d+)\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
