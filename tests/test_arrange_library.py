@@ -60,6 +60,9 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(self.map("ip10.m3u", "Astro", "200 SELF SERVICE"), al.DROP)
         self.assertEqual(self.map("MYTV.m3u", "MALAYSIA🇲🇾", "Astro Self Service"), al.DROP)
         self.assertNotEqual(self.map("ip10.m3u", "Astro", "Astro Ria"), al.DROP)
+        self.assertEqual(self.map("ip10.m3u", "Live Events", "Astro 5128"), al.DROP)
+        self.assertEqual(self.map("ip9.m3u", "Test Centre", "TEST CENTRE 14 (5128-sat)"), al.DROP)
+        self.assertNotEqual(self.map("ip10.m3u", "Live Events", "Astro 5129"), al.DROP)
 
     def test_events_sources(self):
         self.assertEqual(self.map("ip3.m3u", "UEFA Champions League"), "Events")
@@ -433,6 +436,25 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertNotIn("youtube.com/watch", text)
         self.assertNotIn("notice.m3u8", text)
 
+    def test_verified_link_on_quarantined_host_keeps_its_channel(self):
+        playlist = self._write("ip9.m3u", "#EXTM3U\n"
+            + self._entry("Malaysia", "8TV (八度空间) (B)", "http://31.43.191.125:8080/VIP0/abc/1")
+            + self._entry("Malaysia", "TV3 (B)", "http://31.43.191.125:8080/VIP0/abc/2"))
+        verified = self._write("verified.csv", "link,channel\n31.43.191.125:8080/VIP0/abc/1,8TV\n")
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", LAYOUT, "--overrides", NO_FILE,
+                    "--verified", verified, "--out", out, "--min-channels", "1", playlist]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+        with open(out, encoding="utf-8") as f:
+            text = f.read()
+        self.assertRegex(text, r'group-title="Malaysia"[^\n]*,8TV\nhttp://31\.43\.191\.125:8080/VIP0/abc/1')  # checked
+        self.assertIn(',Unverified - TV3\n', text)                            # same host, unchecked
+
     def test_brunei_rtb_channels_leave_malaysia(self):
         playlist = self._write("ip11.m3u", "#EXTM3U\n"
             + self._entry(" MALAYSIA", "337 RTB Sukmaindera", "https://brunei.test/sukma.m3u8")
@@ -512,6 +534,10 @@ class LineupTest(unittest.TestCase):
             ("MYTV.m3u", "RTM SPECIAL", "AURA"): "RTM Aura",
             ("MYTV.m3u", "MALAYSIA🇲🇾", "RTM WORLD"): "Berita RTM",
             ("playlist.m3u", "General", "TV1 (Malaysia) (1080p)"): "TV1",
+            # ip10's bare Astro service numbers that share a link with a named channel
+            ("ip10.m3u", "Live Events", "Astro 5185"): "Astro 30",
+            ("ip10.m3u", "Live Events", "Astro 5101"): "Astro Arena Bola 3",
+            ("ip10.m3u", "Live Events", "Astro 5676"): "Astro Tennis 2",
         }
         for (src, group, label), expected in cases.items():
             with self.subTest(label=label):
@@ -523,7 +549,7 @@ class LineupTest(unittest.TestCase):
                 ("ip9.m3u", "Sports", "beIN SPORTS 1 (Indonesia Feed)"),
                 ("ip10.m3u", "Sports", "807 beIN SPORTS 3 AU"),
                 ("ip2.m3u8", "TV", "beIN SPORTS"),                  # not a Malaysian list
-                ("ip9.m3u", "Live Events & Pop-up Channels", "Astro 5101")):
+                ("ip10.m3u", "Live Events", "Astro 5150")):
             with self.subTest(label=label):
                 self.assertIsNone(al.LINEUP.match(src, group, label))
 
@@ -557,7 +583,7 @@ class LineupTest(unittest.TestCase):
                      ("MALAYSIA🇲🇾", "ASTRO RIA", "http://x/ria-b.m3u8"),
                      ("MALAYSIA🇲🇾", "TV1", "http://x/tv1.m3u8"),
                      ("SPORTS", "BEIN SPORTS 3", "http://x/bein3.m3u8"))
-        ip10 = write("ip10.m3u", ("Live Events", "Astro 5101", "http://x/5101.mpd"))
+        ip10 = write("ip10.m3u", ("Live Events", "Astro 5150", "http://x/5150.mpd"))
         out = os.path.join(tmp, "TV.m3u")
         old = sys.argv
         sys.argv = ["arrange_library.py", "--map", MAP, "--layout", LAYOUT,
@@ -576,7 +602,7 @@ class LineupTest(unittest.TestCase):
                                     "Astro Premier League", "Astro Premier League", "RTM Fitrah"])
         self.assertIn(("Indian", "Astro Vaanavil"), rows)
         self.assertIn(("Other", "Astro Premier League 5"), rows)
-        self.assertIn(("Other", "Astro 5101"), rows)
+        self.assertIn(("Other", "Astro 5150"), rows)  # not identified yet
         self.assertIn(("Sports · General", "beIN SPORTS 3"), rows)
 
 

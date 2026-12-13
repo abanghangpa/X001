@@ -30,7 +30,8 @@ source,group_pattern,target,name_pattern
 *,^Pluto TV US · ,Entertainment
 *,^FootOnSat · ,=MATCH
 *,^1 Pix Media$,-
-*,.*,-,^\s*\d*\s*(Astro\s+)?Self[\s-]*Service\b
+# Astro's Self Service channel (service 5128), under every name the lists give it
+*,.*,-,^\s*\d*\s*(Astro\s+)?Self[\s-]*Service\b|^\s*Astro 5128\s*$|\(5128-sat\)
 *,^$,-
 
 # ── radio blocks first, so they never fall into a country folder ──
