@@ -353,7 +353,7 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertNotIn("FootOnSat", text)
 
     def test_ip11_rtm_numbered_feeds_use_canonical_names(self):
-        ip11 = self._write("ip11.m3u", "#EXTM3U\\n"
+        ip11 = self._write("ip11.m3u", "#EXTM3U\n"
             + self._entry(" MALAYSIA", "101 TV1 HD", "http://x/tv1.mpd")
             + self._entry(" MALAYSIA", "102 TV2 A", "http://x/tv2-a.mpd")
             + self._entry(" MALAYSIA", "102 TV2 B", "http://x/tv2-b.mpd"))
@@ -368,12 +368,12 @@ class MainIntegrationTest(unittest.TestCase):
             sys.argv = old
 
         text = open(out, encoding="utf-8").read()
-        self.assertEqual(text.count(",TV1\\n"), 1)
-        self.assertEqual(text.count(",TV2\\n"), 2)
+        self.assertEqual(text.count(",TV1\n"), 1)
+        self.assertEqual(text.count(",TV2\n"), 2)
         self.assertIn("http://x/tv1.mpd", text)
         self.assertIn("http://x/tv2-a.mpd", text)
         self.assertIn("http://x/tv2-b.mpd", text)
-        self.assertNotRegex(text, r",102 TV2 [AB]\\n|,101 TV1 HD\\n")
+        self.assertNotRegex(text, r",102 TV2 [AB]\n|,101 TV1 HD\n")
 
     def test_unmapped_list_shown_under_other(self):
         my = self._write("MYTV.m3u", "#EXTM3U\n"
