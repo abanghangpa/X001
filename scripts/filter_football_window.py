@@ -23,6 +23,14 @@ NOW = datetime.now(timezone.utc)
 FROM = (NOW - timedelta(days=1)).date()
 TO = (NOW + timedelta(days=10)).date()
 UA = "X001-Fixture-Window/1.0"
+# A match is listed from 1 hour before kickoff until 1 hour after a normal finish.
+SHOW_BEFORE = timedelta(hours=1)
+SHOW_AFTER = timedelta(hours=3)
+FOOTBALL_GROUP = 'group-title="Events · Football'   # the folder and its competition folders
+# FootOnSat (ip7) labels give the kickoff as "(13/12 18:30)" in Vietnam time.
+FOOTONSAT_TZ = timezone(timedelta(hours=7))
+CACHE_DIR = os.environ.get("FIXTURE_CACHE", "")
+APIFOOTBALL_TTL = 2 * 3600   # free plan: 100 requests a day, and this runs every few minutes
 
 def get_json(url, headers=None, timeout=18):
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
@@ -63,6 +71,23 @@ def norm(s):
         "paderborn07": "paderborn",
         "svelversberg": "elversberg",
         "1unionberlin": "unionberlin",
+        # Short, Spanish and full forms used by the lists vs the fixture feeds
+        "intermilan": "internazionale", "interdemilan": "internazionale",
+        "inter": "internazionale", "intermilano": "internazionale",
+        "asroma": "roma", "sslazio": "lazio",
+        "wolfsburgo": "wolfsburg", "vflwolfsburg": "wolfsburg",
+        "olympiquemarsella": "marseille", "marsella": "marseille",
+        "olympiquedemarseille": "marseille", "olympiquemarseille": "marseille",
+        "olympiquelyon": "lyon", "olympiquelyonnais": "lyon",
+        "athleticbilbao": "athleticclub",
+        "deportivolacoruna": "deportivo", "deportivoacoruna": "deportivo",
+        "bayernmunchen": "bayernmunich", "fcbayernmunchen": "bayernmunich",
+        "tsghoffenheim": "hoffenheim", "1899hoffenheim": "hoffenheim",
+        "staderennais": "rennes", "asmonaco": "monaco",
+        "como1907": "como", "lehavreac": "lehavre",
+        "mainz05": "mainz", "1fsvmainz05": "mainz", "fsvmainz05": "mainz",
+        "borussiamgladbach": "borussiamonchengladbach",
+        "brighton": "brightonandhovealbion",
     }
     return aliases.get(value, value)
 
@@ -181,16 +206,37 @@ def openfootball_fixtures():
             print("source OpenFootball/" + league + " unavailable: " + str(exc)[:180], file=sys.stderr)
     return found
 
+def _cached(name, ttl, fetch):
+    """fetch() at most once per ttl seconds; the workflow keeps CACHE_DIR between runs."""
+    path = os.path.join(CACHE_DIR, name) if CACHE_DIR else ""
+    if path and os.path.exists(path) and time.time() - os.path.getmtime(path) < ttl:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    data = fetch()
+    if path:
+        os.makedirs(CACHE_DIR, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(data, fh)
+    return data
+
+
 def apifootball_fixtures():
     key = os.environ.get("APIFOOTBALL_KEY", "").strip()
     if not key:
         return []
-    url = "https://v3.football.api-sports.io/fixtures?" + urllib.parse.urlencode({
-        "from": FROM.isoformat(), "to": TO.isoformat(), "timezone": "UTC"
-    })
-    data = get_json(url, {"x-apisports-key": key})
+    items = []
+    # One day per request: a from/to range needs a league and season. Yesterday to
+    # tomorrow (UTC) covers every match that can be inside the window now.
+    for day in (NOW.date() - timedelta(days=1), NOW.date(), NOW.date() + timedelta(days=1)):
+        url = "https://v3.football.api-sports.io/fixtures?" + urllib.parse.urlencode(
+            {"date": day.isoformat(), "timezone": "UTC"})
+        data = _cached(f"apifootball-{day.isoformat()}.json", APIFOOTBALL_TTL,
+                       lambda: get_json(url, {"x-apisports-key": key}))
+        if data.get("errors"):
+            print(f"API-Football {day}: {data['errors']}", file=sys.stderr)
+        items.extend(data.get("response", []))
     found = []
-    for item in data.get("response", []):
+    for item in items:
         teams = item.get("teams") or {}
         fx = item.get("fixture") or {}
         f = fixture((teams.get("home") or {}).get("name"),
@@ -203,10 +249,16 @@ def football_data_fixtures():
     key = os.environ.get("FOOTBALLDATA_KEY", "").strip()
     if not key:
         return []
+    # The API takes at most 10 days, and dateTo is exclusive.
     url = "https://api.football-data.org/v4/matches?" + urllib.parse.urlencode({
-        "dateFrom": FROM.isoformat(), "dateTo": TO.isoformat()
+        "dateFrom": (NOW.date() - timedelta(days=1)).isoformat(),
+        "dateTo": (NOW.date() + timedelta(days=3)).isoformat(),
     })
-    data = get_json(url, {"X-Auth-Token": key})
+    try:
+        data = get_json(url, {"X-Auth-Token": key})
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError(f"HTTP {exc.code}: {detail}") from None
     found = []
     for item in data.get("matches", []):
         f = fixture((item.get("homeTeam") or {}).get("name"),
@@ -245,8 +297,12 @@ def event_date(name):
     return min(candidates, key=lambda d: abs((d - NOW.date()).days)) if candidates else None
 
 def event_time_hint(name):
-    # IPTV labels commonly use [7:30 AM ET], [7:30 AM EST], or [19:30 UTC].
-    m = re.search(r"\[\s*(\d{1,2}):(\d{2})\s*(AM|PM)?\s*(ET|EST|EDT|UTC|GMT)\s*\]", name, re.I)
+    # IPTV labels commonly use [7:30 AM ET], [7:30 AM EST], or [19:30 UTC]; ip4 writes
+    # "Dec 13 (6:30 AM EST)", and FootOnSat (ip7) "(13/12 18:30)" in Vietnam time.
+    f = re.search(r"\((\d{1,2})/(\d{1,2})\s+(\d{1,2}):(\d{2})\)", name)
+    if f and int(f.group(3)) < 24 and int(f.group(4)) < 60:
+        return (int(f.group(3)), int(f.group(4)), FOOTONSAT_TZ)
+    m = re.search(r"[\[(]\s*(\d{1,2}):(\d{2})\s*(AM|PM)?\s*(ET|EST|EDT|UTC|GMT)\s*[\])]", name, re.I)
     if not m:
         return None
     hour, minute = int(m.group(1)), int(m.group(2))
@@ -267,13 +323,22 @@ def event_time_hint(name):
     }[zone]
     return (hour, minute, tz)
 
+def label_kickoff(date_hint, time_hint):
+    """The kickoff the label itself gives (UTC), or None if it gives no date and time."""
+    if not date_hint or not time_hint:
+        return None
+    hour, minute, tz = time_hint
+    return datetime(date_hint.year, date_hint.month, date_hint.day, hour, minute,
+                    tzinfo=tz).astimezone(timezone.utc)
+
+
 def event_teams(name):
     # Remove source/channel labels, competition prefixes and common feed time suffixes.
     head = name.split("|", 1)[0].strip()
     head = re.sub(r"^\[[^]]+\]\s*", "", head)
     head = re.sub(r"\s*\[[0-9]{1,2}:[0-9]{2}\s*(?:AM|PM)?\s*(?:ET|EST|EDT|UTC|GMT)\]\s*$", "", head, flags=re.I)
     head = re.sub(r"\s*[-–—]\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}.*$", "", head, flags=re.I)
-    head = re.sub(r"\s*\([^)]*\)\s*$", "", head).strip()
+    head = re.sub(r"\s*\([^)]*\)\s*(?:E[SD]?T)?\s*$", "", head).strip()
     head = re.sub(r"\s+\d+\s*$", "", head).strip()
     m = re.split(r"\s+(?:vs?\.?|v)\s+", head, maxsplit=1, flags=re.I)
     if len(m) != 2:
@@ -287,6 +352,13 @@ def extinf_name(line):
 def similarity(a, b):
     if a == b:
         return 1.0
+    # The short form of the same club: the other name adds only a short prefix or
+    # suffix ("as"+"roma", "lehavre"+"ac", "tsg"+"hoffenheim", "mainz"+"05", "como"+"1907"),
+    # not a different word ("roma" vs "romaniau21"). Both teams and the date still count.
+    short, long_ = sorted((a, b), key=len)
+    if len(short) >= 4 and len(long_) - len(short) <= 4 and (
+            long_.startswith(short) or long_.endswith(short)):
+        return 0.95
     return SequenceMatcher(None, a, b).ratio()
 
 def match_fixture(teams, candidates, date_hint=None, time_hint=None):
@@ -380,7 +452,7 @@ def main():
     # Build unique matchup list first; one fixture match controls every stream variant.
     rows, keys = [], set()
     for i, line in enumerate(lines):
-        if not line.startswith("#EXTINF:") or 'group-title="Events · Football"' not in line:
+        if not line.startswith("#EXTINF:") or FOOTBALL_GROUP not in line:
             continue
         teams = event_teams(extinf_name(line))
         if teams:
@@ -437,22 +509,25 @@ def main():
         except Exception as exc:
             print(f"football-data.org unavailable: {exc}", file=sys.stderr)
 
-    # Keep a row unless its fixture is externally verified and outside [kickoff-1h, kickoff+2h).
-    remove_lines, matched, retained_unknown = set(), 0, 0
+    # Keep a row while now is inside [kickoff - 1h, kickoff + 3h). The kickoff comes from
+    # the external fixture when one matches, otherwise from the label's own date and time.
+    remove_lines, matched, by_label, retained_unknown = set(), 0, 0, 0
     i = 0
     while i < len(lines):
         line = lines[i]
-        if line.startswith("#EXTINF:") and 'group-title="Events · Football"' in line:
+        if line.startswith("#EXTINF:") and FOOTBALL_GROUP in line:
             name = extinf_name(line)
             teams = event_teams(name)
             hint = event_date(name)
             clock = event_time_hint(name)
             hit = fixture_map.get((teams, hint, clock)) if teams else None
-            if hit:
-                matched += 1
-                start = hit["kickoff"] - timedelta(hours=1)
-                end = hit["kickoff"] + timedelta(hours=2)
-                if not (start <= NOW < end):
+            kickoff = hit["kickoff"] if hit else label_kickoff(hint, clock)
+            if kickoff:
+                if hit:
+                    matched += 1
+                else:
+                    by_label += 1
+                if not (kickoff - SHOW_BEFORE <= NOW < kickoff + SHOW_AFTER):
                     # Remove EXTINF, VLC options and stream URL as one playlist entry.
                     remove_lines.add(i)
                     j = i + 1
@@ -476,12 +551,13 @@ def main():
         with open(PLAYLIST, "w", encoding="utf-8", newline="") as fh:
             fh.writelines(filtered)
     print(f"Football window: {NOW.isoformat()} | verified stream rows: {matched} | "
-          f"removed rows: {removed_entries} | unmatched/uncertain retained: {retained_unknown}")
+          f"timed by their label: {by_label} | removed rows: {removed_entries} | "
+          f"no fixture or time, retained: {retained_unknown}")
     # Report unmatched football rows and distinct fixture groups by source.
     # This is diagnostics-only: it does not alter playlist filtering or retention.
     unmatched_by_source = {}
     for line in lines:
-        if not line.startswith("#EXTINF:") or 'group-title="Events · Football"' not in line:
+        if not line.startswith("#EXTINF:") or FOOTBALL_GROUP not in line:
             continue
         name = extinf_name(line)
         key = (event_teams(name), event_date(name), event_time_hint(name))
