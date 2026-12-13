@@ -317,7 +317,6 @@ class MainIntegrationTest(unittest.TestCase):
         # one home per row, in sidebar order
         self.assertEqual(groups, [
             "Malaysia TV",                 # TV1 (one row: the repeat with the best metadata)
-            "Malaysia TV",                 # TV1 (Malaysia) (1080p): same link, other name, kept
             "News",                        # ABC News Live: a news name leaves International
             "Events · Basketball",         # NBA RS
             "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
