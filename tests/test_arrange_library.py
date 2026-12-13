@@ -439,7 +439,7 @@ class MainIntegrationTest(unittest.TestCase):
     def test_verified_link_on_quarantined_host_keeps_its_channel(self):
         playlist = self._write("ip9.m3u", "#EXTM3U\n"
             + self._entry("Malaysia", "8TV (八度空间) (B)", "http://31.43.191.125:8080/VIP0/abc/1")
-            + self._entry("Malaysia", "TV3 (B)", "http://31.43.191.125:8080/VIP0/abc/2"))
+            + self._entry("Indonesia", "Indosiar (D)", "http://31.43.191.125:8080/VIP0/abc/2"))
         verified = self._write("verified.csv", "link,channel\n31.43.191.125:8080/VIP0/abc/1,8TV\n")
         out = os.path.join(self.dir, "TV.m3u")
         old = sys.argv
@@ -453,13 +453,15 @@ class MainIntegrationTest(unittest.TestCase):
         with open(out, encoding="utf-8") as f:
             text = f.read()
         self.assertRegex(text, r'group-title="Malaysia"[^\n]*,8TV\nhttp://31\.43\.191\.125:8080/VIP0/abc/1')  # checked
-        self.assertIn(',Unverified - TV3\n', text)                            # same host, unchecked
+        self.assertIn(',Unverified - Indosiar (D)\n', text)                       # same host, unchecked
 
     def test_quarantined_astro_links_join_their_channel(self):
         playlist = self._write("ip9.m3u", "#EXTM3U\n"
             + self._entry("Malaysia", "Astro Ria (B)", "https://tv.cloudcdn.me/live.ts?channelId=1")
             + self._entry("Malaysia", "Astro Ria", "https://astro.test/ria.mpd")
-            + self._entry("Malaysia", "TV3 (B)", "https://tv.cloudcdn.me/live.ts?channelId=2"))
+            + self._entry("Indonesia", "Indosiar (D)", "https://tv.cloudcdn.me/live.ts?channelId=2")
+            + self._entry("Sports", "SPOTV2 (B)", "https://tv.cloudcdn.me/live.ts?channelId=4")
+            + self._entry("Sports", "TEST CENTRE 10 (skysp-4k1)", "https://tv.cloudcdn.me/live.ts?channelId=5"))
         ppv = self._write("ip10.m3u", "#EXTM3U\n"
             + self._entry("PPV", "808 Astro First (PPV)", "https://tv.cloudcdn.me/live.ts?channelId=3"))
         out = os.path.join(self.dir, "TV.m3u")
@@ -475,7 +477,9 @@ class MainIntegrationTest(unittest.TestCase):
             text = f.read()
         self.assertEqual(text.count('group-title="Malaysia" x-src="TV.m3u"'), 2)  # both Ria links, one channel
         self.assertEqual(text.count(",Astro Ria\n"), 2)
-        self.assertIn(',Unverified - TV3\n', text)                       # not an Astro channel
+        self.assertIn(',Unverified - Indosiar (D)\n', text)                  # not a known channel
+        self.assertIn(',Unverified - TEST CENTRE 10 (skysp-4k1)\n', text)
+        self.assertRegex(text, r'group-title="Sports · General"[^\n]*,SPOTV2\n')  # known: rescued
         self.assertIn('group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)', text)
 
     def test_brunei_rtb_channels_leave_malaysia(self):
