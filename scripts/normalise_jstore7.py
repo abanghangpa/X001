@@ -20,7 +20,7 @@ MIN_KEEP_RATIO = 0.50
 
 # True  = redact licence keys and licence types.
 # False = preserve original licence keys and licence types.
-REDACT_DRM = True
+REDACT_DRM = False
 
 
 # ==========================================
