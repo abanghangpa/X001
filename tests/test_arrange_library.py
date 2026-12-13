@@ -352,6 +352,27 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
         self.assertNotIn("FootOnSat", text)
 
+    def test_malaysia_channel_aliases_are_canonical(self):
+        cases = {
+            "AL HIJRAH": "TV AlHijrah",
+            "114 TV Alhijrah": "TV AlHijrah",
+            "TV Sarawak": "TVS",
+            "122 TVS Sarawak": "TVS",
+            "TV Sarawak (TVS)": "TVS",
+            "TV Sarawak+ (TVS+)": "TVS+",
+            "146 Okey HD": "TV OKEY",
+            "TV Okey (RTMKLIK)": "TV OKEY",
+            "603 TUTOR TV SMK": "Astro Tutor TV",
+            "Astro Golf Plus": "Astro Golf+",
+            "Astro Sports Plus/Tennis 2 (L/E) (A)": "Astro Tennis 2",
+            "Astro Premier League": "Astro Premier League 1",
+            "Astro Arena Bola": "Astro Arena Bola 1",
+            "Oh My Ceria!": "Oh My Ceria!",
+        }
+        for original, expected in cases.items():
+            with self.subTest(original=original):
+                self.assertEqual(al.canonical_malaysia_name(original), expected)
+
     def test_ip11_rtm_numbered_feeds_use_canonical_names(self):
         ip11 = self._write("ip11.m3u", "#EXTM3U\n"
             + self._entry(" MALAYSIA", "101 TV1 HD", "http://x/tv1.mpd")
