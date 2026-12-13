@@ -198,11 +198,11 @@ class EventSubTest(unittest.TestCase):
 class PlaylistParserTest(unittest.TestCase):
     def test_wrapped_user_agent_does_not_become_stream_url(self):
         raw = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 group-title="KIDS",ASTRO CERIA\\n'
-            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 Chrome/\\n"
-            "134.0 Mobile Safari/537.36\\n"
-            "https://example.test/live.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 group-title="KIDS",ASTRO CERIA\n'
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 Chrome/\n"
+            "134.0 Mobile Safari/537.36\n"
+            "https://example.test/live.m3u8\n"
         )
         _, entries = al.parse_m3u(raw)
         self.assertEqual(len(entries), 1)
@@ -214,10 +214,10 @@ class PlaylistParserTest(unittest.TestCase):
 
     def test_non_url_data_is_not_accepted_as_stream_url(self):
         raw = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 group-title="KIDS",Broken Channel\\n'
-            "not-a-stream-url\\n"
-            "https://example.test/valid.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 group-title="KIDS",Broken Channel\n'
+            "not-a-stream-url\n"
+            "https://example.test/valid.m3u8\n"
         )
         _, entries = al.parse_m3u(raw)
         self.assertEqual(len(entries), 1)
