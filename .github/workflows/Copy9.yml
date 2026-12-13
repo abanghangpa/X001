@@ -2,7 +2,7 @@ name: Copy Dropbeaterz TV and exclude existing MYTV records
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "21,51 * * * *"   # every 30 min, off :00/:30 (GitHub drops many runs at busy times)
   workflow_dispatch:
   push:
     paths:
