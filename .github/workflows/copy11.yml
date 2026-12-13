@@ -1,4 +1,4 @@
-name: Sync Jstore7 playlist (ip11)
+name: Sync source from target
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "scripts/normalise_jstore7.py"
+      - "scripts/normalise_source.py"
       - ".github/workflows/copy11.yml"
 
 permissions:
@@ -36,14 +36,14 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/in"
           curl --fail --silent --show-error --location --retry 3 \
-            "$SOURCE_URL" --output "$RUNNER_TEMP/in/jstore7.m3u"
-          test -s "$RUNNER_TEMP/in/jstore7.m3u"
+            "$SOURCE_URL" --output "$RUNNER_TEMP/in/source.m3u"
+          test -s "$RUNNER_TEMP/in/source.m3u"
 
-      - name: Normalize into ip11.m3u
+      - name: Normalize source into ip11.m3u
         run: |
           set -euo pipefail
-          python3 -I scripts/normalise_jstore7.py \
-            --in "$RUNNER_TEMP/in/jstore7.m3u" \
+          python3 -I scripts/normalise_source.py \
+            --in "$RUNNER_TEMP/in/source.m3u" \
             --out "$OUTPUT_FILE"
 
       - name: Validate converted playlist and DRM placeholders
@@ -54,7 +54,7 @@ jobs:
           import re
           from pathlib import Path
 
-          config = ast.parse(Path("scripts/normalise_jstore7.py").read_text(encoding="utf-8"))
+          config = ast.parse(Path("scripts/normalise_source.py").read_text(encoding="utf-8"))
           redact_drm = next(
               ast.literal_eval(node.value)
               for node in config.body
@@ -119,7 +119,7 @@ jobs:
           fi
 
           git add -- "$OUTPUT_FILE"
-          git commit -m "Sync Jstore7 playlist (ip11)"
+          git commit -m "Sync source from target"
 
           # Another workflow may update main while this job is running.
           # Rebase onto the latest branch and retry the push instead of failing
