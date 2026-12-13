@@ -89,9 +89,19 @@ def parse_m3u(text):
         elif line.startswith("#") or tag.match(line):
             if cur_inf is not None:
                 opts.append(line if line.startswith("#") else "#" + line)
-        elif cur_inf is not None:
+        elif cur_inf is not None and re.match(r"^https?://", line, re.IGNORECASE):
+            # Only a real HTTP(S) URL can finish an entry. Some source lists wrap
+            # long User-Agent values onto a bare continuation line; the old parser
+            # treated that continuation as the stream URL and discarded the real URL.
             entries.append({"extinf": cur_inf, "opts": opts, "url": line})
             cur_inf, opts = None, []
+        elif cur_inf is not None:
+            # Preserve wrapped User-Agent values, and retain any other unexpected
+            # bare data as a comment rather than misclassifying it as a stream URL.
+            if opts and opts[-1].lower().startswith("#extvlcopt:http-user-agent="):
+                opts[-1] += line
+            else:
+                opts.append("# SOURCE-ANOMALY-DATA: " + line)
     return header, entries
 
 
