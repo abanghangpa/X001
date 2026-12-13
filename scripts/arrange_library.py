@@ -510,6 +510,12 @@ MALAYSIA_CHANNEL_ALIASES = {
     "astro golf+ (l/e)": "Astro Golf+",
     "astro badminton": "Astro Badminton",
     "astro fam time": "Astro Fam Time",
+    "806 sukan+ hd": "Sukan+",
+    "sukan+": "Sukan+",
+    "sukan+ hd": "Sukan+",
+    "women sport": "Women Sport",
+    "cricbuzz plus (l/e)": "Cricbuzz Plus",
+    "premier sports rugby": "Premier Sports Rugby",
     "astro showtime": "Astro Showtime",
     "astro sports uhd": "Astro Sports UHD",
     "berita rtm": "Berita RTM",
@@ -542,6 +548,8 @@ MYTV_RTM_SPECIAL_NAMES = {
 # "HD" or "(Not 24H)".
 IP11_LINEUP_NAMES = {
     "anniversary 30": "Astro 30",
+    "fam time": "Astro Fam Time",
+    "showcase movies": "Astro Showcase",
     "ria": "Astro Ria",
     "prima": "Astro Prima",
     "citra": "Astro Citra",
@@ -864,8 +872,8 @@ def main():
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             # A known Malaysian channel from a Malaysian list belongs in the Malaysia
             # folder even when its source group is SPORTS, NEWS, HOT CHANNEL, ...
-            # Hand placements win; the Premier League 5 and host quarantine rules
-            # below still move rows to Other.
+            # Hand placements win; the host quarantine rule below still moves
+            # unverified streams to Other.
             if not placed and source in MALAYSIA_SOURCES:
                 home = canonical_malaysia_name(name)
                 malaysia_top, _ = shown_folder(layout, "Malaysia TV", "")
@@ -877,11 +885,6 @@ def main():
             if "/linear/5118/" in url:
                 name = "Astro Badminton 2"
                 top, sub = "Malaysia", ""
-            # Astro Premier League 5 entries from ip9/ip10 are intentionally
-            # kept in the single miscellaneous folder, regardless of endpoint.
-            if (re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE) or
-                    name == "Astro Premier League 5"):
-                top, sub = "Other", ""
             # ip10's bare Astro service numbers ("Astro 5101") name no channel yet.
             # Keep them visible under Other until each is identified.
             if source == "ip10.m3u" and re.fullmatch(r"Astro 5\d{3}", name, re.IGNORECASE):
