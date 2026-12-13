@@ -368,6 +368,11 @@ class MainIntegrationTest(unittest.TestCase):
             "Astro Premier League": "Astro Premier League 1",
             "Astro Arena Bola": "Astro Arena Bola 1",
             "Oh My Ceria!": "Oh My Ceria!",
+            "Astro 30 Feed 2": "Astro 30",
+            "beIN SPORTS": "beIN SPORTS 1",
+            "beIN SPORTS 1 (Malaysia Feed 3)": "beIN SPORTS 1",
+            "beIN SPORTS 2 (Malaysia Feed 1)": "beIN SPORTS 2",
+            "Berita RTM/RTM World (ASTRO)": "Berita RTM",
         }
         for original, expected in cases.items():
             with self.subTest(original=original):
@@ -400,6 +405,25 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn('group-title="Sports · General" x-src="ip10.m3u",beIN SPORTS 3 AU', text)
         self.assertNotIn("youtube.com/watch", text)
         self.assertNotIn("notice.m3u8", text)
+
+    def test_brunei_rtb_channels_leave_malaysia(self):
+        playlist = self._write("ip11.m3u", "#EXTM3U\n"
+            + self._entry(" MALAYSIA", "337 RTB Sukmaindera", "https://brunei.test/sukma.m3u8")
+            + self._entry(" MALAYSIA", "338 RTB Aneka", "https://brunei.test/aneka.m3u8"))
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        layout = os.path.join(REPO, "scripts", "arrange_layout.csv")
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", layout,
+                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", playlist]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+        text = open(out, encoding="utf-8").read()
+        self.assertIn('group-title="Singapore & Brunei"', text)
+        self.assertIn(",337 RTB Sukmaindera\\n", text)
+        self.assertIn(",338 RTB Aneka\\n", text)
 
     def test_ip11_rtm_numbered_feeds_use_canonical_names(self):
         ip11 = self._write("ip11.m3u", "#EXTM3U\n"
