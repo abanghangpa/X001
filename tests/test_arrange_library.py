@@ -29,8 +29,8 @@ class RulesTest(unittest.TestCase):
     def setUpClass(cls):
         cls.rules = al.load_rules(MAP)
 
-    def map(self, source, group):
-        return al.map_group(self.rules, source, group)
+    def map(self, source, group, name=""):
+        return al.map_group(self.rules, source, group, name)
 
     def test_radio_beats_country(self):
         # 'MALAYSIA AUDIO🇲🇾' must not fall into the Malaysia folder
@@ -60,6 +60,12 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(self.map("ip3.m3u", "UEFA Champions League"), "Events")
         self.assertEqual(self.map("ip4.m3u", "SOCCER RS"), "Events")
         self.assertEqual(self.map("ip6.m3u", "NCAA Men"), "Events")
+
+    def test_malaysian_sports_channels_stay_in_malaysia(self):
+        self.assertEqual(self.map("MYTV.m3u", "SPORTS", "Astro Arena"), "Malaysia TV")
+        self.assertEqual(self.map("MYTV.m3u", "SPORTS", "BEIN SPORTS 3"), "Malaysia TV")
+        self.assertEqual(self.map("MYTV.m3u", "SPORTS", "Unifi Sports"), "Malaysia TV")
+        self.assertEqual(self.map("ip11.m3u", "SPORTS", "Astro Premier League 3"), "Malaysia TV")
 
     def test_unknown_group_falls_through(self):
         self.assertIsNone(self.map("MYTV.m3u", "Something Else"))
