@@ -233,12 +233,16 @@ def main():
         if comp_groups:
             other_groups = [g for g in event_groups
                             if g not in comp_groups and g != generic_football]
-            # Keep all other event categories in their existing order, then
-            # classified football competitions, then generic Football, then Unclassified.
-            before = [g for g in other_groups if g != "Events · Unclassified"]
+            # Keep the existing non-football category order. Place the generic
+            # Football catch-all immediately after Other Sports, then list the
+            # competition-specific Football folders, with Unclassified last.
+            before = [g for g in other_groups
+                      if g not in ("Events · Other Sports", "Events · Unclassified")]
+            other_sports = (["Events · Other Sports"]
+                            if "Events · Other Sports" in event_groups else [])
             after = (["Events · Unclassified"]
                      if "Events · Unclassified" in event_groups else [])
-            ordered = before + comp_groups + [generic_football] + after
+            ordered = before + other_sports + [generic_football] + comp_groups + after
             rank = {g: i for i, g in enumerate(ordered)}
             event_positions = []
             event_entries = []
