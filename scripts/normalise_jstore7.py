@@ -202,21 +202,23 @@ def isolate_missing(lines, repairs):
 # ==========================================
 
 def validate_drm(lines):
+    # When redaction is disabled, original DRM values are intentionally retained.
     if not REDACT_DRM:
         return
 
+    # Validate each licence field independently so one placeholder cannot
+    # accidentally mask another unredacted field on the same line.
+    field_pattern = re.compile(
+        r"(?i)license[_-](?:key|type)\s*[=:]\s*(.*)$"
+    )
+
     for line in lines:
-        if re.search(
-            r"(?i)license[_-](?:type|key)\s*[=:]",
-            line
-        ):
-            if not re.search(
-                r"(?i)license[_-](?:type|key)\s*[=:]\s*PLACEHOLDER",
-                line
-            ):
-                raise SystemExit(
-                    "Unredacted DRM licence value detected."
-                )
+        match = field_pattern.search(line)
+
+        if match and match.group(1).strip() != "PLACEHOLDER":
+            raise SystemExit(
+                "Unredacted DRM licence value detected."
+            )
 
 
 # ==========================================
