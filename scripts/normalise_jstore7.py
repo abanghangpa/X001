@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 """
 Normalise Jstore7 M3U syntax, preserve source data,
@@ -352,4 +351,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
