@@ -74,8 +74,8 @@ def main():
         end=heads[p+1] if p+1<len(heads) else len(lines)
         if not any(re.match(r"^https?://",x.strip(),re.I) for x in lines[start+1:end]): raise SystemExit(f"Channel at line {start+2} has no URL.")
     lic=[x for x in lines if re.search(r"license[_-](?:type|key)\s*[=:]",x,re.I)]
-    if any(re.search(r"license[_-]key\\s*[=:](?!PLACEHOLDER)", x, re.I) for x in lic): raise SystemExit("Unredacted DRM licence key.")
-    if REDACT_DRM and any(re.search(r"license[_-]type\\s*[=:](?!PLACEHOLDER)", x, re.I) for x in lic): raise SystemExit("Unredacted DRM licence type.")
+    if any(re.search(r"license[_-]key\s*[=:](?!PLACEHOLDER)", x, re.I) for x in lic): raise SystemExit("Unredacted DRM licence key.")
+    if REDACT_DRM and any(re.search(r"license[_-]type\s*[=:](?!PLACEHOLDER)", x, re.I) for x in lic): raise SystemExit("Unredacted DRM licence type.")
     target.parent.mkdir(parents=True,exist_ok=True); fd,tmp=tempfile.mkstemp(dir=str(target.parent),suffix=".tmp")
     try:
         with os.fdopen(fd,"w",encoding="utf-8",newline="\n") as f: f.write("\n".join([header]+lines)+"\n")
