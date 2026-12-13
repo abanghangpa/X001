@@ -337,9 +337,9 @@ class MainIntegrationTest(unittest.TestCase):
         # every row names the list it came from
         self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
         self.assertEqual(text.count(' x-src="'), text.count("#EXTINF"))
-        # same link under another name stays, for the app to fold (favourites kept per name)
-        self.assertIn(",TV1 (Malaysia) (1080p)\n", text)
-        self.assertEqual(text.count("http://x/tv1.m3u8"), 2)
+        # confirmed TV1 aliases share one identity; identical URL + canonical name is deduplicated
+        self.assertNotIn(",TV1 (Malaysia) (1080p)\\n", text)
+        self.assertEqual(text.count("http://x/tv1.m3u8"), 1)
         # watermark row dropped, its URL gone
         self.assertNotIn("Brought to you by", text)
         self.assertNotIn("http://x/ad.m3u8", text)
