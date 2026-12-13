@@ -493,7 +493,11 @@ class LineupTest(unittest.TestCase):
             ("ip9.m3u", "Sports", "beIN SPORTS 1 (Malaysia Feed 1)"): "beIN SPORTS 1",
             ("ip9.m3u", "Malaysia", "Berita RTM/RTM World (RTMKLIK)"): "Berita RTM",
             ("ip10.m3u", "Astro", "109 Astro Ria Feed 3"): "Astro Ria",
-            ("ip10.m3u", "Sports", "807 Astro Premier League (Backup)"): "Astro Premier League",
+            # slot 807 is a pop-up channel (Astro service 5118), not the main Premier League (601)
+            ("ip10.m3u", "Sports", "807 Astro Premier League (Backup)"): "Astro Premier League 807",
+            ("ip9.m3u", "Sports", "Astro Premier League 807 (L/E)"): "Astro Premier League 807",
+            ("ip9.m3u", "Sports", "Astro Premier League (A)"): "Astro Premier League",
+            ("ip10.m3u", "Sports", "811 Astro Premier League Feed 3"): "Astro Premier League",
             ("MYTV.m3u", "RTM SPECIAL", "FITRAH"): "RTM Fitrah",
             ("MYTV.m3u", "RTM SPECIAL", "AURA"): "RTM Aura",
             ("MYTV.m3u", "MALAYSIA🇲🇾", "RTM WORLD"): "Berita RTM",
