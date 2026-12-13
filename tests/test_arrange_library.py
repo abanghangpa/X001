@@ -422,8 +422,8 @@ class MainIntegrationTest(unittest.TestCase):
             sys.argv = old
         text = open(out, encoding="utf-8").read()
         self.assertIn('group-title="Singapore & Brunei"', text)
-        self.assertIn(",337 RTB Sukmaindera\\n", text)
-        self.assertIn(",338 RTB Aneka\\n", text)
+        self.assertIn(",337 RTB Sukmaindera\n", text)
+        self.assertIn(",338 RTB Aneka\n", text)
 
     def test_ip11_rtm_numbered_feeds_use_canonical_names(self):
         ip11 = self._write("ip11.m3u", "#EXTM3U\n"
