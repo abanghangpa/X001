@@ -486,6 +486,17 @@ MALAYSIA_CHANNEL_ALIASES = {
     "astro premier league 2": "Astro Premier League 2",
     "astro premier league 3": "Astro Premier League 3",
     "astro premier league 4": "Astro Premier League 4",
+    "astro 30": "Astro 30",
+    "astro 30 feed 2": "Astro 30",
+    "bein sports": "beIN SPORTS 1",
+    "bein sports 1 (malaysia feed 1)": "beIN SPORTS 1",
+    "bein sports 1 (malaysia feed 3)": "beIN SPORTS 1",
+    "bein sports 2": "beIN SPORTS 2",
+    "bein sports 2 (malaysia feed 1)": "beIN SPORTS 2",
+    "bein sports 2 (malaysia feed 3)": "beIN SPORTS 2",
+    "bein sports 4 (malaysia feed) (l/e)": "beIN SPORTS 4",
+    "bein sports 5 (malaysia feed) (l/e)": "beIN SPORTS 5",
+    "berita rtm/rtm world (astro)": "Berita RTM",
     "astro arena bola": "Astro Arena Bola 1",
     "astro arena bola 2": "Astro Arena Bola 2",
     # Other confirmed label variants
@@ -736,6 +747,10 @@ def main():
             # This feed is explicitly identified as Australian, not Malaysian.
             if name.casefold() == "bein sports 3 au":
                 top, sub = shown_folder(layout, "Sports", "")
+            # RTB is Brunei's broadcaster; keep these services in a distinct
+            # Singapore & Brunei folder instead of the Malaysia collection.
+            if name.casefold() in {"337 rtb sukmaindera", "338 rtb aneka", "rtb sukmaindera", "rtb aneka"}:
+                top, sub = "Singapore & Brunei", ""
             # ip10 labels this third feed as Astro Premier League, but its stream
             # endpoint is a Now Sports Hong Kong feed. Classify by both source label
             # and host so it cannot inherit Astro's Malaysia channel identity.
