@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 import importlib.util
+import io
+import contextlib
 import os
+import sys
+import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "scripts", "filter_football_window.py")
@@ -75,6 +79,92 @@ class FootballWindowHelpersTest(unittest.TestCase):
         hint = kickoff.date()
         self.assertIsNotNone(fw.match_fixture(("manchestercity", "chelsea"), [candidate], hint))
         self.assertIsNone(fw.match_fixture(("manchestercity", "arsenal"), [candidate], hint))
+
+
+def _fx(home, away, kickoff):
+    return fw.fixture(home, away, kickoff, "test")
+
+
+class LabelTimesAndNamesTest(unittest.TestCase):
+    """Cases from the 13 Dec 2026 run that were kept because nothing matched them."""
+
+    def test_footonsat_time_is_vietnam_time(self):
+        name = "Lazio vs Roma | AL | TRING SPORT 1 FHD (13/12 18:30)"
+        kickoff = fw.label_kickoff(fw.event_date(name), fw.event_time_hint(name))
+        self.assertEqual(kickoff, datetime(2026, 12, 13, 11, 30, tzinfo=timezone.utc))  # ESPN's kickoff
+
+    def test_ip4_round_bracket_est_time(self):
+        name = "Lazio vs Roma - Dec 13 (6:30 AM EST) EST"
+        self.assertEqual(fw.event_teams(name), ("lazio", "roma"))
+        kickoff = fw.label_kickoff(fw.event_date(name), fw.event_time_hint(name))
+        self.assertEqual(kickoff, datetime(2026, 12, 13, 11, 30, tzinfo=timezone.utc))
+
+    def test_short_and_spanish_names_match_the_fixture_feeds(self):
+        cases = [
+            ("Lazio vs Roma (13/12 18:30)", "Lazio", "AS Roma", "2026-12-13T11:30:00Z"),
+            ("Inter Milan vs Torino (13/12 21:00)", "Internazionale", "Torino", "2026-12-13T14:00:00Z"),
+            ("Hoffenheim vs Bayern Munich (13/12 23:30)", "TSG Hoffenheim", "Bayern Munich", "2026-12-13T16:30:00Z"),
+            ("Rennes vs Monaco (13/12 23:15)", "Stade Rennais", "AS Monaco", "2026-12-13T16:15:00Z"),
+            ("Deportivo A Coruña vs Athletic Bilbao (13/12 22:15)", "Deportivo", "Athletic Club", "2026-12-13T15:15:00Z"),
+            ("Le Havre vs Le Mans (13/12 02:45)", "Le Havre AC", "Le Mans", "2026-12-12T19:45:00Z"),
+            ("Inter de Milán vs Torino", "Internazionale", "Torino", "2026-12-13T14:00:00Z"),
+            ("[2. Bundesliga] Greuther Fürth vs Wolfsburgo", "Greuther Furth", "VfL Wolfsburg", "2026-12-13T12:00:00Z"),
+        ]
+        for label, home, away, when in cases:
+            with self.subTest(label=label):
+                hit = fw.match_fixture(fw.event_teams(label), [_fx(home, away, when)],
+                                       fw.event_date(label), fw.event_time_hint(label))
+                self.assertIsNotNone(hit)
+
+    def test_containment_does_not_match_a_different_club(self):
+        hit = fw.match_fixture(fw.event_teams("Lazio vs Roma"), [_fx("Lazio", "Romania U21", "2026-12-13T11:30:00Z")])
+        self.assertIsNone(hit)
+
+
+class WindowTest(unittest.TestCase):
+    def _run(self, playlist, now):
+        old_now, old_argv = fw.NOW, sys.argv
+        fw.NOW = now
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "TV.m3u")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(playlist)
+            sys.argv = ["filter", path]
+            fw.PLAYLIST = path
+            empty = lambda *a, **k: []
+            saved = (fw.espn_fixtures, fw.openligadb_fixtures, fw.openfootball_fixtures)
+            fw.espn_fixtures = fw.openligadb_fixtures = fw.openfootball_fixtures = empty
+            try:
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    fw.main()
+            finally:
+                fw.espn_fixtures, fw.openligadb_fixtures, fw.openfootball_fixtures = saved
+                fw.NOW, sys.argv = old_now, old_argv
+            with open(path, encoding="utf-8") as f:
+                return f.read()
+
+    def test_label_time_sets_the_window_in_every_football_folder(self):
+        rows = (
+            '#EXTINF:-1 group-title="Events · Football",Lazio vs Roma | X (13/12 18:30)\nhttp://x/1\n'
+            '#EXTINF:-1 group-title="Events · Football - Bundesliga",Mainz vs Freiburg - Dec 13 (9:30 AM EST) EST\nhttp://x/2\n'
+            '#EXTINF:-1 group-title="Events · Football",Mystery FC vs Nobody\nhttp://x/3\n'
+            '#EXTINF:-1 group-title="Sports · General",Some Channel (13/12 01:00)\nhttp://x/4\n')
+        kickoff = datetime(2026, 12, 13, 11, 30, tzinfo=timezone.utc)   # Lazio vs Roma
+        # 1 hour before kickoff: shown
+        self.assertIn("http://x/1", self._run("#EXTM3U\n" + rows, kickoff - timedelta(minutes=59)))
+        # up to 3 hours after kickoff: shown; then gone
+        self.assertIn("http://x/1", self._run("#EXTM3U\n" + rows, kickoff + timedelta(hours=2, minutes=59)))
+        late = self._run("#EXTM3U\n" + rows, kickoff + timedelta(hours=3, minutes=1))
+        self.assertNotIn("http://x/1", late)
+        # the competition folder is filtered too (Mainz 14:30 UTC: shown at 13:41)
+        self.assertIn("http://x/2", late)
+        self.assertNotIn("http://x/2", self._run("#EXTM3U\n" + rows, kickoff + timedelta(hours=7)))
+        # no fixture and no time: kept; other folders untouched
+        self.assertIn("http://x/3", late)
+        self.assertIn("http://x/4", late)
+        # 2 hours before kickoff: not yet
+        self.assertNotIn("http://x/1", self._run("#EXTM3U\n" + rows, kickoff - timedelta(hours=2)))
+
 
 if __name__ == "__main__":
     unittest.main()

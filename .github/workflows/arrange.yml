@@ -59,6 +59,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 50   # enough to find a hand edit of TV.m3u and the version before it
 
+      # API-Football's free plan allows 100 requests a day and this runs every few minutes:
+      # filter_football_window.py keeps its answers here for 2 hours between runs.
+      - name: Restore cached fixture answers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/x001-fixtures
+          key: fixtures-${{ github.run_id }}
+          restore-keys: fixtures-
+
       - name: Arrange every list into TV.m3u and push if changed
         # If someone arranged TV.m3u by hand since the last rebuild, first learn that
         # arrangement (folder order, merged folders, channels moved or removed) into
@@ -101,10 +110,12 @@ jobs:
               --out TV.m3u \
               "${inputs[@]}"
 
-            # Filter only Events · Football using external kickoff verification.
+            # Keep football events from 1 hour before kickoff to 3 hours after (every
+            # Events · Football folder), by external fixtures or the label's own time.
             # No-key sources run first; API keys are fallbacks for unresolved fixtures.
             APIFOOTBALL_KEY="${{ secrets.APIFOOTBALL_KEY }}" \
             FOOTBALLDATA_KEY="${{ secrets.FOOTBALLDATA_KEY }}" \
+            FIXTURE_CACHE="$HOME/.cache/x001-fixtures" \
               python3 -I scripts/filter_football_window.py TV.m3u
 
             # Fold alternate feeds for the same event under one stable event identity.
