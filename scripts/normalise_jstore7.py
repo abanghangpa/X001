@@ -4,6 +4,9 @@ import argparse, os, re, tempfile
 from pathlib import Path
 MIN_CHANNELS=20
 MIN_KEEP_RATIO=0.50
+# True: replace DRM licence type and key values with PLACEHOLDER.
+# False: retain non-secret licence type metadata, but ALWAYS redact licence keys.
+REDACT_DRM = True
 def normalise_lines(lines):
     out=[]; repairs={"prefix":0,"joined":0,"group_logo_headers_completed":0,"orphan_headers":0,"missing_url_channels":0}
     logo=None; meta=[]
@@ -38,7 +41,11 @@ def normalise_lines(lines):
     flush()
     return out,repairs
 def redact(line):
-    return re.sub(r"(?i)(license[_-](?:type|key)\s*[=:]).*$",r"\1PLACEHOLDER",line)
+    # Decryption keys are always sensitive and are never copied into output.
+    line = re.sub(r"(?i)(license[_-]key\s*[=:]).*$", r"\1PLACEHOLDER", line)
+    if REDACT_DRM:
+        line = re.sub(r"(?i)(license[_-]type\s*[=:]).*$", r"\1PLACEHOLDER", line)
+    return line
 def isolate_missing(lines,repairs):
     heads=[i for i,x in enumerate(lines) if x.startswith("#EXTINF:")]; out=list(lines); bad=[]
     for p,start in enumerate(heads):
@@ -67,7 +74,8 @@ def main():
         end=heads[p+1] if p+1<len(heads) else len(lines)
         if not any(re.match(r"^https?://",x.strip(),re.I) for x in lines[start+1:end]): raise SystemExit(f"Channel at line {start+2} has no URL.")
     lic=[x for x in lines if re.search(r"license[_-](?:type|key)\s*[=:]",x,re.I)]
-    if any(not re.search(r"[=:]PLACEHOLDER$",x,re.I) for x in lic): raise SystemExit("Unredacted DRM value.")
+    if any(re.search(r"license[_-]key\\s*[=:](?!PLACEHOLDER)", x, re.I) for x in lic): raise SystemExit("Unredacted DRM licence key.")
+    if REDACT_DRM and any(re.search(r"license[_-]type\\s*[=:](?!PLACEHOLDER)", x, re.I) for x in lic): raise SystemExit("Unredacted DRM licence type.")
     target.parent.mkdir(parents=True,exist_ok=True); fd,tmp=tempfile.mkstemp(dir=str(target.parent),suffix=".tmp")
     try:
         with os.fdopen(fd,"w",encoding="utf-8",newline="\n") as f: f.write("\n".join([header]+lines)+"\n")
