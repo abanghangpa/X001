@@ -273,7 +273,8 @@ def event_date(name):
     # This is only a date hint; external kickoff timestamps remain authoritative.
     patterns = [
         r"\((\d{1,2})/(\d{1,2})\s+\d{1,2}:\d{2}\)",
-        r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})\b",
+        # a whole month name only: "Augsburg 1" is a team, not August 1
+        r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b\.?\s+(\d{1,2})\b",
     ]
     day = month = None
     m = re.search(patterns[0], name, re.I)
@@ -337,7 +338,7 @@ def event_teams(name):
     head = name.split("|", 1)[0].strip()
     head = re.sub(r"^\[[^]]+\]\s*", "", head)
     head = re.sub(r"\s*\[[0-9]{1,2}:[0-9]{2}\s*(?:AM|PM)?\s*(?:ET|EST|EDT|UTC|GMT)\]\s*$", "", head, flags=re.I)
-    head = re.sub(r"\s*[-–—]\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}.*$", "", head, flags=re.I)
+    head = re.sub(r"\s*[-–—]\s*(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b\.?\s+\d{1,2}.*$", "", head, flags=re.I)
     head = re.sub(r"\s*\([^)]*\)\s*(?:E[SD]?T)?\s*$", "", head).strip()
     head = re.sub(r"\s+\d+\s*$", "", head).strip()
     m = re.split(r"\s+(?:vs?\.?|v)\s+", head, maxsplit=1, flags=re.I)

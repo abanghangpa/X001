@@ -116,6 +116,15 @@ class LabelTimesAndNamesTest(unittest.TestCase):
                                        fw.event_date(label), fw.event_time_hint(label))
                 self.assertIsNotNone(hit)
 
+    def test_team_names_are_not_read_as_dates(self):
+        # "Augsburg 1" was read as 1 August, which hid last night's fixture
+        name = "[Bundesliga] Borussia Dortmund vs Augsburg 1 (STRM85X)"
+        self.assertIsNone(fw.event_date(name))
+        self.assertIsNotNone(fw.match_fixture(fw.event_teams(name),
+                             [_fx("Borussia Dortmund", "FC Augsburg", "2026-12-12T14:30:00Z")]))
+        self.assertEqual(fw.event_date("Liverpool vs Leeds United - December 12").day, 12)
+        self.assertEqual(fw.event_teams("Team A vs Team B - Sept 3"), ("teama", "teamb"))
+
     def test_containment_does_not_match_a_different_club(self):
         hit = fw.match_fixture(fw.event_teams("Lazio vs Roma"), [_fx("Lazio", "Romania U21", "2026-12-13T11:30:00Z")])
         self.assertIsNone(hit)
