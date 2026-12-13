@@ -317,7 +317,6 @@ class MainIntegrationTest(unittest.TestCase):
         # one home per row, in sidebar order
         self.assertEqual(groups, [
             "Malaysia TV",                 # TV1 (one row: the repeat with the best metadata)
-            "Malaysia TV",                 # TV1 (Malaysia) (1080p): same link, other name, kept
             "News",                        # ABC News Live: a news name leaves International
             "Events · Basketball",         # NBA RS
             "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
@@ -338,9 +337,9 @@ class MainIntegrationTest(unittest.TestCase):
         # every row names the list it came from
         self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
         self.assertEqual(text.count(' x-src="'), text.count("#EXTINF"))
-        # same link under another name stays, for the app to fold (favourites kept per name)
-        self.assertIn(",TV1 (Malaysia) (1080p)\n", text)
-        self.assertEqual(text.count("http://x/tv1.m3u8"), 2)
+        # confirmed TV1 aliases share one identity; identical URL + canonical name is deduplicated
+        self.assertNotIn(",TV1 (Malaysia) (1080p)\\n", text)
+        self.assertEqual(text.count("http://x/tv1.m3u8"), 1)
         # watermark row dropped, its URL gone
         self.assertNotIn("Brought to you by", text)
         self.assertNotIn("http://x/ad.m3u8", text)
@@ -365,8 +364,19 @@ class MainIntegrationTest(unittest.TestCase):
             "603 TUTOR TV SMK": "Astro Tutor TV",
             "Astro Golf Plus": "Astro Golf+",
             "Astro Sports Plus/Tennis 2 (L/E) (A)": "Astro Tennis 2",
-            "Astro Premier League": "Astro Premier League 1",
-            "Astro Arena Bola": "Astro Arena Bola 1",
+            "Astro Premier League": "Astro Premier League",
+            "Astro Premier League 1": "Astro Premier League",
+            "Astro Arena Bola": "Astro Arena Bola",
+            "Astro Arena Bola 1": "Astro Arena Bola",
+            "106 Astro Oasis": "Astro Oasis",
+            "113 TV6": "TV6",
+            "ASTRO GOLF": "Astro Golf",
+            "Astro Golf+ (L/E)": "Astro Golf+",
+            "Astro Arena Bola 3 (L/E)": "Astro Arena Bola 3",
+            "Astro Arena Bola 4 (L/E)": "Astro Arena Bola 4",
+            "ASTRO FAM TIME": "Astro Fam Time",
+            "ASTRO SHOWTIME": "Astro Showtime",
+            "ASTRO SPORTS UHD": "Astro Sports UHD",
             "Oh My Ceria!": "Oh My Ceria!",
             "Astro 30 Feed 2": "Astro 30",
             "beIN SPORTS": "beIN SPORTS 1",

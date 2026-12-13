@@ -472,6 +472,8 @@ MALAYSIA_CHANNEL_ALIASES = {
     "astro awani hd": "Astro Awani",
     "603 tutor tv smk": "Astro Tutor TV",
     "astro oasis hd": "Astro Oasis",
+    "106 astro oasis": "Astro Oasis",
+    "113 tv6": "TV6",
     # Astro sports and entertainment variants
     "astro grandstand (a)": "Astro Grandstand",
     "astro grandstand (c)": "Astro Grandstand",
@@ -482,7 +484,8 @@ MALAYSIA_CHANNEL_ALIASES = {
     "astro sports plus 2": "Astro Sports Plus 2",
     "astro sports plus/tennis 2 (l/e) (a)": "Astro Tennis 2",
     "astro sports plus/tennis 2 (l/e) (b)": "Astro Tennis 2",
-    "astro premier league": "Astro Premier League 1",
+    "astro premier league": "Astro Premier League",
+    "astro premier league 1": "Astro Premier League",
     "astro premier league 2": "Astro Premier League 2",
     "astro premier league 3": "Astro Premier League 3",
     "astro premier league 4": "Astro Premier League 4",
@@ -497,8 +500,18 @@ MALAYSIA_CHANNEL_ALIASES = {
     "bein sports 4 (malaysia feed) (l/e)": "beIN SPORTS 4",
     "bein sports 5 (malaysia feed) (l/e)": "beIN SPORTS 5",
     "berita rtm/rtm world (astro)": "Berita RTM",
-    "astro arena bola": "Astro Arena Bola 1",
+    "astro arena bola": "Astro Arena Bola",
+    "astro arena bola 1": "Astro Arena Bola",
     "astro arena bola 2": "Astro Arena Bola 2",
+    "astro arena bola 3 (l/e)": "Astro Arena Bola 3",
+    "astro arena bola 4 (l/e)": "Astro Arena Bola 4",
+    "astro golf": "Astro Golf",
+    "astro golf+ (l/e)": "Astro Golf+",
+    "astro badminton": "Astro Badminton",
+    "astro fam time": "Astro Fam Time",
+    "astro showtime": "Astro Showtime",
+    "astro sports uhd": "Astro Sports UHD",
+    "berita rtm": "Berita RTM",
     # Other confirmed label variants
     "bernama": "Bernama TV",
     "filem mantap": "Filem Mantap",
@@ -644,6 +657,9 @@ def main():
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
+            # Apply exact, verified Malaysian aliases before folder matching so
+            # numbered and differently capitalised source labels resolve identically.
+            name = canonical_malaysia_name(name)
             # ip11's numbered RTM entries are alternate feeds of the canonical
             # Malaysian public channels. Keep A/B as separate URLs, but give
             # both TV2 feeds the same display identity so the player can fold them.
