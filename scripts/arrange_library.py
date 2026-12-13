@@ -748,7 +748,8 @@ def main():
                 if not sub and top in layout:
                     top, sub = tuple(layout[top].split(" · ", 1)) if " · " in layout[top] else (layout[top], "")
             # This feed is explicitly identified as Australian, not Malaysian.
-            if name.casefold() == "bein sports 3 au":
+            regional_channel_name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
+            if regional_channel_name.casefold() == "bein sports 3 au":
                 top, sub = shown_folder(layout, "Sports", "")
             # RTB is Brunei's broadcaster; keep these services in a distinct
             # Singapore & Brunei folder instead of the Malaysia collection.
