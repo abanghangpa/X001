@@ -395,7 +395,7 @@ class MainIntegrationTest(unittest.TestCase):
             sys.argv = old
 
         text = open(out, encoding="utf-8").read()
-        self.assertIn(",Astro Event CH1\\n", text)
+        self.assertIn(",Astro Event CH1\n", text)
         self.assertIn('group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)', text)
         self.assertIn('group-title="Sports · General" x-src="ip10.m3u",beIN SPORTS 3 AU', text)
         self.assertNotIn("youtube.com/watch", text)
