@@ -14,7 +14,7 @@ on:
       - "Sync Pluto TV US (ip8)"
       - "Copy Dropbeaterz TV and exclude existing MYTV records"   # Copy9 (ip9)
       - "Copy target and exclude existing MYTV records"           # Copy10 (ip10)
-      - "Sync Jstore7 playlist (ip11)"
+      - "Sync source from target"
     types: [completed]
   schedule:
     - cron: "*/30 * * * *"
