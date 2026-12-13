@@ -711,7 +711,14 @@ def main():
             stream_url = url.split("|", 1)[0].strip()
             host_match = re.match(r"^https?://([^/:?#]+)", stream_url, re.IGNORECASE)
             stream_host = host_match.group(1).lower() if host_match else ""
-            if (stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"} and
+            # An Astro channel's link on such a host still joins that channel, as one of its
+            # links; only the Astro First (PPV) feeds and other channels are quarantined.
+            quarantined_astro = LINEUP.channel(name) if name.startswith("Astro ") else None
+            if (quarantined_astro and stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"}
+                    and top != "Other"):
+                name = quarantined_astro
+                top, sub = shown_folder(layout, LINEUP.folder[name], "")
+            elif (stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"} and
                     link_key(url) not in verified):
                 if not name.lower().startswith("unverified - "):
                     name = "Unverified - " + name

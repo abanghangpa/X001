@@ -455,6 +455,29 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertRegex(text, r'group-title="Malaysia"[^\n]*,8TV\nhttp://31\.43\.191\.125:8080/VIP0/abc/1')  # checked
         self.assertIn(',Unverified - TV3\n', text)                            # same host, unchecked
 
+    def test_quarantined_astro_links_join_their_channel(self):
+        playlist = self._write("ip9.m3u", "#EXTM3U\n"
+            + self._entry("Malaysia", "Astro Ria (B)", "https://tv.cloudcdn.me/live.ts?channelId=1")
+            + self._entry("Malaysia", "Astro Ria", "https://astro.test/ria.mpd")
+            + self._entry("Malaysia", "TV3 (B)", "https://tv.cloudcdn.me/live.ts?channelId=2"))
+        ppv = self._write("ip10.m3u", "#EXTM3U\n"
+            + self._entry("PPV", "808 Astro First (PPV)", "https://tv.cloudcdn.me/live.ts?channelId=3"))
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", LAYOUT, "--overrides", NO_FILE,
+                    "--out", out, "--min-channels", "1", playlist, ppv]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+        with open(out, encoding="utf-8") as f:
+            text = f.read()
+        self.assertEqual(text.count('group-title="Malaysia" x-src="TV.m3u"'), 2)  # both Ria links, one channel
+        self.assertEqual(text.count(",Astro Ria\n"), 2)
+        self.assertIn(',Unverified - TV3\n', text)                       # not an Astro channel
+        self.assertIn('group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)', text)
+
     def test_brunei_rtb_channels_leave_malaysia(self):
         playlist = self._write("ip11.m3u", "#EXTM3U\n"
             + self._entry(" MALAYSIA", "337 RTB Sukmaindera", "https://brunei.test/sukma.m3u8")
