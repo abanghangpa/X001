@@ -72,6 +72,12 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(self.map("MYTV.m3u", "SPORTS", "Unifi Sports"), "Malaysia TV")
         self.assertEqual(self.map("ip11.m3u", "SPORTS", "Astro Premier League 3"), "Malaysia TV")
 
+    def test_curated_malaysia_alternates_use_the_shared_lineup(self):
+        self.assertEqual(al.LINEUP.match("Malaysia_Alt.m3u", "Malaysia", "TV3"), "TV3")
+        self.assertEqual(al.LINEUP.match("Malaysia_Alt.m3u", "Malaysia", "Didik TV"), "Didik TV")
+        self.assertEqual(al.LINEUP.match("Malaysia_Alt.m3u", "Malaysia", "Dewan Rakyat"), "Dewan Rakyat")
+        self.assertEqual(al.LINEUP.match("Malaysia_Alt.m3u", "Malaysia", "TV IKIM"), "TV IKIM")
+
     def test_unknown_group_falls_through(self):
         self.assertIsNone(self.map("MYTV.m3u", "Something Else"))
 
