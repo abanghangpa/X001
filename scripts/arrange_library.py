@@ -657,6 +657,12 @@ def main():
             if not name or WATERMARK.match(name):
                 dropped["watermark or empty name"] += 1
                 continue
+            if name.casefold() in {
+                "awesome tv (redirect to youtube/not reachable for tivimate users)",
+                "remember! this category is under long maintenance! please be patient!",
+            }:
+                dropped["non-channel notice or redirect"] += 1
+                continue
             target = map_group(rules, source, group, name)
             if source == "ip9.m3u" and group.casefold() == "malaysian satellite channels" and astro_id and name.startswith("Astro "):
                 target = "Malaysia"
@@ -689,6 +695,18 @@ def main():
                     top, sub = event_sub(group, raw_name).split(" · ", 1)
 
             url = e["url"]
+            # Five Astro First aliases are exact copies of the five numbered Astro Event
+            # streams. Give them the event identity so same-URL/same-name deduplication
+            # removes only the redundant alias row.
+            if top == "Malaysia" and name.casefold() == "astro first (ppv)":
+                event_match = re.search(r"/linear/(560[1-5])/", url, re.IGNORECASE)
+                if event_match:
+                    name = "Astro Event CH" + str(int(event_match.group(1)) - 5600)
+                else:
+                    # The remaining feeds have no confirmed Astro First identity.
+                    # Keep them visible, but isolate them from the verified Malaysia list.
+                    name = "Unverified - Astro First (PPV)"
+                    top, sub = "Other", ""
             # your own arrangement on top of the rules: folders merged or renamed, then
             # channels you placed (or removed) by hand
             top, sub = shown_folder(layout, top, sub)
@@ -715,6 +733,9 @@ def main():
                 # cannot bypass a later folder merge into Sports subcategories.
                 if not sub and top in layout:
                     top, sub = tuple(layout[top].split(" · ", 1)) if " · " in layout[top] else (layout[top], "")
+            # This feed is explicitly identified as Australian, not Malaysian.
+            if name.casefold() == "bein sports 3 au":
+                top, sub = shown_folder(layout, "Sports", "")
             # ip10 labels this third feed as Astro Premier League, but its stream
             # endpoint is a Now Sports Hong Kong feed. Classify by both source label
             # and host so it cannot inherit Astro's Malaysia channel identity.
