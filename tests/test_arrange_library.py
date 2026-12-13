@@ -373,6 +373,34 @@ class MainIntegrationTest(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(al.canonical_malaysia_name(original), expected)
 
+    def test_malaysia_review_rows_are_quarantined_or_reclassified(self):
+        playlist = self._write("ip10.m3u", "#EXTM3U\n"
+            + self._entry("PPV", "Astro First (PPV)",
+                          "https://linearjitp-playback.astro.com.my/dash-wv/linear/5601/default_primary.mpd")
+            + self._entry("PPV", "Astro First (PPV)", "https://unknown.test/first.mpd")
+            + self._entry("Sports", "beIN SPORTS 3 AU", "https://au.test/bein3.m3u8")
+            + self._entry("Malaysia", "Awesome TV (Redirect to YouTube/Not reachable for Tivimate users)",
+                          "https://www.youtube.com/watch?v=example")
+            + self._entry("Malaysia", "Remember! This category is under long maintenance! Please be patient!",
+                          "https://example.test/notice.m3u8"))
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        layout = os.path.join(REPO, "scripts", "arrange_layout.csv")
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", layout,
+                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", playlist]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+
+        text = open(out, encoding="utf-8").read()
+        self.assertIn(",Astro Event CH1\\n", text)
+        self.assertIn('group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)', text)
+        self.assertIn('group-title="Sports · General" x-src="ip10.m3u",beIN SPORTS 3 AU', text)
+        self.assertNotIn("youtube.com/watch", text)
+        self.assertNotIn("notice.m3u8", text)
+
     def test_ip11_rtm_numbered_feeds_use_canonical_names(self):
         ip11 = self._write("ip11.m3u", "#EXTM3U\n"
             + self._entry(" MALAYSIA", "101 TV1 HD", "http://x/tv1.mpd")
