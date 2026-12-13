@@ -476,5 +476,88 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn("http://old", self._read(out))
 
 
+class MalaysiaLeftoversTest(unittest.TestCase):
+    """Malaysian channels that used to miss the Malaysia folder (real source labels)."""
+
+    def test_ip11_lineup_names(self):
+        cases = {
+            "801 Arena HD": "Astro Arena",
+            "802 Stadium HD": "Astro Stadium",
+            "803 Arena Bola HD (Not 24H)": "Astro Arena Bola",
+            "811 Premier League HD (Not 24H)": "Astro Premier League",
+            "813 Premier League 3 HD": "Astro Premier League 3",
+            "816 Badminton 2 HD": "Astro Badminton 2",
+            "831 GOLF": "Astro Golf",
+            "104 Ria HD (Not 24H)": "Astro Ria",
+            "100 Anniversary 30 HD": "Astro 30",
+            "404 Boo HD": "Astro Boo",
+        }
+        for label, expected in cases.items():
+            with self.subTest(label=label):
+                self.assertEqual(al.ip11_lineup_name(label), expected)
+        for label in ("833 Premier Sports", "310 TVB Jade HD", "Arena HD", "EUROSPORT 1"):
+            with self.subTest(label=label):
+                self.assertIsNone(al.ip11_lineup_name(label))
+
+    def test_rows_join_malaysia(self):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp, ignore_errors=True)
+
+        def write(name, *rows):
+            path = os.path.join(tmp, name)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("#EXTM3U\n" + "".join(
+                    f'#EXTINF:-1 group-title="{g}",{n}\n{u}\n' for g, n, u in rows))
+            return path
+
+        ip11 = write("ip11.m3u",
+                     ("SPORTS", "811 Premier League HD (Not 24H)", "http://x/pl.mpd"),
+                     ("HOT CHANNEL", "104 Ria HD (Not 24H)", "http://x/ria.mpd"),
+                     (" NEWS", "Astro Awani", "http://x/awani.mpd"),
+                     ("SPORTS", "809 Premier League 5 HD", "http://x/pl5.mpd"),
+                     ("SPORTS", "833 Premier Sports", "http://x/ps.mpd"))
+        mytv = write("MYTV.m3u",
+                     ("RTM SPECIAL", "FITRAH", "http://x/fitrah.m3u8"),
+                     ("MALAYSIA🇲🇾", "RTM WORLD", "http://x/world.m3u8"))
+        ip9 = write("ip9.m3u",
+                    ("Sports", "beIN SPORTS 1 (Malaysia Feed 1)", "http://x/bein1.m3u8"))
+        ip10 = write("ip10.m3u",
+                     ("Live Events", "Astro 5101", "http://x/5101.mpd"))
+        ip2 = write("ip2.m3u8",   # not a Malaysian list: names alone don't move rows
+                    ("TV", "beIN SPORTS", "http://x/us-bein.m3u8"),
+                    ("TV", "LEAD", "http://x/lead.m3u8"))
+        out = os.path.join(tmp, "TV.m3u")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", LAYOUT,
+                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1",
+                    ip11, mytv, ip9, ip10, ip2]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+        with open(out, encoding="utf-8") as f:
+            text = f.read()
+
+        def folder_of(name, src=None):
+            for line in text.splitlines():
+                if (line.startswith("#EXTINF") and line.endswith("," + name) and
+                        (src is None or f'x-src="{src}"' in line)):
+                    return line.split('group-title="', 1)[1].split('"', 1)[0]
+            self.fail(f"{name!r} not in output")
+
+        for name in ("Astro Premier League", "Astro Ria", "Astro Awani",
+                     "RTM Fitrah", "Berita RTM"):
+            with self.subTest(name=name):
+                self.assertEqual(folder_of(name), "Malaysia")
+        self.assertEqual(folder_of("beIN SPORTS 1", "ip9.m3u"), "Malaysia")
+        self.assertEqual(folder_of("Astro Premier League 5"), "Other")
+        self.assertEqual(folder_of("Astro 5101"), "Other")
+        self.assertNotEqual(folder_of("833 Premier Sports"), "Malaysia")
+        self.assertNotEqual(folder_of("LEAD"), "Malaysia")
+        # ip2's beIN shares the alias name, but is not a Malaysian list: not moved
+        self.assertNotEqual(folder_of("beIN SPORTS 1", "ip2.m3u8"), "Malaysia")
+
+
 if __name__ == "__main__":
     unittest.main()
