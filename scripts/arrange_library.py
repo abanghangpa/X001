@@ -456,6 +456,7 @@ MALAYSIA_CHANNEL_ALIASES = {
     "103 tv3 sd": "TV3",
     "114 tv alhijrah": "TV AlHijrah",
     "al hijrah": "TV AlHijrah",
+    "tv alhijrah (ah+)": "TV AlHijrah",
     "122 tvs sarawak": "TVS",
     "tv sarawak": "TVS",
     "tv sarawak (tvs)": "TVS",
@@ -512,6 +513,8 @@ MALAYSIA_CHANNEL_ALIASES = {
     "astro showtime": "Astro Showtime",
     "astro sports uhd": "Astro Sports UHD",
     "berita rtm": "Berita RTM",
+    "berita rtm/rtm world (rtmklik)": "Berita RTM",
+    "rtm world": "Berita RTM",
     # Other confirmed label variants
     "bernama": "Bernama TV",
     "filem mantap": "Filem Mantap",
@@ -520,6 +523,66 @@ MALAYSIA_CHANNEL_ALIASES = {
     "oh my ceria!": "Oh My Ceria!",
     "unifi sports": "Unifi Sports",
 }
+
+# MYTV's "RTM SPECIAL" group uses bare names (APETITO, FITRAH, ...) for the RTM
+# streams other lists call "RTM Fitrah" and so on. Too generic to fold globally,
+# so they are only renamed inside that group.
+MYTV_RTM_SPECIAL_NAMES = {
+    "apetito": "RTM Apetito",
+    "aura": "RTM Aura",
+    "fitrah": "RTM Fitrah",
+    "jr.": "RTM Junior",
+    "lead": "RTM Lead",
+    "roll": "RTM Roll",
+    "snap": "RTM Snap",
+}
+
+# ip11 numbers its Astro lineup and mostly leaves "Astro" out of the label
+# ("801 Arena HD", "104 Ria HD (Not 24H)"). Key: the label without number,
+# "HD" or "(Not 24H)".
+IP11_LINEUP_NAMES = {
+    "anniversary 30": "Astro 30",
+    "ria": "Astro Ria",
+    "prima": "Astro Prima",
+    "citra": "Astro Citra",
+    "rania": "Astro Rania",
+    "aura": "Astro Aura",
+    "boo": "Astro Boo",
+    "ceria": "Astro Ceria",
+    "arena": "Astro Arena",
+    "stadium": "Astro Stadium",
+    "arena bola": "Astro Arena Bola",
+    "arena bola 2": "Astro Arena Bola 2",
+    "grandstand": "Astro Grandstand",
+    "premier league": "Astro Premier League",
+    "premier league 2": "Astro Premier League 2",
+    "premier league 3": "Astro Premier League 3",
+    "premier league 4": "Astro Premier League 4",
+    "premier league 5": "Astro Premier League 5",
+    "football": "Astro Football",
+    "badminton": "Astro Badminton",
+    "badminton 2": "Astro Badminton 2",
+    "sports plus": "Astro Sports Plus",
+    "golf": "Astro Golf",
+    "cricket": "Astro Cricket",
+}
+_IP11_LABEL = re.compile(r"\s*\d{3}\s+(.*?)(?:\s+HD)?(?:\s+\(Not 24H\))?\s*", re.IGNORECASE)
+
+
+def ip11_lineup_name(name):
+    """'811 Premier League HD (Not 24H)' -> 'Astro Premier League'; None if not a known Astro label."""
+    m = _IP11_LABEL.fullmatch(name)
+    return IP11_LINEUP_NAMES.get(m.group(1).casefold()) if m else None
+
+
+# Lists that carry Malaysian feeds. A row from one of these whose canonical name
+# is a known Malaysian channel joins the Malaysia folder, whatever its source group
+# ("SPORTS", "NEWS", "HOT CHANNEL", ...), so all its feeds sit together.
+MALAYSIA_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u"}
+
+
+def is_malaysian_channel(name):
+    return (name in ASTRO_CHANNEL_METADATA or name in MALAYSIA_HOME_NAMES)
 
 
 def canonical_malaysia_name(name):
@@ -530,6 +593,11 @@ def canonical_malaysia_name(name):
     base = re.sub(r"\s+(?:Feed\s+\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
     base = re.sub(r"\s+\([A-Z]\)$", "", base, flags=re.IGNORECASE).strip()
     return ASTRO_ALTERNATE_NAMES.get(base.casefold(), name)
+
+MALAYSIA_HOME_NAMES = (
+    set(MALAYSIA_CHANNEL_ALIASES.values()) | set(IP11_LINEUP_NAMES.values())
+    | set(MYTV_RTM_SPECIAL_NAMES.values()) | {"8TV", "Sukan RTM"}
+)
 
 # Sidebar order actually used: arrange_layout.csv's order first, then TOP_ORDER for the rest.
 FOLDER_ORDER = list(TOP_ORDER)
@@ -668,6 +736,10 @@ def main():
                     name = "TV1"
                 elif re.fullmatch(r"102\s+TV2\s+[AB]", name, re.IGNORECASE):
                     name = "TV2"
+                else:
+                    name = ip11_lineup_name(name) or name
+            if source == "MYTV.m3u" and group.casefold() == "rtm special":
+                name = MYTV_RTM_SPECIAL_NAMES.get(name.casefold(), name)
             # ip9's abbreviated Astro labels identify the service by the original
             # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
             astro_id = re.fullmatch(r"(\d+)\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
@@ -790,6 +862,16 @@ def main():
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
             if source == "ip10.m3u":
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
+            # A known Malaysian channel from a Malaysian list belongs in the Malaysia
+            # folder even when its source group is SPORTS, NEWS, HOT CHANNEL, ...
+            # Hand placements win; the Premier League 5 and host quarantine rules
+            # below still move rows to Other.
+            if not placed and source in MALAYSIA_SOURCES:
+                home = canonical_malaysia_name(name)
+                malaysia_top, _ = shown_folder(layout, "Malaysia TV", "")
+                if is_malaysian_channel(home) and top != malaysia_top:
+                    name = home
+                    top, sub = malaysia_top, ""
             # This backup-labelled Astro Premier League endpoint carries Astro Badminton 2.
             # Keep the URL as an alternate feed under the verified channel identity.
             if "/linear/5118/" in url:
@@ -797,7 +879,12 @@ def main():
                 top, sub = "Malaysia", ""
             # Astro Premier League 5 entries from ip9/ip10 are intentionally
             # kept in the single miscellaneous folder, regardless of endpoint.
-            if re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE):
+            if (re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE) or
+                    name == "Astro Premier League 5"):
+                top, sub = "Other", ""
+            # ip10's bare Astro service numbers ("Astro 5101") name no channel yet.
+            # Keep them visible under Other until each is identified.
+            if source == "ip10.m3u" and re.fullmatch(r"Astro 5\d{3}", name, re.IGNORECASE):
                 top, sub = "Other", ""
             # Quarantine every stream from hosts whose channel identity has
             # proved unstable. Apply by hostname across all input playlists,
