@@ -1,0 +1,96 @@
+name: Sync Jstore7 playlist (ip11)
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/normalise_jstore7.py"
+      - ".github/workflows/copy11.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-ip11-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SOURCE_URL: https://raw.githubusercontent.com/Jstore7/playlist-files/main/Jp.txt
+  OUTPUT_FILE: ip11.m3u
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Download source playlist
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/in"
+          curl --fail --silent --show-error --location --retry 3 \
+            "$SOURCE_URL" --output "$RUNNER_TEMP/in/jstore7.m3u"
+          test -s "$RUNNER_TEMP/in/jstore7.m3u"
+
+      - name: Normalize into ip11.m3u
+        run: |
+          set -euo pipefail
+          python3 -I scripts/normalise_jstore7.py \
+            --in "$RUNNER_TEMP/in/jstore7.m3u" \
+            --out "$OUTPUT_FILE"
+
+      - name: Validate converted playlist and DRM placeholders
+        run: |
+          set -euo pipefail
+          python3 -I - <<'PY'
+          import re
+          from pathlib import Path
+          path = Path("ip11.m3u")
+          text = path.read_text(encoding="utf-8")
+          lines = text.splitlines()
+          if not lines or not lines[0].startswith("#EXTM3U"):
+              raise SystemExit("Missing M3U header")
+          channels = sum(line.startswith("#EXTINF:") for line in lines)
+          if channels < 20:
+              raise SystemExit(f"Unexpectedly low channel count: {channels}")
+          exposed_keys = [
+              line for line in lines
+              if re.search(r"license[-_]key\s*[=:](?!PLACEHOLDER)", line, re.I)
+          ]
+          if exposed_keys:
+              raise SystemExit(f"Unredacted licence keys found on {len(exposed_keys)} line(s)")
+          headers = [i for i, line in enumerate(lines) if line.startswith("#EXTINF:")]
+          missing = []
+          for pos, start in enumerate(headers):
+              end = headers[pos + 1] if pos + 1 < len(headers) else len(lines)
+              if not any(re.match(r"^https?://", line.strip(), re.I) for line in lines[start + 1:end]):
+                  missing.append(start + 1)
+          if missing:
+              raise SystemExit(f"Active channel headers without their own URL: {missing[:20]}")
+          orphaned = sum(line.startswith("# SOURCE-ANOMALY") for line in lines)
+          licence_fields = [line for line in lines if re.search(r"license[-_](type|key)[=:]", line, re.I)]
+          print(f"Validated UTF-8 M3U: {channels} active channel entries.")
+          print(f"Preserved source anomalies safely as comments: {orphaned}.")
+          print(f"DRM licence fields processed: {len(licence_fields)}.")
+          print("Every active channel has its own URL before the next channel header.")
+          PY
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- "$OUTPUT_FILE")" ]; then
+            echo "$OUTPUT_FILE is unchanged."
+            exit 0
+          fi
+          git add -- "$OUTPUT_FILE"
+          git commit -m "Sync Jstore7 playlist (ip11)"
+          git push origin "$GITHUB_REF_NAME"
