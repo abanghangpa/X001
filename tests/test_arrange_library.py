@@ -577,7 +577,7 @@ class MalaysiaLeftoversTest(unittest.TestCase):
         self.assertEqual(
             sum(1 for line in text.splitlines()
                 if line.startswith("#EXTINF") and line.endswith(",Astro Showcase")
-                and 'x-src="ip11.m3u"' in line),
+                and 'group-title="Malaysia"' in line),
             2,
         )
         self.assertIn("http://x/showcase-a.mpd", text)
