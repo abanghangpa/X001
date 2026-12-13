@@ -352,6 +352,29 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
         self.assertNotIn("FootOnSat", text)
 
+    def test_ip11_rtm_numbered_feeds_use_canonical_names(self):
+        ip11 = self._write("ip11.m3u", "#EXTM3U\\n"
+            + self._entry(" MALAYSIA", "101 TV1 HD", "http://x/tv1.mpd")
+            + self._entry(" MALAYSIA", "102 TV2 A", "http://x/tv2-a.mpd")
+            + self._entry(" MALAYSIA", "102 TV2 B", "http://x/tv2-b.mpd"))
+        out = os.path.join(self.dir, "TV.m3u")
+        old = sys.argv
+        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE,
+                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", ip11]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+
+        text = open(out, encoding="utf-8").read()
+        self.assertEqual(text.count(",TV1\\n"), 1)
+        self.assertEqual(text.count(",TV2\\n"), 2)
+        self.assertIn("http://x/tv1.mpd", text)
+        self.assertIn("http://x/tv2-a.mpd", text)
+        self.assertIn("http://x/tv2-b.mpd", text)
+        self.assertNotRegex(text, r",102 TV2 [AB]\\n|,101 TV1 HD\\n")
+
     def test_unmapped_list_shown_under_other(self):
         my = self._write("MYTV.m3u", "#EXTM3U\n"
             + "".join(self._entry("MALAYSIA🇲🇾", f"Ch {i}", f"http://x/{i}.m3u8") for i in range(5)))
