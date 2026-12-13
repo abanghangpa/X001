@@ -256,8 +256,8 @@ class CanonicalMalaysiaNameTest(unittest.TestCase):
             "122 TVS Sarawak": "TVS",
             "TV Sarawak (TVS)": "TVS",
             "TV Sarawak+ (TVS+)": "TVS+",
-            "146 Okey HD": "TV OKEY",
-            "TV Okey (RTMKLIK)": "TV OKEY",
+            "146 Okey HD": "TV Okey",
+            "TV Okey (RTMKLIK)": "TV Okey",
             "603 TUTOR TV SMK": "Astro Tutor TV",
             "Astro Golf Plus": "Astro Golf+",
             "Astro Sports Plus/Tennis 2 (L/E) (A)": "Astro Tennis 2",
@@ -271,7 +271,7 @@ class CanonicalMalaysiaNameTest(unittest.TestCase):
             "Astro Golf+ (L/E)": "Astro Golf+",
             "Astro Arena Bola 3 (L/E)": "Astro Arena Bola 3",
             "Astro Arena Bola 4 (L/E)": "Astro Arena Bola 4",
-            "ASTRO FAM TIME": "Astro Fam Time",
+            "ASTRO FAM TIME": "Astro FAM Time",
             "ASTRO SHOWTIME": "Astro Showtime",
             "ASTRO SPORTS UHD": "Astro Sports UHD",
             "Oh My Ceria!": "Oh My Ceria!",
@@ -387,7 +387,7 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertLess(text.index(",Alpha Film"), text.index(",Zebra Film"))
         # same link + same name: one row, and the metadata-rich repeat won
         self.assertEqual(text.count(",TV1\n"), 1)
-        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV" x-src="playlist.m3u",TV1\n', text)
+        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV" x-src="TV.m3u",TV1\n', text)
         # every row names the list it came from
         self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
         self.assertEqual(text.count(' x-src="'), text.count("#EXTINF"))
@@ -476,30 +476,51 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn("http://old", self._read(out))
 
 
-class MalaysiaLeftoversTest(unittest.TestCase):
-    """Malaysian channels that used to miss the Malaysia folder (real source labels)."""
+class LineupTest(unittest.TestCase):
+    """malaysia_lineup.csv: real source labels -> one channel each, in Astro's order."""
 
-    def test_ip11_lineup_names(self):
+    def test_labels_match_their_channel(self):
         cases = {
-            "801 Arena HD": "Astro Arena",
-            "802 Stadium HD": "Astro Stadium",
-            "803 Arena Bola HD (Not 24H)": "Astro Arena Bola",
-            "811 Premier League HD (Not 24H)": "Astro Premier League",
-            "813 Premier League 3 HD": "Astro Premier League 3",
-            "816 Badminton 2 HD": "Astro Badminton 2",
-            "831 GOLF": "Astro Golf",
-            "104 Ria HD (Not 24H)": "Astro Ria",
-            "100 Anniversary 30 HD": "Astro 30",
-            "404 Boo HD": "Astro Boo",
+            ("ip11.m3u", "SPORTS", "801 Arena HD"): "Astro Arena",
+            ("ip11.m3u", "SPORTS", "802 Stadium HD"): "Stadium Astro",
+            ("ip11.m3u", "SPORTS", "811 Premier League HD (Not 24H)"): "Astro Premier League",
+            ("ip11.m3u", "SPORTS", "832 Cricket HD"): "Cricbuzz",
+            ("ip11.m3u", "HOT CHANNEL", "104 Ria HD (Not 24H)"): "Astro Ria",
+            ("ip11.m3u", "HOT CHANNEL", "113 Aura HD (Not 24H)"): "Astro Aura",
+            ("ip11.m3u", " MALAYSIA", "113 TV6"): "TV6",
+            ("ip11.m3u", " MALAYSIA", "102 TV2 B"): "TV2",
+            ("ip9.m3u", "Malaysian Satellite Channels", "MRIA-104 (A)"): "Astro Ria",
+            ("ip9.m3u", "Sports", "beIN SPORTS 1 (Malaysia Feed 1)"): "beIN SPORTS 1",
+            ("ip9.m3u", "Malaysia", "Berita RTM/RTM World (RTMKLIK)"): "Berita RTM",
+            ("ip10.m3u", "Astro", "109 Astro Ria Feed 3"): "Astro Ria",
+            ("ip10.m3u", "Sports", "807 Astro Premier League (Backup)"): "Astro Premier League",
+            ("MYTV.m3u", "RTM SPECIAL", "FITRAH"): "RTM Fitrah",
+            ("MYTV.m3u", "RTM SPECIAL", "AURA"): "RTM Aura",
+            ("MYTV.m3u", "MALAYSIA🇲🇾", "RTM WORLD"): "Berita RTM",
+            ("playlist.m3u", "General", "TV1 (Malaysia) (1080p)"): "TV1",
         }
-        for label, expected in cases.items():
+        for (src, group, label), expected in cases.items():
             with self.subTest(label=label):
-                self.assertEqual(al.ip11_lineup_name(label), expected)
-        for label in ("833 Premier Sports", "310 TVB Jade HD", "Arena HD", "EUROSPORT 1"):
-            with self.subTest(label=label):
-                self.assertIsNone(al.ip11_lineup_name(label))
+                self.assertEqual(al.LINEUP.match(src, group, label), expected)
 
-    def test_rows_join_malaysia(self):
+    def test_labels_that_are_not_lineup_channels(self):
+        for src, group, label in (
+                ("ip11.m3u", " MALAYSIA", "337 RTB Sukmaindera"),   # Brunei, though ip11 numbers it 337
+                ("ip9.m3u", "Sports", "beIN SPORTS 1 (Indonesia Feed)"),
+                ("ip10.m3u", "Sports", "807 beIN SPORTS 3 AU"),
+                ("ip2.m3u8", "TV", "beIN SPORTS"),                  # not a Malaysian list
+                ("ip9.m3u", "Live Events & Pop-up Channels", "Astro 5101")):
+            with self.subTest(label=label):
+                self.assertIsNone(al.LINEUP.match(src, group, label))
+
+    def test_every_channel_has_a_known_folder_and_unique_name(self):
+        folders = {"Malaysia TV", "Indian", "Chinese", "Korean", "Movies & Series", "News",
+                   "Documentary & Science", "Kids", "Entertainment", "Religion & Lifestyle",
+                   "True Crime", "Anime", "Sports"}
+        self.assertEqual(set(al.LINEUP.folder.values()) - folders, set())
+        self.assertGreater(len(al.LINEUP.order), 150)
+
+    def test_rebuild_groups_links_in_astro_order(self):
         tmp = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, tmp, ignore_errors=True)
 
@@ -511,52 +532,36 @@ class MalaysiaLeftoversTest(unittest.TestCase):
             return path
 
         ip11 = write("ip11.m3u",
-                     ("SPORTS", "811 Premier League HD (Not 24H)", "http://x/pl.mpd"),
-                     ("HOT CHANNEL", "104 Ria HD (Not 24H)", "http://x/ria.mpd"),
+                     ("SPORTS", "811 Premier League HD (Not 24H)", "http://x/pl-a.mpd"),
+                     ("HOT CHANNEL", "104 Ria HD (Not 24H)", "http://x/ria-a.mpd"),
                      (" NEWS", "Astro Awani", "http://x/awani.mpd"),
                      ("SPORTS", "809 Premier League 5 HD", "http://x/pl5.mpd"),
-                     ("SPORTS", "833 Premier Sports", "http://x/ps.mpd"))
+                     (" INDIAN", "201 ASTRO VAANAVIL", "http://x/vaan.mpd"))
         mytv = write("MYTV.m3u",
                      ("RTM SPECIAL", "FITRAH", "http://x/fitrah.m3u8"),
-                     ("MALAYSIA🇲🇾", "RTM WORLD", "http://x/world.m3u8"))
-        ip9 = write("ip9.m3u",
-                    ("Sports", "beIN SPORTS 1 (Malaysia Feed 1)", "http://x/bein1.m3u8"))
-        ip10 = write("ip10.m3u",
-                     ("Live Events", "Astro 5101", "http://x/5101.mpd"))
-        ip2 = write("ip2.m3u8",   # not a Malaysian list: names alone don't move rows
-                    ("TV", "beIN SPORTS", "http://x/us-bein.m3u8"),
-                    ("TV", "LEAD", "http://x/lead.m3u8"))
+                     ("SPORTS", "ASTRO PREMIER LEAGUE", "http://x/pl-b.m3u8"),
+                     ("MALAYSIA🇲🇾", "ASTRO RIA", "http://x/ria-b.m3u8"),
+                     ("MALAYSIA🇲🇾", "TV1", "http://x/tv1.m3u8"))
+        ip10 = write("ip10.m3u", ("Live Events", "Astro 5101", "http://x/5101.mpd"))
         out = os.path.join(tmp, "TV.m3u")
         old = sys.argv
         sys.argv = ["arrange_library.py", "--map", MAP, "--layout", LAYOUT,
-                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1",
-                    ip11, mytv, ip9, ip10, ip2]
+                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", ip11, mytv, ip10]
         try:
             with contextlib.redirect_stdout(io.StringIO()):
                 al.main()
         finally:
             sys.argv = old
         with open(out, encoding="utf-8") as f:
-            text = f.read()
-
-        def folder_of(name, src=None):
-            for line in text.splitlines():
-                if (line.startswith("#EXTINF") and line.endswith("," + name) and
-                        (src is None or f'x-src="{src}"' in line)):
-                    return line.split('group-title="', 1)[1].split('"', 1)[0]
-            self.fail(f"{name!r} not in output")
-
-        for name in ("Astro Premier League", "Astro Ria", "Astro Awani",
-                     "RTM Fitrah", "Berita RTM"):
-            with self.subTest(name=name):
-                self.assertEqual(folder_of(name), "Malaysia")
-        self.assertEqual(folder_of("beIN SPORTS 1", "ip9.m3u"), "Malaysia")
-        self.assertEqual(folder_of("Astro Premier League 5"), "Other")
-        self.assertEqual(folder_of("Astro 5101"), "Other")
-        self.assertNotEqual(folder_of("833 Premier Sports"), "Malaysia")
-        self.assertNotEqual(folder_of("LEAD"), "Malaysia")
-        # ip2's beIN shares the alias name, but is not a Malaysian list: not moved
-        self.assertNotEqual(folder_of("beIN SPORTS 1", "ip2.m3u8"), "Malaysia")
+            rows = [(l.split('group-title="', 1)[1].split('"', 1)[0], l.rsplit(",", 1)[1])
+                    for l in f.read().splitlines() if l.startswith("#EXTINF")]
+        malaysia = [n for g, n in rows if g == "Malaysia"]
+        # Astro order (101, 104, 501, 811), both links of a channel together, local channels after
+        self.assertEqual(malaysia, ["TV1", "Astro Ria", "Astro Ria", "Astro Awani",
+                                    "Astro Premier League", "Astro Premier League", "RTM Fitrah"])
+        self.assertIn(("Indian", "Astro Vaanavil"), rows)
+        self.assertIn(("Other", "Astro Premier League 5"), rows)
+        self.assertIn(("Other", "Astro 5101"), rows)
 
 
 if __name__ == "__main__":

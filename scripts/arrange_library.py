@@ -348,38 +348,80 @@ def link_key(url):
     return host + rest.rstrip("/")
 
 
-# Canonical Malaysia names for the 17 Astro services that have alternate upstreams.
-# Source-specific feed/backup labels are folded into one channel identity; URLs and
-# per-stream playback options remain separate so the app can expose them as alternatives.
-ASTRO_ALTERNATE_NAMES = {
-    "astro arena": "Astro Arena",
-    "astro ceria": "Astro Ceria",
-    "astro arena bola": "Astro Arena Bola",
-    "astro arena bola 2": "Astro Arena Bola 2",
-    "astro aura": "Astro Aura",
-    "astro awani": "Astro Awani",
-    "astro citra": "Astro Citra",
-    "astro football": "Astro Football",
-    "astro premier league": "Astro Premier League",
-    "astro premier league 2": "Astro Premier League 2",
-    "astro prima": "Astro Prima",
-    "astro rania": "Astro Rania",
-    "astro ria": "Astro Ria",
-    "astro showcase": "Astro Showcase",
-    "astro sports plus": "Astro Sports Plus",
-    "astro stadium": "Astro Stadium",
-    "stadium astro": "Astro Stadium",
-    "astro tutor tv": "Astro Tutor TV",
-}
-ASTRO_ALTERNATE_ORDER = [
-    "Astro Arena", "Astro Ceria", "Astro Arena Bola", "Astro Arena Bola 2",
-    "Astro Aura", "Astro Awani", "Astro Citra", "Astro Football",
-    "Astro Premier League", "Astro Premier League 2", "Astro Prima",
-    "Astro Rania", "Astro Ria", "Astro Showcase", "Astro Sports Plus",
-    "Astro Stadium", "Astro Tutor TV",
-]
-# Canonical stream identity for the 17 Malaysia Astro channels. Use the
-# corresponding ip10 Astro service metadata for every upstream, including MYTV/ip9.
+# ---------------------------------------------------------------------------
+# Malaysian channels: one lineup table (scripts/malaysia_lineup.csv) in Astro's
+# channel-number order. A row from a Malaysian list whose label matches a channel
+# takes that channel's name and folder, so all of a channel's links sit together.
+# ---------------------------------------------------------------------------
+LINEUP_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u", "playlist.m3u"}
+_LINEUP_NOISE = re.compile(
+    r"\((?:not 24h|l/e|[a-e]|unstable|main|rtmklik|astro|recommended[^)]*|\d+p|"
+    r"malaysia feed[^)]*|my feed|sg feed|asia/my feed|us feed|50fps feed)\)"
+    r"|\b(?:fhd|uhd|hd|sd|feed\s*\d+|backup)\b", re.IGNORECASE)
+_FLAGS = re.compile("[\U0001F1E6-\U0001F1FF]")
+
+
+def lineup_keys(label):
+    """Keys a label is looked up by: with its channel number first, then without.
+    '811 Premier League HD (Not 24H)' -> ['811 premier league', 'premier league']."""
+    text = _FLAGS.sub("", label)
+    text = re.sub(r"\s+", " ", _LINEUP_NOISE.sub("", text)).strip(" -").casefold()
+    bare = re.sub(r"^\d{2,4}\s+", "", text)
+    return [text, bare] if bare != text else [text]
+
+
+class Lineup:
+    """The channels of malaysia_lineup.csv, looked up by name and alias."""
+
+    def __init__(self, rows=()):
+        self.by_key, self.order, self.folder, self.number = {}, {}, {}, {}
+        for i, (number, channel, folder, aliases) in enumerate(rows):
+            self.order[channel] = (0, number, i) if number is not None else (1, 0, i)
+            self.folder[channel], self.number[channel] = folder, number
+            for label in [channel, *aliases]:
+                for key in lineup_keys(label):
+                    self.by_key.setdefault(key, channel)
+
+    def channel(self, label):
+        for key in lineup_keys(label):
+            if key in self.by_key:
+                return self.by_key[key]
+        return None
+
+    def match(self, source, group, label):
+        """The lineup channel this row is, or None. Only Malaysian lists are matched."""
+        if source not in LINEUP_SOURCES:
+            return None
+        if source == "MYTV.m3u" and group.casefold() == "rtm special":
+            label = "RTM " + label  # MYTV names RTM's channels bare: APETITO, FITRAH, ...
+        channel = self.channel(label)
+        # Astro carries beIN's Malaysian feed; other countries' feeds are other channels.
+        if (channel and channel.startswith("beIN SPORTS") and
+                re.search(r"indonesia|\bau\b|australia", label, re.IGNORECASE)):
+            return None
+        return channel
+
+
+def load_lineup(path):
+    rows = []
+    for r in _csv_rows(path):
+        number = (r.get("number") or "").strip()
+        aliases = [x.strip() for x in (r.get("aliases") or "").split("|") if x.strip()]
+        rows.append((int(number) if number else None, r["channel"].strip(),
+                     r["folder"].strip(), aliases))
+    return Lineup(rows)
+
+
+LINEUP = Lineup()  # loaded from malaysia_lineup.csv below, and again in main()
+
+
+def canonical_malaysia_name(name):
+    """The lineup's name for this label, or the label unchanged."""
+    return LINEUP.channel(name) or name
+
+
+# Logos and guide ids shared by every link of these channels (the app folds alternative
+# links by the shared tvg-id). Other lineup channels take the first logo a list gives.
 ASTRO_CHANNEL_METADATA = {
     "Astro Arena": ("astro235", "http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png"),
     "Astro Ceria": ("astro386", "http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png"),
@@ -397,207 +439,12 @@ ASTRO_CHANNEL_METADATA = {
     "Astro Ria": ("astro193", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png"),
     "Astro Showcase": ("astro454", "http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png"),
     "Astro Sports Plus": ("astro542", "http://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png"),
-    "Astro Stadium": ("astro457", "https://linear-poster.astro.com.my/prod/logo/AstroStadium.png"),
+    "Stadium Astro": ("astro457", "https://linear-poster.astro.com.my/prod/logo/AstroStadium.png"),
     "Astro Tutor TV": ("astro411", "http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png"),
-}
-# One canonical identity for the two existing 8TV upstreams (MYTV and ip9).
-# Keep both stream URLs; the library app combines them as alternatives.
-EIGHT_TV_METADATA = ("108.Unifi", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/8TV.png")
-MALAYSIA_GUIDE_NUMBERS = {
-    "Astro30": 100, "TV1": 101, "TV2": 102, "TV3": 103, "Astro Ria": 104,
-    "Astro Prima": 105, "Astro Oasis": 106, "Astro Citra": 108,
-    "Astro Rania": 112, "Astro Aura": 113, "AL HIJRAH": 114,
-    "TV Sarawak": 122, "TV OKEY": 146, "8TV": 148, "TV9": 149,
-    "Astro Showcase": 413, "Astro Showtime": 411, "Astro FAM Time": 412,
-    "Astro Boo": 404, "HITS MOVIES HD": 401, "Astro Awani": 501,
-    "BERNAMA": 502, "BERITA RTM": 505, "Astro Tutor TV": 603,
-    "Astro Ceria": 611, "Astro Arena": 801, "Astro Stadium": 802,
-    "Astro Arena Bola": 803, "Astro Arena Bola 2": 804,
-    "Astro Premier League": 811, "Astro Premier League 2": 812,
-    "Astro Football": 814, "Astro Sports Plus": 817,
-    "Astro Badminton": 815, "Astro Badminton 2": 816, "Astro Golf": 831,
-    "Astro Grandstand": 810, "Astro Sports UHD": 805,
-    "ASTRO PREMIER LEAGUE 3": 813, "ASTRO PREMIER LEAGUE 4": 814,
-}
-
-# ip9's "Malaysian Satellite Channels" uses the original Astro channel number
-# as its tvg-id (for example 106.Astro), while its display labels are abbreviated.
-# Reverse only unambiguous numbers from the original Malaysia channel guide.
-_astro_number_names = {}
-_astro_ambiguous_numbers = set()
-for _astro_name, _astro_number in MALAYSIA_GUIDE_NUMBERS.items():
-    if _astro_number in _astro_number_names and _astro_number_names[_astro_number] != _astro_name:
-        _astro_ambiguous_numbers.add(_astro_number)
-    else:
-        _astro_number_names[_astro_number] = _astro_name
-ASTRO_GUIDE_NUMBER_NAMES = {
-    number: name for number, name in _astro_number_names.items()
-    if number not in _astro_ambiguous_numbers
-}
-# Align these additional services with the canonical ip10 metadata.
-ASTRO_CHANNEL_METADATA.update({
     "Astro Oasis": ("astro315", "http://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png"),
     "Astro Boo": ("astro251", "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png"),
-})
-
-MALAYSIA_CHANNEL_ALIASES = {
-    # Public / terrestrial channels
-    "101 tv1 hd": "TV1",
-    "tv1 (astro)": "TV1",
-    "tv1 (malaysia) (1080p)": "TV1",
-    "tv1 (rtmklik)": "TV1",
-    "tv1 hd": "TV1",
-    "102 tv2 a": "TV2",
-    "102 tv2 b": "TV2",
-    "tv2 (astro)": "TV2",
-    "tv2 (malaysia) (1080p)": "TV2",
-    "tv2 (rtmklik)": "TV2",
-    "tv2 hd": "TV2",
-    "103 tv3 sd": "TV3",
-    "114 tv alhijrah": "TV AlHijrah",
-    "al hijrah": "TV AlHijrah",
-    "tv alhijrah (ah+)": "TV AlHijrah",
-    "122 tvs sarawak": "TVS",
-    "tv sarawak": "TVS",
-    "tv sarawak (tvs)": "TVS",
-    "tv sarawak+ (tvs+)": "TVS+",
-    "146 okey hd": "TV OKEY",
-    "tv okey": "TV OKEY",
-    "okey (1080p)": "TV OKEY",
-    "tv okey (rtmklik)": "TV OKEY",
-    "147 didik tv": "Didik TV",
-    "didiktv kpm": "Didik TV",
-    "148 8tv sd": "8TV",
-    "149 tv9": "TV9",
-    "501 astro awani": "Astro Awani",
-    "astro awani hd": "Astro Awani",
-    "603 tutor tv smk": "Astro Tutor TV",
-    "astro oasis hd": "Astro Oasis",
-    "106 astro oasis": "Astro Oasis",
-    "113 tv6": "TV6",
-    # Astro sports and entertainment variants
-    "astro grandstand (a)": "Astro Grandstand",
-    "astro grandstand (c)": "Astro Grandstand",
-    "astro badminton 2 (l/e)": "Astro Badminton 2",
-    "astro golf (main)": "Astro Golf",
-    "astro golf+": "Astro Golf+",
-    "astro golf plus": "Astro Golf+",
-    "astro sports plus 2": "Astro Sports Plus 2",
-    "astro sports plus/tennis 2 (l/e) (a)": "Astro Tennis 2",
-    "astro sports plus/tennis 2 (l/e) (b)": "Astro Tennis 2",
-    "astro premier league": "Astro Premier League",
-    "astro premier league 1": "Astro Premier League",
-    "astro premier league 2": "Astro Premier League 2",
-    "astro premier league 3": "Astro Premier League 3",
-    "astro premier league 4": "Astro Premier League 4",
-    "astro 30": "Astro 30",
-    "astro 30 feed 2": "Astro 30",
-    "bein sports": "beIN SPORTS 1",
-    "bein sports 1 (malaysia feed 1)": "beIN SPORTS 1",
-    "bein sports 1 (malaysia feed 3)": "beIN SPORTS 1",
-    "bein sports 2": "beIN SPORTS 2",
-    "bein sports 2 (malaysia feed 1)": "beIN SPORTS 2",
-    "bein sports 2 (malaysia feed 3)": "beIN SPORTS 2",
-    "bein sports 4 (malaysia feed) (l/e)": "beIN SPORTS 4",
-    "bein sports 5 (malaysia feed) (l/e)": "beIN SPORTS 5",
-    "berita rtm/rtm world (astro)": "Berita RTM",
-    "astro arena bola": "Astro Arena Bola",
-    "astro arena bola 1": "Astro Arena Bola",
-    "astro arena bola 2": "Astro Arena Bola 2",
-    "astro arena bola 3 (l/e)": "Astro Arena Bola 3",
-    "astro arena bola 4 (l/e)": "Astro Arena Bola 4",
-    "astro golf": "Astro Golf",
-    "astro golf+ (l/e)": "Astro Golf+",
-    "astro badminton": "Astro Badminton",
-    "astro fam time": "Astro Fam Time",
-    "astro showtime": "Astro Showtime",
-    "astro sports uhd": "Astro Sports UHD",
-    "berita rtm": "Berita RTM",
-    "berita rtm/rtm world (rtmklik)": "Berita RTM",
-    "rtm world": "Berita RTM",
-    # Other confirmed label variants
-    "bernama": "Bernama TV",
-    "filem mantap": "Filem Mantap",
-    "lawak sentral": "Lawak Sentral",
-    "oh my ceria": "Oh My Ceria!",
-    "oh my ceria!": "Oh My Ceria!",
-    "unifi sports": "Unifi Sports",
+    "8TV": ("108.Unifi", "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/8TV.png"),
 }
-
-# MYTV's "RTM SPECIAL" group uses bare names (APETITO, FITRAH, ...) for the RTM
-# streams other lists call "RTM Fitrah" and so on. Too generic to fold globally,
-# so they are only renamed inside that group.
-MYTV_RTM_SPECIAL_NAMES = {
-    "apetito": "RTM Apetito",
-    "aura": "RTM Aura",
-    "fitrah": "RTM Fitrah",
-    "jr.": "RTM Junior",
-    "lead": "RTM Lead",
-    "roll": "RTM Roll",
-    "snap": "RTM Snap",
-}
-
-# ip11 numbers its Astro lineup and mostly leaves "Astro" out of the label
-# ("801 Arena HD", "104 Ria HD (Not 24H)"). Key: the label without number,
-# "HD" or "(Not 24H)".
-IP11_LINEUP_NAMES = {
-    "anniversary 30": "Astro 30",
-    "ria": "Astro Ria",
-    "prima": "Astro Prima",
-    "citra": "Astro Citra",
-    "rania": "Astro Rania",
-    "aura": "Astro Aura",
-    "boo": "Astro Boo",
-    "ceria": "Astro Ceria",
-    "arena": "Astro Arena",
-    "stadium": "Astro Stadium",
-    "arena bola": "Astro Arena Bola",
-    "arena bola 2": "Astro Arena Bola 2",
-    "grandstand": "Astro Grandstand",
-    "premier league": "Astro Premier League",
-    "premier league 2": "Astro Premier League 2",
-    "premier league 3": "Astro Premier League 3",
-    "premier league 4": "Astro Premier League 4",
-    "premier league 5": "Astro Premier League 5",
-    "football": "Astro Football",
-    "badminton": "Astro Badminton",
-    "badminton 2": "Astro Badminton 2",
-    "sports plus": "Astro Sports Plus",
-    "golf": "Astro Golf",
-    "cricket": "Astro Cricket",
-}
-_IP11_LABEL = re.compile(r"\s*\d{3}\s+(.*?)(?:\s+HD)?(?:\s+\(Not 24H\))?\s*", re.IGNORECASE)
-
-
-def ip11_lineup_name(name):
-    """'811 Premier League HD (Not 24H)' -> 'Astro Premier League'; None if not a known Astro label."""
-    m = _IP11_LABEL.fullmatch(name)
-    return IP11_LINEUP_NAMES.get(m.group(1).casefold()) if m else None
-
-
-# Lists that carry Malaysian feeds. A row from one of these whose canonical name
-# is a known Malaysian channel joins the Malaysia folder, whatever its source group
-# ("SPORTS", "NEWS", "HOT CHANNEL", ...), so all its feeds sit together.
-MALAYSIA_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u"}
-
-
-def is_malaysian_channel(name):
-    return (name in ASTRO_CHANNEL_METADATA or name in MALAYSIA_HOME_NAMES)
-
-
-def canonical_malaysia_name(name):
-    """Fold verified Malaysian channel aliases without merging their stream URLs."""
-    direct = MALAYSIA_CHANNEL_ALIASES.get(name.casefold())
-    if direct:
-        return direct
-    base = re.sub(r"\s+(?:Feed\s+\d+|Backup)$", "", name, flags=re.IGNORECASE).strip()
-    base = re.sub(r"\s+\([A-Z]\)$", "", base, flags=re.IGNORECASE).strip()
-    return ASTRO_ALTERNATE_NAMES.get(base.casefold(), name)
-
-MALAYSIA_HOME_NAMES = (
-    set(MALAYSIA_CHANNEL_ALIASES.values()) | set(IP11_LINEUP_NAMES.values())
-    | set(MYTV_RTM_SPECIAL_NAMES.values()) | {"8TV", "Sukan RTM"}
-)
 
 # Sidebar order actually used: arrange_layout.csv's order first, then TOP_ORDER for the rest.
 FOLDER_ORDER = list(TOP_ORDER)
@@ -613,9 +460,9 @@ SPORTS_SUB_ORDER = [
 def sort_key(top, sub, name):
     def pos(order, v):
         return order.index(v) if v in order else len(order)
-    if top == "Malaysia":
-        guide_no = MALAYSIA_GUIDE_NUMBERS.get(name, 10000)
-        return (pos(FOLDER_ORDER, top), guide_no, name_key(name), name)
+    if top in ("Malaysia", "Malaysia TV"):
+        # Astro's channel order; channels Astro does not carry follow, then the rest A-Z
+        return (pos(FOLDER_ORDER, top), LINEUP.order.get(name, (2, 0, 0)), name_key(name), name)
     if top == "Events":
         # Competition-classified football folders must precede the large generic
         # Football catch-all folder. Keep Unclassified last within Events.
@@ -641,6 +488,10 @@ def _csv_rows(path):
     with open(path, encoding="utf-8", newline="") as f:
         lines = [l for l in f if l.strip() and not l.lstrip().startswith("#")]
     return list(csv.DictReader(lines))
+
+
+_DEFAULT_LINEUP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "malaysia_lineup.csv")
+LINEUP = load_lineup(_DEFAULT_LINEUP)
 
 
 def load_layout(path):
@@ -694,6 +545,8 @@ def main():
                     "(default: arrange_layout.csv next to --map, if there)")
     ap.add_argument("--overrides", help="channels placed by hand "
                     "(default: arrange_overrides.csv next to --map, if there)")
+    ap.add_argument("--lineup", help="Malaysian channel lineup "
+                    "(default: malaysia_lineup.csv next to --map, if there)")
     ap.add_argument("files", nargs="+")
     a = ap.parse_args()
 
@@ -701,6 +554,8 @@ def main():
     here = os.path.dirname(os.path.abspath(a.map))
     layout, layout_order = load_layout(a.layout or os.path.join(here, "arrange_layout.csv"))
     overrides = load_overrides(a.overrides or os.path.join(here, "arrange_overrides.csv"))
+    global LINEUP
+    LINEUP = load_lineup(a.lineup or os.path.join(here, "malaysia_lineup.csv"))
     FOLDER_ORDER[:] = layout_order + [t for t in TOP_ORDER if t not in layout_order]
     out_real = os.path.realpath(a.out)
     out_name = os.path.basename(out_real)
@@ -725,34 +580,10 @@ def main():
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
             name = clean_name(raw_name)
-            # Apply exact, verified Malaysian aliases before folder matching so
-            # numbered and differently capitalised source labels resolve identically.
-            name = canonical_malaysia_name(name)
-            # ip11's numbered RTM entries are alternate feeds of the canonical
-            # Malaysian public channels. Keep A/B as separate URLs, but give
-            # both TV2 feeds the same display identity so the player can fold them.
-            if source == "ip11.m3u":
-                if re.fullmatch(r"101\s+TV1\s+HD", name, re.IGNORECASE):
-                    name = "TV1"
-                elif re.fullmatch(r"102\s+TV2\s+[AB]", name, re.IGNORECASE):
-                    name = "TV2"
-                else:
-                    name = ip11_lineup_name(name) or name
-            if source == "MYTV.m3u" and group.casefold() == "rtm special":
-                name = MYTV_RTM_SPECIAL_NAMES.get(name.casefold(), name)
-            # ip9's abbreviated Astro labels identify the service by the original
-            # Astro channel number in tvg-id (e.g. MOIS-106 / 106.Astro).
-            astro_id = re.fullmatch(r"(\d+)\.Astro", attrs.get("tvg-id", ""), re.IGNORECASE)
-            if (source == "ip9.m3u" and
-                    group.casefold() == "malaysian satellite channels" and astro_id):
-                astro_number = int(astro_id.group(1))
-                astro_name = ASTRO_GUIDE_NUMBER_NAMES.get(astro_number)
-                if astro_name and astro_name.startswith("Astro "):
-                    name = astro_name
-            # Collapse source-specific 8TV labels (e.g. Chinese name / backup suffix)
-            # to one canonical display name so all source entries sit together.
-            if re.match(r"^8TV(?:\s|$)", name, re.IGNORECASE):
-                name = "8TV"
+            # A Malaysian list's row that is a lineup channel takes its name and folder.
+            lineup_channel = LINEUP.match(source, group, name)
+            if lineup_channel:
+                name = lineup_channel
             if not name or WATERMARK.match(name):
                 dropped["watermark or empty name"] += 1
                 continue
@@ -762,9 +593,8 @@ def main():
             }:
                 dropped["non-channel notice or redirect"] += 1
                 continue
-            target = map_group(rules, source, group, name)
-            if source == "ip9.m3u" and group.casefold() == "malaysian satellite channels" and astro_id and name.startswith("Astro "):
-                target = "Malaysia"
+            target = (LINEUP.folder[lineup_channel] if lineup_channel
+                      else map_group(rules, source, group, name))
             if target is None:
                 # a new list (or a new group in one): place it by its words, else show it under
                 # Other rather than lose it. A rule in arrange_map.csv overrides either.
@@ -783,7 +613,7 @@ def main():
                 top, sub = group.split(" · ", 1) if " · " in group else (group, "")
             else:
                 top, sub = target.split(" · ", 1) if " · " in target else (target, "")
-                if top in PLACE_TOPS and top != "Malaysia TV":
+                if top in PLACE_TOPS and top != "Malaysia TV" and not lineup_channel:
                     genre = genre_pull(raw_name)
                     if genre:  # "Fox Sports 1" in International -> Sports
                         top, sub = genre, ""
@@ -817,13 +647,6 @@ def main():
             # Run after layout mapping so no root-level Events row can leak into TV.m3u.
             if top == "Events" and sub in ("", "Unclassified"):
                 top, sub = event_sub(group, raw_name).split(" · ", 1)
-            # Keep eligible abbreviated ip9 Astro entries in the same canonical
-            # Malaysia folder as the existing Astro channels. The later host
-            # quarantine still moves suspect hosts to Other and strips identity.
-            if (source == "ip9.m3u" and
-                    group.casefold() == "malaysian satellite channels" and
-                    astro_id and name in ASTRO_CHANNEL_METADATA):
-                top, sub = "Malaysia", ""
             placed = overrides.get((link_key(url), name))
             if placed == DROP:
                 dropped["removed by hand (arrange_overrides.csv)"] += 1
@@ -860,23 +683,8 @@ def main():
                 top, sub = "Malaysia", ""
             # ip10 is Astro's numbered channel lineup: remove the source channel
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
-            if source == "ip10.m3u":
+            if source == "ip10.m3u" and not lineup_channel:
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
-            # A known Malaysian channel from a Malaysian list belongs in the Malaysia
-            # folder even when its source group is SPORTS, NEWS, HOT CHANNEL, ...
-            # Hand placements win; the Premier League 5 and host quarantine rules
-            # below still move rows to Other.
-            if not placed and source in MALAYSIA_SOURCES:
-                home = canonical_malaysia_name(name)
-                malaysia_top, _ = shown_folder(layout, "Malaysia TV", "")
-                if is_malaysian_channel(home) and top != malaysia_top:
-                    name = home
-                    top, sub = malaysia_top, ""
-            # This backup-labelled Astro Premier League endpoint carries Astro Badminton 2.
-            # Keep the URL as an alternate feed under the verified channel identity.
-            if "/linear/5118/" in url:
-                name = "Astro Badminton 2"
-                top, sub = "Malaysia", ""
             # Astro Premier League 5 entries from ip9/ip10 are intentionally
             # kept in the single miscellaneous folder, regardless of endpoint.
             if (re.search(r"Astro Premier League\s+5", raw_name, re.IGNORECASE) or
@@ -902,14 +710,6 @@ def main():
             # flattens legacy/source-specific "Other · <source>" subfolders.
             if top.casefold() in {"other", "others"}:
                 top, sub = "Other", ""
-            if top == "Malaysia":
-                name = canonical_malaysia_name(name)
-                # Normalize channel identity metadata across every upstream.
-                # The app folds alternative URLs by the shared tvg-id and list identity.
-                if name in ASTRO_CHANNEL_METADATA:
-                    attrs["tvg-id"], attrs["tvg-logo"] = ASTRO_CHANNEL_METADATA[name]
-                elif name == "8TV":
-                    attrs["tvg-id"], attrs["tvg-logo"] = EIGHT_TV_METADATA
             # Manual link overrides are applied after the initial map classifier.
             # Re-run the Events fallback here so an override to the root "Events"
             # folder cannot bypass sport classification. Explicit sport subfolders
@@ -947,13 +747,21 @@ def main():
             # which list the row came from: the Worker passes it on as x-list, so the app
             # still treats one link in two lists as one stream (and folds it), as before
             attrs.pop("x-src", None)
-            # Canonical Astro channels and 8TV are emitted in consolidated TV.m3u;
-            # give all their upstream alternatives one shared list identity.
-            attrs["x-src"] = ("TV.m3u" if top == "Malaysia" and
-                              (name in ASTRO_CHANNEL_METADATA or name == "8TV") else source)
+            # A lineup channel's links share one list identity (and, below, one logo and
+            # guide id), so the app shows them as one channel with alternative links.
+            attrs["x-src"] = "TV.m3u" if name in LINEUP.order else source
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
+    # one logo and guide id per lineup channel, wherever its links came from
+    shared = {}
+    for top, sub, name, attrs, opts, url in out:
+        if attrs.get("x-src") == "TV.m3u" and name not in shared and attrs.get("tvg-logo"):
+            shared[name] = (attrs.get("tvg-id", ""), attrs["tvg-logo"])
+    shared.update(ASTRO_CHANNEL_METADATA)
+    for top, sub, name, attrs, opts, url in out:
+        if attrs.get("x-src") == "TV.m3u" and name in shared:
+            attrs["tvg-id"], attrs["tvg-logo"] = shared[name]
     out.sort(key=lambda r: sort_key(r[0], r[1], r[2]))
 
     prev = count_channels(a.out)
