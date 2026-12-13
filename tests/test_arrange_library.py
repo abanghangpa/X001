@@ -14,7 +14,6 @@ import tempfile
 import unittest
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, REPO)
 
 _spec = importlib.util.spec_from_file_location(
     "arrange_library", os.path.join(REPO, "scripts", "arrange_library.py"))
@@ -248,117 +247,7 @@ class HelpersTest(unittest.TestCase):
             al.metadata_score("TV1", {}))
 
 
-class MainIntegrationTest(unittest.TestCase):
-    """Run main() over fixture files using the real arrange_map.csv."""
-
-    def setUp(self):
-        self.dir = tempfile.mkdtemp()
-
-    def _write(self, name, content):
-        path = os.path.join(self.dir, name)
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(content)
-        return path
-
-    def _entry(self, group, name, url, extra=""):
-        return f'#EXTINF:-1 {extra}group-title="{group}",{name}\n{url}\n'
-
-    def test_manual_events_override_still_runs_sport_classifier(self):
-        playlist = self._write("ip2.m3u8", "#EXTM3U\n"
-            + self._entry("Live Events", "[Premier Padel] Barcelona Finals",
-                          "http://x/padel.m3u8"))
-        overrides = self._write("overrides.csv",
-            "link,name,folder\n"
-            "x/padel.m3u8,[Premier Padel] Barcelona Finals,Events\n")
-        out = os.path.join(self.dir, "TV.m3u")
-        old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE,
-                    "--overrides", overrides, "--out", out, "--min-channels", "1",
-                    playlist]
-        try:
-            with contextlib.redirect_stdout(io.StringIO()):
-                al.main()
-        finally:
-            sys.argv = old
-        text = open(out, encoding="utf-8").read()
-        self.assertIn('group-title="Events · Other Sports"', text)
-        self.assertNotIn('group-title="Events · Unclassified"', text)
-
-    def test_arrangement(self):
-        my = self._write("MYTV.m3u", "#EXTM3U\n"
-            + self._entry("MALAYSIA🇲🇾", "TV1", "http://x/tv1.m3u8")
-            + self._entry("MALAYSIA AUDIO🇲🇾", "HITZ FM", "http://x/fm.m3u8")
-            + self._entry("MOVIES", "Zebra Film", "http://x/z.m3u8")
-            + self._entry("MOVIES", "Alpha Film", "http://x/a.m3u8"))
-        pl = self._write("playlist.m3u", "#EXTM3U\n"
-            + self._entry("General", "TV1 (Malaysia) (1080p)", "http://x/tv1.m3u8",
-                          extra='tvg-id="TV1.my" tvg-logo="http://logo" ')
-            + self._entry("General", "TV1", "http://x/tv1.m3u8",
-                          extra='tvg-id="TV1.my" tvg-logo="http://logo" '))
-        ip2 = self._write("ip2.m3u8", "#EXTM3U\n"
-            + self._entry("TV", "ABC News Live", "http://x/abc.m3u8")
-            + self._entry("TV", "HBO", "http://x/hbo.m3u8")
-            + self._entry("Live Events", "Team A vs Team B", "http://x/ev.m3u8"))
-        ip4 = self._write("ip4.m3u", "#EXTM3U\n"
-            + self._entry("1 Pix Media", "Brought to you by 1 Pix Media", "http://x/ad.m3u8")
-            + self._entry("NBA RS", "Lakers vs Celtics", "http://x/nba.m3u8"))
-        ip8 = self._write("ip8.m3u", "#EXTM3U\n"
-            + self._entry("Pluto TV US · Movies", "00s Replay", "http://x/pluto.m3u8"))
-        ip7 = self._write("ip7.m3u", "#EXTM3U\n"
-            + self._entry("FootOnSat · 10/12 22:30 | A vs B", "Chan", "http://x/ch.m3u8")
-            + self._entry("FootOnSat · 11/12 00:45 | C vs D", "Chan", "http://x/ch.m3u8"))
-        out = os.path.join(self.dir, "TV.m3u")
-
-        old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "5",
-                    my, pl, ip2, ip4, ip8, ip7, out]  # the output among inputs: must be skipped
-        try:
-            with contextlib.redirect_stdout(io.StringIO()):
-                al.main()
-        finally:
-            sys.argv = old
-
-        text = open(out, encoding="utf-8").read()
-        groups = [l.split('group-title="', 1)[1].split('"', 1)[0]
-                  for l in text.splitlines() if l.startswith("#EXTINF")]
-
-        # one home per row, in sidebar order
-        self.assertEqual(groups, [
-            "Malaysia TV",                 # TV1 (one row: the repeat with the best metadata)
-            "News",                        # ABC News Live: a news name leaves International
-            "Events · Basketball",         # NBA RS
-            "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
-            "Events · Football",           # FootOnSat: C vs D | Chan (11/12 00:45)
-            "Events · Unclassified",       # Live Events with no sport words
-            "Movies & Series",             # 00s Replay (Pluto TV US · Movies), then A–Z
-            "Movies & Series",             # Alpha Film
-            "Movies & Series",             # Zebra Film
-            "Music & Radio",               # HITZ FM
-            "International",               # HBO
-        ])
-
-        # A–Z inside the folder
-        self.assertLess(text.index(",Alpha Film"), text.index(",Zebra Film"))
-        # same link + same name: one row, and the metadata-rich repeat won
-        self.assertEqual(text.count(",TV1\n"), 1)
-        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV" x-src="playlist.m3u",TV1\n', text)
-        # every row names the list it came from
-        self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
-        self.assertEqual(text.count(' x-src="'), text.count("#EXTINF"))
-        # confirmed TV1 aliases share one identity; identical URL + canonical name is deduplicated
-        self.assertNotIn(",TV1 (Malaysia) (1080p)\\n", text)
-        self.assertEqual(text.count("http://x/tv1.m3u8"), 1)
-        # watermark row dropped, its URL gone
-        self.assertNotIn("Brought to you by", text)
-        self.assertNotIn("http://x/ad.m3u8", text)
-        # news name rule inside International
-        self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
-        # the match guide: one row per channel per match, the match in the name
-        self.assertEqual(text.count("http://x/ch.m3u8"), 2)
-        self.assertIn(",A vs B | Chan (10/12 22:30)\n", text)
-        self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
-        self.assertNotIn("FootOnSat", text)
-
+class CanonicalMalaysiaNameTest(unittest.TestCase):
     def test_malaysia_channel_aliases_are_canonical(self):
         cases = {
             "AL HIJRAH": "TV AlHijrah",
@@ -396,6 +285,124 @@ class MainIntegrationTest(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(al.canonical_malaysia_name(original), expected)
 
+
+class MainIntegrationTest(unittest.TestCase):
+    """Run main() over fixture files using the real arrange_map.csv."""
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.dir, ignore_errors=True)
+
+    def _write(self, name, content):
+        path = os.path.join(self.dir, name)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(content)
+        return path
+
+    def _entry(self, group, name, url, extra=""):
+        return f'#EXTINF:-1 {extra}group-title="{group}",{name}\n{url}\n'
+
+    @staticmethod
+    def _read(path):
+        with open(path, encoding="utf-8") as f:
+            return f.read()
+
+    def _run(self, *args):
+        """Run main() with these command-line arguments, output silenced."""
+        old = sys.argv
+        sys.argv = ["arrange_library.py", *args]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), \
+                    contextlib.redirect_stderr(io.StringIO()):
+                al.main()
+        finally:
+            sys.argv = old
+
+    def _assert_refused(self, *args):
+        """main() must stop with a failing exit status."""
+        with self.assertRaises(SystemExit) as cm:
+            self._run(*args)
+        self.assertNotIn(cm.exception.code, (0, None))
+
+    def test_manual_events_override_still_runs_sport_classifier(self):
+        playlist = self._write("ip2.m3u8", "#EXTM3U\n"
+            + self._entry("Live Events", "[Premier Padel] Barcelona Finals",
+                          "http://x/padel.m3u8"))
+        overrides = self._write("overrides.csv",
+            "link,name,folder\n"
+            "x/padel.m3u8,[Premier Padel] Barcelona Finals,Events\n")
+        out = os.path.join(self.dir, "TV.m3u")
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", overrides, "--out", out, "--min-channels", "1", playlist)
+        text = self._read(out)
+        self.assertIn('group-title="Events · Other Sports"', text)
+        self.assertNotIn('group-title="Events · Unclassified"', text)
+
+    def test_arrangement(self):
+        my = self._write("MYTV.m3u", "#EXTM3U\n"
+            + self._entry("MALAYSIA🇲🇾", "TV1", "http://x/tv1.m3u8")
+            + self._entry("MALAYSIA AUDIO🇲🇾", "HITZ FM", "http://x/fm.m3u8")
+            + self._entry("MOVIES", "Zebra Film", "http://x/z.m3u8")
+            + self._entry("MOVIES", "Alpha Film", "http://x/a.m3u8"))
+        pl = self._write("playlist.m3u", "#EXTM3U\n"
+            + self._entry("General", "TV1 (Malaysia) (1080p)", "http://x/tv1.m3u8",
+                          extra='tvg-id="TV1.my" tvg-logo="http://logo" ')
+            + self._entry("General", "TV1", "http://x/tv1.m3u8",
+                          extra='tvg-id="TV1.my" tvg-logo="http://logo" '))
+        ip2 = self._write("ip2.m3u8", "#EXTM3U\n"
+            + self._entry("TV", "ABC News Live", "http://x/abc.m3u8")
+            + self._entry("TV", "HBO", "http://x/hbo.m3u8")
+            + self._entry("Live Events", "Team A vs Team B", "http://x/ev.m3u8"))
+        ip4 = self._write("ip4.m3u", "#EXTM3U\n"
+            + self._entry("1 Pix Media", "Brought to you by 1 Pix Media", "http://x/ad.m3u8")
+            + self._entry("NBA RS", "Lakers vs Celtics", "http://x/nba.m3u8"))
+        ip8 = self._write("ip8.m3u", "#EXTM3U\n"
+            + self._entry("Pluto TV US · Movies", "00s Replay", "http://x/pluto.m3u8"))
+        ip7 = self._write("ip7.m3u", "#EXTM3U\n"
+            + self._entry("FootOnSat · 10/12 22:30 | A vs B", "Chan", "http://x/ch.m3u8")
+            + self._entry("FootOnSat · 11/12 00:45 | C vs D", "Chan", "http://x/ch.m3u8"))
+        out = os.path.join(self.dir, "TV.m3u")
+
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "5", my, pl, ip2, ip4, ip8, ip7, out)  # the output among inputs: must be skipped
+
+        text = self._read(out)
+        groups = [l.split('group-title="', 1)[1].split('"', 1)[0]
+                  for l in text.splitlines() if l.startswith("#EXTINF")]
+
+        # one home per row, in sidebar order
+        self.assertEqual(groups, [
+            "Malaysia TV",                 # TV1 (one row: the repeat with the best metadata)
+            "News",                        # ABC News Live: a news name leaves International
+            "Events · Basketball",         # NBA RS
+            "Events · Football",           # FootOnSat: A vs B | Chan (10/12 22:30)
+            "Events · Football",           # FootOnSat: C vs D | Chan (11/12 00:45)
+            "Events · Unclassified",       # Live Events with no sport words
+            "Movies & Series",             # 00s Replay (Pluto TV US · Movies), then A–Z
+            "Movies & Series",             # Alpha Film
+            "Movies & Series",             # Zebra Film
+            "Music & Radio",               # HITZ FM
+            "International",               # HBO
+        ])
+
+        # A–Z inside the folder
+        self.assertLess(text.index(",Alpha Film"), text.index(",Zebra Film"))
+        # same link + same name: one row, and the metadata-rich repeat won
+        self.assertEqual(text.count(",TV1\n"), 1)
+        self.assertIn('tvg-id="TV1.my" tvg-logo="http://logo" group-title="Malaysia TV" x-src="playlist.m3u",TV1\n', text)
+        # every row names the list it came from
+        self.assertIn('group-title="News" x-src="ip2.m3u8",ABC News Live', text)
+        self.assertEqual(text.count(' x-src="'), text.count("#EXTINF"))
+        # confirmed TV1 aliases share one identity; identical URL + canonical name is deduplicated
+        self.assertNotIn(",TV1 (Malaysia) (1080p)\n", text)
+        self.assertEqual(text.count("http://x/tv1.m3u8"), 1)
+        # watermark row dropped, its URL gone
+        self.assertNotIn("Brought to you by", text)
+        self.assertNotIn("http://x/ad.m3u8", text)
+        # the match guide: one row per channel per match, the match in the name
+        self.assertEqual(text.count("http://x/ch.m3u8"), 2)
+        self.assertIn(",A vs B | Chan (10/12 22:30)\n", text)
+        self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
+        self.assertNotIn("FootOnSat", text)
+
     def test_malaysia_review_rows_are_quarantined_or_reclassified(self):
         playlist = self._write("ip10.m3u", "#EXTM3U\n"
             + self._entry("PPV", "795 Astro First (PPV)",
@@ -407,17 +414,9 @@ class MainIntegrationTest(unittest.TestCase):
             + self._entry("Malaysia", "Remember! This category is under long maintenance! Please be patient!",
                           "https://example.test/notice.m3u8"))
         out = os.path.join(self.dir, "TV.m3u")
-        old = sys.argv
-        layout = os.path.join(REPO, "scripts", "arrange_layout.csv")
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", layout,
-                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", playlist]
-        try:
-            with contextlib.redirect_stdout(io.StringIO()):
-                al.main()
-        finally:
-            sys.argv = old
+        self._run("--map", MAP, "--layout", LAYOUT, "--overrides", NO_FILE, "--out", out, "--min-channels", "1", playlist)
 
-        text = open(out, encoding="utf-8").read()
+        text = self._read(out)
         self.assertIn(",Astro Event CH1\n", text)
         self.assertIn('group-title="Other" x-src="ip10.m3u",Unverified - Astro First (PPV)', text)
         self.assertIn('group-title="Sports · General" x-src="ip10.m3u",beIN SPORTS 3 AU', text)
@@ -429,16 +428,8 @@ class MainIntegrationTest(unittest.TestCase):
             + self._entry(" MALAYSIA", "337 RTB Sukmaindera", "https://brunei.test/sukma.m3u8")
             + self._entry(" MALAYSIA", "338 RTB Aneka", "https://brunei.test/aneka.m3u8"))
         out = os.path.join(self.dir, "TV.m3u")
-        old = sys.argv
-        layout = os.path.join(REPO, "scripts", "arrange_layout.csv")
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", layout,
-                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", playlist]
-        try:
-            with contextlib.redirect_stdout(io.StringIO()):
-                al.main()
-        finally:
-            sys.argv = old
-        text = open(out, encoding="utf-8").read()
+        self._run("--map", MAP, "--layout", LAYOUT, "--overrides", NO_FILE, "--out", out, "--min-channels", "1", playlist)
+        text = self._read(out)
         self.assertIn('group-title="Singapore & Brunei"', text)
         self.assertIn(",337 RTB Sukmaindera\n", text)
         self.assertIn(",338 RTB Aneka\n", text)
@@ -449,16 +440,9 @@ class MainIntegrationTest(unittest.TestCase):
             + self._entry(" MALAYSIA", "102 TV2 A", "http://x/tv2-a.mpd")
             + self._entry(" MALAYSIA", "102 TV2 B", "http://x/tv2-b.mpd"))
         out = os.path.join(self.dir, "TV.m3u")
-        old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE,
-                    "--overrides", NO_FILE, "--out", out, "--min-channels", "1", ip11]
-        try:
-            with contextlib.redirect_stdout(io.StringIO()):
-                al.main()
-        finally:
-            sys.argv = old
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "1", ip11)
 
-        text = open(out, encoding="utf-8").read()
+        text = self._read(out)
         self.assertEqual(text.count(",TV1\n"), 1)
         self.assertEqual(text.count(",TV2\n"), 2)
         self.assertIn("http://x/tv1.mpd", text)
@@ -472,14 +456,8 @@ class MainIntegrationTest(unittest.TestCase):
         new = self._write("ip9.m3u", "#EXTM3U\n"
             + self._entry("BRAND NEW GROUP", "Fresh TV", "http://y/fresh.m3u8"))
         out = os.path.join(self.dir, "TV.m3u")
-        old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "5", my, new]
-        try:
-            with contextlib.redirect_stdout(io.StringIO()):
-                al.main()
-        finally:
-            sys.argv = old
-        text = open(out, encoding="utf-8").read()
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, "--min-channels", "5", my, new)
+        text = self._read(out)
         self.assertIn('group-title="Other" x-src="ip9.m3u",Fresh TV\nhttp://y/fresh.m3u8', text)
         # Other remains the single miscellaneous folder and comes last in the sidebar
         self.assertGreater(text.index('group-title="Other"'), text.rindex("Malaysia TV"))
@@ -487,31 +465,15 @@ class MainIntegrationTest(unittest.TestCase):
     def test_only_the_output_as_input_refused(self):
         out = os.path.join(self.dir, "TV.m3u")
         self._write("TV.m3u", "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n")
-        old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, out]
-        try:
-            with self.assertRaises(SystemExit):
-                with contextlib.redirect_stdout(io.StringIO()):
-                    with contextlib.redirect_stderr(io.StringIO()):
-                        al.main()
-        finally:
-            sys.argv = old
+        self._assert_refused("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, out)
 
     def test_too_few_channels_refused(self):
         tiny = self._write("MYTV.m3u", "#EXTM3U\n"
-            + self._entry("MALAYSIA🇲🇾", "A", "http://x/a\n"))
+            + self._entry("MALAYSIA🇲🇾", "A", "http://x/a"))
         out = os.path.join(self.dir, "TV.m3u")
         self._write("TV.m3u", "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n")
-        old = sys.argv
-        sys.argv = ["arrange_library.py", "--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, tiny]
-        try:
-            with self.assertRaises(SystemExit):
-                with contextlib.redirect_stdout(io.StringIO()):
-                    with contextlib.redirect_stderr(io.StringIO()):
-                        al.main()
-        finally:
-            sys.argv = old
-        self.assertIn("http://old", open(out, encoding="utf-8").read())
+        self._assert_refused("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out, tiny)
+        self.assertIn("http://old", self._read(out))
 
 
 class MalaysiaLeftoversTest(unittest.TestCase):
