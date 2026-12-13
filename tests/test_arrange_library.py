@@ -195,6 +195,36 @@ class EventSubTest(unittest.TestCase):
         self.assertEqual(al.event_sub("Live Events", "Lakers vs Celtics"), "Events · Unclassified")
 
 
+class PlaylistParserTest(unittest.TestCase):
+    def test_wrapped_user_agent_does_not_become_stream_url(self):
+        raw = (
+            "#EXTM3U\\n"
+            '#EXTINF:-1 group-title="KIDS",ASTRO CERIA\\n'
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 Chrome/\\n"
+            "134.0 Mobile Safari/537.36\\n"
+            "https://example.test/live.m3u8\\n"
+        )
+        _, entries = al.parse_m3u(raw)
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["url"], "https://example.test/live.m3u8")
+        self.assertEqual(
+            entries[0]["opts"],
+            ["#EXTVLCOPT:http-user-agent=Mozilla/5.0 Chrome/134.0 Mobile Safari/537.36"],
+        )
+
+    def test_non_url_data_is_not_accepted_as_stream_url(self):
+        raw = (
+            "#EXTM3U\\n"
+            '#EXTINF:-1 group-title="KIDS",Broken Channel\\n'
+            "not-a-stream-url\\n"
+            "https://example.test/valid.m3u8\\n"
+        )
+        _, entries = al.parse_m3u(raw)
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["url"], "https://example.test/valid.m3u8")
+        self.assertIn("# SOURCE-ANOMALY-DATA: not-a-stream-url", entries[0]["opts"])
+
+
 class HelpersTest(unittest.TestCase):
     def test_link_key_strips_headers_and_ports(self):
         self.assertEqual(al.link_key("http://h.com:80/a.m3u8|User-Agent=X"),
