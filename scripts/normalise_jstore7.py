@@ -6,7 +6,7 @@ MIN_CHANNELS=20
 MIN_KEEP_RATIO=0.50
 # True: replace DRM licence type and key values with PLACEHOLDER.
 # False: retain non-secret licence type metadata, but ALWAYS redact licence keys.
-REDACT_DRM = True
+REDACT_DRM = False
 def normalise_lines(lines):
     out=[]; repairs={"prefix":0,"joined":0,"group_logo_headers_completed":0,"orphan_headers":0,"missing_url_channels":0}
     logo=None; meta=[]
