@@ -17,7 +17,7 @@ on:
       - "Sync source from target"
     types: [completed]
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "28,58 * * * *"   # every 30 min, off :00/:30 (GitHub drops many runs at busy times)
   workflow_dispatch:
   push:
     branches: [main]

@@ -2,7 +2,7 @@ name: Sync Pluto TV US (ip8)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "18,48 * * * *"   # every 30 min, off :00/:30 (GitHub drops many runs at busy times)
   workflow_dispatch:
   push:
     paths:
