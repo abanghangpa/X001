@@ -383,7 +383,7 @@ class MainIntegrationTest(unittest.TestCase):
             + self._entry("PPV", "795 Astro First (PPV)",
                           "https://linearjitp-playback.astro.com.my/dash-wv/linear/5601/default_primary.mpd")
             + self._entry("PPV", "808 Astro First (PPV)", "https://unknown.test/first.mpd")
-            + self._entry("Sports", "beIN SPORTS 3 AU", "https://au.test/bein3.m3u8")
+            + self._entry("Sports", "807 beIN SPORTS 3 AU", "https://au.test/bein3.m3u8")
             + self._entry("Malaysia", "Awesome TV (Redirect to YouTube/Not reachable for Tivimate users)",
                           "https://www.youtube.com/watch?v=example")
             + self._entry("Malaysia", "Remember! This category is under long maintenance! Please be patient!",
