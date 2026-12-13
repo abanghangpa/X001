@@ -274,8 +274,8 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
 https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
-#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png"  tvg-logo="https://i.ibb.co/fG2WLKz5/Sportstars.png" group-title="SPORTS"  tvg-id="SportStars4.id" tvg-name="Sportstars 3", Sportstars 3
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png"  tvg-logo="https://i.ibb.co/fG2WLKz5/Sportstars.png" group-title="SPORTS"  tvg-id="SportStars4.id" tvg-name="Sportstars 3", Sportstars 3
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png"  tvg-logo="https://i.ibb.co/fG2WLKz5/Sportstars.png" group-title="SPORTS"  tvg-id="SportStars3.id" tvg-name="Sportstars 3", Sportstars 3
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
@@ -490,15 +490,15 @@ http://linearjitp-playback.astro.com.my/dash-wv/linear/5021/default_primary.mpd
 https://linearjitp-playback.astro.com.my/dash-wv/linear/705/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTINF:-1  tvg-id="149" ch-number="149" tvg-name="TV9" group-title=" MALAYSIA" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEh1PpusEIAUqg8Dhb9UPTRb3UKw3fUV2_sQf7Bs0Prtj0wTBKfxq7e1DjOAx7P1YAoExUgBBRNp63oSe3RO34CqO4R-3dXN4fG8JpCfW1xk0MZVQ4U2cGlMofqJwacVBQSrzwd2Ndv1_Y8H46QxgjXfUl5UQxxi0MXuG6OFuhsgcqav-xPK9xvgMRngl_4V",149 TV9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://playtv.unifi.com.my
-#https://unifi-live09.secureswiftcontent.com/UnifiHD/live09.mpd
-#KODIPROP:inputstream=inputstream.ffmpegdirect
-#KODIPROP:mimetype=application/x-mpegURL
-#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
-#KODIPROP:inputstream.ffmpegdirect.stream_mode=timeshift
-#KODIPROP:inputstream.ffmpegdirect.manifest_type=hls
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="149" ch-number="149" tvg-name="TV9" group-title=" MALAYSIA" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEh1PpusEIAUqg8Dhb9UPTRb3UKw3fUV2_sQf7Bs0Prtj0wTBKfxq7e1DjOAx7P1YAoExUgBBRNp63oSe3RO34CqO4R-3dXN4fG8JpCfW1xk0MZVQ4U2cGlMofqJwacVBQSrzwd2Ndv1_Y8H46QxgjXfUl5UQxxi0MXuG6OFuhsgcqav-xPK9xvgMRngl_4V",149 TV9
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-referrer=https://playtv.unifi.com.my
+# SOURCE-ANOMALY-METADATA (preserved): #https://unifi-live09.secureswiftcontent.com/UnifiHD/live09.mpd
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream=inputstream.ffmpegdirect
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:mimetype=application/x-mpegURL
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.ffmpegdirect.stream_mode=timeshift
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.ffmpegdirect.manifest_type=hls
 #EXTINF:-1  tvg-id="AstroAwani" tvg-name="Astro Awani HD" group-title=" MALAYSIA" group-logo="https://da.gd/ffliqmy" tvg-logo="https://ws.kapallayar.cc//image//Logo//MALAYSIA//New//M_Awani.png",501 ASTRO AWANI
 https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -667,10 +667,10 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_ott.mpd
 ##################################DOCUMENTARY##################################
-#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="708.astro"  group-title="DOCUMENTARY" group-logo="" tvg-logo="https://i.ibb.co/ZR7Q9zBg/Foodnetworkasia.png" ch-number="708",708 Food Network 
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#https://atemecdnbalancer-voe.sysln.id/live/eds/FoodNetworkHD/mpd/FoodNetworkHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="708.astro"  group-title="DOCUMENTARY" group-logo="" tvg-logo="https://i.ibb.co/ZR7Q9zBg/Foodnetworkasia.png" ch-number="708",708 Food Network 
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #https://atemecdnbalancer-voe.sysln.id/live/eds/FoodNetworkHD/mpd/FoodNetworkHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 #EXTINF:-1 tvg-id="AFN" tvg-name=Asian Food Network HD" group-title="DOCUMENTARY" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/91_144.png" ch-number="709",709 Asian Food Network
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
@@ -810,17 +810,17 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2707/default_ott.mpd
 #EXTINF:-1 tvg-id="223.astro" tvg-name="ZEE TAMIL HD" tvg-logo="https://ws.kapallayar.cc//image//Logo//INDIA//IND_ZEETV.png" group-title=" INDIAN" ch-number="223",223 Zee Tamil HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2311/default_ott.mpd
-#EXTINF:-1  tvg-id="203" ch-number="203" group-title=" INDIAN" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/61_144.png",203 Thaai vaazthu
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#http://iptv12k.com:35461/80201051217/424567/1827
-#http://linearjitp-playback.astro.com.my/dash-wv/linear/202/default_ott.mpd
-#https://onedrive.aqfadtv.xyz/api/raw/?path=/expired.mp4&raw=true
-#EXTINF:0 group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEidQb9OlSQzjPFmKW8xbfISiLHslRiGHbarAoqNWiUcPVbooxviyO_r9GU5WxBMOyt0waJoBKPUWYB_2Xn2Ik3jpEVqnLiKEpBqQMalUBMC1qcqjI7CbLJ_prv0sKqzT6yR-DOvRbBJd-ZVNvTq5wMJyNO-kili7l12YZfXHEBddzOlpGkU2P_A4SZ0e3rk", 3 Tamil
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.mime_type=application/vnd.apple.mpegurl
-#https://6n3yogbnd9ok-hls-live.5centscdn.com/threetamil/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="203" ch-number="203" group-title=" INDIAN" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/61_144.png",203 Thaai vaazthu
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #http://iptv12k.com:35461/80201051217/424567/1827
+# SOURCE-ANOMALY-METADATA (preserved): #http://linearjitp-playback.astro.com.my/dash-wv/linear/202/default_ott.mpd
+# SOURCE-ANOMALY-METADATA (preserved): #https://onedrive.aqfadtv.xyz/api/raw/?path=/expired.mp4&raw=true
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:0 group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEidQb9OlSQzjPFmKW8xbfISiLHslRiGHbarAoqNWiUcPVbooxviyO_r9GU5WxBMOyt0waJoBKPUWYB_2Xn2Ik3jpEVqnLiKEpBqQMalUBMC1qcqjI7CbLJ_prv0sKqzT6yR-DOvRbBJd-ZVNvTq5wMJyNO-kili7l12YZfXHEBddzOlpGkU2P_A4SZ0e3rk", 3 Tamil
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstreamaddon=inputstream.adaptive
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.manifest_type=hls
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.mime_type=application/vnd.apple.mpegurl
+# SOURCE-ANOMALY-METADATA (preserved): #https://6n3yogbnd9ok-hls-live.5centscdn.com/threetamil/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
 #EXTINF:0 group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjOfg2Cg46evMk4fEAMtabui3z6rkDSSvBggNFPU31H61RJflusPQnjZ8p_-vk6vrxT0Pd5Qh87j0uHluWhiD6-xu5a_O03M6Sha0eYGOghaDS25wvHz5fWjDamiCxyUpnAoQpL0mC_FdbxKfd0D9oJjK5LdKjCJi_EXR4HqXBGvaijT9V8Kj2hULJQ7RoO",7Star TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -830,13 +830,13 @@ http://media.7starcloud.com:1935/live/7star/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTINF:-1  tvg-id="StarVijay" tvg-name="Star Vijay HD" group-title=" INDIAN" tvg-logo="https://ws.kapallayar.cc//image//Logo//INDIA//IND_VIJAY2.png",221 STAR VIJAY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#https://linearjitp-playback.astro.com.my/dash-wv/linear/2707/default_ott.mpd
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="StarVijay" tvg-name="Star Vijay HD" group-title=" INDIAN" tvg-logo="https://ws.kapallayar.cc//image//Logo//INDIA//IND_VIJAY2.png",221 STAR VIJAY
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #https://linearjitp-playback.astro.com.my/dash-wv/linear/2707/default_ott.mpd
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstreamaddon=inputstream.adaptive
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.manifest_type=dash
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
 #EXTINF:-1  ch-number=" " tvg-name="Sun Music HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEihm6LgxkYS5oOZayC_OoZoHJxQGpTGIExhQ3P0jvIwFdgVgpDv1-zjmd5hMJnwS-_nWhnJlikZE-NnShWsMHuv2WfjfFoncC6BH5wEyG9abISq40NP0q_PeIOZGaXvy_CqqkY0B0ArtpmY2SNI0xBfiKFxiCHycVIBMjUZH1P3mC0qV4YXCBUxgljwZ4kP" group-title=" INDIAN" tvg-id="212" ch-number=" " tvg-name="212",212 Sun Music HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5011/default_ott.mpd
@@ -844,30 +844,30 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5011/default_ott.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTINF:-1  tvg-id="ColorsHD" tvg-name="Colors Hindi HD" group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhZ0L_uKQJhBZZscalprCJ7UNKGTraMBZtZIJDXPvU6_opjbPfqE8a723UwSmpuxjhWNOw_Zj3ARWzrnkTFdBmVid_LmAdwV-NUmravhNlFihn4tmfRwfl5t1mrGaXxwRFft7KZM2D48k9O2y3tr2207Z8qk7EO13FCU-fhCsS3X1XpVE81EyqoQ973EisY",116 COLORS HINDI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#https://linearjitp02-playback.astro.com.my/dash-wv/linear/2611/default_ott.mpd  
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTINF:-1  tvg-id="222" tvg-name="Colors Tamil HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgGaYDF1JpjdLc_ADr3Zy3IYQs_3dHii5ha0AmALrc__DtoBRdrgJ9l-G8N_ZzOTMFqRUHbUnbo6gGg1fUluBXRKTwTtptUYv8R1vaH1qK7mjGUwrD_dZvHcp7XfJXTcvGN0U6flOtId1vGHSYeW03LToPiPsziOjyKbHiukMX0jyu1L0EjuJ0QbytgovcA" group-title=" INDIAN", 222 Colors Tamil
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#https://linearjitp02-playback.astro.com.my/dash-wv/linear/2101/default_ott.mpd
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTINF:-1  tvg-id="SunTV" tvg-name="SUN TV HD" group-title=" INDIAN" tvg-logo="https://ws.kapallayar.cc//image//Logo//INDIA//IND_SUNTV.png",211 SUN TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_ott.mpd  
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#EXTINF:-1  tvg-id="214" ch-number="214" ch-number=" " tvg-name="Adithya" group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiiDVy5lMeu9c_UGjL-Nlr1XZaEfbsEQAmp6cIUlumJsMO-1q1cSa02PZpRuREVhNnE72Y0lsO0168zY56hIiFyCsvZWy_vOIeu23OyUU7jiytI1nx5-dq-57Wraak-96q8k1Xvswq1lKuZx2KvZNy20h_K6Wib-kaFIMgcj-lzfzeALdPN8LPMAdGjEl9t",214 Adithya 
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#https://linearjitp-playback.astro.com.my/dash-wv/linear/915/default_ott.mpd 
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="ColorsHD" tvg-name="Colors Hindi HD" group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhZ0L_uKQJhBZZscalprCJ7UNKGTraMBZtZIJDXPvU6_opjbPfqE8a723UwSmpuxjhWNOw_Zj3ARWzrnkTFdBmVid_LmAdwV-NUmravhNlFihn4tmfRwfl5t1mrGaXxwRFft7KZM2D48k9O2y3tr2207Z8qk7EO13FCU-fhCsS3X1XpVE81EyqoQ973EisY",116 COLORS HINDI
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #https://linearjitp02-playback.astro.com.my/dash-wv/linear/2611/default_ott.mpd  
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstreamaddon=inputstream.adaptive
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.manifest_type=dash
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="222" tvg-name="Colors Tamil HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgGaYDF1JpjdLc_ADr3Zy3IYQs_3dHii5ha0AmALrc__DtoBRdrgJ9l-G8N_ZzOTMFqRUHbUnbo6gGg1fUluBXRKTwTtptUYv8R1vaH1qK7mjGUwrD_dZvHcp7XfJXTcvGN0U6flOtId1vGHSYeW03LToPiPsziOjyKbHiukMX0jyu1L0EjuJ0QbytgovcA" group-title=" INDIAN", 222 Colors Tamil
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #https://linearjitp02-playback.astro.com.my/dash-wv/linear/2101/default_ott.mpd
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstreamaddon=inputstream.adaptive
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.manifest_type=dash
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="SunTV" tvg-name="SUN TV HD" group-title=" INDIAN" tvg-logo="https://ws.kapallayar.cc//image//Logo//INDIA//IND_SUNTV.png",211 SUN TV
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_ott.mpd  
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstreamaddon=inputstream.adaptive
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.manifest_type=dash
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="214" ch-number="214" ch-number=" " tvg-name="Adithya" group-title=" INDIAN" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiiDVy5lMeu9c_UGjL-Nlr1XZaEfbsEQAmp6cIUlumJsMO-1q1cSa02PZpRuREVhNnE72Y0lsO0168zY56hIiFyCsvZWy_vOIeu23OyUU7jiytI1nx5-dq-57Wraak-96q8k1Xvswq1lKuZx2KvZNy20h_K6Wib-kaFIMgcj-lzfzeALdPN8LPMAdGjEl9t",214 Adithya 
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #https://linearjitp-playback.astro.com.my/dash-wv/linear/915/default_ott.mpd 
 #EXTINF:-1  tvg-id="Zee Cinema" ch-number="251" tvg-name="Zee Cinema" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhJrUZHTKQDWW5mrpZzFcr8MhIWBvs3cff3QjZx9slS0Lm3jLjgdfv13z4XFhv5IOerBfViLbKw8FfR03qCIXuo1DZRUHw29GhRtS6sI3nJo8SBNcx6iPpx-b27oMh6edEFLhhj1BmQl_JhVQneyAagVYdr3LH1zdZ07-4pKkkSYEXLYOytqCE0-kxUJQC6" group-title=" INDIAN",251 Zee Cinema
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
@@ -1118,15 +1118,15 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd
 #EXTINF:-1 tvg-id="413.astro" tvg-name="SHOWCASE" tvg-logo="https://i.ibb.co/F4pMkqjS/Astro-Showcase-2024.png" group-title="MOVIES;HOT CHANNEL" ch-number="413", 413 Showcase Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_ott.mpd
-#EXTINF:-1  group-title="MOVIES" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjXf_EW5OWcdI5P8GnrGmuMjjo4AxOUrP1pT2sleaMJr3oNGjKFwi7FJclF8N5t3P5vY1Grtarr3AwfUhqKcowOoOoNw6aEGgCDDADzi263zze6gZl5mUveCkOZNadMO7oYRe7dll6V6QAaUWq4m0xIZ0QFzZklTEhGL25gpO9ycGRxGu-dqlN6A-hOKQYt",Sony Max 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#https://atemeshield1-voe.sysln.id/live/eds/SonyMax/mpd/SonyMax.mpd
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  group-title="MOVIES" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjXf_EW5OWcdI5P8GnrGmuMjjo4AxOUrP1pT2sleaMJr3oNGjKFwi7FJclF8N5t3P5vY1Grtarr3AwfUhqKcowOoOoNw6aEGgCDDADzi263zze6gZl5mUveCkOZNadMO7oYRe7dll6V6QAaUWq4m0xIZ0QFzZklTEhGL25gpO9ycGRxGu-dqlN6A-hOKQYt",Sony Max 
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #https://atemeshield1-voe.sysln.id/live/eds/SonyMax/mpd/SonyMax.mpd
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstreamaddon=inputstream.adaptive
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.manifest_type=dash
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
 #EXTINF:-1  tvg-id="CelestialMovies" tvg-name="Celestial Movies HD" group-title="MOVIES" group-logo="https://da.gd/ffliqfilm" tvg-logo="https://ws.kapallayar.cc//image//Logo//CHINESE//CH_CALESTIAL.png",309 CELESTIAL MOVIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd
@@ -1172,9 +1172,9 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5106/default_ott.mpd
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-#EXTINF:-1  tvg-id="GALAXY" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgu2xR31lLL_7GfEAhYeHoZQgOeyTgCU8VQnwhrmVkply7aqoOq01vlW-BuJWF60bDHYLUkMtudUGoHiiS8z51qlnbgraAPWytcxgkUFQNKDiRxOlK2tfGbNvtUbSQpvUz_oV0Bba7yr7s0iOf35fHBurt0PqKkBqOdOgMd2YMydbhQu-e-GyxYBLUYGr6Z" group-title="MOVIES",Galaxy
-#https://atemeshield1-voe.sysln.id/live/eds/GalaxyHD/mpd/GalaxyHD.mpd
-##################################KIDS TV##################################
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="GALAXY" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgu2xR31lLL_7GfEAhYeHoZQgOeyTgCU8VQnwhrmVkply7aqoOq01vlW-BuJWF60bDHYLUkMtudUGoHiiS8z51qlnbgraAPWytcxgkUFQNKDiRxOlK2tfGbNvtUbSQpvUz_oV0Bba7yr7s0iOf35fHBurt0PqKkBqOdOgMd2YMydbhQu-e-GyxYBLUYGr6Z" group-title="MOVIES",Galaxy
+# SOURCE-ANOMALY-METADATA (preserved): #https://atemeshield1-voe.sysln.id/live/eds/GalaxyHD/mpd/GalaxyHD.mpd
+# SOURCE-ANOMALY-METADATA (preserved): ##################################KIDS TV##################################
 #EXTINF:-1  tvg-id="CBeebies" tvg-name="CBeebies" group-logo="https://iili.io/CN3tDy7.png" group-title=" KIDS TV" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEipAPehJucYc3yzgVqDhgYwQXEuPWHzGpuGUfCcpIY635tJueUbHpXF0H_ZYj5xb4cJRWlmuFzCw1V9ZYRI_u1jZgoWkQ-2qmOFlsGPy1nLzxjfIQjmhNondcN_ug42NH0UqyENpI3umWUc3AFwMje7z95UPh-COrx32VnOlFaIXev4jgDTy39U0EsNXhM0",620 CBeebies HD
 #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
@@ -1187,12 +1187,12 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5093/default_ott.mpd
 #EXTINF:-1  tvg-id="Nickelodeon" tvg-name="Nickelodeon HD" group-title=" KIDS TV" group-logo="https://astrogo.astro.com.my/staticFiles/images/icons/fav-icon.png" tvg-logo="https://ws.kapallayar.cc//image//Logo//KIDS//KD_NICKZ.png",616 NICKELEDEON
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2511/default_ott.mpd
-#EXTINF:-1  tvg-id="DisneyJuniorSouthAfrica.za" tvg-name="" tvg-logo="https://i.ibb.co/yVKvfKb/1200px-Disney-Junior-svg.png" group-title=" KIDS TV",Disney JR
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#http://jupiter.bdcabletv.com/Disney_jr-ENC/video.m3u8
-#http://iptvtree.net:8080/9RccM1lToK/XURfvfLBEB/1111
-#https://live-cdn.mncnow.id/live/eds/DisneyJunior-HD/sa_dash_vmx/DisneyJunior-HD.mpd
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1  tvg-id="DisneyJuniorSouthAfrica.za" tvg-name="" tvg-logo="https://i.ibb.co/yVKvfKb/1200px-Disney-Junior-svg.png" group-title=" KIDS TV",Disney JR
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #http://jupiter.bdcabletv.com/Disney_jr-ENC/video.m3u8
+# SOURCE-ANOMALY-METADATA (preserved): #http://iptvtree.net:8080/9RccM1lToK/XURfvfLBEB/1111
+# SOURCE-ANOMALY-METADATA (preserved): #https://live-cdn.mncnow.id/live/eds/DisneyJunior-HD/sa_dash_vmx/DisneyJunior-HD.mpd
 #EXTINF:-1  tvg-id="CHN" tvg-name="MY: ZooMoo Kids HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgbVEW3UFdu06zFhg57fCbK6lDwrmzTA-T4Gwn6pL__OS5q1XnUBpS-VQGjww6H0RDUGz1Jz2E5oN72qqDNmRJJ4DkU_HTrSQl644VR-ZVNrhKlSbgcSjQSX9vUQp0AKqQNaNYP-_bQ89DDzLlBUGpn-DLIJtHme7jVGO7NuNDv58FnyunGUOvPipSZqYGT" group-title=" KIDS TV",ZooMoo Kids 
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.firstmedia.com
@@ -1296,15 +1296,15 @@ http://linearjitp-playback.astro.com.my/dash-wv/linear/2503/default_ott.mpd
 #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_ott.mpd
-#EXTINF:-1 tvg-id="CNBCAsia" ch-number=" " tvg-name="CNBC Asia" group-title=" NEWS" tvg-logo="https://poster.starhubgo.com/Linear_channels2/707_1920x1080_HTV.png",CNBC Asia
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
-#EXTVLCOPT:http-referrer=http://www.astro.com.my
-#https://liveanevia.mncnow.id/live/eds/CNBC/sa_dash_vmx/CNBC.mpd
-#EXTVLCOPT:http-referrer=https://www.firstmedia.com
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1
-#KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
-#KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY (channel has no active URL; preserved): #EXTINF:-1 tvg-id="CNBCAsia" ch-number=" " tvg-name="CNBC Asia" group-title=" NEWS" tvg-logo="https://poster.starhubgo.com/Linear_channels2/707_1920x1080_HTV.png",CNBC Asia
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-referrer=http://www.astro.com.my
+# SOURCE-ANOMALY-METADATA (preserved): #https://liveanevia.mncnow.id/live/eds/CNBC/sa_dash_vmx/CNBC.mpd
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-referrer=https://www.firstmedia.com
+# SOURCE-ANOMALY-METADATA (preserved): #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_type=PLACEHOLDER
+# SOURCE-ANOMALY-METADATA (preserved): #KODIPROP:inputstream.adaptive.license_key=PLACEHOLDER
 #EXTINF:-1 tvg-id="BloombergTV" tvg-name="Bloomberg TV HD" group-title=" NEWS" group-logo="" tvg-logo="https://get.perfecttv.net/logo/bloombergtv.png", Bloomberg Tv
 https://atemecdnbalancer-voe.sysln.id/live/eds/BloombergHD/mpd/BloombergHD.mpd
 #EXTINF:-1 tvg-id="503" ch-number="503" group-title=" NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/2560px-CGTN.svg.png",CGTN 
