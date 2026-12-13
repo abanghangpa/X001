@@ -1,0 +1,54 @@
+name: Heartbeat (keeps the syncs running)
+
+# GitHub drops most of this repo's scheduled runs, so the syncs and the TV.m3u rebuild
+# could stop for hours. This workflow does not rely on the scheduler: one run starts
+# every source sync, then the rebuild, every 30 minutes for about 5 hours, and then
+# starts the next heartbeat run before GitHub's 6-hour limit. A workflow may start
+# other workflows on demand (workflow_dispatch) with its own token.
+#
+# If it ever stops (a GitHub outage, say), the schedule below or one press of
+# "Run workflow" on this workflow restarts it. The other workflows keep their own
+# schedules as a backup.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 */2 * * *"   # backup restart; waits harmlessly if a heartbeat is already running
+
+permissions:
+  actions: write     # to start the other workflows and the next heartbeat
+  contents: read
+
+concurrency:
+  group: heartbeat     # one heartbeat at a time; a second one waits for the first to end
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Start every sync, then the rebuild, every 30 minutes (about 5 hours)
+        run: |
+          # One minute apart: seven of these share a concurrency group, where GitHub runs
+          # one, keeps one waiting and cancels the rest. A sync takes 10-25 seconds.
+          syncs="copy7.yml Copy2.yml copy-branch.yml Copy3.yml copy4.yml Copy5.yml Copy6.yml copy8.yml Copy9.yml Copy10.yml copy11.yml"
+          stop=$(( $(date +%s) + 300 * 60 ))   # last round ends by ~330 min, under the 350-min limit
+          while [ "$(date +%s)" -lt "$stop" ]; do
+            round=$(date +%s)
+            for wf in $syncs; do
+              gh workflow run "$wf" --repo "$REPO" --ref main || echo "::warning::could not start $wf"
+              sleep 60
+            done
+            # Each sync's completion already triggers the rebuild; this one makes sure of it.
+            gh workflow run arrange.yml --repo "$REPO" --ref main || echo "::warning::could not start arrange.yml"
+            rest=$(( 1800 - ($(date +%s) - round) ))
+            if [ "$rest" -gt 0 ]; then sleep "$rest"; fi
+          done
+
+      - name: Start the next heartbeat
+        if: always()
+        run: gh workflow run heartbeat.yml --repo "$REPO" --ref main
