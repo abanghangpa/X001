@@ -260,6 +260,11 @@ class CanonicalMalaysiaNameTest(unittest.TestCase):
             "TV Okey (RTMKLIK)": "TV OKEY",
             "603 TUTOR TV SMK": "Astro Tutor TV",
             "Astro Golf Plus": "Astro Golf+",
+            "806 Sukan+ HD": "Sukan+",
+            "SUKAN+": "Sukan+",
+            "Women Sport": "Women Sport",
+            "Cricbuzz Plus (L/E)": "Cricbuzz Plus",
+            "Premier Sports Rugby": "Premier Sports Rugby",
             "Astro Sports Plus/Tennis 2 (L/E) (A)": "Astro Tennis 2",
             "Astro Premier League": "Astro Premier League",
             "Astro Premier League 1": "Astro Premier League",
@@ -490,6 +495,8 @@ class MalaysiaLeftoversTest(unittest.TestCase):
             "831 GOLF": "Astro Golf",
             "104 Ria HD (Not 24H)": "Astro Ria",
             "100 Anniversary 30 HD": "Astro 30",
+            "412 FAM Time": "Astro Fam Time",
+            "413 SHOWCASE MOVIES": "Astro Showcase",
             "404 Boo HD": "Astro Boo",
         }
         for label, expected in cases.items():
@@ -515,12 +522,23 @@ class MalaysiaLeftoversTest(unittest.TestCase):
                      ("HOT CHANNEL", "104 Ria HD (Not 24H)", "http://x/ria.mpd"),
                      (" NEWS", "Astro Awani", "http://x/awani.mpd"),
                      ("SPORTS", "809 Premier League 5 HD", "http://x/pl5.mpd"),
-                     ("SPORTS", "833 Premier Sports", "http://x/ps.mpd"))
+                     ("SPORTS", "833 Premier Sports", "http://x/ps.mpd"),
+                     ("HOT CHANNEL", "100 Anniversary 30 HD", "http://x/astro30.mpd"),
+                     ("MOVIES", "412 FAM Time", "http://x/famtime.mpd"),
+                     ("MOVIES", "413 SHOWCASE MOVIES", "http://x/showcase.mpd"),
+                     ("MOVIES", "411 Showtime", "http://x/showtime.mpd"),
+                     ("MOVIES", "414 Rock Action", "http://x/rockaction.mpd"),
+                     ("SPORTS", "806 Sukan+ HD", "http://x/sukanplus.mpd"),
+                     ("SPORTS", "Sukan RTM", "http://x/sukanrtm.mpd"),
+                     ("SPORTS", "801 Arena HD", "http://x/arena.mpd"))
         mytv = write("MYTV.m3u",
                      ("RTM SPECIAL", "FITRAH", "http://x/fitrah.m3u8"),
                      ("MALAYSIA🇲🇾", "RTM WORLD", "http://x/world.m3u8"))
         ip9 = write("ip9.m3u",
-                    ("Sports", "beIN SPORTS 1 (Malaysia Feed 1)", "http://x/bein1.m3u8"))
+                    ("Sports", "beIN SPORTS 1 (Malaysia Feed 1)", "http://x/bein1.m3u8"),
+                    ("Sports", "Women Sport", "http://x/women.m3u8"),
+                    ("Sports", "Cricbuzz Plus (L/E)", "http://x/cricbuzz.m3u8"),
+                    ("Sports", "Premier Sports Rugby", "http://x/psrugby.m3u8"))
         ip10 = write("ip10.m3u",
                      ("Live Events", "Astro 5101", "http://x/5101.mpd"))
         ip2 = write("ip2.m3u8",   # not a Malaysian list: names alone don't move rows
@@ -547,11 +565,16 @@ class MalaysiaLeftoversTest(unittest.TestCase):
             self.fail(f"{name!r} not in output")
 
         for name in ("Astro Premier League", "Astro Ria", "Astro Awani",
-                     "RTM Fitrah", "Berita RTM"):
+                     "RTM Fitrah", "Berita RTM", "Astro 30", "Astro Fam Time",
+                     "Astro Showcase", "Sukan+", "Sukan RTM", "Astro Arena",
+                     "Astro Premier League 5", "Women Sport", "Cricbuzz Plus",
+                     "Premier Sports Rugby"):
             with self.subTest(name=name):
                 self.assertEqual(folder_of(name), "Malaysia")
         self.assertEqual(folder_of("beIN SPORTS 1", "ip9.m3u"), "Malaysia")
-        self.assertEqual(folder_of("Astro Premier League 5"), "Other")
+        self.assertEqual(folder_of("Astro Premier League 5"), "Malaysia")
+        self.assertEqual(folder_of("411 Showtime", "ip11.m3u"), "Movies & Series")
+        self.assertEqual(folder_of("414 Rock Action", "ip11.m3u"), "Movies & Series")
         self.assertEqual(folder_of("Astro 5101"), "Other")
         self.assertNotEqual(folder_of("833 Premier Sports"), "Malaysia")
         self.assertNotEqual(folder_of("LEAD"), "Malaysia")
