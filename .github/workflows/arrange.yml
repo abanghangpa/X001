@@ -28,6 +28,7 @@ on:
       - "scripts/arrange_layout.csv"
       - "scripts/arrange_overrides.csv"
       - "scripts/arrange_library.py"
+      - "scripts/malaysia_lineup.csv"
       - "scripts/learn_arrangement.py"
       - "scripts/normalise_pluto.py"
       - "scripts/normalise_footonsat.py"
@@ -78,7 +79,7 @@ jobs:
             sha=${last%%$'\t'*}; author=${last#*$'\t'}
             if [ -n "$sha" ] && [ "$author" != "github-actions[bot]" ] \
                && git cat-file -e "$sha^:TV.m3u" 2>/dev/null \
-               && [ -z "$(git diff --name-only "$sha^" "$sha" -- scripts/arrange_map.csv scripts/arrange_library.py)" ]; then
+               && [ -z "$(git diff --name-only "$sha^" "$sha" -- scripts/arrange_map.csv scripts/arrange_library.py scripts/malaysia_lineup.csv)" ]; then
               echo "TV.m3u was arranged by hand ($author, ${sha:0:7}): learning it"
               git show "$sha^:TV.m3u" > "$RUNNER_TEMP/before.m3u"
               python3 -I scripts/learn_arrangement.py \
