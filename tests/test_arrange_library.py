@@ -525,7 +525,8 @@ class MalaysiaLeftoversTest(unittest.TestCase):
                      ("SPORTS", "833 Premier Sports", "http://x/ps.mpd"),
                      ("HOT CHANNEL", "100 Anniversary 30 HD", "http://x/astro30.mpd"),
                      ("MOVIES", "412 FAM Time", "http://x/famtime.mpd"),
-                     ("MOVIES", "413 SHOWCASE MOVIES", "http://x/showcase.mpd"),
+                     ("MOVIES", "413 SHOWCASE MOVIES", "http://x/showcase-a.mpd"),
+                     ("MOVIES", "413 Showcase Movies", "http://x/showcase-b.mpd"),
                      ("MOVIES", "411 Showtime", "http://x/showtime.mpd"),
                      ("MOVIES", "414 Rock Action", "http://x/rockaction.mpd"),
                      ("SPORTS", "806 Sukan+ HD", "http://x/sukanplus.mpd"),
@@ -573,6 +574,14 @@ class MalaysiaLeftoversTest(unittest.TestCase):
                 self.assertEqual(folder_of(name), "Malaysia")
         self.assertEqual(folder_of("beIN SPORTS 1", "ip9.m3u"), "Malaysia")
         self.assertEqual(folder_of("Astro Premier League 5"), "Malaysia")
+        self.assertEqual(
+            sum(1 for line in text.splitlines()
+                if line.startswith("#EXTINF") and line.endswith(",Astro Showcase")
+                and 'x-src="ip11.m3u"' in line),
+            2,
+        )
+        self.assertIn("http://x/showcase-a.mpd", text)
+        self.assertIn("http://x/showcase-b.mpd", text)
         self.assertEqual(folder_of("411 Showtime", "ip11.m3u"), "Movies & Series")
         self.assertEqual(folder_of("414 Rock Action", "ip11.m3u"), "Movies & Series")
         self.assertEqual(folder_of("Astro 5101"), "Other")
