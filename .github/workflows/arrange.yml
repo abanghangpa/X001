@@ -17,7 +17,7 @@ on:
       - "Sync source from target"
     types: [completed]
   schedule:
-    - cron: "28,58 * * * *"   # every 30 min, off :00/:30 (GitHub drops many runs at busy times)
+    - cron: "7,22,37,52 * * * *"   # every 15 min, offset from the busiest minute marks
   workflow_dispatch:
   push:
     branches: [main]
@@ -48,8 +48,9 @@ concurrency:
 
 jobs:
   arrange:
-    # after a sync, only when it succeeded (a failed sync changed nothing)
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # Rebuild after every completed source sync, including failures. A failed sync
+    # should leave the last known-good source in place, but the time-window filter
+    # still needs to refresh the library as fixtures enter or leave their window.
     runs-on: ubuntu-latest
     steps:
       - name: Check out destination repository
