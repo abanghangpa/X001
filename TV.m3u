@@ -1566,15 +1566,6 @@ http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSM4pqlG0OSnpEEM5RqJCxJmA=PNet/dash-wv/jitp-dashisowm/601/default_primary.mpd
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
-#EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
@@ -4910,18 +4901,7 @@ https://jmp2.uk/plu-55b179af994403942f3061d6.m3u8
 #EXTINF:-1 tvg-chno="120" tvg-id="NewsNation.us2" tvg-name="NewsNation" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s91096_dark_360w_270h.png" group-title="News" x-src="ip2.m3u8",NewsNation
 http://doubleclicktv.live:80/natashahawkins/1784295306/995
 #EXTINF:-1 tvg-id="NHK" group-title="News" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272" x-src="TV.m3u",NHK World Japan
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2896bdaccfd3406a8e40c07f9ad7cb7c:f9addc2a59934bf5b3c9825ce77f9439
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/608/608.mpd
-#EXTINF:-1 tvg-id="NHK" group-title="News" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272" x-src="TV.m3u",NHK World Japan
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
 https://nhk.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="NHK" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272" group-title="News" x-src="TV.m3u",NHK World Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
@@ -6576,32 +6556,24 @@ https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist.m3u8
-#EXTINF:-1 group-title="Events · Fighting - PFL" x-src="ip6.m3u" tvg-id="x001.event.b9c0f76775e58af0" tvg-name="PFL MENA",PFL MENA
-https://chatgpt.hereisman.net/playlist/62342/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Fighting - PFL" x-src="ip6.m3u" tvg-id="x001.event.b9c0f76775e58af0" tvg-name="PFL MENA",PFL MENA
-https://pl.playlist6.space/playlist/62342/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.e9750d5cce6504f0" tvg-name="Monday Night RAW" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Events · Fighting - WWE" x-src="ip3.m3u",Monday Night RAW
 http://193.47.62.41/hls/GTTTTT.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="334" tvg-id="x001.event.e9750d5cce6504f0" tvg-name="Monday Night RAW" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting - WWE" x-src="ip2.m3u8",Monday Night RAW
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/GTTTTT.m3u8
-#EXTINF:-1 tvg-chno="335" tvg-id="x001.event.53e9911746569cfe" tvg-name="Monday Night RAW: Perth" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting - WWE" x-src="ip2.m3u8",Monday Night RAW: Perth
+#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
+https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
+https://tedesco.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
+https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
+https://tedesco.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="335" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE] WWE Monday Night RAW: Perth (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting" x-src="ip2.m3u8",[WWE] WWE Monday Night RAW: Perth (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/62619?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/62619/load-playlist
-#EXTINF:-1 group-title="Events · Fighting - WWE" x-src="ip6.m3u" tvg-id="x001.event.53e9911746569cfe" tvg-name="Monday Night RAW: Perth",Monday Night RAW: Perth
-https://chatgpt.hereisman.net/playlist/62619/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Fighting - WWE" x-src="ip6.m3u" tvg-id="x001.event.53e9911746569cfe" tvg-name="Monday Night RAW: Perth",Monday Night RAW: Perth
-https://pl.playlist6.space/playlist/62619/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
-https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
-https://tedesco.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
-https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.2a4af8e3974e0174" tvg-name="RAW (Double Header)" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting - WWE" x-src="ip4.m3u",RAW (Double Header)
-https://tedesco.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-buffalo-sabres-vs-ottawa-senators-526aa6" tvg-name="Buffalo Sabres vs Ottawa Senators" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Events · Ice Hockey" x-src="ip4.m3u",Buffalo Sabres vs Ottawa Senators - Dec 14 (2:00 PM EST) EST
 https://tedesco.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="261" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Canucks vs Sharks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Canucks vs Sharks (WEBCAST)
@@ -6704,6 +6676,8 @@ https://pl.playlist6.space/playlist/62620/simplefuturetower92/caxi|referer=https
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/62620?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/62620/load-playlist
+#EXTINF:-1 tvg-id="Sacred_Heart_vs_Queens_Royals" tvg-name="Sacred Heart vs Queens Royals" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Sacred Heart vs Queens Royals [12:00 PM ET]
+http://193.47.62.55/hls/JVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.2b655897b5d39a1d" tvg-name="Toronto Raptors vs Charlotte Hornets" tvg-url="https://roxiestreams.info/nba-streams-1" group-title="Events · Basketball" x-src="ip4.m3u",Toronto Raptors vs Charlotte Hornets
 https://admin2.formaturamaxi.com.br/nba.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="253" tvg-id="x001.event.2b655897b5d39a1d" tvg-name="Toronto Raptors vs Charlotte Hornets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Toronto Raptors vs Charlotte Hornets
@@ -6768,6 +6742,34 @@ http://193.47.62.41/hls/D333A.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/D333.m3u8
+#EXTINF:-1 tvg-chno="294" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com/espn5/mono.m3u8?token=7fe93d69562ee636785292ec005da40f8e9c21aa-b8-1797270308-1797252308
+#EXTINF:-1 tvg-chno="295" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney2/mono.m3u8?token=98db6d5749c297fe85dc154499c8c5aaaaa418ef-c4-1797270306-1797252306
+#EXTINF:-1 tvg-chno="296" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 2 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com/universo/mono.m3u8?token=e6f43d87e3c6be3f52c2eab0759f23e5a765e5d6-79-1797270309-1797252309
+#EXTINF:-1 tvg-chno="297" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn1cl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=bb182261e66fc1e53b58a42cfcbfde9670fc4249-45-1797270306-1797252306
+#EXTINF:-1 tvg-chno="298" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 3 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=49be60b6ba8a3fc71474afb5d032fae923bfcee6-fd-1797270306-1797252306
+#EXTINF:-1 tvg-chno="299" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 4 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn5/mono.m3u8?token=ebf979ad80722e65855e61c3494cf416348a4737-7e-1797270306-1797252306
+#EXTINF:-1 tvg-chno="300" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 5 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 5 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/universo/mono.m3u8?token=2970711d9d8c7abc786405cff3d8fcda732ab0a0-4c-1797270306-1797252306
 #EXTINF:-1 tvg-chno="323" tvg-id="Soccer.Dummy.us" tvg-name="[Super Lig] Gaziantep FK vs Beşiktaş 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Events · Football" x-src="ip2.m3u8",[Super Lig] Gaziantep FK vs Beşiktaş 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6804,34 +6806,6 @@ https://14.ftlly.com:443/espn7/mono.m3u8?token=75781a9bd004129212cdb605a23609ad4
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=7b4a9fb67af493f554623966432817740d62ad16-49-1797298206-1797244206
-#EXTINF:-1 tvg-chno="294" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com/espn5/mono.m3u8?token=7fe93d69562ee636785292ec005da40f8e9c21aa-b8-1797270308-1797252308
-#EXTINF:-1 tvg-chno="295" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 1 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/disney2/mono.m3u8?token=98db6d5749c297fe85dc154499c8c5aaaaa418ef-c4-1797270306-1797252306
-#EXTINF:-1 tvg-chno="296" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 2 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com/universo/mono.m3u8?token=e6f43d87e3c6be3f52c2eab0759f23e5a765e5d6-79-1797270309-1797252309
-#EXTINF:-1 tvg-chno="297" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 2 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn1cl
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=bb182261e66fc1e53b58a42cfcbfde9670fc4249-45-1797270306-1797252306
-#EXTINF:-1 tvg-chno="298" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 3 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=49be60b6ba8a3fc71474afb5d032fae923bfcee6-fd-1797270306-1797252306
-#EXTINF:-1 tvg-chno="299" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 4 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn5/mono.m3u8?token=ebf979ad80722e65855e61c3494cf416348a4737-7e-1797270306-1797252306
-#EXTINF:-1 tvg-chno="300" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Atalanta vs Genoa 5 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Atalanta vs Genoa 5 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/universo/mono.m3u8?token=2970711d9d8c7abc786405cff3d8fcda732ab0a0-4c-1797270306-1797252306
 #EXTINF:-1 tvg-chno="232" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Pumas UNAM 1 (STP)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga MX Femenil] América vs Pumas UNAM 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=tudnus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7579,6 +7553,16 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34326
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://caonima.898757.xyz/l/GZb_Cg0zWT9N-9Bawx9_uBxhdtULp0_Q3RY4YwqW84ozsivHAkuYoVTN93zBAaci/index.m3u8
+#EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+###http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
+https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
 #EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
