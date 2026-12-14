@@ -6729,14 +6729,6 @@ http://193.47.62.41/hls/D333AA.m3u8|referer=http://www.fawanews.sc/|user-agent=M
 http://193.47.62.41/hls/D333A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Snooker_Scottish_Open___Table_4" tvg-name="Snooker Scottish Open - Table 4" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Events · Other Sports" x-src="ip3.m3u",Snooker Scottish Open - Table 4 [TBD]
 http://193.47.62.41/hls/D333.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="292" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Tottenham Hotspur 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Tottenham Hotspur 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com/espn2/mono.m3u8?token=56f3f09fc9e59340c7d7fe7825dc9c842405ebb5-10-1797290112-1797272112
-#EXTINF:-1 tvg-chno="293" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Tottenham Hotspur 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Tottenham Hotspur 2 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com/universo/mono.m3u8?token=619f19317b0dcef3977ab6c0deb8bb34d5007ab3-10-1797290113-1797272113
 #EXTINF:-1 tvg-chno="303" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Benfica vs Braga | Main Feed (FUTBOLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Events · Football" x-src="ip2.m3u8",[Primeira Liga] Benfica vs Braga | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6767,6 +6759,14 @@ https://1.ftlly.com:443/dsports2/mono.m3u8?token=e0d1dfd10e7b1730d948e51a5175af0
 #EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401885368
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401885368/index.m3u8?st=xrOp_3dfpDDUgrwUVXxRyg&e=1797289214
+#EXTINF:-1 tvg-chno="292" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Tottenham Hotspur 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Tottenham Hotspur 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com/espn2/mono.m3u8?token=56f3f09fc9e59340c7d7fe7825dc9c842405ebb5-10-1797290112-1797272112
+#EXTINF:-1 tvg-chno="293" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Tottenham Hotspur 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Tottenham Hotspur 2 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com/universo/mono.m3u8?token=619f19317b0dcef3977ab6c0deb8bb34d5007ab3-10-1797290113-1797272113
 #EXTINF:-1 tvg-chno="324" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Juventus vs Monza 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Juventus vs Monza 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
