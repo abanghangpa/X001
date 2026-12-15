@@ -348,6 +348,12 @@ def link_key(url):
     return host + rest.rstrip("/")
 
 
+def stream_key(url):
+    """link_key, with one stream's playlist variants counted once: some hosts serve the same
+    channel as '.../TOKEN/index.m3u8' (all qualities) and '.../TOKEN/video/index.m3u8'."""
+    return re.sub(r"/video/index\.m3u8$", "/index.m3u8", link_key(url))
+
+
 # ---------------------------------------------------------------------------
 # Malaysian channels: one lineup table (scripts/malaysia_lineup.csv) in Astro's
 # channel-number order. A row from a Malaysian list whose label matches a channel
@@ -681,12 +687,6 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-            # This MYTV/ip10 stream is labelled Astro Ria upstream, but is
-            # actually Astro Prima. Correct its identity before channel metadata
-            # normalization so it joins the Prima alternatives, not Ria.
-            if "_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf" in url:
-                name = "Astro Prima"
-                top, sub = "Malaysia", ""
             # ip10 is Astro's numbered channel lineup: remove the source channel
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
             if source == "ip10.m3u" and not lineup_channel:
@@ -761,11 +761,14 @@ def main():
             else:
                 # same link AND same name: a repeat. Other names stay for the app to fold
                 # (its favourites, recents and status are kept per name).
-                key = ("row", link_key(url), name)
+                key = ("row", stream_key(url), name)
                 score = metadata_score(name, attrs)
                 if key in best:
                     prev_score, prev_i = best[key]
-                    if score > prev_score:
+                    prev_url = out[prev_i][5] if out[prev_i] else ""
+                    # better metadata wins; on a tie the main playlist beats its /video/ variant
+                    if score > prev_score or (score == prev_score and "/video/index.m3u8" in prev_url
+                                              and "/video/index.m3u8" not in url):
                         out[prev_i] = None  # replaced below
                         report["row replaced: better metadata"] += 1
                     else:
@@ -778,6 +781,9 @@ def main():
             # A lineup channel's links share one list identity (and, below, one logo and
             # guide id), so the app shows them as one channel with alternative links.
             attrs["x-src"] = "TV.m3u" if source in LINEUP_SOURCES and name in LINEUP.order else source
+            if lineup_channel and name != lineup_channel and name in LINEUP.order:
+                # a rule moved a link away from the channel its own list names: say so in the log
+                report[f"moved from {lineup_channel} to {name} ({source})"] += 1
             out.append((top, sub, name, attrs, e["opts"], url))
 
     out = [r for r in out if r is not None]
