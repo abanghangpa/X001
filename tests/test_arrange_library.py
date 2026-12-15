@@ -458,6 +458,19 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn('license_key={"0cb7":"11da"}', text)
         self.assertIn("license_type=org.w3.clearkey", text)
 
+    def test_arrange_names_renames_a_channel(self):
+        src = self._write("ip2.m3u8", "#EXTM3U\n"
+            '#EXTINF:-1 group-title="TV",AccuWeather NOW\nhttps://a/acc.m3u8\n'
+            '#EXTINF:-1 group-title="TV",Other\nhttps://a/other.m3u8\n')
+        names = self._write("names.csv", "name,new name\naccuweather now,AccuWeather\n")
+        out = os.path.join(self.dir, "TV.m3u")
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--names", names,
+                  "--out", out, "--min-channels", "1", src)
+        text = self._read(out)
+        self.assertIn(",AccuWeather\n", text)
+        self.assertNotIn("AccuWeather NOW", text)
+        self.assertIn(",Other\n", text)
+
     def test_malaysia_review_rows_are_quarantined_or_reclassified(self):
         playlist = self._write("ip10.m3u", "#EXTM3U\n"
             + self._entry("PPV", "795 Astro First (PPV)",

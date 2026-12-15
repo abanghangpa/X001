@@ -566,6 +566,17 @@ def load_overrides(path):
     return out
 
 
+def load_names(path):
+    """arrange_names.csv -> {name as listed (casefolded): name to show}."""
+    out = {}
+    for row in _csv_rows(path):
+        name = (row.get("name") or "").strip()
+        new = (row.get("new name") or "").strip()
+        if name and new:
+            out[name.casefold()] = new
+    return out
+
+
 def shown_folder(layout, top, sub):
     """The folder a row shows in after arrange_layout.csv: (top, sub)."""
     full = top + (" · " + sub if sub else "")
@@ -587,6 +598,8 @@ def main():
                     "(default: arrange_overrides.csv next to --map, if there)")
     ap.add_argument("--verified", help="links on quarantined hosts that you checked "
                     "(default: verified_links.csv next to --map, if there)")
+    ap.add_argument("--names", help="channels renamed by hand "
+                    "(default: arrange_names.csv next to --map, if there)")
     ap.add_argument("--lineup", help="Malaysian channel lineup "
                     "(default: malaysia_lineup.csv next to --map, if there)")
     ap.add_argument("files", nargs="+")
@@ -596,6 +609,7 @@ def main():
     here = os.path.dirname(os.path.abspath(a.map))
     layout, layout_order = load_layout(a.layout or os.path.join(here, "arrange_layout.csv"))
     overrides = load_overrides(a.overrides or os.path.join(here, "arrange_overrides.csv"))
+    names = load_names(a.names or os.path.join(here, "arrange_names.csv"))
     global LINEUP
     LINEUP = load_lineup(a.lineup or os.path.join(here, "malaysia_lineup.csv"))
     verified = {r["link"].strip() for r in _csv_rows(a.verified or os.path.join(here, "verified_links.csv"))
@@ -628,6 +642,8 @@ def main():
             lineup_channel = LINEUP.match(source, group, name)
             if lineup_channel:
                 name = lineup_channel
+            else:
+                name = names.get(name.casefold(), name)  # arrange_names.csv
             if not name or WATERMARK.match(name):
                 dropped["watermark or empty name"] += 1
                 continue
