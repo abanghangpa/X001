@@ -257,6 +257,16 @@ class HelpersTest(unittest.TestCase):
         self.assertEqual(al.shown_name("Channel 8 (Singapore) (720P) "), "Channel 8 (Singapore)")
         self.assertEqual(al.shown_name("Fox Weather (1080p)"), "Fox Weather (1080p)")
 
+    def test_same_name_rows_get_one_spelling_and_guide_id(self):
+        rows = [("Entertainment", "", "BUZZR", {"tvg-id": "Buzzr.us@SD"}, [], "https://a/1"),
+                ("Entertainment", "", "Buzzr", {"tvg-id": "BUZZR.Stream.us2"}, [], "https://b/2"),
+                ("Entertainment", "", "Buzzr", {}, [], "https://c/3"),
+                ("Kids", "", "Buzzr", {"tvg-id": "other"}, [], "https://d/4")]
+        out = al.unify_same_name(rows)
+        self.assertEqual([r[2] for r in out[:3]], ["Buzzr"] * 3)
+        self.assertEqual({r[3]["tvg-id"] for r in out[:3]}, {"BUZZR.Stream.us2"})
+        self.assertEqual(out[3][3]["tvg-id"], "other")  # another folder is left alone
+
     def test_link_key_strips_headers_and_ports(self):
         self.assertEqual(al.link_key("http://h.com:80/a.m3u8|User-Agent=X"),
                          "h.com/a.m3u8")

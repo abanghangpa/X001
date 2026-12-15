@@ -563,6 +563,31 @@ def shown_name(name):
     return re.sub(r"\s+", " ", _HIDDEN_TAGS.sub("", name)).strip() or name
 
 
+def unify_same_name(rows):
+    """Rows of one folder with the same name (any case) are one channel with several links:
+    give them one spelling and one guide id, so the app lists the channel once with its links
+    instead of once per source list ('BUZZR' from Pluto + 'Buzzr' from Plex)."""
+    groups = {}
+    for i, (top, sub, name, attrs, opts, url) in enumerate(rows):
+        groups.setdefault((top, sub, name.casefold()), []).append(i)
+    rows = list(rows)
+    for idx in groups.values():
+        if len(idx) < 2:
+            continue
+        names = Counter(rows[i][2] for i in idx)
+        ids = Counter(rows[i][3].get("tvg-id", "").strip() for i in idx)
+        ids.pop("", None)
+        # most rows win; on a tie the first listed (rows keep source order here)
+        name = max(names, key=lambda n: (names[n], -min(i for i in idx if rows[i][2] == n)))
+        tvg = max(ids, key=lambda t: (ids[t], -min(i for i in idx if rows[i][3].get("tvg-id", "").strip() == t))) if ids else ""
+        for i in idx:
+            top, sub, _, attrs, opts, url = rows[i]
+            if tvg:
+                attrs["tvg-id"] = tvg
+            rows[i] = (top, sub, name, attrs, opts, url)
+    return rows
+
+
 def load_overrides(path):
     """arrange_overrides.csv -> {(link key, name): folder}; folder '-' drops the channel."""
     out = {}
@@ -845,6 +870,7 @@ def main():
     for top, sub, name, attrs, opts, url in out:
         if attrs.get("x-src") == "TV.m3u" and name in shared:
             attrs["tvg-id"], attrs["tvg-logo"] = shared[name]
+    out = unify_same_name(out)
     out.sort(key=lambda r: sort_key(r[0], r[1], r[2]))
 
     prev = count_channels(a.out)
