@@ -440,6 +440,24 @@ class MainIntegrationTest(unittest.TestCase):
         # index.m3u8 and video/index.m3u8 of one stream are one link
         self.assertEqual(len(rows), 2)
 
+    def test_dropped_repeat_keeps_its_drm_keys(self):
+        url = "https://linearjitp-playback.astro.com.my/dash-wv/linear/911/default_primary.mpd"
+        my = self._write("MYTV.m3u", "#EXTM3U\n"
+            '#EXTINF:-1 group-title="MALAYSIA🇲🇾",8TV\n'
+            "#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey\n"
+            '#KODIPROP:inputstream.adaptive.license_key={"0cb7":"11da"}\n' + url + "\n")
+        # the same link again with richer metadata (wins the dedupe) but no keys
+        ip11 = self._write("ip11.m3u", "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="8TV" tvg-name="8TV" ch-number="148" group-title="MALAYSIA",148 8TV SD\n'
+            "#EXTVLCOPT:http-user-agent=UA\n" + url + "\n")
+        out = os.path.join(self.dir, "TV.m3u")
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out,
+                  "--min-channels", "1", my, ip11)
+        text = self._read(out)
+        self.assertEqual(text.count(url), 1)
+        self.assertIn('license_key={"0cb7":"11da"}', text)
+        self.assertIn("license_type=org.w3.clearkey", text)
+
     def test_malaysia_review_rows_are_quarantined_or_reclassified(self):
         playlist = self._write("ip10.m3u", "#EXTM3U\n"
             + self._entry("PPV", "795 Astro First (PPV)",
