@@ -246,6 +246,12 @@ class PlaylistParserTest(unittest.TestCase):
 
 
 class HelpersTest(unittest.TestCase):
+    def test_stream_key_folds_video_variant(self):
+        self.assertEqual(al.stream_key("https://h/l/T/video/index.m3u8|User-Agent=x"),
+                         al.stream_key("https://h/l/T/index.m3u8"))
+        self.assertNotEqual(al.stream_key("https://h/l/A/index.m3u8"),
+                            al.stream_key("https://h/l/B/index.m3u8"))
+
     def test_link_key_strips_headers_and_ports(self):
         self.assertEqual(al.link_key("http://h.com:80/a.m3u8|User-Agent=X"),
                          "h.com/a.m3u8")
@@ -415,6 +421,24 @@ class MainIntegrationTest(unittest.TestCase):
         self.assertIn(",A vs B | Chan (10/12 22:30)\n", text)
         self.assertIn(",C vs D | Chan (11/12 00:45)\n", text)
         self.assertNotIn("FootOnSat", text)
+
+    def test_links_keep_the_channel_their_list_names_and_variants_fold(self):
+        rdq = "https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf"
+        my = self._write("MYTV.m3u", "#EXTM3U\n"
+            + self._entry("MALAYSIA🇲🇾", "ASTRO RIA", rdq + "/index.m3u8")
+            + self._entry("MALAYSIA🇲🇾", "ASTRO PRIMA", "http://x/prima/index.m3u8"))
+        ip11 = self._write("ip11.m3u", "#EXTM3U\n"
+            + self._entry("HOT CHANNEL", "104 Ria HD (Not 24H)", rdq + "/video/index.m3u8")
+            + self._entry("HOT CHANNEL", "105 Prima HD (Not 24H)", "http://x/prima/video/index.m3u8"))
+        out = os.path.join(self.dir, "TV.m3u")
+        self._run("--map", MAP, "--layout", NO_FILE, "--overrides", NO_FILE, "--out", out,
+                  "--min-channels", "1", my, ip11)
+        rows = [l for l in self._read(out).splitlines() if l.startswith("#EXTINF")]
+        names = [r.rsplit(",", 1)[1] for r in rows]
+        # the stream its lists call Ria stays Ria: no link is renamed to another channel
+        self.assertEqual(sorted(names), ["Astro Prima", "Astro Ria"])
+        # index.m3u8 and video/index.m3u8 of one stream are one link
+        self.assertEqual(len(rows), 2)
 
     def test_malaysia_review_rows_are_quarantined_or_reclassified(self):
         playlist = self._write("ip10.m3u", "#EXTM3U\n"
