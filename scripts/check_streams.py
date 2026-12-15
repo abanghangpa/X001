@@ -120,9 +120,19 @@ _CTX_NOVERIFY = ssl._create_unverified_context()  # many IPTV hosts have bad cer
 
 
 class Fail(Exception):
-    def __init__(self, status, detail):
+    """status: DEAD / TIMEOUT / ERROR. gone: the failure means the stream is gone for
+    everyone (removed, broken, server gone), not just blocked where this check runs."""
+    def __init__(self, status, detail, gone=False):
         Exception.__init__(self, detail)
-        self.status, self.detail = status, detail
+        self.status, self.detail, self.gone = status, detail, gone
+
+
+# Answers that mean "gone everywhere". 401/403/451/429 and 5xx are left out on purpose:
+# geo-blocks and busy servers answer that way, and the stream may work from Malaysia.
+GONE_HTTP = {404, 410}
+_NO_HOST = re.compile(r"name or service not known|nodename nor servname|no address associated"
+                      r"|getaddrinfo failed|name does not resolve|\[errno -2\]", re.IGNORECASE)
+_REFUSED = re.compile(r"connection refused|\[errno 111\]", re.IGNORECASE)
 
 
 def fetch(url, headers, timeout, limit=READ_LIMIT, byte_range=None):
@@ -138,18 +148,21 @@ def fetch(url, headers, timeout, limit=READ_LIMIT, byte_range=None):
         with resp:
             return resp.geturl(), resp.getcode(), resp.read(limit)
     except urllib.error.HTTPError as e:
-        raise Fail("DEAD", "HTTP %d" % e.code)
+        raise Fail("DEAD", "HTTP %d" % e.code, gone=e.code in GONE_HTTP)
     except (socket.timeout, TimeoutError):
         raise Fail("TIMEOUT", "no answer")
     except urllib.error.URLError as e:
         reason = e.reason
         if isinstance(reason, socket.timeout) or "timed out" in str(reason):
             raise Fail("TIMEOUT", "no answer")
-        raise Fail("ERROR", str(reason)[:80])
+        text = str(reason)
+        raise Fail("ERROR", text[:80], gone=bool(_NO_HOST.search(text) or _REFUSED.search(text)))
     except (ConnectionError, ssl.SSLError, OSError, ValueError) as e:
         if "timed out" in str(e):
             raise Fail("TIMEOUT", "no answer")
-        raise Fail("ERROR", str(e)[:80] or type(e).__name__)
+        text = str(e)
+        raise Fail("ERROR", text[:80] or type(e).__name__,
+                   gone=bool(_NO_HOST.search(text) or _REFUSED.search(text)))
 
 
 def _hls_uris(text, base):
@@ -159,40 +172,45 @@ def _hls_uris(text, base):
 
 
 def check_link(entry, timeout):
+    """-> (status, detail, ms, gone); gone is True only for failures that mean the
+    stream is gone everywhere (see Fail)."""
     url, headers = entry["url"], entry["headers"]
     start = time.time()
     try:
         if not re.match(r"https?://", url, re.IGNORECASE):
-            raise Fail("ERROR", "not an http(s) link")
+            raise Fail("ERROR", "not an http(s) link", gone=True)
         final, code, body = fetch(url, headers, timeout)
         text = body.decode("utf-8", "replace")
         if "#EXTM3U" in text[:2048]:                       # HLS
             if "#EXT-X-STREAM-INF" in text:                # master -> first variant
                 variants = _hls_uris(text, final)
                 if not variants:
-                    raise Fail("DEAD", "master playlist lists no variants")
+                    raise Fail("DEAD", "master playlist lists no variants", gone=True)
                 final, code, body = fetch(variants[0], headers, timeout)
                 text = body.decode("utf-8", "replace")
                 if "#EXTM3U" not in text[:2048]:
-                    raise Fail("DEAD", "variant playlist did not load")
+                    raise Fail("DEAD", "variant playlist did not load", gone=True)
             segments = _hls_uris(text, final)
             if not segments:
-                raise Fail("DEAD", "playlist has no segments")
-            fetch(segments[-1], headers, timeout, limit=SEGMENT_PROBE, byte_range=SEGMENT_PROBE)
+                raise Fail("DEAD", "playlist has no segments", gone=True)
+            try:
+                fetch(segments[-1], headers, timeout, limit=SEGMENT_PROBE, byte_range=SEGMENT_PROBE)
+            except Fail as f:  # segments roll over and are often blocked separately: not "gone"
+                raise Fail(f.status, "segment: " + f.detail)
             detail = "HLS"
         elif "<MPD" in text[:4096]:                        # DASH
             detail = "DASH" + (" (DRM)" if entry["drm"] or "ContentProtection" in text else "")
         elif not body:
-            raise Fail("DEAD", "empty answer")
+            raise Fail("DEAD", "empty answer", gone=True)
         elif text.lstrip()[:15].lower().startswith(("<!doctype html", "<html")):
-            raise Fail("DEAD", "web page, not a stream")
+            raise Fail("DEAD", "web page, not a stream", gone=True)
         else:
             detail = "answers (%s)" % ("audio/video data" if b"\x00" in body[:512] else "unknown format")
-        return "OK", detail, int((time.time() - start) * 1000)
+        return "OK", detail, int((time.time() - start) * 1000), False
     except Fail as f:
-        return f.status, f.detail, int((time.time() - start) * 1000)
+        return f.status, f.detail, int((time.time() - start) * 1000), f.gone
     except Exception as e:  # never let one odd link stop the run
-        return "ERROR", (type(e).__name__ + ": " + str(e))[:80], int((time.time() - start) * 1000)
+        return "ERROR", (type(e).__name__ + ": " + str(e))[:80], int((time.time() - start) * 1000), False
 
 
 # ---------------------------------------------------------------------------
@@ -245,19 +263,20 @@ def main():
 
     with open(a.out, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["folder", "channel", "status", "detail", "ms", "drm", "url"])
-        for e, (status, detail, ms) in zip(entries, results):
-            w.writerow([e["group"], e["name"], status, detail, ms, "yes" if e["drm"] else "", e["url"]])
+        w.writerow(["folder", "channel", "status", "detail", "ms", "drm", "gone", "url"])
+        for e, (status, detail, ms, gone) in zip(entries, results):
+            w.writerow([e["group"], e["name"], status, detail, ms, "yes" if e["drm"] else "",
+                        "yes" if gone else "", e["url"]])
 
     # per channel: folder + name, in playlist order
     channels = {}
-    for e, (status, _, _) in zip(entries, results):
+    for e, (status, _, _, _) in zip(entries, results):
         key = (e["group"], e["name"])
         ok, total = channels.get(key, (0, 0))
         channels[key] = (ok + (status == "OK"), total + 1)
 
     totals = {}
-    for status, _, _ in results:
+    for status, _, _, _ in results:
         totals[status] = totals.get(status, 0) + 1
     width = min(45, max(len(n) for _, n in channels))
     print()

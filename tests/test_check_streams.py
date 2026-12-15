@@ -57,6 +57,20 @@ class CheckStreamsTest(unittest.TestCase):
         entry = {"url": self.base + path, "headers": headers or {}, "drm": drm}
         return cs.check_link(entry, timeout)[:2]
 
+    def gone(self, path, headers=None, timeout=5):
+        entry = {"url": self.base + path, "headers": headers or {}, "drm": False}
+        return cs.check_link(entry, timeout)[3]
+
+    def test_gone_only_for_failures_that_hold_everywhere(self):
+        self.assertTrue(self.gone("/nothing-here.m3u8"))           # 404
+        self.assertTrue(self.gone("/page"))                        # web page
+        self.assertFalse(self.gone("/needs-ua"))                   # 403: maybe a geo-block
+        self.assertFalse(self.gone("/slow", timeout=0.5))          # timeout
+        self.assertFalse(self.gone("/master.m3u8"))                # working
+        self.assertFalse(self.gone("/needs-ua", {"User-Agent": "Box/1"}))  # segment 404 only
+        refused = {"url": "http://127.0.0.1:1/x.m3u8", "headers": {}, "drm": False}
+        self.assertTrue(cs.check_link(refused, 2)[3])
+
     def test_hls_master_variant_and_segment(self):
         self.assertEqual(self.check("/master.m3u8"), ("OK", "HLS"))
 

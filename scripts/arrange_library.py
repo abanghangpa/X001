@@ -71,6 +71,11 @@ MATCH = "=MATCH"  # a match guide: "<Folder> · <when> | <match>" groups, channe
 DROP = "-"
 MIN_KEEP_RATIO = 0.5
 MIN_CHANNELS = 20
+# Links that failed this many stream checks in a row as "gone" (stream_status.csv, written by
+# stream_health.py) are left out of TV.m3u until they work again. If that would remove more
+# than MAX_HIDDEN_SHARE of the library, the status file is distrusted and nothing is hidden.
+HIDE_AFTER = 3
+MAX_HIDDEN_SHARE = 0.3
 
 # sidebar order: the folders people open most come first
 TOP_ORDER = ["Malaysia TV", "Indonesia TV", "Singapore & Brunei", "Thailand",
@@ -635,6 +640,9 @@ def main():
                     "(default: verified_links.csv next to --map, if there)")
     ap.add_argument("--verified-ppv", help="Astro First (PPV) links you tested that play "
                     "(default: verified_ppv.csv next to --map, if there)")
+    ap.add_argument("--status", help="stream check record "
+                    "(default: stream_status.csv next to --map, if there)")
+    ap.add_argument("--offline", help="write the links hidden as offline here (an M3U)")
     ap.add_argument("--names", help="channels renamed by hand "
                     "(default: arrange_names.csv next to --map, if there)")
     ap.add_argument("--lineup", help="Malaysian channel lineup "
@@ -898,6 +906,32 @@ def main():
             attrs["tvg-id"], attrs["tvg-logo"] = shared[name]
     out = unify_same_name(out)
     out.sort(key=lambda r: sort_key(r[0], r[1], r[2]))
+
+    # links down for HIDE_AFTER checks in a row wait in the offline list until they work again
+    down = set()
+    for r in _csv_rows(a.status or os.path.join(here, "stream_status.csv")):
+        try:
+            if int(r.get("fails") or 0) >= HIDE_AFTER:
+                down.add((r.get("link") or "").strip())
+        except ValueError:
+            pass
+    offline = [r for r in out if link_key(r[5]) in down]
+    if offline and len(offline) > len(out) * MAX_HIDDEN_SHARE:
+        print(f"  stream status would hide {len(offline)} of {len(out)} rows: not trusted, nothing hidden")
+        offline = []
+    if offline:
+        hidden = {id(r) for r in offline}
+        out = [r for r in out if id(r) not in hidden]
+        report[f"hidden as offline (failed {HIDE_AFTER}+ checks in a row)"] += len(offline)
+    if a.offline:
+        lines = ["#EXTM3U"]
+        for top, sub, name, attrs, opts, url in offline:
+            lines.append(build_extinf(attrs, name))
+            lines.extend(opts)
+            lines.append(url)
+        os.makedirs(os.path.dirname(os.path.abspath(a.offline)), exist_ok=True)
+        with open(a.offline, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(lines) + "\n")
 
     prev = count_channels(a.out)
     if len(out) < a.min_channels:
