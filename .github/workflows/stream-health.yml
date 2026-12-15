@@ -1,0 +1,68 @@
+name: Stream health check
+
+# Checks every link the library is built from and records in scripts/stream_status.csv
+# which ones are down. A link that fails 3 checks in a row in a way that means "gone for
+# everyone" (server gone, 404/410, not a stream) is left out of TV.m3u by the rebuild that
+# follows, and comes back after its first working check. GitHub's servers are outside
+# Malaysia, so 403s and timeouts (often geo-blocks) never count. See scripts/stream_health.py.
+
+on:
+  schedule:
+    - cron: "41 */2 * * *"   # every 2 hours, off the busy minute marks
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stream-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Check every source link
+        run: |
+          set -euo pipefail
+          # the same inputs the TV.m3u rebuild uses (offline/ and kodi/ are not inputs)
+          inputs=()
+          for file in *.m3u *.m3u8; do
+            case "$file" in TV.m3u|astro_test.m3u) ;; *) inputs+=( "$file" ) ;; esac
+          done
+          python3 -I scripts/stream_health.py --status scripts/stream_status.csv "${inputs[@]}"
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -z "$(git status --porcelain -- scripts/stream_status.csv)" ]; then
+            echo "Stream status is unchanged."
+            exit 0
+          fi
+
+          git add -- scripts/stream_status.csv
+          git commit -q -m "Stream health check"
+
+          # syncs and rebuilds push to main too: rebase onto the newest main and retry
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git rebase -q origin/main
+            if git push -q origin HEAD:main; then
+              echo "Stream status pushed."
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "could not push stream status after 5 attempts" >&2
+          exit 1
