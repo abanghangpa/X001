@@ -643,6 +643,8 @@ def main():
     ap.add_argument("--status", help="stream check record "
                     "(default: stream_status.csv next to --map, if there)")
     ap.add_argument("--offline", help="write the links hidden as offline here (an M3U)")
+    ap.add_argument("--dropped-hosts", help="servers to leave out "
+                    "(default: dropped_hosts.csv next to --map, if there)")
     ap.add_argument("--names", help="channels renamed by hand "
                     "(default: arrange_names.csv next to --map, if there)")
     ap.add_argument("--lineup", help="Malaysian channel lineup "
@@ -657,6 +659,9 @@ def main():
     names = load_names(a.names or os.path.join(here, "arrange_names.csv"))
     global LINEUP
     LINEUP = load_lineup(a.lineup or os.path.join(here, "malaysia_lineup.csv"))
+    dropped_hosts = {r["host"].strip().lower() for r in
+                     _csv_rows(a.dropped_hosts or os.path.join(here, "dropped_hosts.csv"))
+                     if (r.get("host") or "").strip()}
     verified = {r["link"].strip() for r in _csv_rows(a.verified or os.path.join(here, "verified_links.csv"))
                 if (r.get("link") or "").strip()}
     verified_ppv = {r["link"].strip() for r in
@@ -759,6 +764,9 @@ def main():
             # Run after layout mapping so no root-level Events row can leak into TV.m3u.
             if top == "Events" and sub in ("", "Unclassified"):
                 top, sub = event_sub(group, raw_name).split(" · ", 1)
+            if link_key(url).split("/", 1)[0].split(":", 1)[0].lower() in dropped_hosts:
+                dropped["server left out (dropped_hosts.csv)"] += 1
+                continue
             placed = overrides.get((link_key(url), name))
             if placed == DROP:
                 dropped["removed by hand (arrange_overrides.csv)"] += 1
