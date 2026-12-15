@@ -633,6 +633,8 @@ def main():
                     "(default: arrange_overrides.csv next to --map, if there)")
     ap.add_argument("--verified", help="links on quarantined hosts that you checked "
                     "(default: verified_links.csv next to --map, if there)")
+    ap.add_argument("--verified-ppv", help="Astro First (PPV) links you tested that play "
+                    "(default: verified_ppv.csv next to --map, if there)")
     ap.add_argument("--names", help="channels renamed by hand "
                     "(default: arrange_names.csv next to --map, if there)")
     ap.add_argument("--lineup", help="Malaysian channel lineup "
@@ -649,6 +651,9 @@ def main():
     LINEUP = load_lineup(a.lineup or os.path.join(here, "malaysia_lineup.csv"))
     verified = {r["link"].strip() for r in _csv_rows(a.verified or os.path.join(here, "verified_links.csv"))
                 if (r.get("link") or "").strip()}
+    verified_ppv = {r["link"].strip() for r in
+                    _csv_rows(a.verified_ppv or os.path.join(here, "verified_ppv.csv"))
+                    if (r.get("link") or "").strip()}
     FOLDER_ORDER[:] = layout_order + [t for t in TOP_ORDER if t not in layout_order]
     out_real = os.path.realpath(a.out)
     out_name = os.path.basename(out_real)
@@ -729,6 +734,10 @@ def main():
                 event_match = re.search(r"/linear/(560[1-5])/", url, re.IGNORECASE)
                 if event_match:
                     name = "Astro Event CH" + str(int(event_match.group(1)) - 5600)
+                elif link_key(url) in verified_ppv:
+                    # tested and playing (verified_ppv.csv): keep it in Malaysia as one
+                    # Astro First (PPV) channel with all its working links
+                    name = "Astro First (PPV)"
                 else:
                     # The remaining feeds have no confirmed Astro First identity.
                     # Keep them visible, but isolate them from the verified Malaysia list.
@@ -811,7 +820,7 @@ def main():
                 name = rescued
                 top, sub = shown_folder(layout, rescued_folder, "")
             elif (stream_host in {"tv.cloudcdn.me", "caonima.898757.xyz", "31.43.191.125"} and
-                    link_key(url) not in verified):
+                    link_key(url) not in verified and link_key(url) not in verified_ppv):
                 if not name.lower().startswith("unverified - "):
                     name = "Unverified - " + name
                 top, sub = "Other", ""
