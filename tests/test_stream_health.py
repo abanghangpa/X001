@@ -28,6 +28,15 @@ class UpdateTest(unittest.TestCase):
         self.assertEqual(new["new"]["fails"], 0)        # 403 never counts
         self.assertNotIn("gone-from-lists", new)        # no longer in any list
 
+    def test_token_servers_count_403(self):
+        res = {"tok.example/vsg/abc/x.mpd": ("DEAD", "HTTP 403", 1, False),
+               "geo.example/x.mpd": ("DEAD", "HTTP 403", 1, False),
+               "tok.example/vsg/def/x.mpd": ("TIMEOUT", "no answer", 1, False)}
+        out = sh.strict_results(res, {"tok.example"})
+        self.assertTrue(out["tok.example/vsg/abc/x.mpd"][3])   # stale token: a strike
+        self.assertFalse(out["geo.example/x.mpd"][3])          # other servers: maybe geo
+        self.assertFalse(out["tok.example/vsg/def/x.mpd"][3])  # timeouts still never count
+
     def test_status_file_round_trip(self):
         with tempfile.TemporaryDirectory() as d:
             path = os.path.join(d, "s.csv")
