@@ -6,7 +6,8 @@
 Runs on GitHub's servers (outside Malaysia), so only failures that mean a stream is gone
 for everyone count against a link: the server or domain is gone, the stream is not found
 (404/410), or what comes back is not a stream. A 403, a timeout or a server error may be
-a geo-block or a busy server and changes nothing (see check_streams.Fail).
+a geo-block or a busy server and changes nothing (see check_streams.Fail), except on the
+token-locked servers in token_hosts.csv, where a 401/403 means a stale token and counts.
 
 stream_status.csv, one row per link (link as arrange_library.link_key gives it):
   fails        failures in a row that mean "gone"; a working check sets it back to 0
@@ -29,7 +30,7 @@ import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_streams  # noqa: E402
-from arrange_library import link_key  # noqa: E402
+from arrange_library import _csv_rows, link_key  # noqa: E402
 
 FIELDS = ["link", "fails", "last_status", "last_detail", "last_checked", "last_ok"]
 
@@ -58,6 +59,20 @@ def write_status(path, rows):
     os.replace(tmp, path)
 
 
+def host_of(key):
+    return key.split("/", 1)[0].split(":", 1)[0].lower()
+
+
+def strict_results(results, token_hosts):
+    """On token-locked servers (token_hosts.csv) a 401/403 means a stale token: count it."""
+    out = {}
+    for key, (st, detail, ms, gone) in results.items():
+        if not gone and host_of(key) in token_hosts and detail in ("HTTP 401", "HTTP 403"):
+            detail, gone = detail + " (token server: counts)", True
+        out[key] = (st, detail, ms, gone)
+    return out
+
+
 def update(status, links, results, now):
     """Apply one run's results. links: {key: entry}; results: {key: (status, detail, ms, gone)}."""
     out = {}
@@ -80,6 +95,8 @@ def main():
     ap.add_argument("--timeout", type=float, default=8)
     ap.add_argument("--max-gone", type=float, default=0.4,
                     help="share of links failing as gone above which the run is ignored")
+    ap.add_argument("--token-hosts", default=os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                          "token_hosts.csv"))
     ap.add_argument("files", nargs="+")
     a = ap.parse_args()
 
@@ -102,12 +119,17 @@ def main():
             if i % 250 == 0:
                 print("  %d/%d" % (i, len(links)), flush=True)
 
+    token_hosts = {r["host"].strip().lower() for r in _csv_rows(a.token_hosts) if (r.get("host") or "").strip()}
+    results = strict_results(results, token_hosts)
+    # the "runner's network" guard judges only the ordinary failures
+    plain_gone = sum(1 for k, r in results.items() if r[3] and host_of(k) not in token_hosts)
+
     counts = {}
     for st, _, _, gone in results.values():
         k = st + (" (gone)" if gone else "")
         counts[k] = counts.get(k, 0) + 1
     print("Results: " + ", ".join("%s %d" % kv for kv in sorted(counts.items())))
-    gone_share = sum(1 for r in results.values() if r[3]) / len(results)
+    gone_share = plain_gone / len(results)
     if gone_share > a.max_gone:
         print("%.0f%% of links failed as gone: probably the runner's network, not the streams. "
               "Nothing changed." % (gone_share * 100))

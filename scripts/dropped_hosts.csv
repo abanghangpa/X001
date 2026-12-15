@@ -1,4 +1,5 @@
 # Servers whose links are left out of TV.m3u entirely, whatever list brings them.
 # Use only for servers you tested and found not playing; delete a line to let them back in.
+# (linears2-playback.astro.com.my moved to token_hosts.csv on 2026-12-16: its links now
+# come back with each new token and are hidden after 3 failed checks.)
 host,reason,added
-linears2-playback.astro.com.my,Astro GO links locked to an expired or someone else's session token; Astro Ria links 3 and 4 failed in the app,2026-12-16

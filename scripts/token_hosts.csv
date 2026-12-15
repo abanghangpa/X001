@@ -1,0 +1,7 @@
+# Servers whose links are locked to a session token (the token is part of the link).
+# For these, a 401/403 from the stream health check counts as a strike: a stale token is
+# refused that way everywhere. After 3 strikes in a row the link is hidden; when a source
+# swaps in a new token, the new link starts again with 0 strikes and is shown until it too
+# gets 3. Delete a line to treat that server's 403s as possible geo-blocks again.
+host,reason,added
+linears2-playback.astro.com.my,Astro GO links carry a session token in the path (vsg/...); stale tokens failed in the app,2026-12-16
