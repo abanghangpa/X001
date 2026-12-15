@@ -15,6 +15,9 @@ on:
       - "Copy Dropbeaterz TV and exclude existing MYTV records"   # Copy9 (ip9)
       - "Copy target and exclude existing MYTV records"           # Copy10 (ip10)
       - "Sync source from target"
+      - "Sync Muji777 Astro (ip12)"
+      - "Sync Justryuz AstroIPTV (ip13)"
+      - "Sync hafizabubakarr Astro GO (ip14)"
     types: [completed]
   schedule:
     - cron: "7,22,37,52 * * * *"   # every 15 min, offset from the busiest minute marks

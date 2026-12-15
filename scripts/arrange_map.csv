@@ -139,3 +139,68 @@ ip10.m3u,^PPV$,Malaysia TV
 ip10.m3u,^Mediacorp SG$,Singapore & Brunei
 
 ip11.m3u,^SPORTS$,Malaysia TV,^\s*\d*\s*(Astro |Stadium Astro|Unifi Sports)
+
+# ── ip12: Muji777 Astro (same groups and numbering as ip10); extra Astro links only ──
+ip12.m3u,^Astro$,Malaysia TV
+ip12.m3u,^Indian$,Indian
+ip12.m3u,^Chinese$,Chinese
+ip12.m3u,^Asian Favorites$,Malaysia TV,^\s*\d*\s*Astro Daebak$
+ip12.m3u,^Asian Favorites$,Korean,^\s*\d*\s*(KBS World HD|tvN HD)$
+ip12.m3u,^Asian Favorites$,News,^\s*\d*\s*NHK World Japan$
+ip12.m3u,^Asian Favorites$,International
+ip12.m3u,^Movies$,Malaysia TV,^\s*\d*\s*(HITS MOVIES HD|Astro Boo|Astro Showcase)$
+ip12.m3u,^Movies$,Korean,^\s*\d*\s*tvN Movies HD$
+ip12.m3u,^Movies$,Movies & Series
+ip12.m3u,^News & Documentary$,Malaysia TV,^\s*\d*\s*(Astro Awani HD|Bernama TV|Berita RTM)$
+ip12.m3u,^News & Documentary$,News,^\s*\d*\s*(CGTN HD|CNN HD|BBC News HD|Al Jazeera English HD|CNA HD|CNBC HD|DW English|Sky News HD)
+ip12.m3u,^News & Documentary$,Documentary & Science,^\s*\d*\s*(Love Nature|Discovery Asia|BBC Earth|History|Global Trekker|Animal Planet)
+ip12.m3u,^News & Documentary$,Documentary & Science
+ip12.m3u,^Kids$,Malaysia TV,^\s*\d*\s*(Astro Tutor TV|Astro Ceria)
+ip12.m3u,^Kids$,Kids
+ip12.m3u,^Variety$,Religion & Lifestyle,^\s*\d*\s*(Lifetime HD|TLC HD|HGTV HD|Food Network)
+ip12.m3u,^Variety$,Documentary & Science,^\s*\d*\s*DMAX$
+ip12.m3u,^Variety$,Entertainment
+ip12.m3u,^Sports$,Malaysia TV,^\s*\d*\s*(Astro |Stadium Astro|Unifi Sports)
+ip12.m3u,^Sports$,Sports
+ip12.m3u,^PPV$,Malaysia TV
+ip12.m3u,^Mediacorp SG$,Singapore & Brunei
+ip12.m3u,^Cignal$,-
+
+# ── ip13: Justryuz AstroIPTV (older Astro numbered lineup; placed by Astro channel number) ──
+ip13.m3u,.*,Other,Astro First
+ip13.m3u,.*,Music & Radio,^\s*8[5-7]\d\s
+ip13.m3u,.*,Malaysia TV,^\s*(8\d\d\s+)?(Astro |Stadium Astro|Unifi Sports)
+ip13.m3u,.*,Sports,^\s*8\d\d\s
+ip13.m3u,.*,Indian,^\s*2\d\d\s
+ip13.m3u,.*,Korean,^\s*39[2-6]\s
+ip13.m3u,.*,Chinese,^\s*3\d\d\s
+ip13.m3u,.*,Movies & Series,^\s*4\d\d\s
+ip13.m3u,.*,News,^\s*5[0-2]\d\s
+ip13.m3u,.*,Documentary & Science,^\s*5\d\d\s
+ip13.m3u,.*,Kids,^\s*6\d\d\s
+ip13.m3u,.*,Entertainment,^\s*7\d\d\s
+ip13.m3u,^Indian$,Indian
+ip13.m3u,.*,Malaysia TV
+
+# ── ip14: hafizabubakarr (Astro GO groups); non-Astro groups are left out ──
+ip14.m3u,ASTRO FIRST,Other
+ip14.m3u,RADIO \(ASTRO GO\),Music & Radio
+ip14.m3u,SPORTS \(ASTRO GO\),Malaysia TV,^\s*(Astro |Stadium Astro|Unifi Sports|Sukan RTM)
+ip14.m3u,SPORTS \(ASTRO GO\),Sports
+ip14.m3u,MALAYSIA\s*\(ASTRO GO\),Malaysia TV
+ip14.m3u,MOVIES \(ASTRO GO\),Malaysia TV,^\s*(HITS MOVIES|Astro Boo|Astro Showcase)
+ip14.m3u,MOVIES \(ASTRO GO\),Movies & Series
+ip14.m3u,INDIAN \(ASTRO GO\),Indian
+ip14.m3u,CHINESE \(ASTRO GO\),Chinese
+ip14.m3u,KOREAN \(ASTRO GO\),Korean
+ip14.m3u,KIDS \(ASTRO GO\),Malaysia TV,^\s*(Astro Ceria|Astro Tutor)
+ip14.m3u,KIDS \(ASTRO GO\),Kids
+ip14.m3u,EDUCATION \(ASTRO GO\),Malaysia TV,^\s*Astro Tutor
+ip14.m3u,(EDUCATION|DOCUMENTARIES|KNOWLEDGE) \(ASTRO GO\),Documentary & Science
+ip14.m3u,ENTERTAINMENT \(ASTRO GO\),Entertainment
+ip14.m3u,LIFESTYLE \(ASTRO GO\),Religion & Lifestyle
+ip14.m3u,NEWS \(ASTRO GO\),Malaysia TV,^\s*(Astro Awani|Bernama|Berita RTM)
+ip14.m3u,NEWS \(ASTRO GO\),News
+ip14.m3u,^UNIFI TV$,Malaysia TV
+ip14.m3u,^Sooka \| Sports$,Malaysia TV
+ip14.m3u,.*,-
