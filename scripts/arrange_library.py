@@ -554,6 +554,15 @@ def load_layout(path):
     return mapping, order
 
 
+_HIDDEN_TAGS = re.compile(r"\s*\(720p\)", re.IGNORECASE)
+
+
+def shown_name(name):
+    """A channel name as TV.m3u shows it: without a '(720p)' tag ('CBS Sports HQ (720p)' ->
+    'CBS Sports HQ'). Hand placements are matched by this name too, so old ones keep working."""
+    return re.sub(r"\s+", " ", _HIDDEN_TAGS.sub("", name)).strip() or name
+
+
 def load_overrides(path):
     """arrange_overrides.csv -> {(link key, name): folder}; folder '-' drops the channel."""
     out = {}
@@ -562,7 +571,7 @@ def load_overrides(path):
         name = (row.get("name") or "").strip()
         folder = (row.get("folder") or "").strip()
         if link and name and folder:
-            out[(link, name)] = folder
+            out[(link, shown_name(name))] = folder
     return out
 
 
@@ -637,7 +646,7 @@ def main():
         for e in entries:
             attrs, raw_name = split_extinf(e["extinf"])
             group = attrs.get("group-title", "").strip()
-            name = clean_name(raw_name)
+            name = shown_name(clean_name(raw_name))
             # A Malaysian list's row that is a lineup channel takes its name and folder.
             lineup_channel = LINEUP.match(source, group, name)
             if lineup_channel:

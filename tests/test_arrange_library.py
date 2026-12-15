@@ -252,6 +252,11 @@ class HelpersTest(unittest.TestCase):
         self.assertNotEqual(al.stream_key("https://h/l/A/index.m3u8"),
                             al.stream_key("https://h/l/B/index.m3u8"))
 
+    def test_shown_name_drops_720p(self):
+        self.assertEqual(al.shown_name("CBS Sports HQ (720p)"), "CBS Sports HQ")
+        self.assertEqual(al.shown_name("Channel 8 (Singapore) (720P) "), "Channel 8 (Singapore)")
+        self.assertEqual(al.shown_name("Fox Weather (1080p)"), "Fox Weather (1080p)")
+
     def test_link_key_strips_headers_and_ports(self):
         self.assertEqual(al.link_key("http://h.com:80/a.m3u8|User-Agent=X"),
                          "h.com/a.m3u8")
