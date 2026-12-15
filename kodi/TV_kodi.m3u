@@ -1424,6 +1424,14 @@ https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSM4pqlG0OSnpEEM5
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:90.0)%20Gecko/20100101%20Firefox/90.0
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:90.0)%20Gecko/20100101%20Firefox/90.0
+#EXTINF:-1 tvg-id="astro536" tvg-name="Astro SuperSport HD" ch-number="811" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Premier League
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20ZTE%20A7030%20Build/RP1A.201005.001;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/133.0.6943.121%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f749ab71f227999bfb098f73359aac10:4f15413f7e4767b50c48e19b7f9a2fcc
+https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSM4pqlG0OSnpEEM5RqJCxJmA=PNet/dash-wv/jitp-dashisowm/601/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20ZTE%20A7030%20Build/RP1A.201005.001;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/133.0.6943.121%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -1450,6 +1458,14 @@ https://linears2-playback.astro.com.my/vsg/41EeTY1xEozLN9Btg1xCYKrlgfcsM8CfQLE1T
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/149.0.0.0%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/149.0.0.0%20Safari/537.36
+#EXTINF:-1 tvg-id="astro537" tvg-name="Astro SuperSport 2 HD" ch-number="812" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20ZTE%20A7030%20Build/RP1A.201005.001;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/133.0.6943.121%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
+https://linears2-playback.astro.com.my/vsg/41EeTY1xEozLN9Btg1xCYKrlgfcsM8CfQLE1TQfk4m0-Y=Nk7p/dash-wv/jitp-dashisowm/2104/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20ZTE%20A7030%20Build/RP1A.201005.001;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/133.0.6943.121%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
