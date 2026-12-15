@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check every link the library is built from and keep a running record of which are down.
 
-    stream_health.py --status scripts/stream_status.csv ip10.m3u ip12.m3u MYTV.m3u ...
+    stream_health.py --status scripts/stream_status.csv ip10.m3u ip11.m3u MYTV.m3u ...
 
 Runs on GitHub's servers (outside Malaysia), so only failures that mean a stream is gone
 for everyone count against a link: the server or domain is gone, the stream is not found

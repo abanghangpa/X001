@@ -396,7 +396,7 @@ def stream_key(url):
 # channel-number order. A row from a Malaysian list whose label matches a channel
 # takes that channel's name and folder, so all of a channel's links sit together.
 # ---------------------------------------------------------------------------
-LINEUP_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u", "ip12.m3u", "ip13.m3u", "ip14.m3u",
+LINEUP_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u", "ip13.m3u", "ip14.m3u",
                   "ip15.m3u", "playlist.m3u", "Malaysia_Alt.m3u"}
 _LINEUP_NOISE = re.compile(
     r"\((?:not 24h|l/e|[a-e]|unstable|main|rtmklik|astro|my|alternate\s*\d*|recommended[^)]*|\d+p|"
@@ -787,9 +787,9 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-            # ip10 and ip12 are Astro's numbered channel lineups: remove the source channel
+            # ip10 is Astro's numbered channel lineup: remove the source channel
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
-            if source in ("ip10.m3u", "ip12.m3u") and not lineup_channel:
+            if source == "ip10.m3u" and not lineup_channel:
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             # Astro Premier League 5 entries from ip9/ip10 are intentionally
             # kept in the single miscellaneous folder, regardless of endpoint.
