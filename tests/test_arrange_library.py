@@ -264,7 +264,8 @@ class HelpersTest(unittest.TestCase):
                 ("Kids", "", "Buzzr", {"tvg-id": "other"}, [], "https://d/4")]
         out = al.unify_same_name(rows)
         self.assertEqual([r[2] for r in out[:3]], ["Buzzr"] * 3)
-        self.assertEqual({r[3]["tvg-id"] for r in out[:3]}, {"BUZZR.Stream.us2"})
+        # ids tie 1-1: the first listed wins
+        self.assertEqual({r[3]["tvg-id"] for r in out[:3]}, {"Buzzr.us@SD"})
         self.assertEqual(out[3][3]["tvg-id"], "other")  # another folder is left alone
 
     def test_link_key_strips_headers_and_ports(self):
