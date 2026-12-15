@@ -1,0 +1,6 @@
+# Replacement register for Astro First (PPV) links.
+# Record a replacement ONLY when an authorised source supplies an actual URL AND its
+# Astro First identity can be verified (e.g. Astro itself names the channel for that link).
+# Every field must come from that source; no identifiers are inferred or made up.
+# As of the 2026-12-15 audit (audit/astro_first_ppv_audit.md): no entries qualify.
+slot,current_link,replacement_link,authorised_source,source_reference,identity_evidence,verified_on,verified_by
