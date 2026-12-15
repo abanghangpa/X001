@@ -140,31 +140,6 @@ ip10.m3u,^Mediacorp SG$,Singapore & Brunei
 
 ip11.m3u,^SPORTS$,Malaysia TV,^\s*\d*\s*(Astro |Stadium Astro|Unifi Sports)
 
-# ── ip12: Muji777 Astro (same groups and numbering as ip10); extra Astro links only ──
-ip12.m3u,^Astro$,Malaysia TV
-ip12.m3u,^Indian$,Indian
-ip12.m3u,^Chinese$,Chinese
-ip12.m3u,^Asian Favorites$,Malaysia TV,^\s*\d*\s*Astro Daebak$
-ip12.m3u,^Asian Favorites$,Korean,^\s*\d*\s*(KBS World HD|tvN HD)$
-ip12.m3u,^Asian Favorites$,News,^\s*\d*\s*NHK World Japan$
-ip12.m3u,^Asian Favorites$,International
-ip12.m3u,^Movies$,Malaysia TV,^\s*\d*\s*(HITS MOVIES HD|Astro Boo|Astro Showcase)$
-ip12.m3u,^Movies$,Korean,^\s*\d*\s*tvN Movies HD$
-ip12.m3u,^Movies$,Movies & Series
-ip12.m3u,^News & Documentary$,Malaysia TV,^\s*\d*\s*(Astro Awani HD|Bernama TV|Berita RTM)$
-ip12.m3u,^News & Documentary$,News,^\s*\d*\s*(CGTN HD|CNN HD|BBC News HD|Al Jazeera English HD|CNA HD|CNBC HD|DW English|Sky News HD)
-ip12.m3u,^News & Documentary$,Documentary & Science,^\s*\d*\s*(Love Nature|Discovery Asia|BBC Earth|History|Global Trekker|Animal Planet)
-ip12.m3u,^News & Documentary$,Documentary & Science
-ip12.m3u,^Kids$,Malaysia TV,^\s*\d*\s*(Astro Tutor TV|Astro Ceria)
-ip12.m3u,^Kids$,Kids
-ip12.m3u,^Variety$,Religion & Lifestyle,^\s*\d*\s*(Lifetime HD|TLC HD|HGTV HD|Food Network)
-ip12.m3u,^Variety$,Documentary & Science,^\s*\d*\s*DMAX$
-ip12.m3u,^Variety$,Entertainment
-ip12.m3u,^Sports$,Malaysia TV,^\s*\d*\s*(Astro |Stadium Astro|Unifi Sports)
-ip12.m3u,^Sports$,Sports
-ip12.m3u,^PPV$,Malaysia TV
-ip12.m3u,^Mediacorp SG$,Singapore & Brunei
-ip12.m3u,^Cignal$,-
 
 # ── ip13/ip14: judy-gotv smart lists; ip15: AA257265 am (Malaysia group + Astro rows only) ──
 ip13.m3u,.*,Malaysia TV,"^\s*(Astro\s*(Ria|Prima|Citra|Oasis|Rania|Aura|Ceria|Boo|Showcase|Awani|Bernama|TVS|Arena|Premier|Grandstand|Football|Badminton|Sports|Cricket|Golf|W-?Sports?|LOL|Rusi|Premier ?Sports)|AstroPremierLeague|AstroSportsPlus|TV\s?\d|NTV7|8TV|RTM|Sukan|Berita|Awani|Bernama|Al-?Hijrah|TVAH|Siar|Sensasi|Awesome|TV ?Okey|Didik|HEROES|SukeTV|Goshop|Ria|Prima|Citra|Oasis|Rania|Aura|Ceria|Boo|Arena|BolaArena|W-?Sport)"

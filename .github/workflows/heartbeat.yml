@@ -35,7 +35,7 @@ jobs:
         run: |
           # One minute apart: seven of these share a concurrency group, where GitHub runs
           # one, keeps one waiting and cancels the rest. A sync takes 10-25 seconds.
-          syncs="copy7.yml Copy2.yml copy-branch.yml Copy3.yml copy4.yml Copy5.yml Copy6.yml copy8.yml Copy9.yml Copy10.yml copy11.yml copy12.yml copy13.yml copy14.yml copy15.yml"
+          syncs="copy7.yml Copy2.yml copy-branch.yml Copy3.yml copy4.yml Copy5.yml Copy6.yml copy8.yml Copy9.yml Copy10.yml copy11.yml copy13.yml copy14.yml copy15.yml"
           stop=$(( $(date +%s) + 300 * 60 ))   # last round ends by ~330 min, under the 350-min limit
           while [ "$(date +%s)" -lt "$stop" ]; do
             round=$(date +%s)
