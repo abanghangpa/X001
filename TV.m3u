@@ -2525,6 +2525,69 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5604/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"1pIiv3s4extyo1jguNtUAg","kid":"GWMrY89mjeAbd97W16mvEA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5605/default_primary.mpd
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aa7ab01b625c45ed87efb861145c06d1:0ef9017b4d625cce20877ee588a408b8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
+https://cache3.zapitv.com/live/eds_c2/STAR_CHANNEL/dash_live_ez/STAR_CHANNEL.mpd
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+http://tv.cloudcdn.me/live.ts?channelId=133127&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+http://tv.cloudcdn.me/live.ts?channelId=93753&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+###http://103.155.18.184:8000/play/a06r/index.m3u8
+###https://play-drm.aliiptv.com/live/dsyp.m3u8?verify=1790055742-nUiApG2-yy5wpOcVZw5t_wVHbI7BHUYCVCdWMP-w0M8
+http://tv.cloudcdn.me/live.ts?channelId=93752&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+###https://play-drm.aliiptv.com/live/dsdy.m3u8?verify=1790055773-aWnRKgjtW53iZTzuI798W4rK9w-DqJ0dUguzl47DfAY
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/112/112.mpd
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+###http://103.155.18.184:8000/play/a0ab/index.m3u8
+###https://play-drm.aliiptv.com/live/CelestialClassicMovies.m3u8?verify=1790055522-pTpExCWEFJ2c05UbpuoUQt3v6ZsrOpUUOJYT-4h2DDA
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/411/411.mpd
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+###https://play-drm.aliiptv.com/live/wldy.m3u8?verify=1790055976-wyGtozkwX0NPniGzK_Pn9VczVp6ona8cYC7dp09lPbE
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/110/110.mpd
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://cdn.qd.je/163189.php?id=lhyp
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://freem3u.xyz/api/live/play.m3u8?vid=9901
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+###EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c1d9f25701023508bfa6737e3a8c7001:30c3613e9b06e0f7cc201014f31bf5d8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
+#EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-59-HIYAH-PLEX/mt/plex/59/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="Astro LOL" tvg-name="Astro LOL" tvg-logo="" group-title="Malaysia" x-src="ip13.m3u",Astro LOL
 https://smt.goiptv.us.ci/Astro_lol/playlist.m3u8
 #EXTINF:-1 tvg-id="Astro LOL" tvg-name="Astro LOL" tvg-logo="" group-title="Malaysia" x-src="ip14.m3u",Astro LOL
@@ -8638,31 +8701,9 @@ https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
 https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
 #EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=aa7ab01b625c45ed87efb861145c06d1:0ef9017b4d625cce20877ee588a408b8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
-https://cache3.zapitv.com/live/eds_c2/STAR_CHANNEL/dash_live_ez/STAR_CHANNEL.mpd
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2fb47db202644f4587bcb9712e0f3199:77ecc1496b594331990c2fb1cb687eba
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/521/521.mpd
-#EXTINF:-1 group-title="Other" x-src="ip10.m3u" tvg-id="AstroFirst",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://tv.cloudcdn.me/live.ts?channelId=133127&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Other" x-src="ip10.m3u" tvg-id="AstroFirst",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=93753&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="Other" x-src="ip10.m3u" tvg-id="AstroFirst",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-###http://103.155.18.184:8000/play/a06r/index.m3u8
-###https://play-drm.aliiptv.com/live/dsyp.m3u8?verify=1790055742-nUiApG2-yy5wpOcVZw5t_wVHbI7BHUYCVCdWMP-w0M8
-http://tv.cloudcdn.me/live.ts?channelId=93752&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 group-title="Other" x-src="ip10.m3u" tvg-id="AstroFirst",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -8675,15 +8716,6 @@ http://tv.cloudcdn.me/live.ts?channelId=93752&uid=10223&deviceMac=00:1A:79:07:07
 ###http://125.227.210.55:1084/VideoInput/play.ts
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34401
 #EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-###https://play-drm.aliiptv.com/live/dsdy.m3u8?verify=1790055773-aWnRKgjtW53iZTzuI798W4rK9w-DqJ0dUguzl47DfAY
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/112/112.mpd
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-###http://103.155.18.184:8000/play/a0ab/index.m3u8
-###https://play-drm.aliiptv.com/live/CelestialClassicMovies.m3u8?verify=1790055522-pTpExCWEFJ2c05UbpuoUQt3v6ZsrOpUUOJYT-4h2DDA
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/411/411.mpd
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -8692,10 +8724,6 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/411/411.mpd
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://125.227.210.55:4049/VideoInput/play.ts
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-###https://play-drm.aliiptv.com/live/wldy.m3u8?verify=1790055976-wyGtozkwX0NPniGzK_Pn9VczVp6ona8cYC7dp09lPbE
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/110/110.mpd
 #EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -8731,35 +8759,7 @@ https://p4kp.rjmbts.workers.dev/22124.m3u8
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-https://cdn.qd.je/163189.php?id=lhyp
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-###EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1d9f25701023508bfa6737e3a8c7001:30c3613e9b06e0f7cc201014f31bf5d8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
 https://8.fast.hidns.vip/163189/lhdy
-#EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-59-HIYAH-PLEX/mt/plex/59/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://iptv12k.com:35461/m260807962950028/111111/13562
