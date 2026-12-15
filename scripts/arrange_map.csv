@@ -33,6 +33,8 @@ source,group_pattern,target,name_pattern
 # Astro's Self Service channel (service 5128), under every name the lists give it
 *,.*,-,^\s*\d*\s*(Astro\s+)?Self[\s-]*Service\b|^\s*Astro 5128\s*$|\(5128-sat\)
 *,^$,-
+# DLTV 1-15: Thai school lessons (distance learning by grade), not wanted
+*,.*,-,^\s*\d*\s*DLTV\s*\d+\s*$
 
 # ── radio blocks first, so they never fall into a country folder ──
 *,AUDIO,Music & Radio
