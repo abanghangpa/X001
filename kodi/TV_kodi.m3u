@@ -1210,32 +1210,26 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/1114/default_primary.mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1406bbf218ca14f967034fcf4abf7710:39a27aa2cc84a29b665fcc4dbf9c54b6
 http://linearjitp-playback.astro.com.my/dash-wv/linear/1114/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="",Berita RTM
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://rtmklik.rtm.gov.my/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-https://d25tgymtnqzu8s.cloudfront.net/live/media0/world/DASH/world.mpd|Referer=https://rtmklik.rtm.gov.my/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="" group-title="Malaysia" tvg-logo="https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png" x-src="TV.m3u",Berita RTM
+#EXTINF:-1 tvg-id="astro620" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Berita_RTM_TVGuide.png" x-src="TV.m3u",Berita RTM
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20AndroidTV%20Build/V3.2025;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9cf28cf9be2988786813b97937218e10:72b1dcf0926ff1282c444c2f4b38f266
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5213/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20AndroidTV%20Build/V3.2025;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="" ch-number=" " tvg-name="BERITA RTM" group-title="Malaysia" tvg-logo="https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png" x-src="TV.m3u",Berita RTM
+#EXTINF:-1 tvg-id="astro620" ch-number=" " tvg-name="BERITA RTM" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Berita_RTM_TVGuide.png" x-src="TV.m3u",Berita RTM
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd|Referer=https://rtm-player.glueapi.io/
-#EXTINF:-1 tvg-id="" group-title="Malaysia" tvg-logo="https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png" x-src="TV.m3u",Berita RTM
+#EXTINF:-1 tvg-id="astro620" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Berita_RTM_TVGuide.png" x-src="TV.m3u",Berita RTM
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:101.0)%20Gecko/20100101%20Firefox/101.0
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/berita/DASH/berita.mpd|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:101.0)%20Gecko/20100101%20Firefox/101.0
-#EXTINF:-1 tvg-id="" tvg-logo="https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png" http-referrer="https://rtm-player.glueapi.io/" group-title="Malaysia" x-src="TV.m3u",Berita RTM
+#EXTINF:-1 tvg-id="astro620" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Berita_RTM_TVGuide.png" http-referrer="https://rtm-player.glueapi.io/" group-title="Malaysia" x-src="TV.m3u",Berita RTM
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5|Referer=https://rtm-player.glueapi.io/
 #EXTINF:-1 tvg-id="astro411" group-title="Malaysia" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_kids.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png" x-src="TV.m3u",Astro Tutor TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1567,6 +1561,12 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/1003/default_primary.mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6f6017eff081439a063c5fcf95fa4a10:07db3a0d209d82c73bbbec4ba2e1aa4d
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5140/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="",RTM World
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://rtmklik.rtm.gov.my/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+https://d25tgymtnqzu8s.cloudfront.net/live/media0/world/DASH/world.mpd|Referer=https://rtmklik.rtm.gov.my/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="113" ch-number="113" tvg-name="TV6" group-title="Malaysia" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjdjzRzlDflIJYqDaOeE04eEPhOnRuWt7AyYLqhvx8nkvmj8u9Tex3n07m5mwAVHsUaBQbd_bC81kV8InucDfsLnMApJccY7QrTtbnzh0kW0gfA7SPS6k3flTAdWyPFwVZzA3YMw5MbnmVqqIbtb6GcePPaw3H86t_-XgQ0efGhjRqduInpzMV4eucUF32C" x-src="TV.m3u",TV6
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/index.m3u8?id=6
 #EXTINF:-1 tvg-id="113" ch-number="113" tvg-name="TV6" group-title="Malaysia" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjdjzRzlDflIJYqDaOeE04eEPhOnRuWt7AyYLqhvx8nkvmj8u9Tex3n07m5mwAVHsUaBQbd_bC81kV8InucDfsLnMApJccY7QrTtbnzh0kW0gfA7SPS6k3flTAdWyPFwVZzA3YMw5MbnmVqqIbtb6GcePPaw3H86t_-XgQ0efGhjRqduInpzMV4eucUF32C" x-src="TV.m3u",TV6
