@@ -391,14 +391,13 @@ def stream_key(url):
 # channel-number order. A row from a Malaysian list whose label matches a channel
 # takes that channel's name and folder, so all of a channel's links sit together.
 # ---------------------------------------------------------------------------
-LINEUP_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u", "ip12.m3u", "ip13.m3u", "ip14.m3u",
+LINEUP_SOURCES = {"MYTV.m3u", "ip9.m3u", "ip10.m3u", "ip11.m3u", "ip12.m3u",
                   "playlist.m3u", "Malaysia_Alt.m3u"}
 _LINEUP_NOISE = re.compile(
-    r"\((?:not 24h|l/e|[a-e]|unstable|main|rtmklik|astro|new|alternate\s*\d*|recommended[^)]*|\d+p|"
+    r"\((?:not 24h|l/e|[a-e]|unstable|main|rtmklik|astro|alternate\s*\d*|recommended[^)]*|\d+p|"
     r"malaysia feed[^)]*|my feed|sg feed|asia/my feed|us feed|50fps feed)\)"
     r"|\b(?:fhd|uhd|hd|sd|feed\s*\d+|backup)\b", re.IGNORECASE)
-# flags, and the marks some lists add to a name ("ASTRO RIA HD ✔️💥")
-_FLAGS = re.compile("[\U0001F1E6-\U0001F1FF\u2714\uFE0F\U0001F4A5]")
+_FLAGS = re.compile("[\U0001F1E6-\U0001F1FF]")
 
 
 def lineup_keys(label):
@@ -771,9 +770,9 @@ def main():
                 top, sub = "Sports", ""
                 attrs.pop("tvg-id", None)
                 attrs.pop("tvg-logo", None)
-            # ip10/ip12/ip13 are Astro's numbered channel lineups: remove the source channel
+            # ip10 and ip12 are Astro's numbered channel lineups: remove the source channel
             # number before canonicalising alternate feed labels (e.g. "109 Astro Ria Feed 3").
-            if source in ("ip10.m3u", "ip12.m3u", "ip13.m3u") and not lineup_channel:
+            if source in ("ip10.m3u", "ip12.m3u") and not lineup_channel:
                 name = re.sub(r"^\s*\d{1,4}\s+", "", name).strip()
             # Astro Premier League 5 entries from ip9/ip10 are intentionally
             # kept in the single miscellaneous folder, regardless of endpoint.
