@@ -35,6 +35,7 @@ on:
       - "scripts/normalise_footonsat.py"
       - "scripts/filter_football_window.py"
       - "scripts/merge_events.py"
+      - "scripts/to_kodi.py"
       - ".github/workflows/arrange.yml"
 
 permissions:
@@ -122,12 +123,16 @@ jobs:
             # Fold alternate feeds for the same event under one stable event identity.
             python3 -I scripts/merge_events.py TV.m3u
 
-            if [ -z "$(git status --porcelain -- TV.m3u $SETTINGS)" ]; then
+            # Kodi copy (Kodi 16 and later): same channels, Kodi-style headers and DRM lines.
+            # It lives in kodi/ so the *.m3u inputs above never pick it up.
+            python3 -I scripts/to_kodi.py TV.m3u kodi/TV_kodi.m3u
+
+            if [ -z "$(git status --porcelain -- TV.m3u kodi/TV_kodi.m3u $SETTINGS)" ]; then
               echo "TV.m3u is unchanged."
               exit 0
             fi
 
-            git add -- TV.m3u $SETTINGS
+            git add -- TV.m3u kodi/TV_kodi.m3u $SETTINGS
             git commit -q -m "$message"
             if git push origin HEAD:main; then
               exit 0
