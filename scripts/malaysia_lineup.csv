@@ -12,38 +12,38 @@ number,channel,folder,aliases
 103,TV3,Malaysia TV,103 tv3 sd
 104,Astro Ria,Malaysia TV,ria|mria-104
 105,Astro Prima,Malaysia TV,prima|mprm-105
-106,Astro Oasis,Malaysia TV,mois-106|astro oasis hd|106 astro oasis
+106,Astro Oasis,Malaysia TV,mois-106|astro oasis hd|106 astro oasis|oasis
 108,Astro Citra,Malaysia TV,citra|mctr-108|mctr-108 (e)
 112,Astro Rania,Malaysia TV,rania|mirn-112
 113,Astro Aura,Malaysia TV,113 Aura|miau-113
-114,TV AlHijrah,Malaysia TV,al hijrah|tv alhijrah (ah+)|114 tv alhijrah
+114,TV AlHijrah,Malaysia TV,al hijrah|tv alhijrah (ah+)|114 tv alhijrah|al-hijrah|alhijrah|tvah
 116,Colors Hindi,Indian,
-117,Zee Cinema,Indian,z cinema
+117,Zee Cinema,Indian,z cinema|zeecinema
 120,Aniplus,Anime,
 121,Pokémon Pop-Up,Kids,pokemon
-122,TVS,Malaysia TV,tv sarawak|tv sarawak (tvs)|tvs sarawak|122 tvs sarawak
+122,TVS,Malaysia TV,tv sarawak|tv sarawak (tvs)|tvs sarawak|122 tvs sarawak|astro tvs
 124,TVB Magic,Chinese,
-146,TV Okey,Malaysia TV,okey|146 okey hd|okey (1080p)|tv okey (rtmklik)
+146,TV Okey,Malaysia TV,okey|146 okey hd|okey (1080p)|tv okey (rtmklik)|tvokey
 147,Didik TV,Malaysia TV,didiktv kpm|147 didik tv
 148,8TV,Malaysia TV,8tv (八度空间)|148 8tv sd
 149,TV9,Malaysia TV,149 tv9
 201,Astro Vaanavil,Indian,
-202,Astro Vinmeen,Indian,
+202,Astro Vinmeen,Indian,vinmeen
 203,Astro Vellithirai,Indian,
 211,Sun TV,Indian,
-212,Sun Music,Indian,
-214,Adithya TV,Indian,adithya
+212,Sun Music,Indian,astro sunmusic
+214,Adithya TV,Indian,adithya|sunadithya
 215,Sun News,Indian,
-216,KTV,Indian,
-217,Sun Life,Indian,
-221,Star Vijay,Indian,
+216,KTV,Indian,astro ktv
+217,Sun Life,Indian,astro sunlife|sunlife
+221,Star Vijay,Indian,star vijay（my）
 222,Colors Tamil,Indian,
 223,Zee Tamil,Indian,
 241,Astro Thangathirai,Indian,thangathirai
 300,iQIYI,Chinese,iqiyi chinese
 305,TVB Classic,Chinese,
 306,Astro AEC,Chinese,aec
-308,Astro QJ,Chinese,
+308,Astro QJ,Chinese,astro qj 全佳
 309,Celestial Movies,Chinese,
 310,TVB Jade,Chinese,
 311,Astro AOD,Chinese,aod
@@ -61,7 +61,7 @@ number,channel,folder,aliases
 392,KBS World,Korean,
 393,Astro Daebak,Korean,
 395,tvN,Korean,
-396,K-Plus,Korean,
+396,K-Plus,Korean,astrol kplus
 399,NHK World Japan,News,nhk world-japan
 401,HITS Movies,Movies & Series,
 404,Astro Boo,Malaysia TV,boo|mboo-404
@@ -74,8 +74,8 @@ number,channel,folder,aliases
 418,Cinemax,Movies & Series,
 419,HBO Family,Movies & Series,
 422,CinemaWorld,Movies & Series,cinema world
-501,Astro Awani,Malaysia TV,501 astro awani|astro awani hd
-502,Bernama TV,Malaysia TV,bernama
+501,Astro Awani,Malaysia TV,501 astro awani|astro awani hd|awani
+502,Bernama TV,Malaysia TV,bernama|astro bernama
 503,CGTN,News,
 505,Berita RTM,Malaysia TV,berita rtm/rtm world|berita rtm/rtm world (astro)|berita rtm/rtm world (rtmklik)
 # RTM World (launched 1 April 2026) airs on Berita RTM overnight, but RTMKlik also streams it on its own
@@ -122,8 +122,8 @@ number,channel,folder,aliases
 717,BBC Lifestyle,Religion & Lifestyle,
 801,Astro Arena,Malaysia TV,arena
 802,Stadium Astro,Malaysia TV,stadium|astro stadium
-803,Astro Arena Bola,Malaysia TV,arena bola|astro arena bola 1
-804,Astro Arena Bola 2,Malaysia TV,arena bola 2
+803,Astro Arena Bola,Malaysia TV,arena bola|astro arena bola 1|bolaarena 1
+804,Astro Arena Bola 2,Malaysia TV,arena bola 2|bolaarena 2|astro arena bola2
 805,Astro Sports UHD,Malaysia TV,
 806,Sukan+,Malaysia TV,
 807,Astro Arena Bola 3,Malaysia TV,astro arena bola 3 (l/e)|Astro 5101
@@ -132,21 +132,21 @@ number,channel,folder,aliases
 808,Astro Arena Bola 4,Malaysia TV,astro arena bola 4 (l/e)|Astro 5102
 809,Astro Premier League 5,Malaysia TV,premier league 5
 810,Astro Grandstand,Malaysia TV,grandstand|astro grandstand (a)|astro grandstand (c)
-811,Astro Premier League,Malaysia TV,premier league|astro premier league 1
-812,Astro Premier League 2,Malaysia TV,premier league 2
+811,Astro Premier League,Malaysia TV,premier league|astro premier league 1|astropremierleague|astro epl 1
+812,Astro Premier League 2,Malaysia TV,premier league 2|astro premier league2
 813,Astro Premier League 3,Malaysia TV,premier league 3
 814,Astro Football,Malaysia TV,football
-815,Astro Badminton,Malaysia TV,badminton
+815,Astro Badminton,Malaysia TV,badminton|astro badminton 1|astro badminton live
 816,Astro Badminton 2,Malaysia TV,badminton 2|astro badminton 2 (l/e)
-817,Astro Sports Plus,Malaysia TV,sports plus
+817,Astro Sports Plus,Malaysia TV,sports plus|astrosportsplus
 818,Astro Tennis 2,Malaysia TV,astro sports plus/tennis 2|astro sports plus 2|astro sports plus/tennis 2 (l/e) (a)|astro sports plus/tennis 2 (l/e) (b)|Astro 5610|Astro 5676
 819,Astro Tennis,Malaysia TV,
-820,beIN SPORTS 1,Sports,bein sports|bein sports 1 (malaysia feed 1)|bein sports 1 (malaysia feed 3)
-821,beIN SPORTS 2,Sports,bein sports 2 (malaysia feed 1)|bein sports 2 (malaysia feed 3)
-822,beIN SPORTS 3,Sports,
+820,beIN SPORTS 1,Sports,bein sports|bein sports 1 (malaysia feed 1)|bein sports 1 (malaysia feed 3)|astro beinsports 1
+821,beIN SPORTS 2,Sports,bein sports 2 (malaysia feed 1)|bein sports 2 (malaysia feed 3)|astro beinsports 2
+822,beIN SPORTS 3,Sports,astro beinsports 3
 823,beIN SPORTS 4,Sports,bein sports 4 (malaysia feed) (l/e)
 824,beIN SPORTS 5,Sports,bein sports 5 (malaysia feed) (l/e)
-826,W-Sport,Sports,women sport
+826,W-Sport,Sports,women sport|astro w-sports|wsport
 830,Eurosport,Sports,
 831,Astro Golf,Malaysia TV,golf|astro golf (main)
 832,Cricbuzz,Sports,cricket
@@ -154,7 +154,7 @@ number,channel,folder,aliases
 834,Astro Golf+,Malaysia TV,astro golf plus|astro golf+ (l/e)
 835,Cricbuzz Plus,Sports,
 ,TV6,Malaysia TV,113 tv6
-,Sukan RTM,Malaysia TV,
+,Sukan RTM,Malaysia TV,rtm sports
 ,RTM Apetito,Malaysia TV,apetito
 ,RTM Aura,Malaysia TV,
 ,RTM Fitrah,Malaysia TV,fitrah
