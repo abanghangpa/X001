@@ -348,6 +348,38 @@ def link_key(url):
     return host + rest.rstrip("/")
 
 
+_PLAY_OPT = re.compile(r"^#(KODIPROP:inputstream[^=]*|EXTVLCOPT:http-(?:user-agent|referr?er|origin)|EXTHTTP)\b",
+                       re.IGNORECASE)
+
+
+def merge_play_opts(keep, other):
+    """The kept row's option lines, plus what only the repeat has: its DRM keys (KODIPROP
+    inputstream/licence lines) and request headers. A repeat of the same link must not take
+    the keys with it when it is dropped (8TV and TV9 lost theirs to a keyless copy)."""
+    def names(opts):
+        found = set()
+        for line in opts:
+            m = _PLAY_OPT.match(line.strip())
+            if m:
+                found.add(m.group(1).lower())
+        return found
+    have = names(keep)
+    has_keys = any(n.endswith(("license_key", "drm_legacy", "drm")) for n in have)
+    extra = []
+    for line in other:
+        m = _PLAY_OPT.match(line.strip())
+        if not m:
+            continue
+        n = m.group(1).lower()
+        if n in have:
+            continue
+        if n.startswith("kodiprop:inputstream") and has_keys:
+            continue  # the kept row brings its own DRM set: don't mix two
+        extra.append(line)
+        have.add(n)
+    return list(keep) + extra
+
+
 def stream_key(url):
     """link_key, with one stream's playlist variants counted once: some hosts serve the same
     channel as '.../TOKEN/index.m3u8' (all qualities) and '.../TOKEN/video/index.m3u8'."""
@@ -767,11 +799,19 @@ def main():
                     prev_score, prev_i = best[key]
                     prev_url = out[prev_i][5] if out[prev_i] else ""
                     # better metadata wins; on a tie the main playlist beats its /video/ variant
+                    prev = out[prev_i]
                     if score > prev_score or (score == prev_score and "/video/index.m3u8" in prev_url
                                               and "/video/index.m3u8" not in url):
                         out[prev_i] = None  # replaced below
                         report["row replaced: better metadata"] += 1
+                        if prev:
+                            e["opts"] = merge_play_opts(e["opts"], prev[4])
                     else:
+                        if prev:
+                            merged = merge_play_opts(prev[4], e["opts"])
+                            if len(merged) != len(prev[4]):
+                                report["keys or headers kept from a dropped repeat"] += 1
+                            out[prev_i] = prev[:4] + (merged,) + prev[5:]
                         dropped["same link and name already listed"] += 1
                         continue
                 best[key] = (score, len(out))
