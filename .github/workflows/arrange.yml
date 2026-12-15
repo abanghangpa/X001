@@ -15,9 +15,6 @@ on:
       - "Copy Dropbeaterz TV and exclude existing MYTV records"   # Copy9 (ip9)
       - "Copy target and exclude existing MYTV records"           # Copy10 (ip10)
       - "Sync source from target"
-      - "Sync judy-gotv smart (ip13)"
-      - "Sync judy-gotv smart backup (ip14)"
-      - "Sync AA257265 am (ip15)"
       - "Stream health check"
     types: [completed]
   schedule:

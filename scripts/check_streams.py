@@ -7,7 +7,7 @@ because many links only answer from there. Needs only Python 3.6+, nothing to in
     python3 check_streams.py                         # X001's TV.m3u, every link
     python3 check_streams.py --group Malaysia        # only the Malaysia folder
     python3 check_streams.py --name "premier league" # only channels whose name matches
-    python3 check_streams.py --playlist ip13.m3u     # a local file or another URL
+    python3 check_streams.py --playlist ip10.m3u     # a local file or another URL
 
 For each link it uses the headers the playlist gives it (#EXTVLCOPT, #EXTHTTP,
 #KODIPROP stream_headers, or "url|User-Agent=..."), then:

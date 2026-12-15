@@ -2,7 +2,8 @@ name: Heartbeat (keeps the syncs running)
 
 # GitHub drops most of this repo's scheduled runs, so the syncs and the TV.m3u rebuild
 # could stop for hours. This workflow does not rely on the scheduler: one run starts
-# every source sync, then the rebuild, every 30 minutes for about 5 hours, and then
+# every source sync, then the rebuild, every 30 minutes (and the stream health check
+# every 2 hours) for about 5 hours, and then
 # starts the next heartbeat run before GitHub's 6-hour limit. A workflow may start
 # other workflows on demand (workflow_dispatch) with its own token.
 #
@@ -35,10 +36,17 @@ jobs:
         run: |
           # One minute apart: seven of these share a concurrency group, where GitHub runs
           # one, keeps one waiting and cancels the rest. A sync takes 10-25 seconds.
-          syncs="copy7.yml Copy2.yml copy-branch.yml Copy3.yml copy4.yml Copy5.yml Copy6.yml copy8.yml Copy9.yml Copy10.yml copy11.yml copy13.yml copy14.yml copy15.yml"
+          syncs="copy7.yml Copy2.yml copy-branch.yml Copy3.yml copy4.yml Copy5.yml Copy6.yml copy8.yml Copy9.yml Copy10.yml copy11.yml"
           stop=$(( $(date +%s) + 300 * 60 ))   # last round ends by ~330 min, under the 350-min limit
+          n=0
           while [ "$(date +%s)" -lt "$stop" ]; do
             round=$(date +%s)
+            # GitHub skips the stream health check's own schedule too: start it every
+            # 4th round (every 2 hours). Its strikes need regular checks to add up.
+            if [ $(( n % 4 )) -eq 0 ]; then
+              gh workflow run stream-health.yml --repo "$REPO" --ref main || echo "::warning::could not start stream-health.yml"
+            fi
+            n=$(( n + 1 ))
             for wf in $syncs; do
               gh workflow run "$wf" --repo "$REPO" --ref main || echo "::warning::could not start $wf"
               sleep 60
