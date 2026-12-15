@@ -77,7 +77,10 @@ number,channel,folder,aliases
 501,Astro Awani,Malaysia TV,501 astro awani|astro awani hd
 502,Bernama TV,Malaysia TV,bernama
 503,CGTN,News,
-505,Berita RTM,Malaysia TV,berita rtm/rtm world|rtm world|berita rtm/rtm world (astro)|berita rtm/rtm world (rtmklik)
+505,Berita RTM,Malaysia TV,berita rtm/rtm world|berita rtm/rtm world (astro)|berita rtm/rtm world (rtmklik)
+# RTM World (launched 1 April 2026) airs on Berita RTM overnight, but RTMKlik also streams it on its own
+# (live/media0/world): a row labelled just "RTM World" is that stream, not Berita RTM.
+,RTM World,Malaysia TV,rtm world
 511,CNN,News,
 512,BBC News,News,bbc world news
 513,Al Jazeera English,News,

@@ -583,7 +583,8 @@ class LineupTest(unittest.TestCase):
             ("ip10.m3u", "Sports", "811 Astro Premier League Feed 3"): "Astro Premier League",
             ("MYTV.m3u", "RTM SPECIAL", "FITRAH"): "RTM Fitrah",
             ("MYTV.m3u", "RTM SPECIAL", "AURA"): "RTM Aura",
-            ("MYTV.m3u", "MALAYSIA🇲🇾", "RTM WORLD"): "Berita RTM",
+            ("MYTV.m3u", "MALAYSIA🇲🇾", "RTM WORLD"): "RTM World",  # its own RTMKlik stream, not Berita RTM
+            ("ip9.m3u", "Malaysia", "Berita RTM/RTM World (ASTRO)"): "Berita RTM",
             ("playlist.m3u", "General", "TV1 (Malaysia) (1080p)"): "TV1",
             # ip10's bare Astro service numbers that share a link with a named channel
             ("ip10.m3u", "Live Events", "Astro 5185"): "Astro 30",
