@@ -88,6 +88,15 @@ def _fx(home, away, kickoff):
 class LabelTimesAndNamesTest(unittest.TestCase):
     """Cases from the 13 Dec 2026 run that were kept because nothing matched them."""
 
+    def setUp(self):
+        # Undated labels only match fixtures within 2 days of NOW, so pin NOW to
+        # the day these cases came from; with the real clock they fail after 15 Dec.
+        self._old_now = fw.NOW
+        fw.NOW = datetime(2026, 12, 13, 12, 0, tzinfo=timezone.utc)
+
+    def tearDown(self):
+        fw.NOW = self._old_now
+
     def test_footonsat_time_is_vietnam_time(self):
         name = "Lazio vs Roma | AL | TRING SPORT 1 FHD (13/12 18:30)"
         kickoff = fw.label_kickoff(fw.event_date(name), fw.event_time_hint(name))

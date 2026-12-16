@@ -156,13 +156,29 @@ class MainIntegrationTest(unittest.TestCase):
 
     def test_shrink_beyond_ratio_refused(self):
         src, out = self._fixture()
-        # previous file claims 100 channels -> 21 out < 50 -> refuse
+        # the same Match A had 40 links last time and now has 10 -> source broke -> refuse
         with open(out, "w", encoding="utf-8") as f:
-            for i in range(100):
-                f.write(f"#EXTINF:-1,Old {i}\nhttp://old/{i}\n")
+            f.write("#EXTM3U\n")
+            for i in range(40):
+                f.write(f'#EXTINF:-1 group-title="FootOnSat · 10/12 22:30 | Match A",Old {i}\n'
+                        f"http://old/{i}\n")
         with self.assertRaises(SystemExit):
             self._run(src, out)
-        self.assertIn("http://old/99", self._read(out))
+        self.assertIn("http://old/39", self._read(out))
+
+    def test_finished_matches_dropping_off_is_accepted(self):
+        src, out = self._fixture()
+        # last weekend's 100 links were for other matches; they finished, so the
+        # smaller list of new matches replaces them
+        with open(out, "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
+            for i in range(100):
+                f.write(f'#EXTINF:-1 group-title="FootOnSat · 07/12 21:00 | Old Match",Old {i}\n'
+                        f"http://old/{i}\n")
+        self._run(src, out)
+        text = self._read(out)
+        self.assertNotIn("http://old/", text)
+        self.assertIn("Match A", text)
 
 
 if __name__ == "__main__":

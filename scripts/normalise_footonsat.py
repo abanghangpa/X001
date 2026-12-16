@@ -52,7 +52,12 @@ fail = _pluto.fail
 FOLDER = "FootOnSat"
 SEP = " · "  # the app's folder separator (Library.SEP)
 
-MIN_KEEP_RATIO = 0.5   # refuse if fewer than half of the previous file's channels come out
+# The source is a rolling list of upcoming matches, so its size follows the fixture
+# calendar (450+ links on a busy weekend, ~100 on a Monday). The shrink check
+# therefore only compares matches that are in both the previous file and the new
+# list: finished matches may drop off, but the same matches losing more than half
+# of their links means the source broke.
+MIN_KEEP_RATIO = 0.5
 MIN_CHANNELS = 20
 
 # "22:30 10/12 | Kairat Almaty vs Universitatea Craiova" at the start of a group
@@ -85,6 +90,21 @@ def group_sort_key(label):
         return (99, 99, 99, 99, label)
     dd, mo, hh, mm = (int(x) for x in m.groups())
     return (mo, dd, hh, mm, label)
+
+
+def previous_match_counts(path):
+    """{match label: links} from an existing ip7.m3u; {} if there is none."""
+    counts = Counter()
+    try:
+        with open(path, encoding="utf-8", errors="replace") as f:
+            _, entries = parse_m3u(f.read())
+    except OSError:
+        return counts
+    prefix = FOLDER + SEP
+    for e in entries:
+        group = split_extinf(e["extinf"])[0].get("group-title", "").strip()
+        counts[group[len(prefix):] if group.startswith(prefix) else group] += 1
+    return counts
 
 
 def is_local_endpoint(url):
@@ -166,8 +186,14 @@ def main():
     prev = count_channels(a.out)
     if len(out) < MIN_CHANNELS:
         fail(f"only {len(out)} channels came out; keeping the existing file")
-    if prev and len(out) < prev * MIN_KEEP_RATIO:
-        fail(f"{len(out)} channels vs {prev} last time; keeping the existing file")
+    old_counts = previous_match_counts(a.out)
+    new_counts = Counter(t[0] for t in out)
+    shared = set(old_counts) & set(new_counts)
+    old_shared = sum(old_counts[m] for m in shared)
+    new_shared = sum(new_counts[m] for m in shared)
+    if old_shared and new_shared < old_shared * MIN_KEEP_RATIO:
+        fail(f"{new_shared} links vs {old_shared} last time for the {len(shared)} matches "
+             f"in both lists; keeping the existing file")
 
     lines = ["#EXTM3U"]
     for _, _, name, attrs, opts, url in out:
