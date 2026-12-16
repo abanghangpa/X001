@@ -949,6 +949,13 @@ http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:0
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
 https://mvts.live/zes-ria|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="astro193" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" x-src="TV.m3u",Astro Ria
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
+https://linears2-playback.astro.com.my/vsg/41-sJWpC6a1s_W1xboNqO4mz2TVpseTourF-S0Yu0Dvow=MENc/dash-wv/jitp-linearwm/1004/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -974,6 +981,13 @@ https://mvts.live/zes-prima|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20U
 #EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
 ###http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
+https://linears2-playback.astro.com.my/vsg/41IL-jmDUMykSiRr-48FYfWvyDe-7lrCEgKWBF7OgRsh4=DIaZ/dash-wv/jitp-dashisowm/1000/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1003,6 +1017,13 @@ https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
 https://mvts.live/zes-citra|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
+https://linears2-playback.astro.com.my/vsg/41B_c6MCp5pOdVgLw9YNzJ6xADORpCOTkell9nHvXlP74=AL8m/dash-wv/jitp-linearwm/2700/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
 #EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -2101,7 +2122,7 @@ https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
 #EXTINF:-1 tvg-id="CHN" tvg-logo="https://thaitvstream.com/streaming/mounchontv/mounchontv.png" group-title="Entertainment" x-src="ip11.m3u",Mounchon
 https://live2.thaitvstream.com/play/mounchontv/index.m3u8
 #EXTINF:-1 tvg-chno="102" tvg-id="MS.NOW.HD.us2" tvg-name="MS NOW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002H5PTP.png_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",MS NOW
-https://p12.usnlive.com/stream/msnbc.m3u8|Referer=https://usnewson.com/
+https://p5.usnlive.com/stream/msnbc.m3u8|Referer=https://usnewson.com/
 #EXTINF:-1 tvg-id="MST3K.us@US" tvg-logo="https://i.imgur.com/2LSdcga.png" group-title="Entertainment" x-src="ip8.m3u",MST3K
 https://jmp2.uk/plu-545943f1c9f133a519bbac92.m3u8
 #EXTINF:-1 tvg-chno="106" tvg-id="Nat.Geo.HD.uk" tvg-name="Nat Geo UK" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s49438_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",Nat Geo UK
@@ -3948,7 +3969,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2503/default_primary.mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1b618a291cece44c9845dddfc4fd9b10:bf7e1b97555c4acb7455f711b2a9ff16
 http://linearjitp-playback.astro.com.my/dash-wv/linear/2503/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-chno="40" tvg-id="astro336" tvg-name="CNN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s58646_dark_360w_270h.png" group-title="News" x-src="ip2.m3u8",CNN
-https://p12.usnlive.com/stream/cnn.m3u8|Referer=https://usnewson.com/
+https://p5.usnlive.com/stream/cnn.m3u8|Referer=https://usnewson.com/
 #EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="News" x-src="ip8.m3u",CNN HEADLINES
 https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
 #EXTINF:-1 tvg-chno="41" tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s138109_dark_360w_270h.png" group-title="News" x-src="ip2.m3u8",CNN HEADLINES
@@ -3998,7 +4019,7 @@ https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/667f2c7b22acab0008b7072b/colorLogoPNG.png" group-title="News" x-src="ip8.m3u",FOX LOCAL Los Angeles
 https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
 #EXTINF:-1 tvg-chno="69" tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-news-us.png" group-title="News" x-src="ip2.m3u8",Fox News
-https://p12.usnlive.com/stream/foxnews.m3u8|Referer=https://usnewson.com/
+https://p5.usnlive.com/stream/foxnews.m3u8|Referer=https://usnewson.com/
 #EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png" group-title="News" x-src="ip8.m3u",FOX Weather
 https://jmp2.uk/plu-640a68880e884c0009979cc2.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-id="FoxWeather.us@SD" tvg-name="Fox Weather" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png" group-title="News" x-src="ip2.m3u8",FOX Weather
@@ -5497,10 +5518,6 @@ https://chatgpt.hereisman.net/playlist/62711/load-playlist|Referer=https://gooz.
 https://4.ftlly.com:443/disney19/mono.m3u8?token=018f1d8434cadf77910b4f561f03c89477cd0951-0-1797396308-1797378308|Referer=https://tvf90.com/1.php%3Fstream%3Ddisney19&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="375" tvg-id="x001.event.b342a84a84257b79" tvg-name="Dallas Stars vs Washington Capitals" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Dallas Stars vs Washington Capitals
 https://ym9yzq.fubo18.com/disney19/mono.m3u8?token=b3752993dc5c99596fd0f510ad7b69729f83db51-15-1797403512-1797385512|Referer=https://la18tv.su/vivo/canales.php%3Fstream%3Ddisney19&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.b342a84a84257b79" tvg-name="Dallas Stars vs Washington Capitals",Dallas Stars vs Washington Capitals
-https://chatgpt.hereisman.net/playlist/62711/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.b342a84a84257b79" tvg-name="Dallas Stars vs Washington Capitals",Dallas Stars vs Washington Capitals
-https://pl.playlist6.space/playlist/62711/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.1e6b5f04cd79b5c9" tvg-name="Detroit Red Wings vs Los Angeles Kings" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Detroit Red Wings vs Los Angeles Kings
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ca37b123-8af3-49b4-8812-c14ba692f515/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="360" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Detroit Red Wings vs Los Angeles Kings (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Detroit Red Wings vs Los Angeles Kings (FAWA)
@@ -5771,10 +5788,6 @@ https://khala.futvivosk.com/global/nba1/index.m3u8?ip=209.6.179.197&token=6508b8
 https://khala.futvivosk.com/global/amazon1/index.m3u8?ip=209.6.179.197&token=28020474f2094e0fb3b2a8fb167d41147814da4a-3d-1797424239-1797370239|Referer=https://streamxhd1.com/live1.php%3Fstream%3Damazon1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="327" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Toronto Raptors | NBA League Pass 6 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] San Antonio Spurs vs Toronto Raptors | NBA League Pass 6 (STRMXHD)
 https://khala.futvivosk.com/global/nba6/index.m3u8?ip=209.6.179.197&token=bc5c875ab197144c0e04d41bcc8c42a39ba7ba44-60-1797427848-1797373848|Referer=https://stream04.xyz/libre/live1.php%3Fstream%3Dnba6&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.35f021aadbb8e818" tvg-name="Seattle Redhawks vs Austin Peay State",Seattle Redhawks vs Austin Peay State
-https://chatgpt.hereisman.net/playlist/62723/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.35f021aadbb8e818" tvg-name="Seattle Redhawks vs Austin Peay State",Seattle Redhawks vs Austin Peay State
-https://pl.playlist6.space/playlist/62723/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="346" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Seattle vs Austin Peay (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Seattle vs Austin Peay (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/62723/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/62723%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="347" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] South Carolina vs Clemson (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] South Carolina vs Clemson (iSTRMEAST)
@@ -5829,6 +5842,10 @@ https://admin2.formaturamaxi.com.br/darts.m3u8|Referer=https://roxiestreams.info
 https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?ip=209.6.179.197&token=46ca3ef33c16618344cec87d31aed8a1047d5eb1-07-1797424209-1797370209|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dsporttvbr1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="291" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al-Ahli vs Al Ittifaq 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Profesional Saudí] Al-Ahli vs Al Ittifaq 1 (STRM85X)
 https://99.envivos85x.beer/fox2usa/mono.m3u8?token=573c01c0ab3244f41eabfba7d4eab51844b80fd4-e1-1797396313-1797378313|Referer=https://stream85x.sbs/global1.php%3Fchannel%3Dfox2usa&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.a943c86e39a59b91" tvg-name="Al-Fayha vs Al-Nassr",Al-Fayha vs Al-Nassr
+https://chatgpt.hereisman.net/playlist/62727/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.a943c86e39a59b91" tvg-name="Al-Fayha vs Al-Nassr",Al-Fayha vs Al-Nassr
+https://pl.playlist6.space/playlist/62727/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="289" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Hazm vs Al Quadisiya 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Profesional Saudí] Al Hazm vs Al Quadisiya 1 (STRM85X)
 https://99.envivos85x.beer/foxone1/mono.m3u8?token=24a756fdc992b8b6e96846e378c1d38b24d1cb7d-22-1797396308-1797378308|Referer=https://stream85x.sbs/global1.php%3Fchannel%3Dfoxone1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="290" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Hazm vs Al Quadisiya 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Profesional Saudí] Al Hazm vs Al Quadisiya 2 (STRM85X)
