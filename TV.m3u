@@ -6192,6 +6192,8 @@ http://193.47.62.43/hls/K999AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.43/hls/K999AAA.m3u8
+#EXTINF:-1 tvg-id="Ostersund_vs_Almtuna" tvg-name="Ostersund vs Almtuna" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Ostersund vs Almtuna [2:00 PM ET]
+http://193.47.62.43/hls/kkkk.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="415" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[Sweden HockeyAllsvenskan] Ostersund vs Almtuna (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Sweden HockeyAllsvenskan] Ostersund vs Almtuna (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6430,10 +6432,6 @@ https://sportsbite.org/selfhost/cdn/s-73763f77baeea4994aff.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/foxdeportes/mono.m3u8?token=a27a1f3c62f12409ca6761daed0652b6d61f42d4-19-1797446714-1797428714
-#EXTINF:-1 tvg-id="x001.event.a943c86e39a59b91" tvg-name="Al Fayha vs Al Nassr" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Al Fayha vs Al Nassr
-http://193.47.62.43/hls/HIIIIA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.a943c86e39a59b91" tvg-name="Al Fayha vs Al Nassr" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Al Fayha vs Al Nassr
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4599677_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="397" tvg-id="x001.event.569746331aa6d794" tvg-name="[Pro League] Al-Fayha vs Al Nassr" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Pro League] Al-Fayha vs Al Nassr
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6756,9 +6754,7 @@ https://khala.futvivosk.com/global/disney12/index.m3u8?ip=209.6.179.197&token=96
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4669725_gqzm.m3u8?auth_key=1797443058-0-0-7e271a104b715f049b4193c81c825c1d&token=0dcb62326d775e60&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.f007d2440fcaa6bf" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://pbs.twimg.com/profile_images/1800424366703857665/cFuM2ynZ_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",PSG vs Mamelodi Sundowns
-https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4669725_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.f007d2440fcaa6bf" tvg-name="PSG vs Mamelodi Sundowns" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football" x-src="ip4.m3u",PSG vs Mamelodi Sundowns
+#EXTINF:-1 tvg-id="rs-psg-vs-mamelodi-sundowns-a6e37b" tvg-name="PSG vs Mamelodi Sundowns" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football" x-src="ip4.m3u",PSG vs Mamelodi Sundowns - Dec 16 (11:00 AM EST) EST (Stream 2)
 https://tedesco.formaturamaxi.com.br/bein.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="212" tvg-id="Live.Event.us" tvg-name="[Copa Intercontinental de la FIFA] PSG vs Mamelodi Sundowns - Final 1 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Copa Intercontinental de la FIFA] PSG vs Mamelodi Sundowns - Final 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=tudnmx
@@ -7158,8 +7154,6 @@ https://99.envivos85x.beer/espn/mono.m3u8?token=2d5fed75f77a4100fc6973212c9352fa
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://bgvnzw5k.fubo18.com/foxsports2/mono.m3u8?token=79966bb935f74d4ff8ffd4f6aacf4641ec8f7ea5-8a-1797461116-1797443116
-#EXTINF:-1 tvg-id="Polokwane_vs_Golden_Arrows" tvg-name="Polokwane vs Golden Arrows" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/b/b7/Psl-logo.png" group-title="Events · Unclassified" x-src="ip3.m3u",Polokwane vs Golden Arrows [12:00 PM ET]
-http://193.47.62.43/hls/HIIII.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="406" tvg-id="Soccer.Dummy.us" tvg-name="[South Africa Betway Premiership] Polokwane vs Golden Arrows (FAWA)" tvg-logo="https://i.namu.wiki/i/mQeWpjDZ4jPnOdBn5shW18IbWNuYVa8FZsevJqU1EIeG-6dzRaDeCvLO1NPiDZjZg7aiWflJw_CFTDrSQEhobQ.webp" group-title="Events · Unclassified" x-src="ip2.m3u8",[South Africa Betway Premiership] Polokwane vs Golden Arrows (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
