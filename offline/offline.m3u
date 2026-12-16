@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Red%20Bull.png" group-title="Sports · General" x-src="MYTV.m3u",RED BULL TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?xtreamiptv.m3u8
+#EXTINF:-1 tvg-chno="151" tvg-id="SkySp.PL.HD.uk" tvg-name="Sky Sports Premier League" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" group-title="Sports · General" x-src="ip2.m3u8",Sky Sports Premier League
+http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 #EXTINF:-1 tvg-id="TSN.4K.ca2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/xoa4nx1665920410.png" group-title="Sports · General" x-src="ip9.m3u",TSN 4K (L/E - RELAY ON OTHER TSN CHANNELS)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -161,12 +163,26 @@ https://d30aylox5wvifh.cloudfront.net/live/media0/event6/DASH/event6.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 https://d30aylox5wvifh.cloudfront.net/smil:ag1/playlist.m3u8
+#EXTINF:-1 tvg-id="ABS-CBN.News.Channel.sg" tvg-logo="https://static.wikia.nocookie.net/russel/images/4/4c/ANC_Logo_2015.png" group-title="Entertainment" x-src="ip9.m3u",ANC (Singapore Feed)
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5fb01414e3464af4a2683cf7847a2ab0:4faf90b7e72e099c871558754f23fa3a
+#EXTVLCOPT:http-referrer=https://www.starhubtvplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://ucdn.starhubgo.com/bpk-tv/ANC/output/manifest.mpd|X-Forwarded-For=119.56.77.101
 #EXTINF:-1 tvg-id="AstroSensasiHD.sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/123_1920x1080_HTV.png?w=272?13404" group-title="Entertainment" x-src="ip9.m3u",Astro/Starhub Sensasi (RECOMMENDED USE HIGH-SPEED DATA OR VPN)
 #EXTVLCOPT:http-referrer=https://www.starhubtvplus.com/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_key=0510cd2f13504601956fb58167de6beb:bdd71968a15b634b3e097173a8b7ea7b
 https://ucdn.starhubgo.com/HubSensasiHD/output/manifest.mpd|X-Forwarded-For=119.56.77.101
+#EXTINF:-1 tvg-id="AstroWarnaHD.sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/118_1920x1080_HTV.png?w=272?13404" group-title="Entertainment" x-src="ip9.m3u",Astro/Starhub Warna (RECOMMENDED USE HIGH-SPEED DATA OR VPN)
+#EXTVLCOPT:http-referrer=https://www.starhubtvplus.com/
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=8b08559f2efb4075b6b31666b412932d:f574a17ae1805bf390b58d2bf814c062
+https://ucdn.starhubgo.com/bpk-tv/Astro_warna_new/output/manifest.mpd|X-Forwarded-For=119.56.77.101
 #EXTINF:-1 tvg-chno="27" tvg-id="WCBS-DT.us_locals1" tvg-name="CBS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10098_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",CBS
 https://tvsen3.aynaott.com/34fJSjZP/index.m3u8
 #EXTINF:-1 tvg-chno="85" tvg-id="HBO.Hits.us2" tvg-name="HBO Hits" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0029BBSR.png?w=360&h=270" group-title="Entertainment" x-src="ip2.m3u8",HBO Hits
@@ -181,10 +197,22 @@ https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-tamil/manifest.m3u8
 #EXTINF:-1 tvg-chno="139" tvg-id="Science.Channel.HD.us2" tvg-name="Science Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s57390_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",Science Channel
 https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
+#EXTINF:-1 tvg-id="Karisma.sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/116_1920x1080_HTV.png?w=272?13404" group-title="Entertainment" x-src="ip9.m3u",Starhub Karisma (RECOMMENDED USE HIGH-SPEED DATA OR VPN)
+#EXTVLCOPT:http-referrer=https://www.starhubtvplus.com/
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=c5f3a6256209f40028a2954d02f3de31d:15e506cc2530e5e7c0a71d5561dc4d02
+https://ucdn.starhubgo.com/bpk-tv/Karisma/output/manifest.mpd|X-Forwarded-For=119.56.77.101
 #EXTINF:-1 tvg-chno="171" tvg-id="TLC.HD.(US).us2" tvg-name="TLC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s122757_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",TLC
 https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
 #EXTINF:-1 tvg-chno="190" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11207_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",USA Network
 https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8
+#EXTINF:-1 tvg-id="97096" group-logo="https://da.gd/ffliqsg" group-title="Entertainment" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhsp8NJJHo_Cnv9lsDmTISKAMI6rrhbL0er1ePoXyPmh4zR-C_hvWyu80foWxWBK9qQ0M3h5u0mOvkEJl1iDcSVIgOb-G1ti128MOH-ksWqEk78sQxpiSpPzZ77tPRyFf5T1DoagCyW0i1v-sWTFvCUii-8V5Bg9lwSl9UXZQ5UBAMK3YZWvLMjtj-8iPug" x-src="ip11.m3u",Vasantham
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d04aa93a9a8e4ce48d63693906bf8cd1:79919df17415c998c57ce8a2257f476b
+https://ucdn.starhubgo.com/bpk-tv/Mediacorp_Vasantham_DASH/output/manifest.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/6675c713fc3a46000863dde7/colorLogoPNG.png" group-title="Movies & Series" x-src="ip8.m3u",Ebony TV Drama
 https://jmp2.uk/plu-6675c713fc3a46000863dde7.m3u8
 #EXTINF:-1 tvg-id="415" ch-number="415" tvg-name="HBO Hits +1 HD" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HITS%20HD.png" x-src="TV.m3u",HBO Hits
@@ -193,6 +221,16 @@ http://spmid.pw:80/play/z0O6XJxomfqqLAzqd6s5wz5Q115r9wzVp9WhsZXEK-o
 http://spmid.pw:80/play/z0O6XJxomfqqLAzqd6s5w3d9e0KQOl3_TGdZQmH_h_4
 #EXTINF:-1 tvg-id="Suria.sg@SD" tvg-logo="https://i.imgur.com/9xWAwzy.png" group-title="General" x-src="playlist.m3u",Suria [Geo-blocked]
 https://d11h6a6nhl9kj9.cloudfront.net/hls/clr4ctv_suria/master.m3u8
+#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" tvg-logo="https://japanim.com/assets/logo/japanim-logo.png" group-title="Anime" x-src="ip9.m3u",JapanimTV
+#EXTVLCOPT:http-origin=https://freetv.studio
+#EXTVLCOPT:http-referrer=https://freetv.studio/
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://foxkidstv.be:3369/stream/play.m3u8
 #EXTINF:-1 group-title="Music & Radio" tvg-id="Asyik FM" tvg-name="Asyik Fm" tvg-logo="https://mifntechnology.github.io/siaranMy/logo/AsyikFm.png" x-src="ip11.m3u",AsyikFm
 https://mifntechnology.github.io/siaranMy/radio/AsyikFm/playlist.m3u8
 #EXTINF:-1 group-title="Music & Radio" x-src="ip11.m3u",Bacaan Al-quran
@@ -211,6 +249,25 @@ https://azuracast.shoutcastsolutions.com/radio/8120/radio.mp3
 https://mifntechnology.github.io/siaranMy/radio/Era/playlist.m3u8
 #EXTINF:-1 group-title="Music & Radio" tvg-id="Fly FM" tvg-name="Fly Fm" tvg-logo="https://mifntechnology.github.io/siaranMy/logo/FlyFm.png" x-src="ip11.m3u",FLY FM
 https://mifntechnology.github.io/siaranMy/radio/FlyFm/playlist.m3u8
+#EXTINF:-1 tvg-id="GO XUAN" tvg-logo="http://linear-poster.astro.com.my/prod/logo/logo-goxuan_V1.png" radio="true" group-title="Music & Radio" x-src="ip9.m3u",GO XUAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ee738a67776d147e95f95df27e626b10:ef1e7ce3e50a78788ce1831cea8e187d
+################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################
+# SOURCE-ANOMALY-DATA: ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# SOURCE-ANOMALY-DATA: [BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE][BASE]
+# SOURCE-ANOMALY-DATA: ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# SOURCE-ANOMALY-DATA: TESTCARD: https://www.dropbox.com/scl/fi/1m4t4bfeo7955jv8iw5gf/Testcard.mp4?rlkey=w3r7jilqlh52ryz9xnz2fi7lm&st=ancbifg3&dl=1
+# SOURCE-ANOMALY-DATA: INTRO 1: https://www.dropbox.com/scl/fi/n37vb5syns6e5ptd6478b/YouCut_20260711_133627292.mp4?rlkey=fkugdpngop46mg8ybimogi8wb&st=b3uxhz9h&dl=1
+# SOURCE-ANOMALY-DATA: INTRO 2: https://drive.usercontent.google.com/download?id=1ZjYbMvuZkldBkaW0ljvzWLpX0PXLekkc&export=download&authuser=0&confirm=t&uuid=12678fa0-e4d5-4b6c-b66d-e4a727e3953d&at=AFYLz4PVAc_8KRc_s1Giq0xLg3gu:1787320414005
+# SOURCE-ANOMALY-DATA: KARISMA-SG (UNACTIVE)===================================================================================================================================================================================================================================
+# SOURCE-ANOMALY-DATA: [#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c5f3a6256209f40028a2954d02f3de31d:15e506cc2530e5e7c0a71d5561dc4d02
+#EXTVLCOPT:http-referrer=https://www.starhubtvplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://ucdn.starhubgo.com/bpk-tv/Karisma/output/manifest.mpd|X-Forwarded-For=119.56.77.101]
 #EXTINF:-1 group-title="Music & Radio" tvg-id="HITZ" tvg-name="Hitz Fm" tvg-logo="https://mifntechnology.github.io/siaranMy/logo/HitzFm.png" x-src="ip11.m3u",HITZ FM
 https://mifntechnology.github.io/siaranMy/radio/HitzFm/playlist.m3u8
 #EXTINF:-1 group-title="Music & Radio" tvg-id="Hot FM" tvg-name="Hot Fm" tvg-logo="https://mifntechnology.github.io/siaranMy/logo/HotFm.png" x-src="ip11.m3u",HOT FM
