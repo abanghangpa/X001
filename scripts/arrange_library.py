@@ -809,10 +809,12 @@ def main():
             if source == "ip10.m3u" and event_no:
                 name = "Astro Event CH" + event_no.group(1)
                 top, sub = "Malaysia", ""
-            # ip10's bare Astro service numbers ("Astro 5101") name no channel yet.
-            # Keep them visible under Other until each is identified.
+            # ip10's bare Astro service numbers ("Astro 5150") name no channel, and none of
+            # them played when tested in the app (2026-12-16): leave them out. Astro 5601-5605
+            # were renamed to Astro Event CH1-5 just above and are not affected.
             if source == "ip10.m3u" and re.fullmatch(r"Astro 5\d{3}", name, re.IGNORECASE):
-                top, sub = "Other", ""
+                dropped["Astro 5xxx service number with no channel (none played)"] += 1
+                continue
             # Quarantine every stream from hosts whose channel identity has
             # proved unstable. Apply by hostname across all input playlists,
             # not by source file or individual URL, so future syncs stay covered.
