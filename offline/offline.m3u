@@ -181,6 +181,17 @@ https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-english/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEj4DFNPBW7H04tKCN_nrCX-koPrNuevI58yNEoU-pOJ82ph_hZ5LhgIA4Mr2rBSEpbLZSfQA-dkrdJP1qGV_JqwFc4Jq-asNTAwJ6TD-mgo7aeHN7UI3qp3ckBFCcEd8-jIigbiqrfvXJ8CmoHZuPUhyRXs_FuQyA-c95R8NFZFLuxmUa6gTxndYyAJfZO1" group-logo="https://da.gd/ffliqsg" group-title="Entertainment" x-src="ip11.m3u",Mediacorp Entertainment TM
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-tamil/manifest.m3u8
+#EXTINF:-1 tvg-id="RTP.Mundo.be" group-title="Entertainment" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/120-312926260903.png" x-src="ip9.m3u",RTP Mundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpinternacional
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Karisma.sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/116_1920x1080_HTV.png?w=272?13404" group-title="Entertainment" x-src="ip9.m3u",Starhub Karisma (RECOMMENDED USE HIGH-SPEED DATA OR VPN)
 #EXTVLCOPT:http-referrer=https://www.starhubtvplus.com/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -570,6 +581,10 @@ https://93.domhsd.com/espnmx/mono.m3u8?token=f9e822f3f29e8234916505ffaa68ce48fc5
 https://tedesco.formaturamaxi.com.br/ncaa.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-south-alabama-vs-fresno-state-cdb7e6" tvg-name="South Alabama vs Fresno State" tvg-url="https://roxiestreams.info/ncaa-streams-1" group-title="Events · American Football" x-src="ip4.m3u",South Alabama vs Fresno State - Dec 16 (7:30 PM EST) EST (Stream 2)
 https://admin2.formaturamaxi.com.br/ncaa.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="293" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa W vs India W (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] South Africa W vs India W (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/AAAA.m3u8
 #EXTINF:-1 tvg-chno="338" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al-Fayha vs Al Nassr 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Profesional Saudí] Al-Fayha vs Al Nassr 2 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=fox_deportes_usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -582,8 +597,6 @@ https://93.domhsd.com/disney5/mono.m3u8?token=e0070e46b07d901cb595e921e4a51805ae
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/JRRRAAAAA.m3u8
-#EXTINF:-1 tvg-id="rs-crystal-palace-vs-sunderland-a38b86" tvg-name="Crystal Palace vs Sunderland" tvg-url="https://roxiestreams.info/soccer-streams-4" group-title="Events · Football" x-src="ip4.m3u",Crystal Palace vs Sunderland - Dec 16 (2:30 PM EST) EST (Stream 2)
-https://admin2.formaturamaxi.com.br/crystal.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="222" tvg-id="Soccer.Dummy.us" tvg-name="[Copa KNVB] GVVV vs Feyenoord 1 (STP)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f1/KNVB_Cup_logo.png" group-title="Events · Football" x-src="ip2.m3u8",[Copa KNVB] GVVV vs Feyenoord 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=dsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -604,6 +617,10 @@ https://93.domhsd.com/disney14/mono.m3u8?token=803684a30cbd24f9da3ac381b3a073621
 https://93.domhsd.com/disney10/mono.m3u8?token=ef7f144c9097555f7eef17fbc7797e7106fd5486-1-1797446741-1797428741
 #EXTINF:-1 tvg-id="rs-napoli-vs-fiorentina-53b42c" tvg-name="Napoli vs Fiorentina" tvg-url="https://roxiestreams.info/soccer-streams-7" group-title="Events · Football" x-src="ip4.m3u",Napoli vs Fiorentina - Dec 16 (3:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/prem2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="327" tvg-id="Soccer.Dummy.us" tvg-name="[India ISL League] Odisha FC vs SC Delhi (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3a/Indian_Super_League_white_logo_sponsorless.png/revision/latest" group-title="Events · Football" x-src="ip2.m3u8",[India ISL League] Odisha FC vs SC Delhi (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/JRRRAAAAAQ.m3u8
 #EXTINF:-1 tvg-chno="437" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Women's Champions League] OH Leuven vs Chelsea FC 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2408.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Women's Champions League] OH Leuven vs Chelsea FC 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
