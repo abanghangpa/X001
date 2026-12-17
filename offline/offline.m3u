@@ -23,14 +23,6 @@ https://linears2-playback.astro.com.my/vsg/41IL-jmDUMykSiRr-48FYfWvyDe-7lrCEgKWB
 #KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41B_c6MCp5pOdVgLw9YNzJ6xADORpCOTkell9nHvXlP74=AL8m/dash-wv/jitp-linearwm/2700/default_primary.mpd
-#EXTINF:-1 tvg-id="astro487" ch-number="804" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Arena Bola 2
-##https://abeott.short.gy/main
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41g81K6liQg0QcvYtKd5BTh142O-nEFr4CEkdaZSJE7b0=JyZL/dash-wv/jitp-linearwm/5100/default_primary.mpd
 #EXTINF:-1 tvg-id="" tvg-name="Astro SuperSport 3 HD" ch-number="810" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Grandstand.png" group-title="Malaysia" x-src="TV.m3u",Astro Grandstand
 ##https://abeott.short.gy/main
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -386,6 +378,26 @@ https://jmp2.uk/plu-69699ae5d301d54fb3dc1499.m3u8
 https://vidio123.mikrofast.web.id/vidio/782/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BATAM%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",BATAM TV
 https://63b2dc7196c38.streamlock.net:1937/ch5/myStream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/HBAQU6IMcV4WjpksrE1sj5htPa4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/18162/garuda-tv-b27da3.jpg" tvg-id="18162.Vidio" group-title="Indonesia" x-src="ip9.m3u",Garuda TV (A)
+#EXTVLCOPT:http-origin=https://garuda.tv
+#EXTVLCOPT:http-referrer=https://garuda.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 OPR/135.0.0.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://hgmtv.com:2020/hls/garudatvlivestreaming/garudatvlivestreaming.m3u8
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/HBAQU6IMcV4WjpksrE1sj5htPa4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/18162/garuda-tv-b27da3.jpg" tvg-id="824.Trans" group-title="Indonesia" x-src="ip9.m3u",Garuda TV (B)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+http://khano.nng.cloudns.us/live/m3u8/id/b825800cf4d3aaa.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/GTV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="GTV.id@SD",GTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-user-agent=android-R+
@@ -459,6 +471,17 @@ https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://tvratu.my.id/vid/index.mpd?id=190468&type=drm
 https://tvratu.my.id/vid/index.mpd?id=19046&type=dash
+#EXTINF:-1 tvg-id="19046.Vidio" tvg-logo="https://thumbor.prod.vidiocdn.com/Gj8aW6S6ykzNKy7as_gAybv8pxU=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/19046/sin-po-tv-c5cad0.jpg" group-title="Indonesia" x-src="ip9.m3u",Sinpo TV (C)
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#EXTVLCOPT:http-referrer=https://www.vidio.com
+#EXTVLCOPT:http-origin=https://www.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://nextgenz.my.id/event/pidio/play.mpd?id=19046&type=dash
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SURABAYA%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",SURABAYA TV
 https://e.siar.us/live/surabayatv.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/TV10_Solo.jpg" group-title="Indonesia" x-src="MYTV.m3u",TV 10
@@ -976,8 +999,20 @@ http://193.47.62.41/hls/VBBBA.m3u8
 https://admin2.formaturamaxi.com.br/nfl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-san-francisco-49ers-vs-los-angeles-charg-d2a352" tvg-name="San Francisco 49ers vs Los Angeles Chargers" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="Events · American Football" x-src="ip4.m3u",San Francisco 49ers vs Los Angeles Chargers - Dec 17 (8:15 PM EST) EST (Stream 3)
 https://admin2.formaturamaxi.com.br/nflalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-ajax-vs-getafe-6c5eca" tvg-name="Ajax vs Getafe" tvg-url="https://roxiestreams.info/soccer-streams-4" group-title="Events · Football" x-src="ip4.m3u",Ajax vs Getafe - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/tnt3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-al-hilal-vs-abha-a45eb2" tvg-name="Al Hilal vs Abha" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="Events · Football" x-src="ip4.m3u",Al Hilal vs Abha - Dec 17 (11:00 AM EST) EST
 https://admin.formaturamaxi.com.br/fsp.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-brighton-vs-panathinaikos-7a7635" tvg-name="Brighton vs Panathinaikos" tvg-url="https://roxiestreams.info/soccer-streams-6" group-title="Events · Football" x-src="ip4.m3u",Brighton vs Panathinaikos - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/tnt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-granada-vs-athletic-club-84a634" tvg-name="Granada vs Athletic Club" tvg-url="https://roxiestreams.info/soccer-streams-9" group-title="Events · Football" x-src="ip4.m3u",Granada vs Athletic Club - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/athletic.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-monaco-vs-lincoln-red-imps-d80077" tvg-name="Monaco vs Lincoln Red Imps" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football" x-src="ip4.m3u",Monaco vs Lincoln Red Imps - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/monaco.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-paphos-vs-hearts-4a8599" tvg-name="Paphos vs Hearts" tvg-url="https://roxiestreams.info/soccer-streams-5" group-title="Events · Football" x-src="ip4.m3u",Paphos vs Hearts - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/tnt2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-real-vila-vs-real-madrid-536718" tvg-name="Real Ãvila vs Real Madrid" tvg-url="https://roxiestreams.info/soccer-streams-8" group-title="Events · Football" x-src="ip4.m3u",Real Ãvila vs Real Madrid - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/dep.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-real-vila-vs-real-madrid-536718" tvg-name="Real Ãvila vs Real Madrid" tvg-url="https://roxiestreams.info/soccer-streams-8" group-title="Events · Football" x-src="ip4.m3u",Real Ãvila vs Real Madrid - Dec 17 (3:00 PM EST) EST (Stream 2)
 https://admin2.formaturamaxi.com.br/prem.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-uni-o-de-leiria-vs-porto-0c257c" tvg-name="UniÃ£o De Leiria vs Porto" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football" x-src="ip4.m3u",UniÃ£o De Leiria vs Porto - Dec 17 (2:00 PM EST) EST
