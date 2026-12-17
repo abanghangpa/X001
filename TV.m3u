@@ -5239,8 +5239,6 @@ https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/ma
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",BUNGO TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" group-title="Indonesia" x-src="MYTV.m3u",CARUBAN TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -5319,6 +5317,15 @@ https://ams.juraganstreaming.com:5443/LiveApp/streams/elshintatv.m3u8
 https://d2tjypxxy769fn.cloudfront.net/out/v1/a90cb773466446b08595007bab12b920/index.mpd
 #EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/indonesia/ficom-channel.webp?v=1791194402" group-title="Indonesia" x-src="MYTV.m3u",FICOM CHANNEL
 https://v3.siar.us/ficomchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/HBAQU6IMcV4WjpksrE1sj5htPa4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/18162/garuda-tv-b27da3.jpg" tvg-id="824.Trans" group-title="Indonesia" x-src="ip9.m3u",Garuda TV (B)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+http://khano.nng.cloudns.us/live/m3u8/id/b825800cf4d3aaa.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/GTV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="GTV.id@SD",GTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-user-agent=android-R+
@@ -7055,7 +7062,7 @@ https://bmf0aw9u.fubo18.com/foxdeportes/mono.m3u8?token=eec113bc09a9e1a80667d2b1
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsoccerplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://bgvnzw5k.fubo18.com/foxsoccerplus/mono.m3u8?token=aad9b8644f4c5c1f0d139cb2f27135a29707cc20-64-1797540314-1797522314
-#EXTINF:-1 tvg-id="x001.event.6273340fbeeb7a8c" tvg-name="Al Hilal vs Abha" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Al Hilal vs Abha
+#EXTINF:-1 tvg-id="Al_Hilal_vs_Abha" tvg-name="Al Hilal vs Abha" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Al Hilal vs Abha [12:00 PM ET]
 http://193.47.62.59/hls/VEEEQQQQAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="376" tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Premier League] Al Hilal vs Abha (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Events · Football" x-src="ip2.m3u8",[Saudi Premier League] Al Hilal vs Abha (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -7069,18 +7076,10 @@ https://chatgpt.hereisman.net/playlist/62798/load-playlist-multi
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/foxone1/mono.m3u8?token=7772b9e8d6793f826385dab8313f8194bad87a2a-f8-1797549308-1797531308
-#EXTINF:-1 tvg-chno="446" tvg-id="x001.event.6273340fbeeb7a8c" tvg-name="Al Hilal vs Abha" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",Al Hilal vs Abha
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c2e9d690e87b00e3cd2e.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="321" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Hilal vs Abha 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Profesional Saudí] Al Hilal vs Abha 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/foxdeportes/mono.m3u8?token=4562beebf00344de0db504145bb94e3b15640734-98-1797549310-1797531310
-#EXTINF:-1 tvg-chno="447" tvg-id="x001.event.6273340fbeeb7a8c" tvg-name="Al Hilal vs Abha" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",Al Hilal vs Abha
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-d137c37c22c57f489a14.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="370" tvg-id="x001.event.d62ab7ae901fa4f0" tvg-name="[Pro League] Al Hilal vs Abha" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Pro League] Al Hilal vs Abha
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7349,6 +7348,8 @@ https://pl.playlist6.space/playlist/62808/simplefuturetower92/caxi|referer=https
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney13/mono.m3u8?token=08949f4d7711f4f30893e252f9adcc80325e2df3-48-1797549381-1797531381
+#EXTINF:-1 tvg-id="rs-paphos-vs-hearts-4a8599" tvg-name="Paphos vs Hearts" tvg-url="https://roxiestreams.info/soccer-streams-5" group-title="Events · Football" x-src="ip4.m3u",Paphos vs Hearts - Dec 17 (3:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/tnt2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.d14ce5228c8b4ed2" tvg-name="Real Ávila CF vs Real Madrid",Real Ávila CF vs Real Madrid
 https://chatgpt.hereisman.net/playlist/62804/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.d14ce5228c8b4ed2" tvg-name="Real Ávila CF vs Real Madrid",Real Ávila CF vs Real Madrid
@@ -7385,6 +7386,10 @@ https://99.envivos85x.beer/espn/mono.m3u8?token=c28df1850f9c351b6fd0599e38e1673f
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espndeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/espndeportes/mono.m3u8?token=ead7f6e647c3cf1170093c33cc5fcd5aca2034ad-26-1797549333-1797531333
+#EXTINF:-1 tvg-id="x001.event.9fa5260673757482" tvg-name="Real Ãvila vs Real Madrid" tvg-url="https://roxiestreams.info/soccer-streams-8" group-title="Events · Football" x-src="ip4.m3u",Real Ãvila vs Real Madrid
+https://admin2.formaturamaxi.com.br/dep.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.9fa5260673757482" tvg-name="Real Ãvila vs Real Madrid" tvg-url="https://roxiestreams.info/soccer-streams-8" group-title="Events · Football" x-src="ip4.m3u",Real Ãvila vs Real Madrid
+https://admin2.formaturamaxi.com.br/prem.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="442" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Sporting Braga vs Egnatia Rrogozhinë 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Sporting Braga vs Egnatia Rrogozhinë 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney22
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7413,6 +7418,10 @@ https://99.envivos85x.beer/winplus/mono.m3u8?token=c8d0bc5a831c55dfb3d9bbdead5b0
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=fox2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/fox2ar/mono.m3u8?token=91f6892e361420d4ea28d9847730c8c05cb2c60f-c4-1797549322-1797531322
+#EXTINF:-1 tvg-id="x001.event.9f496d6803199748" tvg-name="UniÃ£o De Leiria vs Porto" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football" x-src="ip4.m3u",UniÃ£o De Leiria vs Porto
+https://admin.formaturamaxi.com.br/beines.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.9f496d6803199748" tvg-name="UniÃ£o De Leiria vs Porto" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football" x-src="ip4.m3u",UniÃ£o De Leiria vs Porto
+https://admin.formaturamaxi.com.br/bein.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="261" tvg-id="x001.event.6494dfb371e20dda" tvg-name="[Copa de Portugal] União de Leiria vs Porto" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500" group-title="Events · Football" x-src="ip2.m3u8",[Copa de Portugal] União de Leiria vs Porto
 #EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=foxsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7778,6 +7787,8 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1729177&
 #EXTVLCOPT:http-header=Authorization: Bearer 4D84968B8EC8EEB83CCC4F76B81C9474
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1095&extension=ts&play_token=YYhXaxA9SE
 #EXTINF:-1 tvg-id="x001.event.7421abf289a93781" tvg-name="Brighton vs Panathinaikos" tvg-url="https://roxiestreams.info/soccer-streams-6" group-title="Events · Football - UEFA Conference League" x-src="ip4.m3u",Brighton vs Panathinaikos
+https://admin2.formaturamaxi.com.br/tnt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.7421abf289a93781" tvg-name="Brighton vs Panathinaikos" tvg-url="https://roxiestreams.info/soccer-streams-6" group-title="Events · Football - UEFA Conference League" x-src="ip4.m3u",Brighton vs Panathinaikos
 https://admin.formaturamaxi.com.br/cbssn.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="243" tvg-id="x001.event.7421abf289a93781" tvg-name="Brighton vs Panathinaikos" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - UEFA Conference League" x-src="ip2.m3u8",Brighton vs Panathinaikos
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney6
@@ -7907,6 +7918,8 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1084671&
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 4D84968B8EC8EEB83CCC4F76B81C9474
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1092025&extension=ts&play_token=cPh62o6qtS
+#EXTINF:-1 tvg-id="x001.event.caeb1cbe8916aadf" tvg-name="Ajax vs Getafe" tvg-url="https://roxiestreams.info/soccer-streams-4" group-title="Events · Football - UEFA Conference League" x-src="ip4.m3u",Ajax vs Getafe
+https://admin2.formaturamaxi.com.br/tnt3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="215" tvg-id="x001.event.caeb1cbe8916aadf" tvg-name="Ajax vs Getafe" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - UEFA Conference League" x-src="ip2.m3u8",Ajax vs Getafe
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
