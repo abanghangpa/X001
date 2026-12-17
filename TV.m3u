@@ -1043,6 +1043,14 @@ http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-ria
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"N2sAl5bkrVDqj2jXlmdmkg", "kid":"P3Jv1cu/WURDek2/q0MbEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41Ibg5eqU11mZcJOhXZcPeXFSEz9Z6p8W2nFf0vzc_GK4=BDfW/dash-wv/jitp-linearwm/1004/default_ott.mpd
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -1080,6 +1088,12 @@ https://mvts.live/zes-prima
 #EXTVLCOPT:http-continuous=true
 ###http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
+#EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
+##https://abeott.short.gy/main
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41E4ooxa3gWSYrqlrsMJ0JRnpP88r22iua7b60w3TJbJY=LdRx/dash-wv/jitp-dashisowm/1000/default_ott.mpd
 #EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=12000
@@ -1107,6 +1121,14 @@ https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 ####EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-citra
+#EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/411HEvtw6dMOWxZxe444i95BNvZ8pUWDtMZwbjXJZ5CYE=zvYt/dash-wv/jitp-linearwm/2700/default_ott.mpd
 #EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -1357,6 +1379,14 @@ https://mvts.live/zes-ceria
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://tv.cloudcdn.me/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys": [{"kty": "oct", "k": "Dw6mw1Q8Kdf1E+uIbrdPiA", "kid": "tuYMoNKOj5c5Xwe04uU6EA"}], "type": "temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41bz8MBcTyDo_hWKAvOtSLNU5oAUvaIZYtIFEOev5W5Bo=uxyn/dash-wv/jitp-dashisowm/2606/default_ott.mpd
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -1398,6 +1428,14 @@ http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:0
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-arenabola
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro486" tvg-name="ARENA BOLA" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" ch-number="803" x-src="TV.m3u",Astro Arena Bola
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAIDQ2S_f7nvNl2BVmj1HRNxo=hj8R/dash-wv/jitp-linearwm/5099/default_ott.mpd
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro486" tvg-name="ARENA BOLA" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" ch-number="803" x-src="TV.m3u",Astro Arena Bola
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -6652,6 +6690,8 @@ https://99.envivos85x.beer/nba5/mono.m3u8?token=17248e7352df860cf6608b9455dfd57a
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/nba2/mono.m3u8?token=6523be452e687ed631096e327d7febdc08731edd-5e-1797486383-1797468383
+#EXTINF:-1 tvg-id="Sydney_vs_Cairns_Taipans" tvg-name="Sydney vs Cairns Taipans" tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Sydney vs Cairns Taipans [4:30 AM ET]
+http://193.47.62.44/hls/GVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="364" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Toronto Raptors vs San Antonio Spurs 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Toronto Raptors vs San Antonio Spurs 1 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6726,8 +6766,6 @@ https://khala.futvivosk.com/global/espn5/index.m3u8?ip=209.6.179.197&token=2daf0
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=amazon1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/amazon1/index.m3u8?ip=209.6.179.197&token=60544fdf0dc6d4be5b2a62a8284176461446255e-c9-1797519636-1797465636
-#EXTINF:-1 tvg-id="Australia_vs_New_Zealand" tvg-name="Australia vs New Zealand" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",Australia vs New Zealand [8:30 PM ET]
-http://193.47.62.55/hls/55GGG.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="320" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Australia vs New Zealand (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] Australia vs New Zealand (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6848,6 +6886,8 @@ https://khala.futvivosk.com/global/disney24/index.m3u8?ip=209.6.179.197&token=bf
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney12/mono.m3u8?token=a5a6df03ce0380fe10ba2d44410dedf75b25caab-85-1797486377-1797468377
+#EXTINF:-1 tvg-id="Kasem_Bundit_vs_Police_Tero" tvg-name="Kasem Bundit vs Police Tero" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Kasem Bundit vs Police Tero [4:00 AM ET]
+http://193.47.62.44/hls/GVVVQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="556" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Champions League Femenina] Manchester City vs Austria Viena | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2408.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Champions League Femenina] Manchester City vs Austria Viena | Disney + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=disney14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7012,10 +7052,14 @@ https://99.envivos85x.beer/fox1ar/mono.m3u8?token=dd89fd7393569eb1a1d3ce14bb1748
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=evento1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/evento1/index.m3u8?ip=209.6.179.197&token=750ff6c9093b0a8eaef0027d46bb6f357fd9cf6e-ff-1797514252-1797460252
+#EXTINF:-1 tvg-id="Thanh_Hoa_vs_Hanoi_FC" tvg-name="Thanh Hoa vs Hanoi FC" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Thanh Hoa vs Hanoi FC [6:00 AM ET]
+http://193.47.62.44/hls/GVVVQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="270" tvg-id="Live.Event.us" tvg-name="[Conference League] Universitatea Craiova vs Copenhague | Disney + (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Conference League] Universitatea Craiova vs Copenhague | Disney + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/disney16/index.m3u8?ip=209.6.179.197&token=7129675377da0e5218a894fbc014fd1f7ab3ef77-b7-1797519626-1797465626
+#EXTINF:-1 tvg-id="Yala_vs_Udon_United" tvg-name="Yala vs Udon United" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Yala vs Udon United [4:00 AM ET]
+http://193.47.62.44/hls/GVVVQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="294" tvg-id="x001.event.ee6261e941b0ac05" tvg-name="[Copa del Rey] Arosa vs Atlético de Madrid" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png" group-title="Events · Football - Copa del Rey" x-src="ip2.m3u8",[Copa del Rey] Arosa vs Atlético de Madrid
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=disney5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7168,6 +7212,8 @@ https://99.envivos85x.beer/espnar/mono.m3u8?token=6ed189a39c4c4eef2ee6574fd7be84
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/espn/mono.m3u8?token=1d40cee09404bf92c92ae970e9d7e9830080d59a-87-1797486344-1797468344
+#EXTINF:-1 tvg-id="PSM_Makassar_vs_Garudayaksa" tvg-name="PSM Makassar vs Garudayaksa" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",PSM Makassar vs Garudayaksa [4:30 AM ET]
+http://193.47.62.44/hls/GVVVQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="Other" x-src="ip11.m3u",20:30 Gegar Vaganza Fantasia (GV13)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=794848d878e10fab209059c0e6942010:961c77438e111f20abd3db96f88cdfd2
