@@ -606,8 +606,6 @@ https://tvsen5.aynaott.com/tsn2/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-#EXTINF:-1 tvg-chno="182" tvg-id="TSN3.ca" tvg-name="TSN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" group-title="Sports · General" x-src="ip2.m3u8",TSN 3
-https://tvsen5.aynaott.com/tsn3/index.m3u8
 #EXTINF:-1 tvg-id="TSN4.ca" tvg-logo="https://i.ibb.co/k2z4PVSP/TSN-Logo-svg.png" group-title="Sports · General" x-src="ip11.m3u",TSN 4
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -2107,8 +2105,6 @@ https://jmp2.uk/plu-5e9debf8c881310007d7bde1.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=OTT Navigator/1.7.5.2 (Linux;Android 13; ms; a1b2c3d4e5f6)
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
-#EXTINF:-1 tvg-chno="54" tvg-id="Discovery.Family.Channel.HD.us2" tvg-name="Discovery Family Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16618_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",Discovery Family Channel
-https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 #EXTINF:-1 tvg-chno="201" ch-number="201" tvg-id="DLTV 1.th" tvg-name="DLTV1" group-title="Entertainment" tvg-logo="https://media-mvtv-app.imgix.net/uploads/channel/136_y_68spLc0JXweQWNUdngSlVFHqMCPmBo74.png" x-src="ip11.m3u",DLTV1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36
 https://cdn-live.dltv.ac.th/dltv01.m3u8
@@ -2363,8 +2359,6 @@ https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
 https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/66ba53cda4ee2700083fac09/colorLogoPNG.png" group-title="Entertainment" x-src="ip8.m3u",Sala de Emergencias: Historias Inéditas
 https://jmp2.uk/plu-66ba53cda4ee2700083fac09.m3u8
-#EXTINF:-1 tvg-chno="139" tvg-id="Science.Channel.HD.us2" tvg-name="Science Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s57390_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",Science Channel
-https://tvsen6.aynaott.com/discovery_science/index.m3u8
 #EXTINF:-1 tvg-id="SitcomLegends.us@SD" tvg-logo="https://images.pluto.tv/channels/633354b63df9700007f6a1b7/colorLogoPNG.png" group-title="Entertainment" x-src="ip8.m3u",Sitcom Legends
 https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 #EXTINF:-1 tvg-id="SketchyAF.us@SD" tvg-logo="https://images.pluto.tv/channels/67882c1c7b11714b795c2008/colorLogoPNG.png" group-title="Entertainment" x-src="ip8.m3u",Sketchy AF
@@ -5473,6 +5467,8 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/dafcaf8b26064ae7b27702088240b535/in
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=VLC/3.0.23 LibVLC/3.0.23
 http://123.253.54.61:8000/play/a011
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/Logo_KSTV_Kediri.png" group-title="Indonesia" x-src="MYTV.m3u",KSTV
+https://5bf7b725107e5.streamlock.net:443/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/LINGKAR%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",LINGKAR TV
 https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8aonQ0v.png" group-title="Indonesia" x-src="MYTV.m3u",MADANI TV
@@ -5623,8 +5619,6 @@ http://myott.to:8080/live/704169680/065656187/351023.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTV.png" group-title="Indonesia" x-src="MYTV.m3u",RCTV
-https://v10.siar.us/rctv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RODJA%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",RODJA TV
 https://wahyu1ptv.pages.dev/RodjaTV-HD.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RTV.png" group-title="Indonesia" x-src="MYTV.m3u",RTV
@@ -6174,8 +6168,6 @@ https://khala.futvivosk.com/global/espn2/index.m3u8?ip=209.6.179.197&token=4b62c
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espndeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/espndeportes/index.m3u8?ip=209.6.179.197&token=08e35f10871db857250b83dde8de5d0f44adc41f-41-1797521440-1797467440
-#EXTINF:-1 tvg-id="rs-tna-48b394" tvg-name="TNA" tvg-url="https://roxiestreams.info/ppv-streams-1" group-title="Events · Fighting" x-src="ip4.m3u",TNA - Dec 17 (8:00 PM EST) EST
-https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-wwe-smackdown-4ffc49" tvg-name="WWE Smackdown" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting" x-src="ip4.m3u",WWE Smackdown - Dec 18 (8:00 PM EST) EST
 https://admin.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="571" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE Wrestling] WWE Worlds Collide DOOMSDAY (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting" x-src="ip2.m3u8",[WWE Wrestling] WWE Worlds Collide DOOMSDAY (FAWA)
@@ -6252,10 +6244,6 @@ https://webcast-origin.b-cdn.net/bcdn_token=LZUtlNNcLMGOG5amA9ScnVUtVLl747cO_of0
 https://admin2.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-toronto-maple-leafs-vs-new-jersey-devils-88d963" tvg-name="Toronto Maple Leafs vs New Jersey Devils" tvg-url="https://roxiestreams.info/nhl-streams-6" group-title="Events · Ice Hockey" x-src="ip4.m3u",Toronto Maple Leafs vs New Jersey Devils - Dec 17 (7:30 PM EST) EST
 https://admin2.formaturamaxi.com.br/nhl6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-chno="512" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Vegas Golden Knights vs San Jose Sharks (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Vegas Golden Knights vs San Jose Sharks (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/abb5b3d9-122a-4441-b976-f5a28e5d57e2/master.m3u8
 #EXTINF:-1 tvg-chno="535" tvg-id="x001.event.e62ebf021bb05867" tvg-name="Vegas Golden Knights vs San Jose Sharks" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Vegas Golden Knights vs San Jose Sharks
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney26
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6508,14 +6496,10 @@ https://node-c899cd92.mlb9.com/6b23ab9f.d4fae94bi5c3b601d.1e68e.f8af170e/free.li
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba12/index.m3u8?ip=209.6.179.197&token=6459441490dc66be832b333a781615013963986a-6b-1797514270-1797460270
-#EXTINF:-1 tvg-chno="356" tvg-id="x001.event.b692652167dad06e" tvg-name="[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers
+#EXTINF:-1 tvg-chno="356" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers 1 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/RGGGAA.m3u8
-#EXTINF:-1 tvg-chno="357" tvg-id="x001.event.b692652167dad06e" tvg-name="[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/22e380a3-487d-42e8-810b-edf42086c3a1/master.m3u8
 #EXTINF:-1 tvg-chno="435" tvg-id="x001.event.e52fb042a72d70c0" tvg-name="Los Angeles Lakers vs Minnesota Timberwolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Los Angeles Lakers vs Minnesota Timberwolves
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney25
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6733,11 +6717,7 @@ https://webcast-origin.b-cdn.net/bcdn_token=eaQsH0u5qFlEoTNw1MCjSgkLGyBgDgnsJd7d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/VBBBA.m3u8
 #EXTINF:-1 tvg-id="x001.event.13da621c90215c2c" tvg-name="San Francisco 49ers vs Los Angeles Chargers" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="Events · American Football" x-src="ip4.m3u",San Francisco 49ers vs Los Angeles Chargers
-https://admin2.formaturamaxi.com.br/nfl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.13da621c90215c2c" tvg-name="San Francisco 49ers vs Los Angeles Chargers" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="Events · American Football" x-src="ip4.m3u",San Francisco 49ers vs Los Angeles Chargers
 https://tedesco.formaturamaxi.com.br/nfl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.13da621c90215c2c" tvg-name="San Francisco 49ers vs Los Angeles Chargers" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="Events · American Football" x-src="ip4.m3u",San Francisco 49ers vs Los Angeles Chargers
-https://admin2.formaturamaxi.com.br/nflalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="507" tvg-id="x001.event.13da621c90215c2c" tvg-name="San Francisco 49ers vs Los Angeles Chargers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",San Francisco 49ers vs Los Angeles Chargers
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
