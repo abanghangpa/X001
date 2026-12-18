@@ -1206,13 +1206,6 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd|Referer=https://r
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9cf28cf9be2988786813b97937218e10:72b1dcf0926ff1282c444c2f4b38f266
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5213/default_primary.mp|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="astro620" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Berita_RTM_TVGuide.png" x-src="TV.m3u",Berita RTM
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:101.0)%20Gecko/20100101%20Firefox/101.0
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/berita/DASH/berita.mpd|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:101.0)%20Gecko/20100101%20Firefox/101.0
 #EXTINF:-1 tvg-id="astro620" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Berita_RTM_TVGuide.png" http-referrer="https://rtm-player.glueapi.io/" group-title="Malaysia" x-src="TV.m3u",Berita RTM
@@ -2397,7 +2390,7 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/47c895ca72544fcfa4221c499b555a10/in
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=c7b3852d9c84418f942923e41c31e633:ddb99755e0bebd98c92c7eab974bf161
-https://dsgtq5sngxkde.cloudfront.net/cineedge/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
+https://linier-inews.rctiplus.id/live/web/cineedge/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/CINEMA%20WORLD.png" group-title="Movies & Series" x-src="TV.m3u" tvg-id="",CinemaWorld
 http://iptv12k.com:35461/live/ahlkz1175/111111/1881.ts
 #EXTINF:-1 tvg-id="" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/CINEMA%20WORLD.png" x-src="TV.m3u",CinemaWorld
@@ -2546,6 +2539,8 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/103/103.mpd|User-Agent=Mozilla
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7ad888ee5dd6496a8c2c77a6284ff936:718716c435914901d2551930a256974e
 https://ptv2026.com/myunifi.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=HBO&kid=7ad888ee-5dd6-496a-8c2c-77a6284ff936|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20SMRV076G%20Build/UKQ1.240805.002;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6950.85%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="411" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HD.png" x-src="TV.m3u",HBO
+http://123.253.54.61:8000/play/a024|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="411" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HD.png" x-src="TV.m3u",HBO
 http://123.253.54.61:8000/play/a009
 #EXTINF:-1 tvg-id="411" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HD.png" x-src="TV.m3u",HBO
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34433
@@ -2569,8 +2564,6 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd|User-Agent=Mozilla
 https://ptv2026.com/myunifi.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=HBOF&kid=98e8255f-ae9b-41ae-bb33-4645a916c82b|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20SMRV076G%20Build/UKQ1.240805.002;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6950.85%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="414" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/HBO%20FAMILY%20HD.png" x-src="TV.m3u",HBO Family
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34348
-#EXTINF:-1 tvg-id="414" group-title="Movies & Series" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/HBO%20FAMILY%20HD.png" x-src="TV.m3u",HBO Family
-http://123.253.54.61:8000/play/a024
 #EXTINF:-1 tvg-id="415" tvg-name="HBO Hits" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HITS%20HD.png" group-title="Movies & Series" x-src="TV.m3u",HBO Hits
 http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="415" tvg-name="HBO Hits" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HITS%20HD.png" group-title="Movies & Series" x-src="TV.m3u",HBO Hits
@@ -2709,7 +2702,7 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/e992e986a88346c18a5dcc4fbcdae6b9/in
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.my.id/license?id=36
-https://dsgtq5sngxkde.cloudfront.net/originals/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
+https://linier-inews.rctiplus.id/live/web/originals/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" group-title="Movies & Series" x-src="ip8.m3u",OuterSphere
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 #EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Movies & Series" x-src="ip8.m3u",Paramount Movie Channel
@@ -2811,7 +2804,7 @@ http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=b4a7b3289eff493d8700becf2e2a1157:bfbcfcb8137dd565a7f4b5ce7800c1f0
-https://dsgtq5sngxkde.cloudfront.net/universal/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
+https://linier-inews.rctiplus.id/live/web/universal/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #EXTINF:-1 tvg-id="SupernaturalDrama.us@SD" tvg-logo="https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoPNG.png" group-title="Movies & Series" x-src="ip8.m3u",Supernatural Drama
 https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
 #EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_10.png" group-title="Movies & Series" x-src="MYTV.m3u" tvg-id="SUPRERRIX.id",SUPERRIX
@@ -2829,7 +2822,7 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/782400332c96440598260730a864bc6f/in
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=1dc30f49888c4652897d9c998aa2cac1:8ccb6857157c1a01c5a47eb853f51aa2
-https://dsgtq5sngxkde.cloudfront.net/superrix/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
+https://linier-inews.rctiplus.id/live/web/superrix/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #EXTINF:-1 tvg-chno="160" tvg-id="Syfy.HD.us2" tvg-name="Syfy" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11097_dark_360w_270h.png" group-title="Movies & Series" x-src="ip2.m3u8",Syfy
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-chno="161" tvg-id="TBS.HD.us2" tvg-name="TBS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11867_dark_360w_270h.png" group-title="Movies & Series" x-src="ip2.m3u8",TBS
@@ -2897,7 +2890,7 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/bde0a6d8d3fd4d77ae5093ad2e6699dc/in
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.my.id/license?id=38
-https://dsgtq5sngxkde.cloudfront.net/uniques/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
+https://linier-inews.rctiplus.id/live/web/uniques/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36&Referer=https://www.visionplus.id/
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/654933e253fc970008390114/colorLogoPNG.png" group-title="Movies & Series" x-src="ip8.m3u",Universal Action
 https://jmp2.uk/plu-654933e253fc970008390114.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/65a9b20f0c7ff50008d3a3b6/colorLogoPNG.png" group-title="Movies & Series" x-src="ip8.m3u",Universal Monsters
@@ -4069,7 +4062,7 @@ http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTINF:-1 tvg-id="4.VPlus" tvg-logo="https://thumbor.prod.vidiocdn.com/CwjyFnvRo2k0014bLre-8FC_rBQ=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5409/inews-1b9437.jpg" group-title="News" x-src="ip9.m3u",iNews (A)
 https://linier-inews.rctiplus.id/inews-sdi.m3u8|Origin=https://www.rctiplus.com/&Referer=https://www.rctiplus.com/&User-Agent=android-R%2B/11.3.7%20(Linux;%20Android%2014)%20ExoPlayerLib/2.19.1
 #EXTINF:-1 tvg-id="4.VPlus" tvg-logo="https://thumbor.prod.vidiocdn.com/CwjyFnvRo2k0014bLre-8FC_rBQ=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5409/inews-1b9437.jpg" group-title="News" x-src="ip9.m3u",iNews (B)
-https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+http://202.150.172.34:4000/play/inewshdt2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JAKARTA%20GLOBENEWS%20CHANNEL.webp" group-title="News" x-src="MYTV.m3u",JAKARTA GLOBENEWS CHANNEL
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4165,7 +4158,7 @@ https://live1.thaitvstream.com/play/siamnewstv/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=5
 https://d43tg978oium5.cloudfront.net/out/v1/8c2df39f9b2842fbb997b89378841ad9/index.mpd|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)&Referer=https://www.visionplus.id/
 #EXTINF:-1 tvg-id="5.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/SindoNewsTV_2023.png" group-title="News" x-src="ip9.m3u",Sindonews
-https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+https://linier-inews.rctiplus.id/live/web/sindonews/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="SkyNews.sg" group-title="News" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Sky_News_HD_v1.png" x-src="TV.m3u",Sky News
 ###http://iptv12k.com:35461/m260807962950028/111111/13447
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -4701,7 +4694,7 @@ http://iptv.kilas7.com/live/kaukia/asdfrewq/7.m3u8|User-Agent=ExoPlayerDemo/2.15
 #EXTINF:-1 tvg-id="10.VPlus" group-title="Indonesia" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a32fd488-4e64-434b-b94b-e016e3087d91-profile_image-300x300.png" x-src="ip9.m3u",ANTV (A)
 http://123.253.54.61:8000/play/a0011|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="810.Trans" group-title="Indonesia" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a32fd488-4e64-434b-b94b-e016e3087d91-profile_image-300x300.png" x-src="ip9.m3u",ANTV (C)
-http://myott.to:8080/live/704169680/065656187/350892.m3u8
+http://202.150.161.117:8000/play/ANTV
 #EXTINF:-1 tvg-id="810.Trans" group-title="Indonesia" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a32fd488-4e64-434b-b94b-e016e3087d91-profile_image-300x300.png" x-src="ip9.m3u",ANTV (D)
 https://cdn.nng.cloudns.us/live/m3u8/id/b630a001384603e.m3u8|Origin=https://www.rctiplus.com/&Referer=https://www.rctiplus.com/&User-Agent=android-R%2B/11.3.7%20(Linux;%20Android%2014)%20ExoPlayerLib/2.19.1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ASHILL%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",ASHILL TV
@@ -4712,6 +4705,8 @@ https://ams.juraganstreaming.com:5443/LiveApp/streams/ashiiltv2.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 https://hgmtv.com:19360/asthatv/asthatv.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
+#EXTINF:-1 tvg-logo="https://astha.garuda.tv/assets/logo-DLGyXEGO.png" tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" x-src="ip9.m3u",Astha TV (B)
+https://tvstreamcast.com/ashta.m3u8|User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ATAMBUA%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",ATAMBUA TV
 https://63b2dc7196c38.streamlock.net:1937/atambua/myStream/chunklist_w1110314352.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/b/b9/BaliTV_2014.png" group-title="Indonesia" x-src="MYTV.m3u",BALI TV
@@ -4740,7 +4735,7 @@ https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dataon.com/wp-content/uploads/2025/10/Berita-Satu.webp" group-title="Indonesia" x-src="MYTV.m3u",BERITA SATU
 https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu|Referer=https://www.dens.tv/&Origin=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-id="18280.Vidio" tvg-logo="https://play-lh.googleusercontent.com/LmxH3ouzCgYRO7UpACZAI8h74blPbooCcSaEk7Qb26G_49BX2jrr2xx5ohLBcFl_oStL=w240-h480-rw" group-title="Indonesia" x-src="ip9.m3u",Berita Satu (A)
-https://lnd0t3b922.tenbytecdn.com/ta-sg1/89c624c5-4b4f-473c-b50d-1a156a1c0174/master.m3u8|Origin=https://www.beritasatu.com&Referer=https://www.beritasatu.com/
+https://lnd0t3b922.tenbytecdn.com/ta-sg1/e6b57b20-6c4c-4c7d-8fca-5e7bd4b566d8/master.m3u8|Origin=https://www.beritasatu.com&Referer=https://www.beritasatu.com/&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/159.0.0.0%20Safari/537.36%20OPR/142.0.0.0
 #EXTINF:-1 tvg-name="BIOSKOP INDONESIA" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/BIOSKOP%20INDONESIA.webp" group-title="Indonesia" x-src="MYTV.m3u",BIOSKOP INDONESIA
 http://iptv12k.com:35461/live/ahlkz1175/111111/34131.ts
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/54/BN_Channel.png" group-title="Indonesia" x-src="MYTV.m3u",BN TV
@@ -4748,7 +4743,7 @@ https://flv.intechmedia.net/live/ch112.m3u8|User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BTV.png" group-title="Indonesia" x-src="MYTV.m3u",BTV
 http://khano.nng.cloudns.us/live/m3u8/id/270f72deeb5843f.m3u8
 #EXTINF:-1 tvg-id="6165.Vidio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/1280px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Indonesia" x-src="ip9.m3u",BTV (A)
-https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8|Origin=https://btv.id&Referer=https://btv.id/
+https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8|Origin=https://btv.id&Referer=https://btv.id/&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/159.0.0.0%20Safari/537.36%20OPR/142.0.0.0
 #EXTINF:-1 tvg-id="6165.Vidio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/1280px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Indonesia" x-src="ip9.m3u",BTV (B)
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV|Referer=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",BUNGO TV
@@ -4839,14 +4834,14 @@ https://ams.juraganstreaming.com:5443/LiveApp/streams/elshintatv.m3u8
 https://d2tjypxxy769fn.cloudfront.net/out/v1/a90cb773466446b08595007bab12b920/index.mpd|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64;%20rv:145.0)%20Gecko/20100101%20Firefox/145.0
 #EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/indonesia/ficom-channel.webp?v=1791194402" group-title="Indonesia" x-src="MYTV.m3u",FICOM CHANNEL
 https://v3.siar.us/ficomchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/HBAQU6IMcV4WjpksrE1sj5htPa4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/18162/garuda-tv-b27da3.jpg" tvg-id="18162.Vidio" group-title="Indonesia" x-src="ip9.m3u",Garuda TV (A)
+https://tvstreamcast.com/garudatv.m3u8|Origin=https://garuda.tv&Referer=https://garuda.tv/&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/151.0.0.0%20Safari/537.36%20OPR/135.0.0.0
 #EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/HBAQU6IMcV4WjpksrE1sj5htPa4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/18162/garuda-tv-b27da3.jpg" tvg-id="824.Trans" group-title="Indonesia" x-src="ip9.m3u",Garuda TV (B)
 http://khano.nng.cloudns.us/live/m3u8/id/b825800cf4d3aaa.m3u8|User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/GTV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="GTV.id@SD",GTV
 https://rplus.inisemar.my.id/gtv.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20SM-G9980)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/112.0.0.0%20Mobile%20Safari/537.36&Referer=https://www.rctiplus.com/
-#EXTINF:-1 tvg-id="3.VPlus" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/8/8f/GTV_%282017%29.png" group-title="Indonesia" x-src="ip9.m3u",GTV Indonesia (A)
-http://myott.to:8080/live/704169680/065656187/350954.m3u8
-#EXTINF:-1 tvg-id="3.VPlus" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/8/8f/GTV_%282017%29.png" group-title="Indonesia" x-src="ip9.m3u",GTV Indonesia (B)
-https://dsgtq5sngxkde.cloudfront.net/gtv/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="3.VPlus" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/8/8f/GTV_%282017%29.png" group-title="Indonesia" x-src="ip9.m3u",GTV Indonesia (Unstable)
+http://202.150.172.34:4000/play/gtvhdt2
 #EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_90.png" group-title="Indonesia" x-src="MYTV.m3u",HANACARAKA TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4857,7 +4852,7 @@ https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/in
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/IDTV.png" group-title="Indonesia" x-src="MYTV.m3u",IDTV
 https://b1world.beritasatumedia.com/Beritasatu/B1World_1280x720.m3u8?aux=eroz_brebes.m3u8
 #EXTINF:-1 tvg-id="134.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/IDX_Channel.png" group-title="Indonesia" x-src="ip9.m3u",IDX Channel
-https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+https://linier-inews.rctiplus.id/live/web/idx/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://indonesiana.tv/_nuxt/img/logo-indonesianatv.bdbaf66.png" x-src="MYTV.m3u",INDONESIANA TV
 https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png" x-src="MYTV.m3u",INDOSIAR
@@ -4889,7 +4884,7 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash|User-Agent=VidioPla
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INSPIRA%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",INSPIRA TV
 https://inspiratv.siar.us/inspiratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy9XWkfHHCfTh4ZPVy3RpWS_Ma0fRqfoQP8DbJmUonpKcpDA3dgBwCbiny&s=10" x-src="ip9.m3u",Jagantara TV (Unstable)
-https://flv.intechmedia.net/live/ch119.m3u8
+https://flv.intechmedia.net/live/ch119.m3u8|User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/159.0.0.0%20Safari/537.36%20OPR/142.0.0.0
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JAKTV.png" group-title="Indonesia" x-src="MYTV.m3u",JAKTV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4962,13 +4957,11 @@ http://123.253.54.61:8000/play/a044|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MENTARI%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",MENTARI TV
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=8237|User-Agent=Mozilla/5.0%20(iPhone;%20CPU%20iPhone%20OS%2013_2_3%20like%20Mac%20OS%20X)%20AppleWebKit/605.1.15%20(KHTML,%20like%20Gecko)%20Version/13.0.3%20Mobile/15E148%20Safari/604.1
 #EXTINF:-1 tvg-id="777.Vidio" tvg-logo="https://upload.wikimedia.org/wikipedia/ms/4/41/New_MetroTV_Logo_and_Slogan_2010.png" group-title="Indonesia" x-src="ip9.m3u",Metro TV (A)
-https://mgplay.medcom.id/live-edge/smil:metro/playlist.m3u8|Referer=https://xtend.metrotvnews.com/
-#EXTINF:-1 tvg-id="777.Vidio" tvg-logo="https://upload.wikimedia.org/wikipedia/ms/4/41/New_MetroTV_Logo_and_Slogan_2010.png" group-title="Indonesia" x-src="ip9.m3u",Metro TV (B)
 https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8|Referer=http://www.dens.tv/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/97.0.4692.99%20Safari/537.36
+#EXTINF:-1 tvg-id="777.Vidio" tvg-logo="https://upload.wikimedia.org/wikipedia/ms/4/41/New_MetroTV_Logo_and_Slogan_2010.png" group-title="Indonesia" x-src="ip9.m3u",Metro TV (B)
+http://202.150.172.34:4000/play/metrotvhdt2
 #EXTINF:-1 tvg-id="2.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/MNCTV_logo.png" group-title="Indonesia" x-src="ip9.m3u",MNC TV (A)
-http://myott.to:8080/live/704169680/065656187/350996.m3u8
-#EXTINF:-1 tvg-id="2.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/MNCTV_logo.png" group-title="Indonesia" x-src="ip9.m3u",MNC TV (C)
-https://dsgtq5sngxkde.cloudfront.net/mnctv/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+http://202.150.172.34:4000/play/mnctvhdt2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MNCTV.webp" group-title="Indonesia" x-src="MYTV.m3u",MNCTV
 https://rplus.inisemar.my.id/mnctv.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20SM-G9980)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/112.0.0.0%20Mobile%20Safari/537.36&Referer=https://www.rctiplus.com/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MOJI.png" group-title="Indonesia" x-src="MYTV.m3u",MOJI
@@ -5000,23 +4993,21 @@ https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8|User-Agent=Mozil
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/10/Pon_TV_2008.png" group-title="Indonesia" x-src="MYTV.m3u",PONTV
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTI.png" group-title="Indonesia" x-src="MYTV.m3u",RCTI
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTI.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="1.VPlus",RCTI
 http://iptv12k.com:35461/live/ahlkz1175/111111/34150.ts
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTI.png" group-title="Indonesia" x-src="MYTV.m3u",RCTI
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTI.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="1.VPlus",RCTI
 http://iptv12k.com:35461/live/ahlkz1175/111111/34104.ts
-#EXTINF:-1 group-title="Indonesia" tvg-logo="https://i.ibb.co/Cp52QFVw/RCTI-logo-2015-svg.png" x-src="ip11.m3u",RCTI
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://i.ibb.co/Cp52QFVw/RCTI-logo-2015-svg.png" x-src="ip11.m3u" tvg-id="1.VPlus",RCTI
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/65.0.3325.181%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d386001215594043a8995db796ad9e9c:3404792cb4c804902acdc6ca65c1a298
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/65.0.3325.181%20Safari/537.36
-#EXTINF:-1 group-title="Indonesia" tvg-logo="https://i.ibb.co/Cp52QFVw/RCTI-logo-2015-svg.png" x-src="ip11.m3u",RCTI
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://i.ibb.co/Cp52QFVw/RCTI-logo-2015-svg.png" x-src="ip11.m3u" tvg-id="1.VPlus",RCTI
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti|User-Agent=android-R%2B&Referer=https://www.rctiplus.com/
-#EXTINF:-1 tvg-id="1.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/250px-RCTI_logo_2015.svg.png" group-title="Indonesia" x-src="ip9.m3u",RCTI (A)
-http://myott.to:8080/live/704169680/065656187/351023.m3u8
-#EXTINF:-1 tvg-id="1.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/250px-RCTI_logo_2015.svg.png" group-title="Indonesia" x-src="ip9.m3u",RCTI (B)
-https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="1.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/250px-RCTI_logo_2015.svg.png" group-title="Indonesia" x-src="ip9.m3u",RCTI
+http://202.150.172.34:4000/play/rctihdt2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RODJA%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",RODJA TV
 https://wahyu1ptv.pages.dev/RodjaTV-HD.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RTV.png" group-title="Indonesia" x-src="MYTV.m3u",RTV
@@ -5056,7 +5047,7 @@ https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204|User-Agent=Mozilla
 #EXTINF:-1 tvg-id="806.Trans" tvg-logo="https://images.seeklogo.com/logo-png/45/2/sctv-hd-logo-png_seeklogo-456921.png" group-title="Indonesia" x-src="ip9.m3u",SCTV (C)
 http://202.169.224.203:8800/udp/239.9.1.29:1234|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="806.Trans" tvg-logo="https://images.seeklogo.com/logo-png/45/2/sctv-hd-logo-png_seeklogo-456921.png" group-title="Indonesia" x-src="ip9.m3u",SCTV (E)
-https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+https://linier-inews.rctiplus.id/live/web/sctv/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="806.Trans" tvg-logo="https://images.seeklogo.com/logo-png/45/2/sctv-hd-logo-png_seeklogo-456921.png" group-title="Indonesia" x-src="ip9.m3u",SCTV (F)
 http://123.253.54.61:8000/play/a00c|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="806.Trans" tvg-logo="https://images.seeklogo.com/logo-png/45/2/sctv-hd-logo-png_seeklogo-456921.png" group-title="Indonesia" x-src="ip9.m3u",SCTV (G)
@@ -5139,10 +5130,12 @@ https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8|Referer=http://www.dens.tv/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/97.0.4692.99%20Safari/537.36
 #EXTINF:-1 tvg-id="804.Trans" tvg-logo="https://i.ytimg.com/vi/vGmQ-sIdFEI/maxresdefault.jpg" group-title="Indonesia" x-src="ip9.m3u",tvOne (B)
 http://123.253.54.61:8000/play/a020|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
+#EXTINF:-1 tvg-id="804.Trans" tvg-logo="https://i.ytimg.com/vi/vGmQ-sIdFEI/maxresdefault.jpg" group-title="Indonesia" x-src="ip9.m3u",tvOne (C)
+http://202.150.172.34:4000/play/tvonedigitalt2|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="818.Trans" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElesU7nNgMNtdxuh0UU-9kw0b5Q8kcU9IEzdWwThqJ8JOXf2ry50iVhk&s=10" x-src="ip9.m3u",TVRI (B)
 https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8?app_type=web&userid=lite&chname=TVRI|User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-id="818.Trans" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElesU7nNgMNtdxuh0UU-9kw0b5Q8kcU9IEzdWwThqJ8JOXf2ry50iVhk&s=10" x-src="ip9.m3u",TVRI (C)
-https://dsgtq5sngxkde.cloudfront.net/tvri/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+http://202.150.172.34:4000/play/tvrinasionalt2
 #EXTINF:-1 tvg-id="818.Trans" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElesU7nNgMNtdxuh0UU-9kw0b5Q8kcU9IEzdWwThqJ8JOXf2ry50iVhk&s=10" x-src="ip9.m3u",TVRI (D)
 http://123.253.54.61:8000/play/a021|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="818.Trans" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElesU7nNgMNtdxuh0UU-9kw0b5Q8kcU9IEzdWwThqJ8JOXf2ry50iVhk&s=10" x-src="ip9.m3u",TVRI (Jakarta Feed)
@@ -5187,6 +5180,8 @@ https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua-avc1_1500000=10003-mp4a
 https://ott-balancer.tvri.go.id/live/eds/Riau/hlstl/Riau-avc1_1500000=10003.m3u8
 #EXTINF:-1 tvg-id="900.Trans" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRI_Sport_2022.svg/1280px-TVRI_Sport_2022.svg.png" group-title="Indonesia" x-src="ip9.m3u",TVRI Sport (B)
 http://123.253.54.61:8000/play/a027
+#EXTINF:-1 tvg-id="900.Trans" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRI_Sport_2022.svg/1280px-TVRI_Sport_2022.svg.png" group-title="Indonesia" x-src="ip9.m3u",TVRI Sport (C)
+http://202.150.172.34:4000/play/tvrisporthdt2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20BARAT.png" group-title="Indonesia" x-src="MYTV.m3u",TVRI SULAWESI BARAT
 https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar-avc1_1500000=10003-mp4a_96000=20001.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20SELATAN.png" group-title="Indonesia" x-src="MYTV.m3u",TVRI SULAWESI SELATAN
@@ -5806,63 +5801,77 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5113/default_primary.mpd
 https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/master.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/lc60254blu583fdpdojoh/SAA.png?rlkey=thj83dsv0stt2wnl50o43gbqg&st=icog4eli&dl=1" x-src="ip9.m3u",Southeast Asian Archives (Mostly Malaysia & Indonesia) (MY)
 https://vodcdn.bamboo-cloud.com/livehls/6901607706304423c1685213/master.m3u8
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 1 (salam-utd-exp)
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 1 (salam-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|32b2e71761af4641900f87df03c48cb2:974839fd58393a4e16b07d7027b05868
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Salam)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Salam)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 10 (sprtstar-hls)
+https://linier-inews.rctiplus.id/live/web/ss1/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 11 (sprtstar2-hls)
+https://linier-inews.rctiplus.id/live/web/ss2/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 12 (11il)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 13 (33il)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 2 (sens-utd-exp)
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 2 (sens-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6ba270026f0a4b29956ace51335fb1ac:edb6adbe31609226e737e515ba813169
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Sensasi)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 3 (ins-utd-exp)
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Sensasi)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 3 (ins-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|94bfaa51ce3c4acfb8a8d5a7229316b6:1bc4bd67943da9eae142af71e31727af
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Inspirasi)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 4 (dgp-utd-exp)
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Inspirasi)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 4 (dgp-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a1623b766e4b48eb88cea29e1c309cc7:c21b36991b29928a80dc0a146beeac90
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DEGUP)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 5 (retro-utd-exp)
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DEGUP)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 5 (retro-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5489f58c64ad40dba471c8b1c2693e2a:24acd49fa8aa6a5532dd045bab1f53e4
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(SIAR)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 6 (cinema-utd-exp)
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(SIAR)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 6 (cinema-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|01a17625701e4734b02aa22c8657bd6f:975a483df422455dbc29a1d83ed6f154
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DuniaSin)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 7 (pesona-utd-exp)
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DuniaSin)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 7 (pesona-utd)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d6a2211cff9545979f6f1a09851fa495:804119b128f5fe51dba371d18b3c70c5
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Pesona)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(X11;%20Ubuntu;%20Linux%20x86_64;%20rv:136.0)%20Gecko/20100101%20Firefox/136.0
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 8 (sprtstar-hls)
-https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 9 (sprtstar2-hls)
-https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8|Referer=https://www.visionplus.id/&User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Pesona)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 8 (utd-spo)
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|90c7eb5d66b442a9a591775cc1154bc9:4af842b9ad5315a01d7655b8b502196f
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(unifi1)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 9 (celclass-utd)
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5dcc7b00add745619ff1dd29ac7e591c:cdab9ac07955a7a2ea78b03343b77fbd
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(CelestialC)/master.mpd|Referer=https://unifitv.com.my/&User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.6972359084%20Safari/537.36
 #EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Animax (B)
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34336
 #EXTINF:-1 tvg-id="AstroFirst" group-title="Other" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Unverified - Astro First (PPV)
@@ -5909,10 +5918,6 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34326|User-Agent=VL
 https://caonima.898757.xyz/l/Dcleh2R1jYgZC8STjK8vxSWWyVrUr6NcOVZyDAX25iPshbMOzvwigLKJuBXdSZC6/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
 http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVBtMDBCt8bjR3Q/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TEST CENTRE 10 (skysp-4k1)
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/146593
-#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TEST CENTRE 11 (skysp-4k2)
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/146592
 #EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - TEST CENTRE 14 (digi-w-ro)
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/3213
 #EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Thrill
