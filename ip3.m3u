@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 18, 2026 at 02:00 PM EST
-# Total categories: 34
-# Total events: 76
-# Working streams: 76
+#PLAYLIST: The TV App - December 18, 2026 at 02:30 PM EST
+# Total categories: 35
+# Total events: 77
+# Working streams: 77
 
 
 #EXTINF:-1 tvg-id="Anadolu_Efes_vs_Olimpia_Milano" tvg-name="Anadolu Efes vs Olimpia Milano" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Basketball Euroleague",Anadolu Efes vs Olimpia Milano [1:30 PM ET]
@@ -38,11 +38,11 @@ http://193.47.62.50/hls/K8888QQQ.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="CR_Belouizdad_vs_Maniema" tvg-name="CR Belouizdad vs Maniema" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="CAF Confederation Cup",CR Belouizdad vs Maniema [3:00 PM ET]
 http://193.47.62.50/hls/K8888QQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Reims_vs_Rouen" tvg-name="Reims vs Rouen" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Reims vs Rouen [1:00 PM ET]
-http://193.47.62.41/hls/IEEEAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Nimes_vs_Cannes" tvg-name="Nimes vs Cannes" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Nimes vs Cannes [1:00 PM ET]
 http://193.47.62.41/hls/IEEEAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Reims_vs_Rouen" tvg-name="Reims vs Rouen" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Reims vs Rouen [1:00 PM ET]
+http://193.47.62.41/hls/IEEEAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Nice_vs_Toulouse" tvg-name="Nice vs Toulouse" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Nice vs Toulouse [1:00 PM ET]
 http://193.47.62.41/hls/IEEEA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -53,11 +53,11 @@ http://193.47.62.44/hls/KVVVAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agen
 #EXTINF:-1 tvg-id="Stade_Bordelais_vs_Lorient" tvg-name="Stade Bordelais vs Lorient" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Stade Bordelais vs Lorient [3:45 PM ET]
 http://193.47.62.44/hls/KVVVAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Clermont_vs_Red_Star" tvg-name="Clermont vs Red Star" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Clermont vs Red Star [3:45 PM ET]
-http://193.47.62.44/hls/KVVVAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Oberlauterbach_vs_Strasbourg" tvg-name="Oberlauterbach vs Strasbourg" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Oberlauterbach vs Strasbourg [3:45 PM ET]
 http://193.47.62.44/hls/KVVVAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Clermont_vs_Red_Star" tvg-name="Clermont vs Red Star" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Clermont vs Red Star [3:45 PM ET]
+http://193.47.62.44/hls/KVVVAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Bayonne_vs_Angers" tvg-name="Bayonne vs Angers" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Bayonne vs Angers [3:45 PM ET]
 http://193.47.62.44/hls/KVVVA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -131,11 +131,11 @@ http://193.47.62.44/hls/R888AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTINF:-1 tvg-id="Aurillac_vs_Narbonne" tvg-name="Aurillac vs Narbonne" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg" group-title="France Rugby Pro D2",Aurillac vs Narbonne [2:30 PM ET]
 http://193.47.62.44/hls/R888AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Beziers_vs_Biarritz_Olympique" tvg-name="Beziers vs Biarritz Olympique" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg" group-title="France Rugby Pro D2",Beziers vs Biarritz Olympique [4:00 PM ET]
-http://193.47.62.50/hls/J555AAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="CA_Brive_vs_Angouleme" tvg-name="CA Brive vs Angouleme" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg" group-title="France Rugby Pro D2",CA Brive vs Angouleme [4:00 PM ET]
 http://193.47.62.50/hls/J555AAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Beziers_vs_Biarritz_Olympique" tvg-name="Beziers vs Biarritz Olympique" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg" group-title="France Rugby Pro D2",Beziers vs Biarritz Olympique [4:00 PM ET]
+http://193.47.62.50/hls/J555AAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Nurnberg_vs_VfL_Osnabruck" tvg-name="Nurnberg vs VfL Osnabruck" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Nurnberg vs VfL Osnabruck [1:30 PM ET]
 http://193.47.62.41/hls/ynnnqqQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -173,6 +173,9 @@ http://193.47.62.55/hls/T666AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="Ottawa_Senators_vs_Chicago_Blackhawks" tvg-name="Ottawa Senators vs Chicago Blackhawks" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Ottawa Senators vs Chicago Blackhawks [2:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b9798543-0d54-46f9-babd-6959448218b1/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Academica_vs_AFS" tvg-name="Academica vs AFS" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Portugal Liga 2",Academica vs AFS [4:15 PM ET]
+http://193.47.62.55/hls/J555AAQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="CFR_Cluj_vs_Corvinul" tvg-name="CFR Cluj vs Corvinul" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="Romania Superliga",CFR Cluj vs Corvinul [2:00 PM ET]
 http://193.47.62.55/hls/LOLOLOAAAQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
@@ -188,11 +191,11 @@ http://193.47.62.41/hls/D333AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTINF:-1 tvg-id="Oskarshamn_vs_Leksand" tvg-name="Oskarshamn vs Leksand" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Oskarshamn vs Leksand [1:00 PM ET]
 http://193.47.62.41/hls/IEEEAAAQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Ostersund_vs_Nybro" tvg-name="Ostersund vs Nybro" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Ostersund vs Nybro [2:00 PM ET]
-http://193.47.62.44/hls/KFFFQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Vimmerby_vs_Visby_Roma" tvg-name="Vimmerby vs Visby Roma" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Vimmerby vs Visby Roma [2:00 PM ET]
 http://193.47.62.44/hls/KFFFQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Ostersund_vs_Nybro" tvg-name="Ostersund vs Nybro" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Ostersund vs Nybro [2:00 PM ET]
+http://193.47.62.44/hls/KFFFQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Modo_vs_BIK_Karlskoga" tvg-name="Modo vs BIK Karlskoga" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Modo vs BIK Karlskoga [2:00 PM ET]
 http://193.47.62.44/hls/KFFFQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
