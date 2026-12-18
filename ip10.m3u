@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, pg.xml, https://www.open-epg.com/files/malaysia2.xml, https://github.com/AqFad2811/epg/raw/main/unifitv.xml, https://walpak1.github.io/epg/my.xml"
+#EXTM3U url-tvg=g="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml,https://onm.rocket-ott.shop/test/rtmklik_guide.xml,https://onm.rocket-ott.shop/test/manatv_guide.xml,https://onm.rocket-ott.shop/test/unifi_guide.xml,https://onm.rocket-ott.shop/test/sooka_guide.xml"
 
 #EXTINF:-1 tvg-id="astro622" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Astro30.png",100 Astro 30 Feed 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
