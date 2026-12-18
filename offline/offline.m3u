@@ -391,10 +391,6 @@ https://vidio123.mikrofast.web.id/vidio/782/index.mpd
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://vidsemar.pages.dev/terraluna3/782.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BANTEN%20TV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="BantenTV.id",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/chunklist_w1559299828.m3u8
-#EXTINF:-1 tvg-id="BantenTV.id" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_INDONESIA.png" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="Indonesia" x-src="ip11.m3u",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BATAM%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",BATAM TV
 https://63b2dc7196c38.streamlock.net:1937/ch5/myStream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",BUNGO TV
@@ -512,26 +508,94 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld-avc1_1500000=10
 #EXTINF:-1 tvg-id="Zee TV" tvg-name="Zee TV" tvg-logo="https://poster.starhubgo.com/Linear_channels2/125_1920x1080_HTV.png" group-title="Indian" x-src="ip11.m3u",Zee TV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Redmi Note 8 Pro Build/RP1A.200720.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Mobile Safari/537.36
 https://github.com/karlfazreen/playlist/disneychannel.m3u8
-#EXTINF:-1 tvg-chno="338" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Bulls vs Spurs 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Bulls vs Spurs 1 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba12
+#EXTINF:-1 tvg-chno="454" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Chicago Blackhawks vs Ottawa Senators 1 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Chicago Blackhawks vs Ottawa Senators 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/nba12/mono.m3u8?token=3fc6e5db184f31298cf0d3329147a97cfb1153da-52-1797628527-1797610527
-#EXTINF:-1 tvg-chno="227" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Bayern München vs Werder Bremen 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Events · Football" x-src="ip2.m3u8",[Bundesliga] Bayern München vs Werder Bremen 3 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
+https://sportsbite.org/selfhost/cdn/s-5ec0271f5541950ef748.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="455" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Chicago Blackhawks vs Ottawa Senators 2 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Chicago Blackhawks vs Ottawa Senators 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/universo/mono.m3u8?token=9d997a325da2cda3e9cb86af811f2346b13b3ca3-a3-1797628446-1797610446
-#EXTINF:-1 tvg-chno="413" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Frosinone vs Lazio 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Frosinone vs Lazio 3 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
+https://sportsbite.org/selfhost/cdn/s-f88d87afe9614fbdc813.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="456" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Chicago Blackhawks vs Ottawa Senators 3 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Chicago Blackhawks vs Ottawa Senators 3 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/universo/mono.m3u8?token=0675301f2f6aac752bd8ace5eb25525674e743e2-61-1797628446-1797610446
-#EXTINF:-1 tvg-chno="328" tvg-id="Soccer.Dummy.us" tvg-name="[MLS] Vancouver Whitecaps vs New England - Final 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Events · Football" x-src="ip2.m3u8",[MLS] Vancouver Whitecaps vs New England - Final 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=mls1
+https://sportsbite.org/selfhost/cdn/s-f88d87afe9614fbdc813.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="200" tvg-id="Football.Dummy.us" tvg-name="[American Football] Cincinnati Bearcats at Alabama Crimson Tide 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] Cincinnati Bearcats at Alabama Crimson Tide 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://razen.futvivosk.com:443/mls1/mono.m3u8?token=8d441fa7db08e306e28aec5d3fc4a00c3735648d-f8-1797628448-1797610448
-#EXTINF:-1 tvg-chno="330" tvg-id="Soccer.Dummy.us" tvg-name="[MLS] Vancouver Whitecaps vs New England - Final 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Events · Football" x-src="ip2.m3u8",[MLS] Vancouver Whitecaps vs New England - Final 2 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=tsn1
+https://sportsbite.org/selfhost/cdn/s-db48383e5a2a013f04d5.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="296" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bayern Munich vs. Werder Bremen 1 (SPRTSBITE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[Football] Bayern Munich vs. Werder Bremen 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/tsn1/mono.m3u8?token=4dbf1c2a5089640ef9999959824cda71ff29ec99-64-1797628448-1797610448
+https://sportsbite.org/selfhost/cdn/s-037cd69d7bc68e18b959.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="215" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Bayern Múnich vs Werder Bremen | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Events · Football" x-src="ip2.m3u8",[Bundesliga] Bayern Múnich vs Werder Bremen | Español 2 (LA18)
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://dglvz29s.fubo18.com/disney6/mono.m3u8?token=ccbf054571b19adc2d26436698af5e5a3f4085d2-be-1797637512-1797619512
+#EXTINF:-1 tvg-chno="299" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Frosinone vs. Lazio 2 (SPRTSBITE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[Football] Frosinone vs. Lazio 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-6a6cd561e0a5241c2726.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="429" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Internazionale vs Lecce | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football" x-src="ip2.m3u8",[Serie A] Internazionale vs Lecce | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401874996
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401874996/index.m3u8?st=ZacsuC7nZ91pztRfqUhONQ&e=1797633006
+#EXTINF:-1 tvg-chno="300" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Lecce vs. Inter Milan 1 (SPRTSBITE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[Football] Lecce vs. Inter Milan 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-9d0320b3a15f62b97a51.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="295" tvg-id="Live.Event.us" tvg-name="[FRA W 1] Montpellier vs Marseille | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[FRA W 1] Montpellier vs Marseille | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401885595
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401885595/index.m3u8?st=b2WcAyu_MnVVS5Q7itXhuA&e=1797633009
+#EXTINF:-1 tvg-chno="203" tvg-id="Live.Event.us" tvg-name="[BEL 1] OH Leuven vs Antwerp | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[BEL 1] OH Leuven vs Antwerp | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401878914
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401878914/index.m3u8?st=i7rRFhfE4bSxErCVeBKd6g&e=1797633006
+#EXTINF:-1 tvg-chno="235" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] Puebla vs Querétaro | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] Puebla vs Querétaro | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401942561
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge2.candyshop.st/live3/tv401942561/index.m3u8?st=HEVXMmY34bQqVTZJ0iA0Pg&e=1797633009
+#EXTINF:-1 tvg-chno="451" tvg-id="Soccer.Dummy.us" tvg-name="[football] Sheffield United vs West Bromwich Albion 1 (SPRTSBITE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[football] Sheffield United vs West Bromwich Albion 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-59788dc3e8a4078132ec.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="272" tvg-id="Live.Event.us" tvg-name="[ENG 2] Sheffield United vs West Bromwich Albion | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[ENG 2] Sheffield United vs West Bromwich Albion | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401880078
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401880078/index.m3u8?st=YyvDhj88dWLwVwXh27zJkw&e=1797633008
+#EXTINF:-1 tvg-chno="273" tvg-id="Live.Event.us" tvg-name="[ENG 3] Stevenage vs Cambridge United | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[ENG 3] Stevenage vs Cambridge United | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401880057
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401880057/index.m3u8?st=1vZhZqm43zPamOfnUWgv2A&e=1797633007
+#EXTINF:-1 tvg-chno="287" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] Angers vs Bayonne | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] Angers vs Bayonne | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937569
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401937569/index.m3u8?st=d_V1Sww0uSicDsQphZXBsg&e=1797633007
+#EXTINF:-1 tvg-chno="288" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] Lorient vs Stade Bordelais | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] Lorient vs Stade Bordelais | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937579
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401937579/index.m3u8?st=DeVt7qN2HEhlZvS3VTBOUw&e=1797633008
+#EXTINF:-1 tvg-chno="289" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] Nantes vs Versailles 78 | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] Nantes vs Versailles 78 | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937593
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401937593/index.m3u8?st=lUsuJg0SLih2S7pX4xDqfg&e=1797633008
+#EXTINF:-1 tvg-chno="290" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] Red Star FC 93 vs Clermont Foot | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] Red Star FC 93 vs Clermont Foot | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937571
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401937571/index.m3u8?st=69MlT970Mx96wMWKAWQCNg&e=1797633007
+#EXTINF:-1 tvg-chno="292" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] Saint-Étienne vs Pontarlier | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] Saint-Étienne vs Pontarlier | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937563
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401937563/index.m3u8?st=ukiyYrVpz53nOaG_iyCWhw&e=1797633009
+#EXTINF:-1 tvg-chno="274" tvg-id="Live.Event.us" tvg-name="[ENG 5] Southend United vs AFC Fylde | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[ENG 5] Southend United vs AFC Fylde | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401889146
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401889146/index.m3u8?st=E5eW0BlSollUmulx8UT0Cw&e=1797633007
+#EXTINF:-1 tvg-chno="293" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] Strasbourg vs Oberlauterbach | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] Strasbourg vs Oberlauterbach | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937581
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge2.candyshop.st/live3/tv401937581/index.m3u8?st=xiq-pL50cxFmM888Uk-g-A&e=1797633008
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/lfh2yyrc6s24alm59aenc/C.png?rlkey=185eyhqvwf7au3fl60e74bquc&st=kae6aorx&dl=1" x-src="ip9.m3u",Cartoons (USA)
 https://vodcdn.bamboo-cloud.com/livehls/68c525e1063044539b09c253/master.m3u8
 #EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
