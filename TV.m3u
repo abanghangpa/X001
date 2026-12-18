@@ -2281,6 +2281,8 @@ https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8
 https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/6887a86be3703b7d42b3eca3/colorLogoPNG.png" group-title="Entertainment" x-src="ip8.m3u",Matched Married Meet by Lifetime
 https://jmp2.uk/plu-6887a86be3703b7d42b3eca3.m3u8
+#EXTINF:-1 tvg-id="CHN" tvg-logo="https://seeklogo.com/images/M/media-news-logo-D515219F35-seeklogo.com.gif" group-title="Entertainment" x-src="ip11.m3u",Media new TV
+https://live1.thaitvstream.com/play/medianews/index.m3u8
 #EXTINF:-1 tvg-chno="99" tvg-id="Me.TV.Network.us2" tvg-name="MeTV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70436_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",MeTV
 http://12.186.20.98:5004/auto/v30.3
 #EXTINF:-1 tvg-chno="101" tvg-id="MGM+.HD.us2" tvg-name="MGM+" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s65687_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",MGM+
@@ -4015,6 +4017,17 @@ https://22243.live.streamtheworld.com/PERLIS_FMAAC.aac
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 OPR/140.0.0.0
 https://pmcrohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Prambors.id" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png" group-title="Music & Radio" x-src="ip9.m3u",Prambors Live (Sometimes Disactive)
+#EXTVLCOPT:http-origin=https://prambors.live
+#EXTVLCOPT:http-referrer=https://prambors.live/
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://stream.prambors.live/hls/live/master.m3u8
 #EXTINF:-1 group-title="Music & Radio" radio="true" tvg-logo="https://prambors.live/logo-prambors.png" x-src="ip9.m3u",Prambors Live Radio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 OPR/140.0.0.0
 #EXTVLCOPT:http-reconnect=true
@@ -6207,8 +6220,6 @@ https://khala.futvivosk.com/global/espn2/index.m3u8?token=220e0be31bd8b71966312a
 https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=6b4094a60937fefb9db2a1007f03621508790450-3b-1797597055-1797543055
 #EXTINF:-1 tvg-id="rs-east-vs-west-xxviii-c34917" tvg-name="East vs West XXVIII" tvg-url="https://roxiestreams.info/ppv-streams-1" group-title="Events · Fighting" x-src="ip4.m3u",East vs West XXVIII - Dec 19 (5:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="rs-tna-48b394" tvg-name="TNA" tvg-url="https://roxiestreams.info/ppv-streams-1" group-title="Events · Fighting" x-src="ip4.m3u",TNA - Dec 17 (8:00 PM EST) EST
-https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-wwe-smackdown-4ffc49" tvg-name="WWE Smackdown" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting" x-src="ip4.m3u",WWE Smackdown - Dec 18 (8:00 PM EST) EST
 https://admin.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="322" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Blues vs Bruins (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Blues vs Bruins (WEBCAST)
@@ -6225,24 +6236,10 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/313560
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://12.ftlly.com:443/disney30/mono.m3u8?token=3fb948af6cd16af03ca2a43ece8b3dbf3e28e437-94-1797569108-1797551108
-#EXTINF:-1 tvg-id="x001.event.46a717e9be1ce094" tvg-name="Calgary Flames vs Tampa Bay Lightning" tvg-url="https://roxiestreams.info/nhl-streams-2" group-title="Events · Ice Hockey" x-src="ip4.m3u",Calgary Flames vs Tampa Bay Lightning
-https://admin2.formaturamaxi.com.br/nhl2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="324" tvg-id="x001.event.46a717e9be1ce094" tvg-name="Calgary Flames vs Tampa Bay Lightning" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Calgary Flames vs Tampa Bay Lightning
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892947
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://candyshop.st/live3/tv401892947/index.m3u8?st=m9K9Q58RHrWUz91vic6sbQ&e=1797571807
-#EXTINF:-1 tvg-chno="234" tvg-id="x001.event.1b9be9db42345100" tvg-name="[Ice Hockey] Carolina Hurricanes vs. Utah Mammoth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Carolina Hurricanes vs. Utah Mammoth
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c1558ebbf0d3199106b1.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="235" tvg-id="x001.event.1b9be9db42345100" tvg-name="[Ice Hockey] Carolina Hurricanes vs. Utah Mammoth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Carolina Hurricanes vs. Utah Mammoth
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e1c014fda4378e44bfcf.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="236" tvg-id="x001.event.1b9be9db42345100" tvg-name="[Ice Hockey] Carolina Hurricanes vs. Utah Mammoth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Carolina Hurricanes vs. Utah Mammoth
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e1c014fda4378e44bfcf.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="325" tvg-id="x001.event.f8ceab4dab991452" tvg-name="Carolina Hurricanes vs Utah Mammoth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Carolina Hurricanes vs Utah Mammoth
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892953
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6261,18 +6258,10 @@ https://7.ftlly.com:443/disney29/mono.m3u8?token=951b2da112c05a1f7a0b7cd8c08299d
 #EXTVLCOPT:http-referrer=https://nhl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-025d151e.mlb9.com/6b24fd22.82d61144i5c3b601d.1f4f9.2f7ea032/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="239" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] Dallas Stars vs. Edmonton Oilers 3 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Dallas Stars vs. Edmonton Oilers 3 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-cda0f28e7835bf2e77b8.m3u8?cdn=1
-#EXTINF:-1 tvg-id="x001.event.d9cb880abe724eb3" tvg-name="Dallas Stars vs Edmonton Oilers" tvg-url="https://roxiestreams.info/nhl-streams-7" group-title="Events · Ice Hockey" x-src="ip4.m3u",Dallas Stars vs Edmonton Oilers
-https://admin2.formaturamaxi.com.br/nhl7.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="328" tvg-id="x001.event.d9cb880abe724eb3" tvg-name="Dallas Stars vs Edmonton Oilers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Dallas Stars vs Edmonton Oilers
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892952
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://candyshop.st/live3/tv401892952/index.m3u8?st=qZbKFXtXTIL7t1grWv9DMQ&e=1797575408
-#EXTINF:-1 tvg-id="x001.event.b3ed2127fc9f55e9" tvg-name="Detroit Red Wings vs Washington Capitals" tvg-url="https://roxiestreams.info/nhl-streams-4" group-title="Events · Ice Hockey" x-src="ip4.m3u",Detroit Red Wings vs Washington Capitals
-https://admin2.formaturamaxi.com.br/nhl4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="329" tvg-id="x001.event.b3ed2127fc9f55e9" tvg-name="Detroit Red Wings vs Washington Capitals" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Detroit Red Wings vs Washington Capitals
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892950
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6311,8 +6300,6 @@ https://webcast-origin.b-cdn.net/bcdn_token=agdBPkyUgea35rl1PVi11dptAkCBgvML9hAw
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://webcast-origin.b-cdn.net/bcdn_token=O-nRuHGj0gyzbz5sIn4L-2j2CudLtAsY97ywwpEE0N8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1797564728/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8
-#EXTINF:-1 tvg-id="x001.event.0d3d415a23b52a91" tvg-name="Los Angeles Kings vs Pittsburgh Penguins" tvg-url="https://roxiestreams.info/nhl-streams-3" group-title="Events · Ice Hockey" x-src="ip4.m3u",Los Angeles Kings vs Pittsburgh Penguins
-https://admin.formaturamaxi.com.br/nhl3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="337" tvg-id="x001.event.0d3d415a23b52a91" tvg-name="Los Angeles Kings vs Pittsburgh Penguins" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Los Angeles Kings vs Pittsburgh Penguins
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892949
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6361,14 +6348,10 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5030d0
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney28
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://14.ftlly.com:443/disney28/mono.m3u8?token=88d6019e99a291f498f3ce5cb40d47da2eac7f1f-c-1797569112-1797551112
-#EXTINF:-1 tvg-id="x001.event.7c14037fd1a84c6e" tvg-name="Columbus Blue Jackets vs Seattle Kraken" tvg-url="https://roxiestreams.info/nhl-streams-5" group-title="Events · Ice Hockey" x-src="ip4.m3u",Columbus Blue Jackets vs Seattle Kraken
-https://admin2.formaturamaxi.com.br/nhl5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="346" tvg-id="x001.event.7c14037fd1a84c6e" tvg-name="Columbus Blue Jackets vs Seattle Kraken" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Columbus Blue Jackets vs Seattle Kraken
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892951
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401892951/index.m3u8?st=KL9i1Qtw4BsqaO1yBw_T6Q&e=1797571809
-#EXTINF:-1 tvg-id="x001.event.c903e09f2358f328" tvg-name="Boston Bruins vs St. Louis Blues" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Events · Ice Hockey" x-src="ip4.m3u",Boston Bruins vs St. Louis Blues
-https://admin2.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="347" tvg-id="x001.event.c903e09f2358f328" tvg-name="Boston Bruins vs St. Louis Blues" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Boston Bruins vs St. Louis Blues
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892946
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6387,8 +6370,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/835329
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney26
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://7.ftlly.com:443/disney26/mono.m3u8?token=3feae719086b955e222683e76af5bedf87327c4b-8-1797569112-1797551112
-#EXTINF:-1 tvg-id="x001.event.e8d3abf21904448f" tvg-name="New Jersey Devils vs Toronto Maple Leafs" tvg-url="https://roxiestreams.info/nhl-streams-6" group-title="Events · Ice Hockey" x-src="ip4.m3u",New Jersey Devils vs Toronto Maple Leafs
-https://admin2.formaturamaxi.com.br/nhl6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="350" tvg-id="x001.event.e8d3abf21904448f" tvg-name="New Jersey Devils vs Toronto Maple Leafs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",New Jersey Devils vs Toronto Maple Leafs
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892948
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6433,20 +6414,6 @@ https://webcast-origin.b-cdn.net/bcdn_token=XXjL7gWStenyAEbv5evjpGF8YQhsE6mzH3cn
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-025d151e.mlb9.com/6b250429.6d22585fi5c3b601d.1e8e1.b5d70988/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="203" tvg-id="x001.event.e223ffe011a14cfc" tvg-name="[Basketball] Atlanta Hawks vs. Denver Nuggets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Atlanta Hawks vs. Denver Nuggets
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-93dc6a77027fa8b8ab17.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="204" tvg-id="x001.event.e223ffe011a14cfc" tvg-name="[Basketball] Atlanta Hawks vs. Denver Nuggets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Atlanta Hawks vs. Denver Nuggets
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-80ecf38b00fbd8c233dd.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="205" tvg-id="x001.event.e223ffe011a14cfc" tvg-name="[Basketball] Atlanta Hawks vs. Denver Nuggets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Atlanta Hawks vs. Denver Nuggets
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-69967123f07947b542d2.m3u8?cdn=1
-#EXTINF:-1 tvg-id="x001.event.6d7164e959400a41" tvg-name="Atlanta Hawks vs Denver Nuggets" tvg-url="https://roxiestreams.info/nba-streams-3" group-title="Events · Basketball" x-src="ip4.m3u",Atlanta Hawks vs Denver Nuggets
-https://admin2.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="261" tvg-id="x001.event.6d7164e959400a41" tvg-name="Atlanta Hawks vs Denver Nuggets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Atlanta Hawks vs Denver Nuggets
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910132
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6467,8 +6434,6 @@ https://khala.futvivosk.com/global/nba7/index.m3u8?token=caa56928a572d9cc0b0265b
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba4/index.m3u8?token=0b674ea48375678bb57f9aa440ff998a823c15ef-3d-1797597044-1797543044
-#EXTINF:-1 tvg-id="x001.event.3f348aac6bdd40c5" tvg-name="Dallas Mavericks vs Philadelphia 76ers" tvg-url="https://roxiestreams.info/nba-streams-2" group-title="Events · Basketball" x-src="ip4.m3u",Dallas Mavericks vs Philadelphia 76ers
-https://admin2.formaturamaxi.com.br/nba2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="267" tvg-id="x001.event.3f348aac6bdd40c5" tvg-name="Dallas Mavericks vs Philadelphia 76ers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Dallas Mavericks vs Philadelphia 76ers
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910131
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6593,8 +6558,6 @@ https://5.ftlly.com:443/nba01/mono.m3u8?token=64d2a90402d42d3c4960e52505cfa002b2
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba8/index.m3u8?token=a239e29efc3a6fe33b587e72a727590aaef5f38e-84-1797597047-1797543047
-#EXTINF:-1 tvg-id="x001.event.c6f3376ba7a6e135" tvg-name="Indiana Pacers vs Portland Trail Blazers" tvg-url="https://roxiestreams.info/nba-streams-1" group-title="Events · Basketball" x-src="ip4.m3u",Indiana Pacers vs Portland Trail Blazers
-https://admin2.formaturamaxi.com.br/nba.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="285" tvg-id="x001.event.c6f3376ba7a6e135" tvg-name="Indiana Pacers vs Portland Trail Blazers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Indiana Pacers vs Portland Trail Blazers
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910130
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6687,10 +6650,6 @@ https://pl.playlist6.space/playlist/62821/simplefuturetower92/caxi|referer=https
 #EXTVLCOPT:http-referrer=https://nfl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-d1d6a0d2.mlb9.com/6b24fd22.5db9f37bi5c3b601d.1fa1e.7123a41e/free.live.nfl/master.m3u8
-#EXTINF:-1 tvg-id="x001.event.13da621c90215c2c" tvg-name="Los Angeles Chargers vs San Francisco 49ers" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="Events · American Football" x-src="ip4.m3u",Los Angeles Chargers vs San Francisco 49ers
-https://admin2.formaturamaxi.com.br/nfl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.13da621c90215c2c" tvg-name="Los Angeles Chargers vs San Francisco 49ers" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="Events · American Football" x-src="ip4.m3u",Los Angeles Chargers vs San Francisco 49ers
-https://admin2.formaturamaxi.com.br/nflalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="312" tvg-id="x001.event.13da621c90215c2c" tvg-name="Los Angeles Chargers vs San Francisco 49ers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",Los Angeles Chargers vs San Francisco 49ers
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401873124
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6709,8 +6668,6 @@ http://193.47.62.55/hls/55GGG.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.55/hls/55GGG.m3u8
-#EXTINF:-1 tvg-id="rs-world-darts-day-7-289a86" tvg-name="World Darts - Day 7" tvg-url="https://roxiestreams.info/darts" group-title="Events · Darts" x-src="ip4.m3u",World Darts - Day 7 - Dec 17 (7:30 AM EST) EST
-https://admin2.formaturamaxi.com.br/darts.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="362" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Ajax vs Getafe 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Ajax vs Getafe 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6723,6 +6680,10 @@ https://99.envivos85x.beer/foxone1/mono.m3u8?token=dd11ddb223043fde86946691097d2
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/foxdeportes/mono.m3u8?token=0d36db5782bdfbc046c3ea11dea33f07cd85f14a-a1-1797569111-1797551111
+#EXTINF:-1 tvg-chno="363" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Atalanta vs Mjällby 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Atalanta vs Mjällby 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney7/mono.m3u8?token=768e0970fd6370e36d3c8208b63e750302e9a779-39-1797569137-1797551137
 #EXTINF:-1 tvg-chno="214" tvg-id="Soccer.Dummy.us" tvg-name="[Copa de Portugal] Benfica vs Tondela 1 (STRM85X)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500" group-title="Events · Football" x-src="ip2.m3u8",[Copa de Portugal] Benfica vs Tondela 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=winsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6735,6 +6696,10 @@ https://99.envivos85x.beer/fox1ar/mono.m3u8?token=506a55352eae22f6cc30b97f83ca3a
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=evento1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/evento1/index.m3u8?token=963ac1305b6622ce66e86378ea24c0183879ff0b-0f-1797597009-1797543009
+#EXTINF:-1 tvg-chno="364" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Borac Banja Luka vs Riga 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Borac Banja Luka vs Riga 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney23/mono.m3u8?token=a043fd5a78d6780edb7cf2f8ebb73eec39ed42c9-5b-1797569164-1797551164
 #EXTINF:-1 tvg-chno="218" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Cádiz vs Sporting Gijón 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png" group-title="Events · Football" x-src="ip2.m3u8",[Copa del Rey] Cádiz vs Sporting Gijón 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6747,6 +6712,10 @@ https://99.envivos85x.beer/espnplus1/mono.m3u8?token=ae5c81271f91b58d042cd24a949
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney21
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney21/mono.m3u8?token=49bcd709e1e2472c036fd1b03227c2fb162c55f8-d8-1797569163-1797551163
+#EXTINF:-1 tvg-chno="365" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] CSKA Sofia vs Thun 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] CSKA Sofia vs Thun 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney20/mono.m3u8?token=0521af895f256303319bc368d650ebb4b8f5a25d-a2-1797569162-1797551162
 #EXTINF:-1 tvg-chno="366" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] CSU Craiova vs København 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] CSU Craiova vs København 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=clarosports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6763,6 +6732,10 @@ https://99.envivos85x.beer/disney2/mono.m3u8?token=0327b05ca2634b2b140a95e0dcd4a
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnplus2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/espnplus2/mono.m3u8?token=65362ff54bf19bbbd4d7ed84a1f64a569cf023dd-4a-1797569117-1797551117
+#EXTINF:-1 tvg-chno="369" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Gent vs Brann 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Gent vs Brann 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney11/mono.m3u8?token=7a7dc9012d04094698a988a031f0c6d01e008e7a-37-1797569155-1797551155
 #EXTINF:-1 tvg-chno="222" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Granada vs Athletic Club 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png" group-title="Events · Football" x-src="ip2.m3u8",[Copa del Rey] Granada vs Athletic Club 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6775,6 +6748,26 @@ https://99.envivos85x.beer/espnplus4/mono.m3u8?token=99d5ae28073f4b182bd0c283d24
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney19
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney19/mono.m3u8?token=a90e4ec8587eccedaa25739ac5db7f3a7df7afb0-97-1797569161-1797551161
+#EXTINF:-1 tvg-chno="371" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Jablonec vs Iberia 1999 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Jablonec vs Iberia 1999 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney18/mono.m3u8?token=ad015aab324b40f47e3674167537aa71348b137b-3d-1797569160-1797551160
+#EXTINF:-1 tvg-chno="372" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Kauno Žalgiris vs Freiburg 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Kauno Žalgiris vs Freiburg 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney17/mono.m3u8?token=0ef5e33791b1c7e7f43aabff0d7fdf099cb485ea-88-1797569160-1797551160
+#EXTINF:-1 tvg-chno="373" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Lugano vs Sint-Truiden 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Lugano vs Sint-Truiden 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney16
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney16/mono.m3u8?token=fa58c6a2679cffd9ea3636725ba20ad67e8071ca-ea-1797569159-1797551159
+#EXTINF:-1 tvg-chno="374" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Midtjylland vs Hajduk Split 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Midtjylland vs Hajduk Split 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney15/mono.m3u8?token=87dc52aa70543634822ba93a3bcc6a8bc1f6ac1e-ee-1797569158-1797551158
+#EXTINF:-1 tvg-chno="375" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Monaco vs Lincoln Red Imps 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Monaco vs Lincoln Red Imps 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney9/mono.m3u8?token=c2468ec8db5e79e625937f35fe36564bb161f784-ee-1797569140-1797551140
 #EXTINF:-1 tvg-chno="240" tvg-id="x001.event.39e94a88984f5b37" tvg-name="[Liga MX Femenil] Monterrey vs América" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga MX Femenil] Monterrey vs América
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=canal5mx
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6791,6 +6784,18 @@ https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=6b920950d426958a47d
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney14/mono.m3u8?token=dc765fb32e8dca5119cffa1a81270f8a6637a298-12-1797569157-1797551157
+#EXTINF:-1 tvg-chno="377" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Panathinaikos vs Brighton & Hove Albion 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Panathinaikos vs Brighton & Hove Albion 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/disney6/mono.m3u8?token=5e8082327d098dbe3db8fc475e360e308fe0b47c-14-1797569133-1797551133
+#EXTINF:-1 tvg-chno="378" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Panathinaikos vs Brighton & Hove Albion 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Panathinaikos vs Brighton & Hove Albion 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn3cl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/espn3cl/mono.m3u8?token=8f5f86e22bbc803050efc86b3f8e176562bb57a7-7e-1797569135-1797551135
+#EXTINF:-1 tvg-chno="379" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Panathinaikos vs Brighton & Hove Albion 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Panathinaikos vs Brighton & Hove Albion 3 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer/espn3/mono.m3u8?token=d42381e1ad0b710171aa51f827c95e96626c603b-9d-1797569136-1797551136
 #EXTINF:-1 tvg-chno="380" tvg-id="Soccer.Dummy.us" tvg-name="[UEFA Conference League] Paphos vs Hearts 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png" group-title="Events · Football" x-src="ip2.m3u8",[UEFA Conference League] Paphos vs Hearts 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6851,10 +6856,6 @@ https://10.ftlly.com:443/foxdeportes/mono.m3u8?token=15730d425bcb86255934e4bfd86
 #EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=d10c648dd87328691399fcae46a56107215133e1-2-1797569111-1797551111
-#EXTINF:-1 tvg-id="x001.event.623af50335c9fe9f" tvg-name="Carabao Cup (Quarter Finals)" tvg-url="https://roxiestreams.info/soccer-streams-7" group-title="Events · Football - EFL Cup" x-src="ip4.m3u",Carabao Cup (Quarter Finals)
-https://admin2.formaturamaxi.com.br/golazo.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.623af50335c9fe9f" tvg-name="Carabao Cup (Quarter Finals)" tvg-url="https://roxiestreams.info/soccer-streams-7" group-title="Events · Football - EFL Cup" x-src="ip4.m3u",Carabao Cup (Quarter Finals)
-https://admin2.formaturamaxi.com.br/main.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="232" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Cup] Fleetwood Town vs Everton 1 (STRM85X)" tvg-logo="https://files.catbox.moe/85fh3s.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[EFL Cup] Fleetwood Town vs Everton 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
