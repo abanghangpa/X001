@@ -4661,13 +4661,6 @@ https://jmp2.uk/plu-6532e8342cf13100083b404c.m3u8
 https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
 #EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca@HD" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Lifestyle & Religion" x-src="ip8.m3u",ZenLIFE by Stingray
 https://jmp2.uk/plu-696998dfa2b623e8b20125a3.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/Ajwa_TV_logo.png" group-title="Indonesia" x-src="MYTV.m3u",AJWA TV
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Dalvik/2.1.0%20(Linux;%20U;%20Android%2012;%20sti6140d360%20Build/QT)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/96.0.4664.45%20TV%20Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-https://nextgenz.my.id/event/pidio/play.mpd?id=7464&type=dash|User-Agent=Dalvik/2.1.0%20(Linux;%20U;%20Android%2012;%20sti6140d360%20Build/QT)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/96.0.4664.45%20TV%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/AL-IMAN%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",AL-IMAN TV
 https://tv.aliman.id/aliman/live.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ALWAFA%20TARIM.png" group-title="Indonesia" x-src="MYTV.m3u",ALWAFA TARIM
@@ -4859,12 +4852,6 @@ https://tvstreamcast.com/indonesiana.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
-https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
-#EXTINF:-1 group-title="Indonesia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png" x-src="MYTV.m3u",INDOSIAR
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 https://vidsemar.pages.dev/terraluna3/205.mpd|Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="205.Vidio" tvg-logo="https://statik.tempo.co/data/2023/07/06/id_1217478/1217478_720.jpg" group-title="Indonesia" x-src="ip9.m3u",Indosiar (A)
@@ -4873,14 +4860,6 @@ https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=205|Referer=https://m.
 http://202.169.224.203:8800/udp/239.9.1.25:1234|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="807.Trans" tvg-logo="https://statik.tempo.co/data/2023/07/06/id_1217478/1217478_720.jpg" group-title="Indonesia" x-src="ip9.m3u",Indosiar (E)
 http://123.253.54.61:8000/play/a52|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
-#EXTINF:-1 group-title="Indonesia" tvg-id="Indosiar.id" tvg-logo="https://i.ibb.co/Z1zCxXB8/INDOSIAR-Logo.png" x-src="ip11.m3u",Indosiar HD
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=VidioPlayer/6.41.11
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=drm
-https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash|User-Agent=VidioPlayer/6.41.11
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INSPIRA%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",INSPIRA TV
 https://inspiratv.siar.us/inspiratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy9XWkfHHCfTh4ZPVy3RpWS_Ma0fRqfoQP8DbJmUonpKcpDA3dgBwCbiny&s=10" x-src="ip9.m3u",Jagantara TV (Unstable)
@@ -5583,8 +5562,6 @@ https://khala.futvivosk.com/global/nba5/index.m3u8?token=7491e42d7a4a6d67c916f26
 https://admin2.formaturamaxi.com.br/ncaa.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="x001.event.9ff529a09b34d8fe" tvg-name="Cincinnati vs Alabama" tvg-url="https://roxiestreams.info/ncaa-streams-1" group-title="Events · American Football" x-src="ip4.m3u",Cincinnati vs Alabama
 https://admin.formaturamaxi.com.br/ncaa.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.10b2eab6508b7e75" tvg-name="Florida Atlantic vs Connecticut" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · American Football" x-src="ip3.m3u",Florida Atlantic vs Connecticut
-http://193.47.62.50/hls/EHHHQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.10b2eab6508b7e75" tvg-name="Florida Atlantic vs Connecticut",Florida Atlantic vs Connecticut
 https://chatgpt.hereisman.net/playlist/62853/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.10b2eab6508b7e75" tvg-name="Florida Atlantic vs Connecticut",Florida Atlantic vs Connecticut
@@ -5631,8 +5608,6 @@ https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=5e3e2770e0bca3c01eb
 https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=7ebf0532d4dd36a873558f3a56f7e76b4d075f76-bb-1797647424-1797593424|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dtudnmx&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="216" tvg-id="x001.event.39e94a88984f5b37" tvg-name="[Liga MX Femenil] Monterrey vs América" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga MX Femenil] Monterrey vs América
 https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=fb936dee263a5626988a189e7e3c3ce842f05338-58-1797647425-1797593425|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dtudn_usa&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-id="Pyramids_vs_Al_Hilal_Omdurman" tvg-name="Pyramids vs Al Hilal Omdurman" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Pyramids vs Al Hilal Omdurman [12:00 PM ET]
-http://193.47.62.50/hls/EHHHQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Star_City_vs_DPMM" tvg-name="Star City vs DPMM" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Star City vs DPMM [9:00 AM ET]
 http://193.47.62.55/hls/LOLOLOAAAQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Viettel_vs_Gia_Lai" tvg-name="Viettel vs Gia Lai" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Viettel vs Gia Lai [8:15 AM ET]
