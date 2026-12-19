@@ -1039,6 +1039,12 @@ http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:0
 ####EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-ria
+#EXTINF:-1 tvg-id="astro193" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" x-src="TV.m3u",Astro Ria
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41Ibg5eqU11mZcJOhXZcPeXGyWFtQjkan9ZrixAEsEocE=Bfdx/dash-wv/jitp-linearwm/1004/default_primary.mpd
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1085,6 +1091,12 @@ https://mvts.live/zes-prima
 #EXTVLCOPT:http-continuous=true
 ###http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
+#EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41E4ooxa3gWSYrqlrsMJ0JRqhmxnH31MysdbU0OxBYxiI=IUdi/dash-wv/jitp-dashisowm/1000/default_prinary.mpd
 #EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
 ##https://abeott.short.gy/main
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1118,6 +1130,12 @@ https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 ####EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-citra
+#EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/411HEvtw6dMOWxZxe444i95FOCBC5hQUD37egG35V6YaM=--qq/dash-wv/jitp-linearwm/2700/default_primary.mpd
 #EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1500,6 +1518,12 @@ https://mvts.live/zes-grandstand
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f749ab71f227999bfb098f73359aac10:4f15413f7e4767b50c48e19b7f9a2fcc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41GrJ65wRclifUCOC5f4QWSgtFMf5fGYW7E-WtAkbSs-w=--7w/dash-wv/jitp-dashisowm/601/default_primary.mpd
+#EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -1548,6 +1572,13 @@ https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPr
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro537",Astro Premier League 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+####KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
+#KODIPROP:inputstream.adaptive.license_key=c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41kO2-E1e0YiRhhx-8IjU7RrGxn_EhGxpvs4foVf48kJg=AHKy/dash-wv/jitp-dashisowm/2104/default_primary.mpd
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6645,6 +6676,98 @@ https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=3eff3a257d6679178ea97724f
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://12.ftlly.com:443/disney10/mono.m3u8?token=8e1283e5ea53b3c1a671bd4f1bf7815e00cdf837-74-1797702313-1797684313
+#EXTINF:-1 tvg-chno="467" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] AFC Bournemouth vs Coventry City 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] AFC Bournemouth vs Coventry City 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/disney12/mono.m3u8?token=e0794a2d72625e5d71f29f68ef14d5c89011d904-e8-1797702309-1797684309
+#EXTINF:-1 tvg-chno="468" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] AFC Bournemouth vs Coventry City 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] AFC Bournemouth vs Coventry City 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney10/mono.m3u8?token=8359cf8cd962e0b16f222a861506a38e8579cac3-5e-1797702309-1797684309
+#EXTINF:-1 tvg-chno="469" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] AFC Bournemouth vs Coventry City 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] AFC Bournemouth vs Coventry City 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/foxone5/mono.m3u8?token=697c0c41893434f4e09636b953d679bb94d096a3-3f-1797702309-1797684309
+#EXTINF:-1 tvg-chno="470" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] AFC Bournemouth vs Coventry City | Disney+ (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] AFC Bournemouth vs Coventry City | Disney+ (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://14.ftlly.com:443/disney12/mono.m3u8?token=f980b05bacc791b92fc7b94a5b6d458a2a654bc6-cb-1797702326-1797684326
+#EXTINF:-1 tvg-id="rs-bournemouth-vs-coventry-99b610" tvg-name="Bournemouth vs Coventry" tvg-url="https://roxiestreams.info/soccer-streams-13" group-title="Events · Football" x-src="ip4.m3u",Bournemouth vs Coventry - Dec 19 (10:00 AM EST) EST
+https://admin2.formaturamaxi.com.br/sky7.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-burnley-vs-stoke-city-e3ac70" tvg-name="Burnley vs Stoke City" tvg-url="https://roxiestreams.info/soccer-streams-11" group-title="Events · Football" x-src="ip4.m3u",Burnley vs Stoke City - Dec 19 (10:00 AM EST) EST
+https://admin2.formaturamaxi.com.br/stoke.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="497" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Fulham 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Leeds United vs Fulham 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/disney11/mono.m3u8?token=a15029746f78e71e1471ae81313e04f7e3783347-77-1797702309-1797684309
+#EXTINF:-1 tvg-chno="498" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Fulham 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Leeds United vs Fulham 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney9/mono.m3u8?token=774028eae941dd236752c318e30c770c27b15317-e1-1797702309-1797684309
+#EXTINF:-1 tvg-chno="499" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Fulham 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Leeds United vs Fulham 2 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com:443/universo/mono.m3u8?token=176fced758bff11450d8eb9aefbb1bdf5c0be3d9-80-1797702309-1797684309
+#EXTINF:-1 tvg-chno="500" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Fulham 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Leeds United vs Fulham 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=max3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/max3/mono.m3u8?token=1962cb2327633fa1e75009877d58c7d7d535a893-6b-1797702309-1797684309
+#EXTINF:-1 tvg-chno="501" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Fulham 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Leeds United vs Fulham 3 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/universo/mono.m3u8?token=78b31c49c43ae469bb47892f7fcd17229b87a20d-11-1797702309-1797684309
+#EXTINF:-1 tvg-chno="523" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com:443/disney10/mono.m3u8?token=b2576134e501b9fb5231f6c49658e7480d9f9722-21-1797702309-1797684309
+#EXTINF:-1 tvg-chno="524" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney8/mono.m3u8?token=a265ac9b7dcde6f9ee2b3e07ad7b401bed6bba79-5a-1797702309-1797684309
+#EXTINF:-1 tvg-chno="525" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 2 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://razen.futvivosk.com:443/espn/mono.m3u8?token=2b6a9eefbe76eb539ea0a0ccbbcdd440ca6d1a2e-a7-1797702309-1797684309
+#EXTINF:-1 tvg-chno="526" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=max2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/max2/mono.m3u8?token=7113b885061922f7dfb26eff5ed805e7af809f6c-37-1797702309-1797684309
+#EXTINF:-1 tvg-chno="527" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 3 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn1cl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=61a870b5eceb8b18ec5bac71cfd3512cf80f10f2-c6-1797702309-1797684309
+#EXTINF:-1 tvg-chno="528" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 4 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espnar/mono.m3u8?token=06cd33508a82a7643c70b24f1218b97e18ebb148-3f-1797702309-1797684309
+#EXTINF:-1 tvg-chno="529" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 5 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 5 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn/mono.m3u8?token=1dbe152f027b67b91b13969f19d39a60a6b2aeec-35-1797702309-1797684309
+#EXTINF:-1 tvg-chno="530" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Hull City 6 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Manchester City vs Hull City 6 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=teletica7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/teletica7/mono.m3u8?token=4d40ccda0a5eff3b40a8162ee2a5fc9125c44794-90-1797702309-1797684309
+#EXTINF:-1 tvg-id="x001.event.20d311c0659c63c0" tvg-name="Manchester City vs Hull" tvg-url="https://roxiestreams.info/soccer-streams-15" group-title="Events · Football" x-src="ip4.m3u",Manchester City vs Hull
+https://admin2.formaturamaxi.com.br/prem.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.20d311c0659c63c0" tvg-name="Manchester City vs Hull" tvg-url="https://roxiestreams.info/soccer-streams-15" group-title="Events · Football" x-src="ip4.m3u",Manchester City vs Hull
+https://admin2.formaturamaxi.com.br/sky.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.20d311c0659c63c0" tvg-name="Manchester City vs Hull" tvg-url="https://roxiestreams.info/soccer-streams-15" group-title="Events · Football" x-src="ip4.m3u",Manchester City vs Hull
+https://admin2.formaturamaxi.com.br/beines.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="rs-middlesbrough-vs-portsmouth-cbda4f" tvg-name="Middlesbrough vs Portsmouth" tvg-url="https://roxiestreams.info/soccer-streams-12" group-title="Events · Football" x-src="ip4.m3u",Middlesbrough vs Portsmouth - Dec 19 (10:00 AM EST) EST
+https://admin2.formaturamaxi.com.br/port.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="265" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Southampton vs Blackburn Rovers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Southampton vs Blackburn Rovers 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=fox1ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com:443/fox1ar/mono.m3u8?token=d083c086fbeec1c2e2d7864c666b0c0e0c17561a-cf-1797702309-1797684309
+#EXTINF:-1 tvg-chno="266" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Southampton vs Blackburn Rovers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Southampton vs Blackburn Rovers 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney11/mono.m3u8?token=28066966fd5123420c66a78dea0e263f6ba9d42c-e9-1797702309-1797684309
+#EXTINF:-1 tvg-chno="267" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Southampton vs Blackburn Rovers 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Southampton vs Blackburn Rovers 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=fox1ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/fox1ar/mono.m3u8?token=2523513c6dfbf911159eb69bcee81b107df41526-76-1797702309-1797684309
 #EXTINF:-1 tvg-id="Hansa_Rostock_vs_Preussen_Munster" tvg-name="Hansa Rostock vs Preussen Munster" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Hansa Rostock vs Preussen Munster [9:00 AM ET]
 http://193.47.62.59/hls/MPMPMPAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="334" tvg-id="Soccer.Dummy.us" tvg-name="[German 3 liga] Hansa Rostock vs Preussen Munster (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest" group-title="Events · Football" x-src="ip2.m3u8",[German 3 liga] Hansa Rostock vs Preussen Munster (FAWA)
@@ -6819,12 +6942,18 @@ http://193.47.62.59/hls/FMMMAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/FMMMAAAQ.m3u8
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.9411a006b89d7281" tvg-name="FC Augsburg vs SC Paderborn",FC Augsburg vs SC Paderborn
+https://chatgpt.hereisman.net/playlist/62914/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.9411a006b89d7281" tvg-name="FC Augsburg vs SC Paderborn",FC Augsburg vs SC Paderborn
+https://pl.playlist6.space/playlist/62914/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="FC_St_Pauli_vs_Hertha_Berlin" tvg-name="FC St Pauli vs Hertha Berlin" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",FC St Pauli vs Hertha Berlin [8:00 AM ET]
 http://193.47.62.41/hls/J555AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="330" tvg-id="Soccer.Dummy.us" tvg-name="[German 2 Bundesliga] FC St Pauli vs Hertha Berlin (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Events · Football" x-src="ip2.m3u8",[German 2 Bundesliga] FC St Pauli vs Hertha Berlin (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/J555AAAA.m3u8
+#EXTINF:-1 tvg-id="rs-gillingham-vs-cheltenham-town-c140ad" tvg-name="Gillingham vs Cheltenham Town" tvg-url="https://roxiestreams.info/soccer-streams-9" group-title="Events · Football" x-src="ip4.m3u",Gillingham vs Cheltenham Town - Dec 19 (10:00 AM EST) EST
+https://admin2.formaturamaxi.com.br/gill.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="Hapoel_Tel_Aviv_vs_Hapoel_Haifa" tvg-name="Hapoel Tel Aviv vs Hapoel Haifa" tvg-logo="https://pbs.twimg.com/profile_images/1344253261650530304/NhvOsx8h_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Hapoel Tel Aviv vs Hapoel Haifa [9:00 AM ET]
 http://193.47.62.59/hls/MPMPMPA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="341" tvg-id="Soccer.Dummy.us" tvg-name="[Israel Ligat ha'Al] Hapoel Tel Aviv vs Hapoel Haifa (FAWA)" tvg-logo="https://assets.footylogos.com/previews/israeli-premier-league/israeli-premier-league-logo-footylogos-1200.webp" group-title="Events · Football" x-src="ip2.m3u8",[Israel Ligat ha'Al] Hapoel Tel Aviv vs Hapoel Haifa (FAWA)
@@ -6881,6 +7010,8 @@ http://193.47.62.44/hls/KCCCAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agen
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KCCCAAAAA.m3u8
+#EXTINF:-1 tvg-id="rs-norwich-vs-wolves-44cd1e" tvg-name="Norwich vs Wolves" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football" x-src="ip4.m3u",Norwich vs Wolves - Dec 19 (10:00 AM EST) EST
+https://admin2.formaturamaxi.com.br/cbssn.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="Nurnberg_W_vs_Werder_Bremen_W" tvg-name="Nurnberg W vs Werder Bremen W" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Nurnberg W vs Werder Bremen W [9:00 AM ET]
 http://193.47.62.59/hls/MPMPMPAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="339" tvg-id="Soccer.Dummy.us" tvg-name="[German Women Bundesliga] Nurnberg W vs Werder Bremen W (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e4/2._Frauen-Bundesliga_Logo.svg/960px-2._Frauen-Bundesliga_Logo.svg.png" group-title="Events · Football" x-src="ip2.m3u8",[German Women Bundesliga] Nurnberg W vs Werder Bremen W (FAWA)
@@ -6963,6 +7094,8 @@ https://99.envivos85x.beer:443/hyper2/mono.m3u8?token=b63aa8b73a0a7079bea3ed8d98
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=hypermotion2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://8.ftlly.com:443/hypermotion2/mono.m3u8?token=a135d10d1c5477cd7fe78866abb36d4e2ab619ca-bf-1797702331-1797684331
+#EXTINF:-1 tvg-id="Red_Arrows_vs_Singida_Black_Stars" tvg-name="Red Arrows vs Singida Black Stars" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Red Arrows vs Singida Black Stars [9:00 AM ET]
+http://193.47.62.59/hls/U222AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="618" tvg-id="x001.event.377cf8795c9eb1e2" tvg-name="[Trofeo de Campeones de la Superliga] River Plate vs Belgrano" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Trofeo de Campeones de la Superliga] River Plate vs Belgrano
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn2mx
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7435,10 +7568,500 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858638&e
 #EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879203
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401879203/index.m3u8?st=bx25LBSnkXVtoETyKR7ZMw&e=1797696008
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559149&extension=ts&play_token=rl7l8OC1Er
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559150&extension=ts&play_token=Q1UuwqTQS6
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559151&extension=ts&play_token=g2D7E5vsHb
+#EXTINF:-1 tvg-chno="471" tvg-id="x001.event.125b4902f0ebb771" tvg-name="Bournemouth vs Coventry City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Bournemouth vs Coventry City
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=disney12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney12/index.m3u8?token=d7f73de84495bd0ab21e599e981234275be7d8e3-d3-1797730236-1797676236
+#EXTINF:-1 tvg-chno="472" tvg-id="x001.event.125b4902f0ebb771" tvg-name="Bournemouth vs Coventry City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Bournemouth vs Coventry City
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espnar/index.m3u8?token=baecd02a5dfc0e92336f2d12262aa3f30317cbf8-0f-1797730237-1797676237
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1906952&extension=ts&play_token=ZPms1YiAt6
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1907285&extension=ts&play_token=V91Dt4nZua
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1112&extension=ts&play_token=6PKgRa5sQz
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1111&extension=ts&play_token=TwwYQeTCux
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1110&extension=ts&play_token=49aAK9AG9R
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_18dcfc20a7666b52.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1158716&extension=ts&play_token=aNGoMwtj6j
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f214b531996c49c4.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=177697&extension=ts&play_token=wZWncRGE83
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f214b531996c49c4.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=177688&extension=ts&play_token=zGT6jJWcqp
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f214b531996c49c4.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1167172&extension=ts&play_token=VLELLKNXUr
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_08a7dfe59275cd.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2455080&extension=ts&play_token=0J03IaiCYM
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3595c4145e55e279.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1729160&extension=ts&play_token=VbcwmHNbT2
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_17d8fa38f7da8d2f.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1095&extension=ts&play_token=7q3jmCImCQ
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d53e7e8cd79e2b7e.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559024&extension=ts&play_token=mb29MT1d3e
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559020&extension=ts&play_token=YcIN9zcsAh
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893657&extension=ts&play_token=eaY6cB7um7
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893648&extension=ts&play_token=EcS7T5zWDR
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893656&extension=ts&play_token=rqZ6YQ4z73
+#EXTINF:-1 tvg-id="x001.event.125b4902f0ebb771" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858577&extension=ts&play_token=JYeSHcSiLJ
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559146&extension=ts&play_token=mRuBxyno0A
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559147&extension=ts&play_token=r3yiRym92N
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559148&extension=ts&play_token=BZdbWDRdl0
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559143&extension=ts&play_token=K11gFS4Q9B
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559144&extension=ts&play_token=4u6kpQGfGb
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559145&extension=ts&play_token=vRclkeetkW
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1241093&extension=ts&play_token=eSeqIcmsRT
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1241089&extension=ts&play_token=k9hnxaSsDJ
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1241094&extension=ts&play_token=mQgCPenmVw
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8236ec90bb0855a1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=961114&extension=ts&play_token=djIrT6cPvI
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cac9e6c022b5082b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=961115&extension=ts&play_token=71T2Z6uw1v
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df1b076a3980e291.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1149430&extension=ts&play_token=T3u4B2aSk0
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df1b076a3980e291.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1149456&extension=ts&play_token=cq6NoFxoU1
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_97b767173f5435cc.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=760957&extension=ts&play_token=yi57TSURUL
+#EXTINF:-1 tvg-chno="502" tvg-id="x001.event.6b4032e6a29b6de6" tvg-name="Leeds United vs Fulham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Leeds United vs Fulham
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=disney11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney11/index.m3u8?token=b12cd07faebfa8ea9cadd2fc2646166fe5b3c27d-f0-1797730234-1797676234
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6004f72ee621f3a0.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=244122&extension=ts&play_token=DFLpvcyAfn
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1113&extension=ts&play_token=LIm0JMmxh0
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ba25bb7efdbfd465.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1167345&extension=ts&play_token=CsudxF2uHH
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_4ee612bdfb0c59.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2455079&extension=ts&play_token=TTbHjjhbE1
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f50b3a9932a9d65.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1729158&extension=ts&play_token=5c2rUJMwXX
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f50b3a9932a9d65.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1729159&extension=ts&play_token=NNMo1NRERV
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://xatemo.pro/picony2026/Picony/SPORTOWE/Canal%2B%20Sport7.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2484568&extension=ts&play_token=Plpj1f8c2J
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559017&extension=ts&play_token=vlPuMyeUiA
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893657&extension=ts&play_token=eaY6cB7um7
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893648&extension=ts&play_token=EcS7T5zWDR
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893656&extension=ts&play_token=rqZ6YQ4z73
+#EXTINF:-1 tvg-chno="503" tvg-id="x001.event.6b4032e6a29b6de6" tvg-name="Leeds United vs Fulham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Leeds United vs Fulham
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/universo/index.m3u8?token=74f1781417fe7db1d7ccc4d691fcfe0d61453b02-3b-1797730235-1797676235
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43891e734e438c18.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858640&extension=ts&play_token=d5LcBjUSta
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43891e734e438c18.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858639&extension=ts&play_token=GXo7fIcn4a
+#EXTINF:-1 tvg-id="x001.event.6b4032e6a29b6de6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43891e734e438c18.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858638&extension=ts&play_token=XOydCUOp1j
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a6e6d5748e40613.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=36062&extension=ts&play_token=0vfsHWbag8
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a6e6d5748e40613.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=36063&extension=ts&play_token=4O9D7FirKF
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a6e6d5748e40613.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=36064&extension=ts&play_token=JYwfTvurrs
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559146&extension=ts&play_token=mRuBxyno0A
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559143&extension=ts&play_token=K11gFS4Q9B
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1241091&extension=ts&play_token=1XrzWMd4qF
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1241086&extension=ts&play_token=mXdcq4I5oO
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1241092&extension=ts&play_token=GJIvhA5hPP
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5edc05de00d1fa33.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=228627&extension=ts&play_token=8bfQa0HfGv
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5edc05de00d1fa33.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=228722&extension=ts&play_token=FaWhQsL01c
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_791329284fba0609.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1084669&extension=ts&play_token=yWApLTZEWp
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8236ec90bb0855a1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=961114&extension=ts&play_token=djIrT6cPvI
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_587b3fb9a9326464.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1149432&extension=ts&play_token=nPxLjSII3o
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_587b3fb9a9326464.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1149458&extension=ts&play_token=AtvHJn5Bhr
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_38db24a05ffe7313.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=760956&extension=ts&play_token=NgO9UpQx31
+#EXTINF:-1 tvg-chno="531" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester City vs Hull City
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=disney10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney10/index.m3u8?token=4812173a52967e45325b6aea84bded21e5b71819-70-1797730233-1797676233
+#EXTINF:-1 tvg-chno="532" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester City vs Hull City
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://9.ftlly.com:443/disney14/mono.m3u8?token=2da16c377e09304b331a53e7e851de5e23bd66df-df-1797702313-1797684313
+#EXTINF:-1 tvg-chno="533" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester City vs Hull City
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn/index.m3u8?token=71ac118c6bfac8d9117322536e3a67eab21abe1e-cf-1797730234-1797676234
+#EXTINF:-1 tvg-chno="534" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester City vs Hull City
+#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://11.ftlly.com:443/espn/mono.m3u8?token=e74325d21e4a4a240bbd643facb8126dacd0d19d-3a-1797702313-1797684313
+#EXTINF:-1 tvg-chno="535" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester City vs Hull City
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://4.ftlly.com:443/espn/mono.m3u8?token=8ad3e74f46f346529188335e8a4dca86ff896304-6-1797702314-1797684314
+#EXTINF:-1 tvg-chno="536" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester City vs Hull City
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://13.ftlly.com:443/espn/mono.m3u8?token=c98be0db6c5f393ee5bc50626f1e03ac6a3fcb55-f0-1797702314-1797684314
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=941407&extension=ts&play_token=0RGdQVUltf
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=941405&extension=ts&play_token=auTc9Pnuif
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=941406&extension=ts&play_token=0Do70GJ3uN
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1879&extension=ts&play_token=RhtA1KmJHx
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=663683&extension=ts&play_token=Finqtvd3RR
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7ad4fdad6276beb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=177687&extension=ts&play_token=EDUIgvkuGc
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7ad4fdad6276beb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=177685&extension=ts&play_token=rOE0wVGHf4
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7ad4fdad6276beb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1167167&extension=ts&play_token=xZHUOyAmTC
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_4ee612bdfb0c59.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2455079&extension=ts&play_token=TTbHjjhbE1
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_08a7dfe59275cd.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2455080&extension=ts&play_token=0J03IaiCYM
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_92f64afdab05a5.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2455081&extension=ts&play_token=gkFJx91Cwj
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dcf75fbf2df49517.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1729156&extension=ts&play_token=QolADeInb1
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dcf75fbf2df49517.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1729157&extension=ts&play_token=1JJHyVSoqD
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=559016&extension=ts&play_token=J1GxYH6Wag
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5bfe48edac034ce7.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2450315&extension=ts&play_token=RW4jPPcNFs
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5bfe48edac034ce7.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2450314&extension=ts&play_token=o6Y4VLsHZZ
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5bfe48edac034ce7.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=2450316&extension=ts&play_token=1dPW6rywuu
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893657&extension=ts&play_token=eaY6cB7um7
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893648&extension=ts&play_token=EcS7T5zWDR
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1893656&extension=ts&play_token=rqZ6YQ4z73
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b5c8ad02ae6fceb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312725&extension=ts&play_token=eobiBZXrAB
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://go4.pw/UK/premiersports.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/17271
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b5c8ad02ae6fceb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312723&extension=ts&play_token=tdylB3Okfc
+#EXTINF:-1 tvg-id="x001.event.6a6c35787465c8b6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 03C0EA1E63231152D7890FA5D40F937C
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858577&extension=ts&play_token=JYeSHcSiLJ
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.125b4902f0ebb771" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+https://chatgpt.hereisman.net/playlist/62916/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.125b4902f0ebb771" tvg-name="Bournemouth vs Coventry City",Bournemouth vs Coventry City
+https://pl.playlist6.space/playlist/62916/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.bd9e191acce1b21f" tvg-name="Brentford vs Newcastle United",Brentford vs Newcastle United
 https://chatgpt.hereisman.net/playlist/62912/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.bd9e191acce1b21f" tvg-name="Brentford vs Newcastle United",Brentford vs Newcastle United
 https://pl.playlist6.space/playlist/62912/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6b4032e6a29b6de6" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+https://chatgpt.hereisman.net/playlist/62917/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6b4032e6a29b6de6" tvg-name="Leeds United vs Fulham",Leeds United vs Fulham
+https://pl.playlist6.space/playlist/62917/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.360d2c9b41ea6132" tvg-name="Leeds vs Fulham" tvg-url="https://roxiestreams.info/soccer-streams-14" group-title="Events · Football - Premier League" x-src="ip4.m3u",Leeds vs Fulham
+https://admin2.formaturamaxi.com.br/usa.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="504" tvg-id="x001.event.360d2c9b41ea6132" tvg-name="Leeds vs Fulham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Leeds vs Fulham
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7451,6 +8074,10 @@ https://10.ftlly.com:443/universo/mono.m3u8?token=1ed3eea5c597c7d2521040bdec7c00
 #EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://5.ftlly.com:443/universo/mono.m3u8?token=c1b23c5c1baf98cfc05ef0a64aa8d7118b16a561-e-1797702327-1797684327
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+https://chatgpt.hereisman.net/playlist/62915/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6a6c35787465c8b6" tvg-name="Manchester City vs Hull City",Manchester City vs Hull City
+https://pl.playlist6.space/playlist/62915/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="462" tvg-id="x001.event.cee379eafc317f7d" tvg-name="[Premier League Sub 18] South: Norwich City vs Birmingham City" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",[Premier League Sub 18] South: Norwich City vs Birmingham City
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7477,6 +8104,26 @@ http://193.47.62.59/hls/NNNNA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/NNNNA.m3u8
+#EXTINF:-1 tvg-id="x001.event.617ab917d5460a77" tvg-name="Southampton vs Blackburn Rovers" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="Events · Football - English Championship" x-src="ip4.m3u",Southampton vs Blackburn Rovers
+https://admin2.formaturamaxi.com.br/golazo.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.617ab917d5460a77" tvg-name="Southampton vs Blackburn Rovers" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="Events · Football - English Championship" x-src="ip4.m3u",Southampton vs Blackburn Rovers
+https://admin2.formaturamaxi.com.br/foot.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="268" tvg-id="x001.event.617ab917d5460a77" tvg-name="Southampton vs Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://9.ftlly.com:443/disney15/mono.m3u8?token=ef68809fe11d347889e21fe8e20bc293662a8c23-5a-1797702327-1797684327
+#EXTINF:-1 tvg-chno="270" tvg-id="x001.event.617ab917d5460a77" tvg-name="Southampton vs Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://2.ftlly.com:443/foxsports/mono.m3u8?token=a6afe2554ef828ebd6b45fd9774029f46c2e5081-b8-1797702327-1797684327
+#EXTINF:-1 tvg-chno="269" tvg-id="x001.event.617ab917d5460a77" tvg-name="Southampton vs Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=fox1ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=e5bb46eaaeb5571162f6e4197e1718cd8472a368-73-1797730225-1797676225
+#EXTINF:-1 tvg-chno="271" tvg-id="x001.event.617ab917d5460a77" tvg-name="Southampton vs Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=foxsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://9.ftlly.com:443/foxsports/mono.m3u8?token=b190c36fc0b1a1dd80130a413c5f21276cdbcd43-24-1797702327-1797684327
 #EXTINF:-1 tvg-chno="258" tvg-id="x001.event.1b1334e9bd93b5e7" tvg-name="Birmingham City vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Birmingham City vs West Ham United
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=disney4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
