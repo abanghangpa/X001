@@ -1,12 +1,21 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 19, 2026 at 09:00 AM EST
-# Total categories: 31
-# Total events: 63
-# Working streams: 61
+#PLAYLIST: The TV App - December 19, 2026 at 09:30 AM EST
+# Total categories: 38
+# Total events: 106
+# Working streams: 101
 
 
 #EXTINF:-1 tvg-id="Aris_vs_Promitheas" tvg-name="Aris vs Promitheas" tvg-logo="https://pbs.twimg.com/profile_images/1766404207723032576/t5cxyxlX_400x400.jpg" group-title="Basketball Greece League",Aris vs Promitheas [9:00 AM ET]
 http://193.47.62.59/hls/MPMPMP.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Gent_U23_vs_RFC_Liege" tvg-name="Gent U23 vs RFC Liege" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Challenger Pro League",Gent U23 vs RFC Liege [11:00 AM ET]
+http://193.47.62.59/hls/KZZZ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Dender_vs_Eupen" tvg-name="Dender vs Eupen" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Challenger Pro League",Dender vs Eupen [11:00 AM ET]
+http://193.47.62.59/hls/OGGGQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Beveren_vs_KV_Mechelen" tvg-name="Beveren vs KV Mechelen" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Beveren vs KV Mechelen [11:00 AM ET]
+http://193.47.62.59/hls/KZZZA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Red_Arrows_vs_Singida_Black_Stars" tvg-name="Red Arrows vs Singida Black Stars" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="CAF Confederation Cup",Red Arrows vs Singida Black Stars [9:00 AM ET]
 http://193.47.62.59/hls/U222AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -19,6 +28,9 @@ http://193.47.62.41/hls/OOOOAAAAAQA.m3u8|referer=http://www.fawanews.sc/|user-ag
 
 #EXTINF:-1 tvg-id="Varazdin_vs_Lokomotiva_Zagreb" tvg-name="Varazdin vs Lokomotiva Zagreb" tvg-logo="https://pbs.twimg.com/profile_images/1673315739833364480/Pv1mGpOB_400x400.jpg" group-title="Croatia 1 HNL",Varazdin vs Lokomotiva Zagreb [10:00 AM ET]
 http://193.47.62.59/hls/GPPPAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Karmiotissa_vs_Omonia_29th_May" tvg-name="Karmiotissa vs Omonia 29th May" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Cyprus League",Karmiotissa vs Omonia 29th May [11:00 AM ET]
+http://193.47.62.59/hls/OGGGQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship [8:45 AM ET]
 http://193.47.62.41/hls/GTTTAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -38,14 +50,86 @@ http://193.47.62.59/hls/NNNNA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Birmingham_vs_West_Ham" tvg-name="Birmingham vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Birmingham vs West Ham [8:30 AM ET]
 http://193.47.62.59/hls/NNNN.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Wrexham_vs_QPR" tvg-name="Wrexham vs QPR" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Wrexham vs QPR [11:00 AM ET]
+http://193.47.62.55/hls/BKKKAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Southampton_vs_Blackburn_Rovers" tvg-name="Southampton vs Blackburn Rovers" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Southampton vs Blackburn Rovers [11:00 AM ET]
+http://193.47.62.50/hls/IVVVAaaaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Norwich_City_vs_Wolves" tvg-name="Norwich City vs Wolves" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Norwich City vs Wolves [11:00 AM ET]
+http://193.47.62.44/hls/BFFFAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Middlesbrough_vs_Portsmouth" tvg-name="Middlesbrough vs Portsmouth" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Middlesbrough vs Portsmouth [11:00 AM ET]
+http://193.47.62.41/hls/POPOPOAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Derby_County_vs_Lincoln" tvg-name="Derby County vs Lincoln" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Derby County vs Lincoln [11:00 AM ET]
+http://193.47.62.55/hls/BKKKAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Burnley_vs_Stoke_City" tvg-name="Burnley vs Stoke City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Burnley vs Stoke City [11:00 AM ET]
+http://193.47.62.50/hls/IVVVAaaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Sheffield_Wedesday_vs_Luton" tvg-name="Sheffield Wedesday vs Luton" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Sheffield Wedesday vs Luton [8:30 AM ET]
 http://193.47.62.44/hls/KCCCAAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Barnsley_vs_Huddersfield" tvg-name="Barnsley vs Huddersfield" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Barnsley vs Huddersfield [8:30 AM ET]
 http://193.47.62.44/hls/KCCCAAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Wycombe_vs_Doncaster" tvg-name="Wycombe vs Doncaster" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Wycombe vs Doncaster [11:00 AM ET]
+http://193.47.62.44/hls/BFFFAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Wigan_vs_Peterborough" tvg-name="Wigan vs Peterborough" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Wigan vs Peterborough [11:00 AM ET]
+http://193.47.62.41/hls/POPOPOAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Stockport_County_vs_MK_Dons" tvg-name="Stockport County vs MK Dons" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Stockport County vs MK Dons [11:00 AM ET]
+http://193.47.62.55/hls/BKKKAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Reading_vs_Leicester_City" tvg-name="Reading vs Leicester City" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Reading vs Leicester City [11:00 AM ET]
+http://193.47.62.50/hls/IVVVAaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Plymouth_vs_Mansfield" tvg-name="Plymouth vs Mansfield" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Plymouth vs Mansfield [11:00 AM ET]
+http://193.47.62.44/hls/BFFFAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Leyton_Orient_vs_Notts_County" tvg-name="Leyton Orient vs Notts County" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Leyton Orient vs Notts County [11:00 AM ET]
+http://193.47.62.41/hls/POPOPOAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Bromley_vs_Bradford_City" tvg-name="Bromley vs Bradford City" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Bromley vs Bradford City [11:00 AM ET]
+http://193.47.62.55/hls/BKKKAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Blackpool_vs_Burton" tvg-name="Blackpool vs Burton" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Blackpool vs Burton [11:00 AM ET]
+http://193.47.62.50/hls/IVVVAa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="AFC_Wimbledon_vs_Oxford_Utd" tvg-name="AFC Wimbledon vs Oxford Utd" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",AFC Wimbledon vs Oxford Utd [11:00 AM ET]
+http://193.47.62.44/hls/BFFFAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Northampton_vs_Exeter" tvg-name="Northampton vs Exeter" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Northampton vs Exeter [8:30 AM ET]
 http://193.47.62.44/hls/KCCCAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="York_City_vs_Crawley" tvg-name="York City vs Crawley" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",York City vs Crawley [11:00 AM ET]
+http://193.47.62.41/hls/POPOPOAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Walsall_vs_Shrewsbury" tvg-name="Walsall vs Shrewsbury" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Walsall vs Shrewsbury [11:00 AM ET]
+http://193.47.62.55/hls/BKKKA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Swindon_vs_Tranmere" tvg-name="Swindon vs Tranmere" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Swindon vs Tranmere [11:00 AM ET]
+http://193.47.62.50/hls/IVVVA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Rochdale_vs_Bristol_Rovers" tvg-name="Rochdale vs Bristol Rovers" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Rochdale vs Bristol Rovers [11:00 AM ET]
+http://193.47.62.44/hls/BFFFA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Port_Vale_vs_Rotherham" tvg-name="Port Vale vs Rotherham" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Port Vale vs Rotherham [11:00 AM ET]
+http://193.47.62.41/hls/POPOPOA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Newport_vs_Oldham" tvg-name="Newport vs Oldham" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Newport vs Oldham [11:00 AM ET]
+http://193.47.62.55/hls/BKKK.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Grimsby_vs_Barnet" tvg-name="Grimsby vs Barnet" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Grimsby vs Barnet [11:00 AM ET]
+http://193.47.62.50/hls/IVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Gillingham_vs_Cheltenham" tvg-name="Gillingham vs Cheltenham" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Gillingham vs Cheltenham [11:00 AM ET]
+http://193.47.62.44/hls/BFFF.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Accrington_vs_Chesterfield" tvg-name="Accrington vs Chesterfield" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Accrington vs Chesterfield [11:00 AM ET]
+http://193.47.62.41/hls/POPOPO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Woking_vs_Eastleigh" tvg-name="Woking vs Eastleigh" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="English National League",Woking vs Eastleigh [8:30 AM ET]
 http://193.47.62.44/hls/KCCCAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -59,11 +143,14 @@ http://193.47.62.44/hls/KCCCAA.m3u8|referer=http://www.fawanews.sc/|user-agent=M
 #EXTINF:-1 tvg-id="Boston_Utd_vs_Yeovil" tvg-name="Boston Utd vs Yeovil" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="English National League",Boston Utd vs Yeovil [8:30 AM ET]
 http://193.47.62.44/hls/KCCCA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Brentford_vs_Newcastle_United___CH_2" tvg-name="Brentford vs Newcastle United - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brentford vs Newcastle United - CH 2 [8:30 AM ET]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558664_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Brentford_vs_Newcastle_United___CH_3" tvg-name="Brentford vs Newcastle United - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brentford vs Newcastle United - CH 3 [8:30 AM ET]
 https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Brentford_vs_Newcastle_United___CH_2" tvg-name="Brentford vs Newcastle United - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brentford vs Newcastle United - CH 2 [8:30 AM ET]
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558664_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Gloucester_vs_Saracens" tvg-name="Gloucester vs Saracens" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="English Premiership Rugby",Gloucester vs Saracens [11:00 AM ET]
+http://193.47.62.59/hls/OGGG.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Brighton_W_vs_Chelsea_W" tvg-name="Brighton W vs Chelsea W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="English Women Super League",Brighton W vs Chelsea W [8:45 AM ET]
 http://193.47.62.44/hls/GTTTA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -113,8 +200,14 @@ http://193.47.62.59/hls/LEEEQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="Nurnberg_W_vs_Werder_Bremen_W" tvg-name="Nurnberg W vs Werder Bremen W" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Women Bundesliga",Nurnberg W vs Werder Bremen W [9:00 AM ET]
 http://193.47.62.59/hls/MPMPMPAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Volos_vs_Levadiakos" tvg-name="Volos vs Levadiakos" tvg-logo="https://pbs.twimg.com/profile_images/507081100246519808/ZWpIsC8C_400x400.png" group-title="Greece Super League",Volos vs Levadiakos [11:00 AM ET]
+http://193.47.62.59/hls/OGGGQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Nyiregyhaza_vs_Vasas" tvg-name="Nyiregyhaza vs Vasas" tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Hungary NB 1 Liga",Nyiregyhaza vs Vasas [8:30 AM ET]
 http://193.47.62.41/hls/KCCC.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Debrecen_vs_Paks" tvg-name="Debrecen vs Paks" tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Hungary NB 1 Liga",Debrecen vs Paks [11:00 AM ET]
+http://193.47.62.59/hls/OGGGQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Hapoel_Tel_Aviv_vs_Hapoel_Haifa" tvg-name="Hapoel Tel Aviv vs Hapoel Haifa" tvg-logo="https://pbs.twimg.com/profile_images/1344253261650530304/NhvOsx8h_400x400.png" group-title="Israel Ligat ha'Al",Hapoel Tel Aviv vs Hapoel Haifa [9:00 AM ET]
 http://193.47.62.59/hls/MPMPMPA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -143,6 +236,30 @@ http://193.47.62.41/hls/J555AAAQAAA.m3u8|referer=http://www.fawanews.sc/|user-ag
 #EXTINF:-1 tvg-id="Petrolul_vs_FC_Voluntari" tvg-name="Petrolul vs FC Voluntari" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="Romania Superliga",Petrolul vs FC Voluntari [10:00 AM ET]
 http://193.47.62.59/hls/GPPPA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Stenhousemuir_vs_Inverness" tvg-name="Stenhousemuir vs Inverness" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Scottish Championship",Stenhousemuir vs Inverness [11:00 AM ET]
+http://193.47.62.59/hls/KZZZAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Partick_Thistle_vs_Ayr" tvg-name="Partick Thistle vs Ayr" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Scottish Championship",Partick Thistle vs Ayr [11:00 AM ET]
+http://193.47.62.59/hls/KZZZAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Morton_vs_Arbroath" tvg-name="Morton vs Arbroath" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Scottish Championship",Morton vs Arbroath [11:00 AM ET]
+http://193.47.62.59/hls/KZZZAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Livingston_vs_Dunfermline" tvg-name="Livingston vs Dunfermline" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Scottish Championship",Livingston vs Dunfermline [11:00 AM ET]
+http://193.47.62.59/hls/KZZZAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Motherwell_vs_Dundee_FC" tvg-name="Motherwell vs Dundee FC" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Motherwell vs Dundee FC [11:00 AM ET]
+http://193.47.62.55/hls/BKKKAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="St_Mirren_vs_Falkirk" tvg-name="St Mirren vs Falkirk" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",St Mirren vs Falkirk [11:00 AM ET]
+http://193.47.62.50/hls/IVVVAaaaaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Hibernian_vs_St_Johnstone" tvg-name="Hibernian vs St Johnstone" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Hibernian vs St Johnstone [11:00 AM ET]
+http://193.47.62.44/hls/BFFFAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Dundee_Utd_vs_Kilmarnock" tvg-name="Dundee Utd vs Kilmarnock" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Dundee Utd vs Kilmarnock [11:00 AM ET]
+http://193.47.62.41/hls/POPOPOAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Snooker_Scottish_Open" tvg-name="Snooker Scottish Open" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker Scottish Open [9:00 AM ET]
 http://193.47.62.41/hls/D333AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
@@ -161,11 +278,11 @@ http://193.47.62.59/hls/LEEEQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTINF:-1 tvg-id="HV_71_vs_Frolunda" tvg-name="HV 71 vs Frolunda" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",HV 71 vs Frolunda [10:15 AM ET]
 http://193.47.62.59/hls/LEEEQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Brynas_vs_Farjestad" tvg-name="Brynas vs Farjestad" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Brynas vs Farjestad [10:15 AM ET]
-http://193.47.62.59/hls/LEEE.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Djurgarden_vs_Rogle" tvg-name="Djurgarden vs Rogle" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Djurgarden vs Rogle [10:15 AM ET]
 http://193.47.62.59/hls/LEEEQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Brynas_vs_Farjestad" tvg-name="Brynas vs Farjestad" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Brynas vs Farjestad [10:15 AM ET]
+http://193.47.62.59/hls/LEEE.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sisaket_United_vs_Sukhothai" tvg-name="Sisaket United vs Sukhothai" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Thailand Thai league 1",Sisaket United vs Sukhothai [8:00 AM ET]
 http://193.47.62.41/hls/J555AAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -187,3 +304,6 @@ http://193.47.62.59/hls/FMMMAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-ag
 
 #EXTINF:-1 tvg-id="Stormers_vs_Lions" tvg-name="Stormers vs Lions" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Stormers vs Lions [10:00 AM ET]
 http://193.47.62.59/hls/GPPP.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Cardiff_Rugby_vs_Dragons" tvg-name="Cardiff Rugby vs Dragons" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Cardiff Rugby vs Dragons [11:00 AM ET]
+http://193.47.62.59/hls/LEEEQQQAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
