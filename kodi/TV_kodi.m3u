@@ -4707,6 +4707,12 @@ https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
+https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ANTV.webp" group-title="Indonesia" x-src="MYTV.m3u",ANTV
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 https://vidsemar.pages.dev/terraluna3/782.mpd|Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 group-title="Indonesia" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" tvg-logo="https://i.ibb.co/Ld78PXvP/Antv-logo-svg.png" x-src="ip11.m3u",ANTV
@@ -4884,6 +4890,12 @@ https://tvstreamcast.com/indonesiana.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
+https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png" x-src="MYTV.m3u",INDOSIAR
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 https://vidsemar.pages.dev/terraluna3/205.mpd|Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="205.Vidio" tvg-logo="https://statik.tempo.co/data/2023/07/06/id_1217478/1217478_720.jpg" group-title="Indonesia" x-src="ip9.m3u",Indosiar (A)
@@ -4892,6 +4904,14 @@ https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=205|Referer=https://m.
 http://202.169.224.203:8800/udp/239.9.1.25:1234|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
 #EXTINF:-1 tvg-id="807.Trans" tvg-logo="https://statik.tempo.co/data/2023/07/06/id_1217478/1217478_720.jpg" group-title="Indonesia" x-src="ip9.m3u",Indosiar (E)
 http://123.253.54.61:8000/play/a52|User-Agent=VLC/3.0.23%20LibVLC/3.0.23
+#EXTINF:-1 group-title="Indonesia" tvg-id="Indosiar.id" tvg-logo="https://i.ibb.co/Z1zCxXB8/INDOSIAR-Logo.png" x-src="ip11.m3u",Indosiar HD
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=VidioPlayer/6.41.11
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=drm
+https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash|User-Agent=VidioPlayer/6.41.11
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INSPIRA%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",INSPIRA TV
 https://inspiratv.siar.us/inspiratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy9XWkfHHCfTh4ZPVy3RpWS_Ma0fRqfoQP8DbJmUonpKcpDA3dgBwCbiny&s=10" x-src="ip9.m3u",Jagantara TV (Unstable)
@@ -5047,6 +5067,12 @@ https://live.salamtelevisi.com/hls/0/stream.m3u8
 https://live.salira.tv/p/3870/hybrid/play.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SANGKAJI%20TV%20JOGJA.png" group-title="Indonesia" x-src="MYTV.m3u",SANGKAJI TV JOGJA
 https://cdn.gunadarma.ac.id/streams/sangajitv/ingestsangajitv.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SCTV.png" group-title="Indonesia" x-src="MYTV.m3u",SCTV
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
+https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SCTV.png" group-title="Indonesia" x-src="MYTV.m3u",SCTV
 http://iptv12k.com:35461/live/ahlkz1175/111111/34157.ts
 #EXTINF:-1 tvg-id="806.Trans" tvg-logo="https://images.seeklogo.com/logo-png/45/2/sctv-hd-logo-png_seeklogo-456921.png" group-title="Indonesia" x-src="ip9.m3u",SCTV (B)
@@ -5678,10 +5704,6 @@ http://193.47.62.41/hls/FIIIA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mo
 http://193.47.62.41/hls/D333AAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="634" tvg-id="Live.Event.us" tvg-name="[Snooker] Snooker Scottish Open (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Other Sports" x-src="ip2.m3u8",[Snooker] Snooker Scottish Open (FAWA)
 http://193.47.62.41/hls/D333AAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-id="Aston_Villa_W_vs_London_City_Lionesses_W" tvg-name="Aston Villa W vs London City Lionesses W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="Events · Football" x-src="ip3.m3u",Aston Villa W vs London City Lionesses W [8:45 AM ET]
-http://193.47.62.44/hls/GTTT.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="326" tvg-id="Soccer.Dummy.us" tvg-name="[English Women Super League] Aston Villa W vs London City Lionesses W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png" group-title="Events · Football" x-src="ip2.m3u8",[English Women Super League] Aston Villa W vs London City Lionesses W (FAWA)
-http://193.47.62.44/hls/GTTT.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="435" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Sevilla vs Racing Santander 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga] Sevilla vs Racing Santander 1 (STP)
 https://razen.futvivosk.com:443/espndeportes/mono.m3u8?token=4e9dd2e67f2afdcedc405babee037a43e082722f-93-1797702308-1797684308|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Despndeportes&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="436" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Sevilla vs Racing Santander 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga] Sevilla vs Racing Santander 2 (STRM85X)
@@ -5850,6 +5872,10 @@ http://193.47.62.59/hls/FMMM.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Moz
 http://193.47.62.59/hls/MPMPMPAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="366" tvg-id="Soccer.Dummy.us" tvg-name="[German 3 liga] Duisburg vs Alemannia Aachen (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest" group-title="Events · Football" x-src="ip2.m3u8",[German 3 liga] Duisburg vs Alemannia Aachen (FAWA)
 http://193.47.62.59/hls/MPMPMPAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
+#EXTINF:-1 tvg-id="Aston_Villa_W_vs_London_City_Lionesses_W" tvg-name="Aston Villa W vs London City Lionesses W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="Events · Football" x-src="ip3.m3u",Aston Villa W vs London City Lionesses W [8:45 AM ET]
+http://193.47.62.44/hls/GTTT.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="326" tvg-id="Soccer.Dummy.us" tvg-name="[English Women Super League] Aston Villa W vs London City Lionesses W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png" group-title="Events · Football" x-src="ip2.m3u8",[English Women Super League] Aston Villa W vs London City Lionesses W (FAWA)
+http://193.47.62.44/hls/GTTT.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="268" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Birmingham City vs West Ham United 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Birmingham City vs West Ham United 1 (STP)
 https://khala.futvivosk.com:443/disney2/mono.m3u8?token=88a9e1827f96631daa01b7b12a34de1ea7ab8844-58-1797702307-1797684307|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Ddisney2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="269" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Birmingham City vs West Ham United 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Birmingham City vs West Ham United 1 (STRM85X)
@@ -5916,8 +5942,6 @@ https://93.domhsd.com:443/hyper1/mono.m3u8?token=4bf7b7c1d105d7a6ed95ddef1b654e7
 https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=b3040384e9273b4d7179301e04ac09a1330c1453-8-1797702311-1797684311|Referer=https://stream85x.sbs/global1.php%3Fchannel%3Dhyper1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="396" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga SmartBank] Almería vs Real Valladolid | LaLiga TV Hypermotion  (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga SmartBank] Almería vs Real Valladolid | LaLiga TV Hypermotion (TVF90)
 https://10.ftlly.com:443/hypermotion1/mono.m3u8?token=ef60af34dda822182d176980a47dd7716f80f936-49-1797702331-1797684331|Referer=https://tvf90.com/1.php%3Fstream%3Dhypermotion1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="214" tvg-id="Soccer.Dummy.us" tvg-name="[Azerbaijan Premier League] Araz vs Shamakhi (FAWA)" tvg-logo="https://gfr1.b-cdn.net/GFR%20League%20Logos/Azerbaijan%20Premier%20League.png" group-title="Events · Football" x-src="ip2.m3u8",[Azerbaijan Premier League] Araz vs Shamakhi (FAWA)
-http://193.47.62.41/hls/FIIIAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Barnsley_vs_Huddersfield" tvg-name="Barnsley vs Huddersfield" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Barnsley vs Huddersfield [8:30 AM ET]
 http://193.47.62.44/hls/KCCCAAAAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="317" tvg-id="Soccer.Dummy.us" tvg-name="[English League One] Barnsley vs Huddersfield (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png" group-title="Events · Football" x-src="ip2.m3u8",[English League One] Barnsley vs Huddersfield (FAWA)
@@ -6016,8 +6040,6 @@ http://193.47.62.59/hls/OGGGQQQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent
 http://193.47.62.59/hls/FMMMAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="691" tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Lig 1] Kayserispor vs Boluspor (FAWA)" tvg-logo="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1c51be53a092d0d199b9_1-lig-turkey-logo-footylogos.png" group-title="Events · Football" x-src="ip2.m3u8",[Turkey Lig 1] Kayserispor vs Boluspor (FAWA)
 http://193.47.62.59/hls/FMMMAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="375" tvg-id="Soccer.Dummy.us" tvg-name="[German Women Bundesliga] Koln W vs Stuttgart W (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e4/2._Frauen-Bundesliga_Logo.svg/960px-2._Frauen-Bundesliga_Logo.svg.png" group-title="Events · Football" x-src="ip2.m3u8",[German Women Bundesliga] Koln W vs Stuttgart W (FAWA)
-http://193.47.62.41/hls/FIIIAAQQA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Kuala_Lumpur_City_vs_Terengganu" tvg-name="Kuala Lumpur City vs Terengganu" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Kuala Lumpur City vs Terengganu [8:15 AM ET]
 http://193.47.62.41/hls/J555AAAQAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="471" tvg-id="Soccer.Dummy.us" tvg-name="[Malaysia Super League] Kuala Lumpur City vs Terengganu (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Malaysian_Super_League_%282023%29.svg/revision/latest/scale-to-width-down/150" group-title="Events · Football" x-src="ip2.m3u8",[Malaysia Super League] Kuala Lumpur City vs Terengganu (FAWA)
@@ -6034,8 +6056,6 @@ https://khala.futvivosk.com/global/winplus/index.m3u8?token=58ee5bd85765a6ff8cfa
 http://193.47.62.41/hls/POPOPOAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Livingston_vs_Dunfermline" tvg-name="Livingston vs Dunfermline" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Events · Football" x-src="ip3.m3u",Livingston vs Dunfermline [11:00 AM ET]
 http://193.47.62.59/hls/KZZZAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="212" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Melbourne City vs Melbourne Victory (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Events · Football" x-src="ip2.m3u8",[Australia A-League] Melbourne City vs Melbourne Victory (FAWA)
-http://193.47.62.55/hls/55GGG.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Morton_vs_Arbroath" tvg-name="Morton vs Arbroath" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Events · Football" x-src="ip3.m3u",Morton vs Arbroath [11:00 AM ET]
 http://193.47.62.59/hls/KZZZAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Newport_vs_Oldham" tvg-name="Newport vs Oldham" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Newport vs Oldham [11:00 AM ET]
@@ -6076,10 +6096,6 @@ http://193.47.62.59/hls/GPPPAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Age
 http://193.47.62.59/hls/GPPPAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Partick_Thistle_vs_Ayr" tvg-name="Partick Thistle vs Ayr" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Events · Football" x-src="ip3.m3u",Partick Thistle vs Ayr [11:00 AM ET]
 http://193.47.62.59/hls/KZZZAAAQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="213" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Perth W vs WS Wanderers W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Events · Football" x-src="ip2.m3u8",[Australia A-League] Perth W vs WS Wanderers W (FAWA)
-http://193.47.62.41/hls/FIIIAAQQQA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="692" tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Lig 1] Petrolspor vs Antalyaspor (FAWA)" tvg-logo="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1c51be53a092d0d199b9_1-lig-turkey-logo-footylogos.png" group-title="Events · Football" x-src="ip2.m3u8",[Turkey Lig 1] Petrolspor vs Antalyaspor (FAWA)
-http://193.47.62.41/hls/FIIIAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Petrolul_vs_FC_Voluntari" tvg-name="Petrolul vs FC Voluntari" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Petrolul vs FC Voluntari [10:00 AM ET]
 http://193.47.62.59/hls/GPPPA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="583" tvg-id="Soccer.Dummy.us" tvg-name="[Romania Superliga] Petrolul vs FC Voluntari (FAWA)" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/189.png" group-title="Events · Football" x-src="ip2.m3u8",[Romania Superliga] Petrolul vs FC Voluntari (FAWA)
@@ -6092,8 +6108,6 @@ http://193.47.62.41/hls/POPOPOA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=
 http://193.47.62.44/hls/KCCCAAAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="661" tvg-id="Soccer.Dummy.us" tvg-name="[Thailand Thai league 1] Prachuap vs Uthai Thani (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png" group-title="Events · Football" x-src="ip2.m3u8",[Thailand Thai league 1] Prachuap vs Uthai Thani (FAWA)
 http://193.47.62.44/hls/KCCCAAAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="662" tvg-id="Soccer.Dummy.us" tvg-name="[Thailand Thai league 1] Rayong FC vs Bangkok Utd (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png" group-title="Events · Football" x-src="ip2.m3u8",[Thailand Thai league 1] Rayong FC vs Bangkok Utd (FAWA)
-http://193.47.62.41/hls/FIIIAAQQQQA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Reading_vs_Leicester_City" tvg-name="Reading vs Leicester City" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Reading vs Leicester City [11:00 AM ET]
 http://193.47.62.50/hls/IVVVAaa.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="392" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga 2] Real Sociedad II vs Córdoba 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga 2] Real Sociedad II vs Córdoba 1 (STP)
@@ -7116,8 +7130,6 @@ https://yxdlc29tzq.fubo18.com/hypermotion1/mono.m3u8?token=49071190a93229df94299
 http://193.47.62.59/hls/FMMMAAAQQQQQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="635" tvg-id="Soccer.Dummy.us" tvg-name="[South Africa Betway Premiership] Sekhukhune vs Golden Arrows (FAWA)" tvg-logo="https://i.namu.wiki/i/mQeWpjDZ4jPnOdBn5shW18IbWNuYVa8FZsevJqU1EIeG-6dzRaDeCvLO1NPiDZjZg7aiWflJw_CFTDrSQEhobQ.webp" group-title="Events · Unclassified" x-src="ip2.m3u8",[South Africa Betway Premiership] Sekhukhune vs Golden Arrows (FAWA)
 http://193.47.62.59/hls/FMMMAAAQQQQQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="633" tvg-id="Live.Event.us" tvg-name="[Ski Classic] Ski Classic World Cup (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Ski Classic] Ski Classic World Cup (FAWA)
-http://193.47.62.41/hls/FIII.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="348" tvg-id="Live.Event.us" tvg-name="[FRA COUPE DE FRANCE] St-Ouen L'Aumone vs Les Ulis | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[FRA COUPE DE FRANCE] St-Ouen L'Aumone vs Les Ulis | English (STRMGATE)
 https://edge2.candyshop.st/live3/tv401937598/index.m3u8?st=Zuhv-WzYxj31L0keo9rfkw&e=1797696008|Referer=https://in-streams.click/livetv/hls.php%3Fstream%3Dtv401937598&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Sutton_vs_Kidderminster" tvg-name="Sutton vs Kidderminster" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="Events · Unclassified" x-src="ip3.m3u",Sutton vs Kidderminster [8:30 AM ET]
