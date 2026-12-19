@@ -1,10 +1,16 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 19, 2026 at 08:00 AM ET
+#PLAYLIST: The TV App - December 19, 2026 at 08:30 AM ET
 # Total categories: 4
 # Total events: 5
 # Working streams: 5
 
 
+
+# CATEGORY: Premier League (1 events)
+#EXTINF:-1 group-title="Premier League",[HD] Brentford vs Newcastle United — In Progress (Source 1)
+https://chatgpt.hereisman.net/playlist/62912/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Premier League",[HD] Brentford vs Newcastle United — In Progress (Source 2)
+https://pl.playlist6.space/playlist/62912/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 # CATEGORY: Serie A (1 events)
 #EXTINF:-1 group-title="Serie A",[HD] Sassuolo vs Parma — 9:00 AM ET Dec 19 (Source 1)
@@ -13,16 +19,10 @@ https://chatgpt.hereisman.net/playlist/62913/load-playlist|referer=https://gooz.
 https://pl.playlist6.space/playlist/62913/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 # CATEGORY: LaLiga (1 events)
-#EXTINF:-1 group-title="LaLiga",[HD] Sevilla vs Real Racing Club — 8:00 AM ET Dec 19 (Source 1)
+#EXTINF:-1 group-title="LaLiga",[HD] Sevilla vs Real Racing Club — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/62911/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="LaLiga",[HD] Sevilla vs Real Racing Club — 8:00 AM ET Dec 19 (Source 2)
+#EXTINF:-1 group-title="LaLiga",[HD] Sevilla vs Real Racing Club — In Progress (Source 2)
 https://pl.playlist6.space/playlist/62911/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-# CATEGORY: Premier League (1 events)
-#EXTINF:-1 group-title="Premier League",[HD] Brentford vs Newcastle United — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/62912/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Premier League",[HD] Brentford vs Newcastle United — In Progress (Source 2)
-https://pl.playlist6.space/playlist/62912/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 # CATEGORY: CFB (2 events)
 #EXTINF:-1 group-title="CFB",[HD] Cortland Red Dragons vs Baldwin Wallace Yellow Jackets — 12:00 PM ET Dec 19 (Source 1)
