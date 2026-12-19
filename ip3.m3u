@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 19, 2026 at 08:00 AM EST
-# Total categories: 32
-# Total events: 60
-# Working streams: 58
+#PLAYLIST: The TV App - December 19, 2026 at 08:30 AM EST
+# Total categories: 33
+# Total events: 61
+# Working streams: 59
 
 
 #EXTINF:-1 tvg-id="Alpine_Skiing_World_Cup" tvg-name="Alpine Skiing World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Alpine Skiing",Alpine Skiing World Cup [6:00 AM ET]
@@ -23,6 +23,9 @@ http://193.47.62.59/hls/MPMPMP.m3u8|referer=http://www.fawanews.sc/|user-agent=M
 #EXTINF:-1 tvg-id="South_East_Melbourne_vs_Sydney" tvg-name="South East Melbourne vs Sydney" tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Basketball NBL",South East Melbourne vs Sydney [5:00 AM ET]
 http://193.47.62.41/hls/OOOOAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Red_Arrows_vs_Singida_Black_Stars" tvg-name="Red Arrows vs Singida Black Stars" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="CAF Confederation Cup",Red Arrows vs Singida Black Stars [9:00 AM ET]
+http://193.47.62.59/hls/U222AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="South_Africa_vs_England" tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket",South Africa vs England [4:00 AM ET]
 http://193.47.62.44/hls/KKKKA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
@@ -41,17 +44,17 @@ http://193.47.62.41/hls/GTTTAA.m3u8|referer=http://www.fawanews.sc/|user-agent=M
 #EXTINF:-1 tvg-id="Watford_vs_Bolton" tvg-name="Watford vs Bolton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Watford vs Bolton [8:30 AM ET]
 http://193.47.62.59/hls/NNNNAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Millwall_vs_Charlton" tvg-name="Millwall vs Charlton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Millwall vs Charlton [8:30 AM ET]
-http://193.47.62.59/hls/NNNNAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Swansea_City_vs_Preston" tvg-name="Swansea City vs Preston" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Swansea City vs Preston [8:30 AM ET]
+http://193.47.62.59/hls/NNNNAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Bristol_City_vs_Cardiff_City" tvg-name="Bristol City vs Cardiff City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Bristol City vs Cardiff City [8:30 AM ET]
 http://193.47.62.59/hls/NNNNA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Millwall_vs_Charlton" tvg-name="Millwall vs Charlton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Millwall vs Charlton [8:30 AM ET]
+http://193.47.62.59/hls/NNNNAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Birmingham_vs_West_Ham" tvg-name="Birmingham vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Birmingham vs West Ham [8:30 AM ET]
 http://193.47.62.59/hls/NNNN.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Swansea_City_vs_Preston" tvg-name="Swansea City vs Preston" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Swansea City vs Preston [8:30 AM ET]
-http://193.47.62.59/hls/NNNNAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sheffield_Wedesday_vs_Luton" tvg-name="Sheffield Wedesday vs Luton" tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="English League One",Sheffield Wedesday vs Luton [8:30 AM ET]
 http://193.47.62.44/hls/KCCCAAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -74,11 +77,11 @@ http://193.47.62.44/hls/KCCCAA.m3u8|referer=http://www.fawanews.sc/|user-agent=M
 #EXTINF:-1 tvg-id="Boston_Utd_vs_Yeovil" tvg-name="Boston Utd vs Yeovil" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="English National League",Boston Utd vs Yeovil [8:30 AM ET]
 http://193.47.62.44/hls/KCCCA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Brentford_vs_Newcastle_United___CH_3" tvg-name="Brentford vs Newcastle United - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brentford vs Newcastle United - CH 3 [8:30 AM ET]
-https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Brentford_vs_Newcastle_United___CH_2" tvg-name="Brentford vs Newcastle United - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brentford vs Newcastle United - CH 2 [8:30 AM ET]
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558664_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Brentford_vs_Newcastle_United___CH_3" tvg-name="Brentford vs Newcastle United - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brentford vs Newcastle United - CH 3 [8:30 AM ET]
+https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Brighton_W_vs_Chelsea_W" tvg-name="Brighton W vs Chelsea W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="English Women Super League",Brighton W vs Chelsea W [8:45 AM ET]
 http://193.47.62.44/hls/GTTTA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
