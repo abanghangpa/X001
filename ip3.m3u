@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 20, 2026 at 01:00 PM EST
-# Total categories: 30
-# Total events: 63
-# Working streams: 52
+#PLAYLIST: The TV App - December 20, 2026 at 01:30 PM EST
+# Total categories: 31
+# Total events: 68
+# Working streams: 57
 
 
 #EXTINF:-1 tvg-id="Panathinaikos_vs_Doxa_Lefkadas" tvg-name="Panathinaikos vs Doxa Lefkadas" tvg-logo="https://pbs.twimg.com/profile_images/1766404207723032576/t5cxyxlX_400x400.jpg" group-title="Basketball Greece League",Panathinaikos vs Doxa Lefkadas [2:00 PM ET]
@@ -17,8 +17,14 @@ http://193.47.62.50/hls/L777AAAAQQQQA.m3u8|referer=http://www.fawanews.sc/|user-
 #EXTINF:-1 tvg-id="Royale_Union_SG_vs_Club_Brugge___CH_2" tvg-name="Royale Union SG vs Club Brugge - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Royale Union SG vs Club Brugge - CH 2 [1:30 PM ET]
 https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWFnSZZQwi62.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Westerlo_vs_Gent" tvg-name="Westerlo vs Gent" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Westerlo vs Gent [2:15 PM ET]
+#EXTINF:-1 tvg-id="Westerlo_vs_Gent___CH_1" tvg-name="Westerlo vs Gent - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Westerlo vs Gent - CH 1 [2:15 PM ET]
 http://193.47.62.50/hls/I666QQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Westerlo_vs_Gent___CH_2" tvg-name="Westerlo vs Gent - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Westerlo vs Gent - CH 2 [2:15 PM ET]
+https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWGKDHk8WYEa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Boxing___Miller_vs_Yoka" tvg-name="Boxing : Miller vs Yoka" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO.jpg" group-title="Boxing",Boxing : Miller vs Yoka [2:00 PM ET]
+http://193.47.62.50/hls/LOLOLOLOLO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Wiliete_vs_Nouadhibou" tvg-name="Wiliete vs Nouadhibou" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="CAF Champions League",Wiliete vs Nouadhibou [12:00 PM ET]
 http://193.47.62.50/hls/K444AAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -47,23 +53,32 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4552294_gqzm.m3u8|referer=http://www.faw
 #EXTINF:-1 tvg-id="Carlisle_vs_Aldershot" tvg-name="Carlisle vs Aldershot" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="English National League",Carlisle vs Aldershot [12:00 PM ET]
 http://193.47.62.50/hls/K444AAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Arsenal_vs_Manchester_United___CH_2" tvg-name="Arsenal vs Manchester United - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester United - CH 2 [12:30 PM ET]
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Arsenal_vs_Manchester_United___CH_4" tvg-name="Arsenal vs Manchester United - CH 4" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester United - CH 4 [12:30 PM ET]
 https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHJebZNoDixn.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Arsenal_vs_Manchester_United___CH_3" tvg-name="Arsenal vs Manchester United - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester United - CH 3 [12:30 PM ET]
 https://play.78n6ae.com/live/5705140.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Arsenal_vs_Manchester_United___CH_2" tvg-name="Arsenal vs Manchester United - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester United - CH 2 [12:30 PM ET]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Verl_vs_TSV_Havelse" tvg-name="Verl vs TSV Havelse" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="German 3 liga",Verl vs TSV Havelse [11:30 AM ET]
 http://193.47.62.50/hls/VYYYAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Fortuna_Dusseldorf_vs_RW_Essen" tvg-name="Fortuna Dusseldorf vs RW Essen" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="German 3 liga",Fortuna Dusseldorf vs RW Essen [2:30 PM ET]
+http://193.47.62.50/hls/I666QQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Union_Berlin_vs_Hoffenheim___CH_1" tvg-name="Union Berlin vs Hoffenheim - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Union Berlin vs Hoffenheim - CH 1 [12:30 PM ET]
 http://193.47.62.50/hls/K444AAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Union_Berlin_vs_Hoffenheim___CH_2" tvg-name="Union Berlin vs Hoffenheim - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Union Berlin vs Hoffenheim - CH 2 [12:30 PM ET]
 https://pullal-ibo.njyg56.com/live/sd-6MweaDgkUE2Hq6MeU6.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Schalke_vs_Monchengladbach___CH_1" tvg-name="Schalke vs Monchengladbach - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Schalke vs Monchengladbach - CH 1 [2:30 PM ET]
+http://193.47.62.50/hls/I666QQQQQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Schalke_vs_Monchengladbach___CH_2" tvg-name="Schalke vs Monchengladbach - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Schalke vs Monchengladbach - CH 2 [2:30 PM ET]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Mainz_W_vs_Bayer_Leverkusen_W" tvg-name="Mainz W vs Bayer Leverkusen W" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Women Bundesliga",Mainz W vs Bayer Leverkusen W [1:30 PM ET]
 http://193.47.62.50/hls/L777AAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
