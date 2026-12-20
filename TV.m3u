@@ -3977,6 +3977,17 @@ https://22243.live.streamtheworld.com/PERLIS_FMAAC.aac
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 OPR/140.0.0.0
 https://pmcrohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Prambors.id" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png" group-title="Music & Radio" x-src="ip9.m3u",Prambors Live (Sometimes Disactive)
+#EXTVLCOPT:http-origin=https://prambors.live
+#EXTVLCOPT:http-referrer=https://prambors.live/
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://stream.prambors.live/hls/live/master.m3u8
 #EXTINF:-1 group-title="Music & Radio" radio="true" tvg-logo="https://prambors.live/logo-prambors.png" x-src="ip9.m3u",Prambors Live Radio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 OPR/140.0.0.0
 #EXTVLCOPT:http-reconnect=true
@@ -6736,14 +6747,6 @@ https://99.envivos85x.beer:443/nba9/mono.m3u8?token=71e4a390a353641c27ab249eb704
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-88894cb5.mlb9.com/6b28a446.43b389fbi5c3b601d.1f0a9.d6355441/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="203" tvg-id="x001.event.0232aeb367d527dd" tvg-name="[Basketball] Washington Wizards vs. Brooklyn Nets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Washington Wizards vs. Brooklyn Nets
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e56024614394a0e892fc.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="204" tvg-id="x001.event.0232aeb367d527dd" tvg-name="[Basketball] Washington Wizards vs. Brooklyn Nets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Washington Wizards vs. Brooklyn Nets
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-b7a256d2022b43e266e2.m3u8?cdn=1
 #EXTINF:-1 tvg-id="x001.event.b5de418f3b4d95bc" tvg-name="Brooklyn Nets vs Washington Wizards" tvg-url="https://roxiestreams.info/nba-streams-1" group-title="Events · Basketball" x-src="ip4.m3u",Brooklyn Nets vs Washington Wizards
 https://admin2.formaturamaxi.com.br/nba.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="439" tvg-id="x001.event.b5de418f3b4d95bc" tvg-name="Brooklyn Nets vs Washington Wizards" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Brooklyn Nets vs Washington Wizards
