@@ -220,17 +220,6 @@ https://28163.live.streamtheworld.com/NASIONAL_FMAAC
 https://mifntechnology.github.io/siaranMy/radio/NasionalFm/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/PERLIS%20FM.png" group-title="Music & Radio" x-src="MYTV.m3u" tvg-id="38.RTMKlik",PERLIS FM
 https://28153.live.streamtheworld.com/PERLIS_FMAAC.aac
-#EXTINF:-1 tvg-id="Prambors.id" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png" group-title="Music & Radio" x-src="ip9.m3u",Prambors Live (Sometimes Disactive)
-#EXTVLCOPT:http-origin=https://prambors.live
-#EXTVLCOPT:http-referrer=https://prambors.live/
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://stream.prambors.live/hls/live/master.m3u8
 #EXTINF:-1 group-title="Music & Radio" tvg-id="Klasik FM" tvg-name="Radio Klasik" tvg-logo="https://mifntechnology.github.io/siaranMy/logo/RadioKlasik.png" x-src="ip11.m3u",Radio Klasik
 https://mifntechnology.github.io/siaranMy/radio/RadioKlasik/playlist.m3u8
 #EXTINF:-1 tvg-id="CHN" group-title="Music & Radio" tvg-logo="https://i.ibb.co/Gk429L1/logo-t.png" x-src="ip11.m3u",RAKITA
