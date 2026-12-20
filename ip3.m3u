@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 20, 2026 at 08:30 AM EST
-# Total categories: 32
-# Total events: 60
-# Working streams: 55
+#PLAYLIST: The TV App - December 20, 2026 at 09:00 AM EST
+# Total categories: 33
+# Total events: 64
+# Working streams: 58
 
 
 #EXTINF:-1 tvg-id="Ski_Classic_World_Cup" tvg-name="Ski Classic World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Alpine Skiing",Ski Classic World Cup [5:00 AM ET]
@@ -23,20 +23,20 @@ http://193.47.62.50/hls/EBBB.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 #EXTINF:-1 tvg-id="Velez_Mostar_vs_Borac_Banja_Luka" tvg-name="Velez Mostar vs Borac Banja Luka" tvg-logo="https://pbs.twimg.com/profile_images/474124902702657536/j0UJNMZa_400x400.jpeg" group-title="Bosnia and Herzegovina Premier League",Velez Mostar vs Borac Banja Luka [8:00 AM ET]
 http://193.47.62.41/hls/QYYYAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Valenciennes_vs_Lille" tvg-name="Valenciennes vs Lille" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Valenciennes vs Lille [9:45 AM ET]
-http://193.47.62.50/hls/YFFFAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="US_Castanet_vs_Marseille" tvg-name="US Castanet vs Marseille" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",US Castanet vs Marseille [9:45 AM ET]
 http://193.47.62.50/hls/YFFFAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Valenciennes_vs_Lille" tvg-name="Valenciennes vs Lille" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Valenciennes vs Lille [9:45 AM ET]
+http://193.47.62.50/hls/YFFFAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sable_vs_Rennes" tvg-name="Sable vs Rennes" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Sable vs Rennes [9:45 AM ET]
 http://193.47.62.50/hls/YFFFAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Paris_FC_vs_Sochaux" tvg-name="Paris FC vs Sochaux" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Paris FC vs Sochaux [9:45 AM ET]
-http://193.47.62.50/hls/YFFFA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Lyon_vs_Nancy" tvg-name="Lyon vs Nancy" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Lyon vs Nancy [9:45 AM ET]
 http://193.47.62.50/hls/YFFF.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Paris_FC_vs_Sochaux" tvg-name="Paris FC vs Sochaux" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Coupe de France",Paris FC vs Sochaux [9:45 AM ET]
+http://193.47.62.50/hls/YFFFA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="South_Africa_vs_England" tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket",South Africa vs England [4:00 AM ET]
 http://193.47.62.44/hls/KKKKA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -53,11 +53,11 @@ http://193.47.62.50/hls/EBBBA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Feyenoord_vs_FC_Twente___CH_1" tvg-name="Feyenoord vs FC Twente - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",Feyenoord vs FC Twente - CH 1 [9:30 AM ET]
 http://193.47.62.50/hls/ZIIIAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Feyenoord_vs_FC_Twente___CH_2" tvg-name="Feyenoord vs FC Twente - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",Feyenoord vs FC Twente - CH 2 [9:30 AM ET]
+https://pullal-ibo.njyg56.com/live/sd-6Mwdpr5MtfxHNDW7CA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="SC_Cambuur_vs_FC_Groningen" tvg-name="SC Cambuur vs FC Groningen" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",SC Cambuur vs FC Groningen [9:30 AM ET]
 http://193.47.62.50/hls/ZIIIAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Feyenoord_vs_FC_Twente___CH_2" tvg-name="Feyenoord vs FC Twente - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",Feyenoord vs FC Twente - CH 2 [9:30 AM ET]
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4552293_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Colchester_United_vs_Fleetwood" tvg-name="Colchester United vs Fleetwood" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Colchester United vs Fleetwood [9:00 AM ET]
 http://193.47.62.50/hls/EBBBAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -67,6 +67,15 @@ http://193.47.62.41/hls/QYYYAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 
 #EXTINF:-1 tvg-id="Wealdstone_vs_Barrow" tvg-name="Wealdstone vs Barrow" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="English National League",Wealdstone vs Barrow [10:00 AM ET]
 http://193.47.62.50/hls/YFFFAAAQQQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Sunderland_vs_Crystal_Palace___CH_2" tvg-name="Sunderland vs Crystal Palace - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Sunderland vs Crystal Palace - CH 2 [10:00 AM ET]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558685_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Nottingham_Forest_vs_Everton___CH_2" tvg-name="Nottingham Forest vs Everton - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Nottingham Forest vs Everton - CH 2 [10:00 AM ET]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558825_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Brighton_vs_Ipswich_Town___CH_2" tvg-name="Brighton vs Ipswich Town - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brighton vs Ipswich Town - CH 2 [10:00 AM ET]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558672_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Manchester_City_W_vs_Everton_W" tvg-name="Manchester City W vs Everton W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="English Women Super League",Manchester City W vs Everton W [8:00 AM ET]
 http://193.47.62.41/hls/QYYYAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -122,10 +131,10 @@ http://193.47.62.50/hls/QNNNAAQQQQQAAA.m3u8|referer=http://www.fawanews.sc/|user
 #EXTINF:-1 tvg-id="Fiorentina_vs_Bologna___CH_2" tvg-name="Fiorentina vs Bologna - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Fiorentina vs Bologna - CH 2 [7:30 AM ET]
 https://pullal-ibo.njyg56.com/live/sd-6Mwe5jaU3jEx5MasTt.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Venezia_vs_Monza" tvg-name="Venezia vs Monza" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Venezia vs Monza [10:00 AM ET]
+#EXTINF:-1 tvg-id="Venezia_vs_Monza___CH_1" tvg-name="Venezia vs Monza - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Venezia vs Monza - CH 1 [10:00 AM ET]
 http://193.47.62.50/hls/RPPPA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Torino_vs_Cagliari" tvg-name="Torino vs Cagliari" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Torino vs Cagliari [10:00 AM ET]
+#EXTINF:-1 tvg-id="Torino_vs_Cagliari___CH_1" tvg-name="Torino vs Cagliari - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Torino vs Cagliari - CH 1 [10:00 AM ET]
 http://193.47.62.50/hls/YFFFAAAQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Catanzaro_vs_Arezzo" tvg-name="Catanzaro vs Arezzo" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Italy Serie B",Catanzaro vs Arezzo [10:00 AM ET]
@@ -153,7 +162,7 @@ http://193.47.62.50/hls/ZIIIA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 http://193.47.62.50/hls/EBBBAAAAQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Rayo_Vallecano_vs_Malaga___CH_2" tvg-name="Rayo Vallecano vs Malaga - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Rayo Vallecano vs Malaga - CH 2 [9:00 AM ET]
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565680_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://pullal-ibo.njyg56.com/live/sd-6MweaGywLUGyPWMfD8.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Albacete_vs_Mallorca" tvg-name="Albacete vs Mallorca" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Spanish Segunda Liga",Albacete vs Mallorca [9:00 AM ET]
 http://193.47.62.50/hls/EBBBAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
