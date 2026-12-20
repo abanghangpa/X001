@@ -1516,6 +1516,14 @@ http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1775975.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="astro536" tvg-name="Astro SuperSport HD" ch-number="811" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Premier League
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TxVBP35HZ7UMSOGbf5ovzA", "kid":"90mrcfInmZv7CY9zNZqsEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg3OYxV6rdBgl3CQ0X3pQ4rA=S2Mq/dash-wv/jitp-dashisowm/601/default_ott.mpd
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1540,6 +1548,15 @@ http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-id="astro537" tvg-name="Astro SuperSport 2 HD" ch-number="812" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
+#KODIPROP:inputstream.adaptive.license_key=c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMneauiAqWt1Gc8l5JwBB8520=uP8l/dash-wv/jitp-dashisowm/2104/default_ott.mpd
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6250,12 +6267,14 @@ https://webcast-origin.b-cdn.net/bcdn_token=ON6gRXwWYwofXUt0AmH9wYwAeqNPyZZfqlLA
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://webcast-origin.b-cdn.net/bcdn_token=WT6H-fk6YMdRFViWKtd1iGyCCReKUypa4Soop0egxlI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe%2F&expires=1797737534/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe/105.m3u8
+#EXTINF:-1 tvg-id="x001.event.fb70d038774f7afd" tvg-name="Chicago Blackhawks vs Ottawa Senators" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Chicago Blackhawks vs Ottawa Senators
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/95ff94da-9a16-4058-a4b9-f95a4068731e/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.fb70d038774f7afd" tvg-name="Chicago Blackhawks vs Ottawa Senators" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Events · Ice Hockey" x-src="ip4.m3u",Chicago Blackhawks vs Ottawa Senators
+https://admin2.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.fb70d038774f7afd" tvg-name="Chicago Blackhawks vs Ottawa Senators",Chicago Blackhawks vs Ottawa Senators
 https://chatgpt.hereisman.net/playlist/63021/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.fb70d038774f7afd" tvg-name="Chicago Blackhawks vs Ottawa Senators",Chicago Blackhawks vs Ottawa Senators
 https://pl.playlist6.space/playlist/63021/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.fb70d038774f7afd" tvg-name="Chicago Blackhawks vs Ottawa Senators" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Events · Ice Hockey" x-src="ip4.m3u",Chicago Blackhawks vs Ottawa Senators
-https://admin2.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="425" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Columbus Blue Jackets vs Los Angeles Kings | Disney+ (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Columbus Blue Jackets vs Los Angeles Kings | Disney+ (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney35
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6646,12 +6665,16 @@ https://khala.futvivosk.com/global/espn3/index.m3u8?token=86b2f343fe3a452c68490b
 http://193.47.62.50/hls/LLLLA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="South_Africa_vs_England" tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",South Africa vs England [4:00 AM ET]
 http://193.47.62.44/hls/KKKKA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Events · Darts" x-src="ip3.m3u",Darts PDC World Championship [8:40 AM ET]
+http://193.47.62.50/hls/EBBBA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="rs-world-darts-day-10-f774cd" tvg-name="World Darts - Day 10" tvg-url="https://roxiestreams.info/darts" group-title="Events · Darts" x-src="ip4.m3u",World Darts - Day 10 - Dec 20 (7:30 AM EST) EST
 https://admin2.formaturamaxi.com.br/darts.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="Alpine_Skiing_World_Cup" tvg-name="Alpine Skiing World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Events · Skiing" x-src="ip3.m3u",Alpine Skiing World Cup [5:00 AM ET]
 http://193.47.62.50/hls/LLLLAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Ski_Classic_World_Cup" tvg-name="Ski Classic World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Events · Skiing" x-src="ip3.m3u",Ski Classic World Cup [5:00 AM ET]
 http://193.47.62.50/hls/LLLLAAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Snooker_Scottish_Open" tvg-name="Snooker Scottish Open" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Events · Other Sports" x-src="ip3.m3u",Snooker Scottish Open [9:00 AM ET]
+http://193.47.62.41/hls/D333AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="NEC_Nijmegen_vs_ADO_Den_Haag" tvg-name="NEC Nijmegen vs ADO Den Haag" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",NEC Nijmegen vs ADO Den Haag [7:15 AM ET]
 http://193.47.62.50/hls/QNNNAAQQQQQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.c5e54cf9a4cca034" tvg-name="Aberdeen vs Celtic" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Events · Football" x-src="ip3.m3u",Aberdeen vs Celtic
@@ -6662,18 +6685,28 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4557662_gqzm.m3u8|referer=http://www.faw
 https://admin2.formaturamaxi.com.br/foot.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="Manchester_City_W_vs_Everton_W" tvg-name="Manchester City W vs Everton W" tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="Events · Football" x-src="ip3.m3u",Manchester City W vs Everton W [8:00 AM ET]
 http://193.47.62.41/hls/QYYYAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Samsunspor_vs_Gaziantep" tvg-name="Samsunspor vs Gaziantep" tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Samsunspor vs Gaziantep [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="202" tvg-id="Soccer.Dummy.us" tvg-name="[2. Bundesliga] Hannover 96 vs Kaiserslautern | FOX Sports AR (STRMXHD)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Events · Football" x-src="ip2.m3u8",[2. Bundesliga] Hannover 96 vs Kaiserslautern | FOX Sports AR (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox1ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=bdf0b97f7dcbecdd8f18a5436a3ac41e5ed6bc17-92-1797769822-1797715822
+#EXTINF:-1 tvg-id="Hannover_vs_FC_Kaiserslautern" tvg-name="Hannover vs FC Kaiserslautern" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Hannover vs FC Kaiserslautern [8:30 AM ET]
+http://193.47.62.50/hls/QYYYAAAQQQQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Stuttgart_II_vs_Saarbrucken" tvg-name="Stuttgart II vs Saarbrucken" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Stuttgart II vs Saarbrucken [8:30 AM ET]
+http://193.47.62.50/hls/QYYYAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Genclerbirligi_vs_Corum" tvg-name="Genclerbirligi vs Corum" tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Genclerbirligi vs Corum [6:30 AM ET]
 http://193.47.62.50/hls/QNNNA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.c5e54cf9a4cca034" tvg-name="Aberdeen vs Celtic",Aberdeen vs Celtic
 https://chatgpt.hereisman.net/playlist/63019/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="AEK_Larnaca_vs_Nea_Salamis" tvg-name="AEK Larnaca vs Nea Salamis" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",AEK Larnaca vs Nea Salamis [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="266" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie Femenina] Ajax vs FC Utrecht | DSports + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Events · Football" x-src="ip2.m3u8",[Eredivisie Femenina] Ajax vs FC Utrecht | DSports + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=7358ff100356299a4ff14b6ffc1ebf182ae8d517-e9-1797769885-1797715885
+#EXTINF:-1 tvg-id="Albacete_vs_Mallorca" tvg-name="Albacete vs Mallorca" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Albacete vs Mallorca [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="280" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga Hypermotion] Albacete vs Mallorca | LaLiga Hypermotion (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga Hypermotion] Albacete vs Mallorca | LaLiga Hypermotion (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=laligahypermotion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6694,6 +6727,10 @@ https://khala.futvivosk.com/global/espn7/index.m3u8?token=16760b3e6733e6c10a5983
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox1ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=644506e98bfd17650b8aeb968a6c8e39558c50fa-e0-1797769866-1797715866
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.20043fe4210b62e2" tvg-name="Brighton & Hove Albion vs Ipswich Town",Brighton & Hove Albion vs Ipswich Town
+https://chatgpt.hereisman.net/playlist/63023/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.20043fe4210b62e2" tvg-name="Brighton & Hove Albion vs Ipswich Town",Brighton & Hove Albion vs Ipswich Town
+https://pl.playlist6.space/playlist/63023/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="276" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga 2] Burgos vs Girona 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga 2] Burgos vs Girona 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=hyper1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6724,6 +6761,8 @@ http://193.47.62.50/hls/QNNNAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agen
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/disney3/index.m3u8?token=f3859a7487cec39c0a82ac7c9aaf90e6c2d4bb92-f9-1797769823-1797715823
+#EXTINF:-1 tvg-id="Darmstadt_vs_Greuther_Furth" tvg-name="Darmstadt vs Greuther Furth" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Darmstadt vs Greuther Furth [8:30 AM ET]
+http://193.47.62.50/hls/QYYYAAAQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="282" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga Hypermotion] FC Andorra vs Cádiz | LaLiga Hypermotion 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga Hypermotion] FC Andorra vs Cádiz | LaLiga Hypermotion 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=laligahypermotion2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6736,12 +6775,18 @@ https://khala.futvivosk.com/global/disney5/index.m3u8?token=95e111dee8c0c00380bf
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/espn4/index.m3u8?token=8f6596d91214ddab23dba86357832dd05cf39099-c3-1797769881-1797715881
+#EXTINF:-1 tvg-id="Fleetwood_vs_Fleetwood" tvg-name="Fleetwood vs Fleetwood" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Fleetwood vs Fleetwood [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Heidenheim_vs_Braunschweig" tvg-name="Heidenheim vs Braunschweig" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Heidenheim vs Braunschweig [8:30 AM ET]
+http://193.47.62.50/hls/QYYYAAAQQQQAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="203" tvg-id="Soccer.Dummy.us" tvg-name="[2. Bundesliga] Heidenheim vs Eintracht Braunschweig | Disney + (STRMXHD)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Events · Football" x-src="ip2.m3u8",[2. Bundesliga] Heidenheim vs Eintracht Braunschweig | Disney + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/disney2/index.m3u8?token=e7480ec42823d8063b407fb027d64b2478b1c2a2-7a-1797769822-1797715822
 #EXTINF:-1 tvg-id="Honved_vs_Gyor" tvg-name="Honved vs Gyor" tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Honved vs Gyor [8:00 AM ET]
 http://193.47.62.41/hls/QYYYAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Igdir_FK_vs_Vanspor_FK" tvg-name="Igdir FK vs Vanspor FK" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Igdir FK vs Vanspor FK [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Istanbulspor_AS_vs_Sivasspor" tvg-name="Istanbulspor AS vs Sivasspor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Istanbulspor AS vs Sivasspor [6:30 AM ET]
 http://193.47.62.50/hls/QNNN.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Kuching_City_FC_vs_Selangor" tvg-name="Kuching City FC vs Selangor" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Kuching City FC vs Selangor [4:45 AM ET]
@@ -6796,6 +6841,8 @@ http://193.47.62.55/hls/QYYY.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 https://chatgpt.hereisman.net/playlist/63022/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.0eb82e0bfd5083e9" tvg-name="Rayo Vallecano vs Málaga CF",Rayo Vallecano vs Málaga CF
 https://pl.playlist6.space/playlist/63022/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="RB_Leipzig_W_vs_Hoffenheim_W" tvg-name="RB Leipzig W vs Hoffenheim W" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",RB Leipzig W vs Hoffenheim W [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="259" tvg-id="Live.Event.us" tvg-name="[Copa de Francia] RC Lens vs Reipertswiller | Win Sports + (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Copa de Francia] RC Lens vs Reipertswiller | Win Sports + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=winplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6902,6 +6949,10 @@ http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8|referer=http://www.fawanews.sc/|use
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=laligahypermotion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=448c6fd655d418168d44d8fe6bc177d9fa499844-5b-1797769878-1797715878
+#EXTINF:-1 tvg-id="x001.event.bd89394f2630b720" tvg-name="Standard Liege vs RSC Anderlecht" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Events · Football" x-src="ip3.m3u",Standard Liege vs RSC Anderlecht
+http://193.47.62.50/hls/EBBB.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.bd89394f2630b720" tvg-name="Standard Liege vs RSC Anderlecht" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Events · Football" x-src="ip3.m3u",Standard Liege vs RSC Anderlecht
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4558966_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="284" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga Hypermotion] Tenerife vs Real Oviedo | LaLiga Hypermotion (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga Hypermotion] Tenerife vs Real Oviedo | LaLiga Hypermotion (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=laligahypermotion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6910,6 +6961,8 @@ https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=10b84da21a
 http://193.47.62.50/hls/QNNNAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Twente_W_vs_AZ_Alkmaar_W" tvg-name="Twente W vs AZ Alkmaar W" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Twente W vs AZ Alkmaar W [7:15 AM ET]
 http://193.47.62.50/hls/QNNNAAQQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Vaduz_vs_Lugano" tvg-name="Vaduz vs Lugano" tvg-logo="https://pbs.twimg.com/profile_images/1939931354528980992/MjIErFvg_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Vaduz vs Lugano [9:00 AM ET]
+http://193.47.62.50/hls/EBBBAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Velez_Mostar_vs_Borac_Banja_Luka" tvg-name="Velez Mostar vs Borac Banja Luka" tvg-logo="https://pbs.twimg.com/profile_images/474124902702657536/j0UJNMZa_400x400.jpeg" group-title="Events · Football" x-src="ip3.m3u",Velez Mostar vs Borac Banja Luka [8:00 AM ET]
 http://193.47.62.41/hls/QYYYAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Vizela_vs_Penafiel" tvg-name="Vizela vs Penafiel" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Vizela vs Penafiel [7:00 AM ET]
@@ -7012,10 +7065,139 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933163&exte
 #EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933172&extension=ts&play_token=xJMacEEZFH
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559147&extension=ts&play_token=6r1bPU73Ln
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559144&extension=ts&play_token=7EfpXy4oKZ
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241091&extension=ts&play_token=KJD7UWEnMg
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241086&extension=ts&play_token=3llYWPFGA1
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3e08880e73a216cd.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1084670&extension=ts&play_token=a8aW6CXGUO
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-name="Torino vs Cagliari" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="Events · Football - Serie A" x-src="ip4.m3u",Torino vs Cagliari
+https://admin2.formaturamaxi.com.br/beinhk.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="501" tvg-id="x001.event.9ad5b00010ed11d0" tvg-name="Torino vs Cagliari" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football - Serie A" x-src="ip2.m3u8",Torino vs Cagliari
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney9/index.m3u8?token=2fb8cb502ae6f2eb094e5c92a27a4bb1d958a08c-b3-1797769814-1797715814
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=558962&extension=ts&play_token=jHy83b6CSn
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f1666448b043291.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=548062&extension=ts&play_token=7MXnsOcRV4
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bd4aa8ecf90a567a.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1444110&extension=ts&play_token=0A1HFzTHs1
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bd4aa8ecf90a567a.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1444111&extension=ts&play_token=szDz9RYQgb
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559017&extension=ts&play_token=Ke7FUl9G2b
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a2a93a091d402955.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=2450305&extension=ts&play_token=fvjC6JPyJG
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a2a93a091d402955.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=2450304&extension=ts&play_token=GnnPC90VKr
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7e3665e76f3f41c.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933163&extension=ts&play_token=5W2IJAVYZj
+#EXTINF:-1 tvg-id="x001.event.9ad5b00010ed11d0" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7e3665e76f3f41c.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933172&extension=ts&play_token=xJMacEEZFH
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559150&extension=ts&play_token=9xv7nEvTNl
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241093&extension=ts&play_token=qa5UcOkINS
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241089&extension=ts&play_token=1KHY8KxNDM
+#EXTINF:-1 tvg-chno="502" tvg-id="x001.event.6adefc50b1d10fb8" tvg-name="Venezia vs Monza" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football - Serie A" x-src="ip2.m3u8",Venezia vs Monza
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney10/index.m3u8?token=12613f4b031a53656628419a747ea0cc8188a1b6-55-1797769814-1797715814
+#EXTINF:-1 tvg-chno="503" tvg-id="x001.event.6adefc50b1d10fb8" tvg-name="Venezia vs Monza" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Events · Football - Serie A" x-src="ip2.m3u8",Venezia vs Monza
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn3/index.m3u8?token=baaf2c57f736d32fac36019f092ecee6c048c91c-11-1797769815-1797715815
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1111&extension=ts&play_token=9cebPJwtX7
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559020&extension=ts&play_token=icftRFfjow
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7e3665e76f3f41c.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933163&extension=ts&play_token=5W2IJAVYZj
+#EXTINF:-1 tvg-id="x001.event.6adefc50b1d10fb8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7e3665e76f3f41c.png" group-title="Events · Football - Serie A" x-src="ip7.m3u" tvg-name="Venezia vs Monza",Venezia vs Monza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933172&extension=ts&play_token=xJMacEEZFH
 #EXTINF:-1 group-title="Events · Football - Serie A" x-src="ip6.m3u" tvg-id="x001.event.73b7dac3c6d5c2fe" tvg-name="Fiorentina vs Bologna",Fiorentina vs Bologna
 https://chatgpt.hereisman.net/playlist/63020/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Football - Serie A" x-src="ip6.m3u" tvg-id="x001.event.73b7dac3c6d5c2fe" tvg-name="Fiorentina vs Bologna",Fiorentina vs Bologna
 https://pl.playlist6.space/playlist/63020/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Serie A" x-src="ip6.m3u" tvg-id="x001.event.9ad5b00010ed11d0" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+https://chatgpt.hereisman.net/playlist/63025/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Serie A" x-src="ip6.m3u" tvg-id="x001.event.9ad5b00010ed11d0" tvg-name="Torino vs Cagliari",Torino vs Cagliari
+https://pl.playlist6.space/playlist/63025/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Serie A" x-src="ip6.m3u" tvg-id="x001.event.6adefc50b1d10fb8" tvg-name="Venezia vs Monza",Venezia vs Monza
+https://chatgpt.hereisman.net/playlist/63024/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Serie A" x-src="ip6.m3u" tvg-id="x001.event.6adefc50b1d10fb8" tvg-name="Venezia vs Monza",Venezia vs Monza
+https://pl.playlist6.space/playlist/63024/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.9332f5790b652ef1" tvg-name="Rayo Vallecano vs MÃ¡laga" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Events · Football - LaLiga" x-src="ip3.m3u",Rayo Vallecano vs MÃ¡laga
+http://193.47.62.50/hls/EBBBAAAAQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.9332f5790b652ef1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c9f021744550edca.png" group-title="Events · Football - LaLiga" x-src="ip7.m3u" tvg-name="Rayo Vallecano vs MÃ¡laga",Rayo Vallecano vs MÃ¡laga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
@@ -7145,6 +7327,382 @@ http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/17271
 https://admin2.formaturamaxi.com.br/dep.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="x001.event.9090e743669c00e8" tvg-name="Laliga" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football - LaLiga" x-src="ip4.m3u",Laliga
 https://admin2.formaturamaxi.com.br/prem.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_819bebd5c48336a0.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=958695&extension=ts&play_token=EFGfmkngDW
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_225018255a944eef.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=958694&extension=ts&play_token=u2aA78vxL0
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4ff9520a0ee2aafd.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=958693&extension=ts&play_token=kJc71F49lF
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559146&extension=ts&play_token=ANWChIjpfc
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559147&extension=ts&play_token=6r1bPU73Ln
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559143&extension=ts&play_token=H9kIE3GsPx
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559144&extension=ts&play_token=7EfpXy4oKZ
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241091&extension=ts&play_token=KJD7UWEnMg
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241086&extension=ts&play_token=3llYWPFGA1
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5edc05de00d1fa33.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=228627&extension=ts&play_token=9FQgdUlDqC
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5edc05de00d1fa33.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=228722&extension=ts&play_token=Vr43gdneJz
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6004f72ee621f3a0.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=244122&extension=ts&play_token=AAi0FwqzOW
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1879&extension=ts&play_token=PSee4v7Txq
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=663683&extension=ts&play_token=C2JHakGu8s
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ba25bb7efdbfd465.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=177703&extension=ts&play_token=GgSKmKO5hl
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ba25bb7efdbfd465.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=177704&extension=ts&play_token=qQYCdbOeXK
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_4ee612bdfb0c59.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=2455079&extension=ts&play_token=ar49D21lYq
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c025c8fa9413b205.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1729150&extension=ts&play_token=BZY13F8Pvn
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559016&extension=ts&play_token=duSyPu8XM7
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1893657&extension=ts&play_token=90NFIeiWsK
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1893648&extension=ts&play_token=xbEY9FoZQG
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://go4.pw/UK/premiersports.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/266684
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_02837d8526ec61dc.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311999&extension=ts&play_token=pdPhlN8tE2
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394553&extension=ts&play_token=i0yFgVxR3p
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43891e734e438c18.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858640&extension=ts&play_token=t2k9H2sSGG
+#EXTINF:-1 tvg-id="x001.event.62a8aa2a85f0cc2c" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43891e734e438c18.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Brighton H.A. vs Ipswich Town",Brighton H.A. vs Ipswich Town
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858639&extension=ts&play_token=Or95h9OtQx
+#EXTINF:-1 tvg-id="x001.event.c6d695cdab3cf15e" tvg-name="Brighton vs Ipswich Town" tvg-url="https://roxiestreams.info/soccer-streams-5" group-title="Events · Football - Premier League" x-src="ip4.m3u",Brighton vs Ipswich Town
+https://admin2.formaturamaxi.com.br/main.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.c6d695cdab3cf15e" tvg-name="Brighton vs Ipswich Town" tvg-url="https://roxiestreams.info/soccer-streams-5" group-title="Events · Football - Premier League" x-src="ip4.m3u",Brighton vs Ipswich Town
+https://admin2.formaturamaxi.com.br/usa.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="451" tvg-id="x001.event.c6d695cdab3cf15e" tvg-name="Brighton vs Ipswich Town" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Brighton vs Ipswich Town
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney7/index.m3u8?token=b3c422f6dc1061290db10fc38e6b2236ec457b18-e1-1797769828-1797715828
+#EXTINF:-1 tvg-chno="452" tvg-id="x001.event.c6d695cdab3cf15e" tvg-name="Brighton vs Ipswich Town" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Brighton vs Ipswich Town
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn/index.m3u8?token=b09649bf1a8159f873e3d39a225dedb395db0f95-8b-1797769829-1797715829
+#EXTINF:-1 tvg-chno="453" tvg-id="x001.event.c6d695cdab3cf15e" tvg-name="Brighton vs Ipswich Town" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Brighton vs Ipswich Town
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espnar/index.m3u8?token=772fe2fe169f03284153c66c1d73a2469f181907-a0-1797769829-1797715829
+#EXTINF:-1 tvg-chno="454" tvg-id="x001.event.c6d695cdab3cf15e" tvg-name="Brighton vs Ipswich Town" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Brighton vs Ipswich Town
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/universo/index.m3u8?token=b01ce42f642576713e382adebe9046013c82c710-dd-1797769830-1797715830
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_07adb55c09bd1c3f.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=958692&extension=ts&play_token=OS3hEMXMXY
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a6e6d5748e40613.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=36062&extension=ts&play_token=Mk49LXZKyN
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a6e6d5748e40613.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=36063&extension=ts&play_token=dyNaPBLsvM
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559147&extension=ts&play_token=6r1bPU73Ln
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559149&extension=ts&play_token=q4ShREp8x7
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559151&extension=ts&play_token=BvfNdbTWe4
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559144&extension=ts&play_token=7EfpXy4oKZ
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241093&extension=ts&play_token=qa5UcOkINS
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6632f63ce3c1142.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1241089&extension=ts&play_token=1KHY8KxNDM
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-name="Nottingham Forest vs Everton" tvg-url="https://roxiestreams.info/soccer-streams-6" group-title="Events · Football - Premier League" x-src="ip4.m3u",Nottingham Forest vs Everton
+https://admin2.formaturamaxi.com.br/now.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-name="Nottingham Forest vs Everton" tvg-url="https://roxiestreams.info/soccer-streams-6" group-title="Events · Football - Premier League" x-src="ip4.m3u",Nottingham Forest vs Everton
+https://admin2.formaturamaxi.com.br/everton.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="474" tvg-id="x001.event.fdffecbd2e20448a" tvg-name="Nottingham Forest vs Everton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Nottingham Forest vs Everton
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney8/index.m3u8?token=512baa08caa05e8556fab740078e94c0178b6e9d-ad-1797769831-1797715831
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1112&extension=ts&play_token=8KFtUmqOf5
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1110&extension=ts&play_token=vE1ivlFQWF
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9c7d11f53b04244b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=177696&extension=ts&play_token=9GCdPfpLwi
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9c7d11f53b04244b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=177686&extension=ts&play_token=X1empiDG1f
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_92f64afdab05a5.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=2455081&extension=ts&play_token=K1zn18SQFQ
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0ed1f2177764faeb.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1729152&extension=ts&play_token=D6e3NXgdbn
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559017&extension=ts&play_token=Ke7FUl9G2b
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1893657&extension=ts&play_token=90NFIeiWsK
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1893648&extension=ts&play_token=xbEY9FoZQG
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://go4.pw/UK/premiersports.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/17271
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394557&extension=ts&play_token=SqJoLim3x2
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312177&extension=ts&play_token=GqFza39Kma
+#EXTINF:-1 tvg-id="x001.event.fdffecbd2e20448a" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Nottingham Forest vs Everton",Nottingham Forest vs Everton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858577&extension=ts&play_token=arTl2g7GsO
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_225018255a944eef.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=958694&extension=ts&play_token=u2aA78vxL0
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559149&extension=ts&play_token=q4ShREp8x7
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5edc05de00d1fa33.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=228628&extension=ts&play_token=td3URTuGXq
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5edc05de00d1fa33.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=228723&extension=ts&play_token=A59SH4JMmA
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3e08880e73a216cd.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1084670&extension=ts&play_token=a8aW6CXGUO
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-name="Sunderland vs Crystal Palace" tvg-url="https://roxiestreams.info/soccer-streams-7" group-title="Events · Football - Premier League" x-src="ip4.m3u",Sunderland vs Crystal Palace
+https://admin2.formaturamaxi.com.br/nfl4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-name="Sunderland vs Crystal Palace" tvg-url="https://roxiestreams.info/soccer-streams-7" group-title="Events · Football - Premier League" x-src="ip4.m3u",Sunderland vs Crystal Palace
+https://admin2.formaturamaxi.com.br/sky8.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-chno="475" tvg-id="x001.event.599a2f475b7d5b46" tvg-name="Sunderland vs Crystal Palace" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney6/index.m3u8?token=7c8f79cda3d625dcc5747de03adfd26a44b90663-57-1797769827-1797715827
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=941407&extension=ts&play_token=VEy4apcXBT
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=941405&extension=ts&play_token=FgczoctGhE
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1906952&extension=ts&play_token=kwZslPCaIB
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1907285&extension=ts&play_token=ZK1iv1hhuZ
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7ffd98865189e85.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1112&extension=ts&play_token=8KFtUmqOf5
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ba25bb7efdbfd465.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1167345&extension=ts&play_token=CNWFcB8YzT
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_no_08a7dfe59275cd.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=2455080&extension=ts&play_token=4esSoWIE2I
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559019&extension=ts&play_token=JjT6xPs4Un
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc848a54a2c255f1.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=559020&extension=ts&play_token=icftRFfjow
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1893657&extension=ts&play_token=90NFIeiWsK
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_043e507cda1377f9.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1893648&extension=ts&play_token=xbEY9FoZQG
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://go4.pw/UK/skyspns.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/974989
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://go4.pw/UK/skyspns.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/973137
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://go4.pw/UK/skyspns.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/973139
+#EXTINF:-1 tvg-id="x001.event.599a2f475b7d5b46" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Sunderland vs Crystal Palace",Sunderland vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 181D93B5D7780CD78F08E4E413B34783
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858577&extension=ts&play_token=arTl2g7GsO
 #EXTINF:-1 tvg-chno="506" tvg-id="Live.Event.us" tvg-name="[Supercopa Arabia Saudita] Al Nassr vs Al Kholood | FOX Deportes USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Supercopa Arabia Saudita] Al Nassr vs Al Kholood | FOX Deportes USA (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox_deportes_usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
