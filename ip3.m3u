@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 21, 2026 at 08:30 AM EST
+#PLAYLIST: The TV App - December 21, 2026 at 09:00 AM EST
 # Total categories: 10
 # Total events: 15
 # Working streams: 13
@@ -32,11 +32,11 @@ http://193.47.62.41/hls/IIIIAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="Al_Riyadh_vs_Al_Hilal" tvg-name="Al Riyadh vs Al Hilal" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Premier League",Al Riyadh vs Al Hilal [10:45 AM ET]
 http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Snooker_Championship_League___Table_2" tvg-name="Snooker Championship League - Table 2" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker Championship League - Table 2 [7:00 AM ET]
-http://193.47.62.41/hls/EEEE.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Snooker_Championship_League___Table_1" tvg-name="Snooker Championship League - Table 1" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker Championship League - Table 1 [7:00 AM ET]
 http://193.47.62.41/hls/EEEEA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Snooker_Championship_League___Table_2" tvg-name="Snooker Championship League - Table 2" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker Championship League - Table 2 [7:00 AM ET]
+http://193.47.62.41/hls/EEEE.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Mardin_1969_vs_Pendikspor" tvg-name="Mardin 1969 vs Pendikspor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Lig 1",Mardin 1969 vs Pendikspor [10:00 AM ET]
 http://193.47.62.41/hls/EEEEAAAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
