@@ -15,6 +15,8 @@ https://tvsen5.aynaott.com/tsn2/index.m3u8
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 tvg-chno="137" tvg-id="SkySp.F1.uk" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-f1-icon-uk.png" group-title="Sports · Motorsport" x-src="ip2.m3u8",Sky Sports F1
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+#EXTINF:-1 tvg-chno="149" tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s60316_dark_360w_270h.png" group-title="Sports · Tennis" x-src="ip2.m3u8",Tennis Channel
+http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 #EXTINF:-1 tvg-chno="9" tvg-id="American.Heroes.Channel.HD.us2" tvg-name="American Heroes Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18284_white_360w_270h.png" group-title="Documentary & Science" x-src="ip2.m3u8",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="AnimalPlanet" tvg-name="Animal Planet" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16331_dark_360w_270h.png" group-title="Documentary & Science" x-src="ip2.m3u8",Animal Planet
@@ -27,12 +29,24 @@ http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-chno="169" tvg-id="Vice.HD.us2" tvg-name="VICE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18822_dark_360w_270h.png" group-title="Documentary & Science" x-src="ip2.m3u8",VICE TV
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
+#EXTINF:-1 tvg-id="astro193" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" x-src="TV.m3u",Astro Ria
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimT7WFLipmbwAhd9v4OREN_s=Z6qG/dash-wv/jitp-linearwm/1004/default_primary.mpd
 #EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVaFkFcWxOWsJEUw1Q_9uqSs=Jlaa/dash-wv/jitp-dashisowm/1000/default_prinary.mpd
+#EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPqFaDahg1Qd8ITxEWzLTddo=sEq1/dash-wv/jitp-linearwm/2700/default_primary.mpd
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -162,6 +176,8 @@ https://ucdn.starhubgo.com/HubSensasiHD/output/manifest.mpd|X-Forwarded-For=119.
 https://ucdn.starhubgo.com/bpk-tv/Astro_warna_new/output/manifest.mpd|X-Forwarded-For=119.56.77.101
 #EXTINF:-1 tvg-chno="12" tvg-id="BBC.America.HD.us2" tvg-name="BBC America" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s64492_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",BBC America
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+#EXTINF:-1 tvg-chno="40" tvg-id="Comedy.Central.HD.us2" tvg-name="Comedy Central" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s66615_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",Comedy Central
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEj4DFNPBW7H04tKCN_nrCX-koPrNuevI58yNEoU-pOJ82ph_hZ5LhgIA4Mr2rBSEpbLZSfQA-dkrdJP1qGV_JqwFc4Jq-asNTAwJ6TD-mgo7aeHN7UI3qp3ckBFCcEd8-jIigbiqrfvXJ8CmoHZuPUhyRXs_FuQyA-c95R8NFZFLuxmUa6gTxndYyAJfZO1" group-logo="https://da.gd/ffliqsg" group-title="Entertainment" x-src="ip11.m3u",Mediacorp Entertainment CN
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-chinese/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEj4DFNPBW7H04tKCN_nrCX-koPrNuevI58yNEoU-pOJ82ph_hZ5LhgIA4Mr2rBSEpbLZSfQA-dkrdJP1qGV_JqwFc4Jq-asNTAwJ6TD-mgo7aeHN7UI3qp3ckBFCcEd8-jIigbiqrfvXJ8CmoHZuPUhyRXs_FuQyA-c95R8NFZFLuxmUa6gTxndYyAJfZO1" group-logo="https://iili.io/CN3tDy7.png" group-title="Entertainment" x-src="ip11.m3u",Mediacorp Entertainment EN
@@ -391,6 +407,8 @@ https://rplus.inisemar.my.id/inews.m3u8p
 https://content.uplynk.com/channel/98828f7707b84dc496472d5789143df2.m3u8
 #EXTINF:-1 tvg-chno="42" tvg-id="Cooking.Channel.HD.us2" tvg-name="Cooking Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30156_dark_360w_270h.png" group-title="Lifestyle & Religion" x-src="ip2.m3u8",Cooking Channel
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
+#EXTINF:-1 tvg-chno="64" tvg-id="FoodNetworkHD.sg" tvg-name="Food Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s44718_dark_360w_270h.png" group-title="Lifestyle & Religion" x-src="ip2.m3u8",Food Network
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/69699ae5d301d54fb3dc1499/colorLogoPNG.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",GrowthDay Network
 https://jmp2.uk/plu-69699ae5d301d54fb3dc1499.m3u8
 #EXTINF:-1 tvg-chno="120" tvg-id="Oprah.Winfrey.Network.HD.us2" tvg-name="Oprah Winfrey Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70387_dark_360w_270h.png" group-title="Lifestyle & Religion" x-src="ip2.m3u8",Oprah Winfrey Network
@@ -507,6 +525,14 @@ https://github.com/karlfazreen/playlist/disneychannel.m3u8
 https://chatgpt.hereisman.net/playlist/63068/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u",[HD] Jake Paul vs Cedric Doumbe — 1:00 PM ET Dec 24 (Source 2)
 https://pl.playlist6.space/playlist/63068/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="248" tvg-id="Soccer.Dummy.us" tvg-name="[Vietnam V League] Da Nang vs Cong An Ha Noi (FAWA)" tvg-logo="https://files.catbox.moe/gvdiyr.png" group-title="Events · Football" x-src="ip2.m3u8",[Vietnam V League] Da Nang vs Cong An Ha Noi (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/EEEEAAA.m3u8
+#EXTINF:-1 tvg-chno="249" tvg-id="Soccer.Dummy.us" tvg-name="[Vietnam V League] Hai Phong vs Ho Chi Minh (FAWA)" tvg-logo="https://files.catbox.moe/gvdiyr.png" group-title="Events · Football" x-src="ip2.m3u8",[Vietnam V League] Hai Phong vs Ho Chi Minh (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/EEEEAAAA.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/lfh2yyrc6s24alm59aenc/C.png?rlkey=185eyhqvwf7au3fl60e74bquc&st=kae6aorx&dl=1" x-src="ip9.m3u",Cartoons (USA)
 https://vodcdn.bamboo-cloud.com/livehls/68c525e1063044539b09c253/master.m3u8
 #EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong

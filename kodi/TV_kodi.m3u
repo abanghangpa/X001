@@ -529,8 +529,6 @@ https://jmp2.uk/plu-65493029ab052400089e9d2f.m3u8
 https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8
 #EXTINF:-1 tvg-chno="162" tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s75176_dark_360w_270h.png" group-title="Sports · Football" x-src="ip2.m3u8",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-#EXTINF:-1 tvg-chno="149" tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s60316_dark_360w_270h.png" group-title="Sports · Tennis" x-src="ip2.m3u8",Tennis Channel
-http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 #EXTINF:-1 tvg-chno="150" tvg-id="plex.tv.Tennis.Channel.2.plex" tvg-name="Tennis Channel 2" tvg-logo="https://image.xumo.com/v1/channels/channel/99951389/500x500.webp?type=color_onBlack" group-title="Sports · Tennis" x-src="ip2.m3u8",Tennis Channel 2
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c7dbf944-ca35-4a39-a52a-5ecfbcc83dda/4.m3u8
 #EXTINF:-1 tvg-id="MLB.us@SD" tvg-logo="https://i.imgur.com/ym3su2J.png" group-title="Sports · Baseball" x-src="ip8.m3u",MLB
@@ -870,13 +868,6 @@ http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:0
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
 https://mvts.live/zes-ria|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="astro193" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" x-src="TV.m3u",Astro Ria
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
-https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimT7WFLipmbwAhd9v4OREN_s=Z6qG/dash-wv/jitp-linearwm/1004/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -934,13 +925,6 @@ https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI
 https://mvts.live/zes-citra|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34538|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
-https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPqFaDahg1Qd8ITxEWzLTddo=sEq1/dash-wv/jitp-linearwm/2700/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
 #EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1877,8 +1861,6 @@ https://circle-klowdtv.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
 #EXTINF:-1 tvg-id="ClassicTVFamilies.us@US" tvg-logo="https://i.imgur.com/llAZ49f.png" group-title="Entertainment" x-src="ip8.m3u",Classic TV: Families
 https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
-#EXTINF:-1 tvg-chno="40" tvg-id="Comedy.Central.HD.us2" tvg-name="Comedy Central" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s66615_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",Comedy Central
-http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralenEspanol.us@SD" tvg-logo="https://i.imgur.com/6xTD3G8.png" group-title="Entertainment" x-src="ip8.m3u",Comedy Central en español
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us@US" tvg-logo="https://i.imgur.com/9y6TtjF.png" group-title="Entertainment" x-src="ip8.m3u",Comedy Central Pluto TV
@@ -4405,8 +4387,6 @@ https://amg01546-amg01546c1-astrosooka-singapore-10399.playouts.now.amagi.tv/ts-
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d4b9d55410d24905920e57664a047116:d821110f280f4545ae0227d5784af199
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/205/205.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-chno="64" tvg-id="FoodNetworkHD.sg" tvg-name="Food Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s44718_dark_360w_270h.png" group-title="Lifestyle & Religion" x-src="ip2.m3u8",Food Network
-http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="GordonRamsaysHellsKitchen.us@SD" tvg-logo="https://i.imgur.com/WgN4T18.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",Gordon Ramsay's Hell's Kitchen
 https://jmp2.uk/plu-5b4e99f4423e067bd6df6903.m3u8
 #EXTINF:-1 tvg-id="GustoTV" group-title="Lifestyle & Religion" tvg-logo="https://datastore.vr.ctrp.sooka.my/content/images/94f90eGustoTV.png" x-src="MYTV.m3u",Gusto TV
@@ -5495,12 +5475,8 @@ https://93.domhsd.com:443/laligahypermotion/mono.m3u8?token=f4a17fcd66c50c77698f
 https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=71964472f7ce13e047fca093ea306b4e184c18d7-26-1797875107-1797857107|Referer=https://stream85x.sbs/global1.php%3Fchannel%3Dhyper1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="187" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga Hypermotion] Celta Fortuna vs Eldense | LaLiga Hypermotion (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga Hypermotion] Celta Fortuna vs Eldense | LaLiga Hypermotion (STRMXHD)
 https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=1d782fe9ffbeaa86d9f6de6d2c4e5cad2fad2c18-9f-1797906615-1797852615|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dlaligahypermotion&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="248" tvg-id="Soccer.Dummy.us" tvg-name="[Vietnam V League] Da Nang vs Cong An Ha Noi (FAWA)" tvg-logo="https://files.catbox.moe/gvdiyr.png" group-title="Events · Football" x-src="ip2.m3u8",[Vietnam V League] Da Nang vs Cong An Ha Noi (FAWA)
-http://193.47.62.41/hls/EEEEAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="182" tvg-id="Live.Event.us" tvg-name="[Ethiopia Premier League] Ethiopia Nigd Bank vs Hadiya Hossana (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Ethiopia Premier League] Ethiopia Nigd Bank vs Hadiya Hossana (FAWA)
 http://193.47.62.41/hls/auuu.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="249" tvg-id="Soccer.Dummy.us" tvg-name="[Vietnam V League] Hai Phong vs Ho Chi Minh (FAWA)" tvg-logo="https://files.catbox.moe/gvdiyr.png" group-title="Events · Football" x-src="ip2.m3u8",[Vietnam V League] Hai Phong vs Ho Chi Minh (FAWA)
-http://193.47.62.41/hls/EEEEAAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="250" tvg-id="Soccer.Dummy.us" tvg-name="[Vietnam V League] Hanoi FC vs Nam Dinh (FAWA)" tvg-logo="https://files.catbox.moe/gvdiyr.png" group-title="Events · Football" x-src="ip2.m3u8",[Vietnam V League] Hanoi FC vs Nam Dinh (FAWA)
 http://193.47.62.41/hls/EEEEAAAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Krasava_vs_Omonia_Aradippou" tvg-name="Krasava vs Omonia Aradippou" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Krasava vs Omonia Aradippou [1:00 PM ET]
