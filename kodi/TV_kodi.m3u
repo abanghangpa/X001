@@ -1002,9 +1002,16 @@ http://caonima.898757.xyz/l/yrruPgbidmacT578NEmL-tus8ziNd8w03-hse3Q0htaVrHNjOe8N
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|869c3237d2fae78301a91dbb5a924d10:f5c2312185f9f0c4894b73ce17419d8c
-https://mvts.live/zes-aura|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+https://linears2-playback.astro.com.my/vsg/414FWZBvzKhdgADI9TaBv6Kte_H9vbgK2D2TWkK4GSNJs=jHei/dash-wv/jitp-linearwm/609/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro400" ch-number=" " tvg-name="ASTRO AURA HD" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Aura
 https://abeott.short.gy/main
+#EXTINF:-1 tvg-id="astro400" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png" x-src="TV.m3u",Astro Aura
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|869c3237d2fae78301a91dbb5a924d10:f5c2312185f9f0c4894b73ce17419d8c
+https://mvts.live/zes-aura|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="114" tvg-name="AL-HIJRAH" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV%20Alhijrah.png" group-title="Malaysia" x-src="TV.m3u",TV AlHijrah
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -1345,6 +1352,14 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/601/default_primary.mpd|
 https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro537",Astro Premier League 2
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+####KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
+https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMneM2qELcvTARTcU6aoHY85s=pXFZ/dash-wv/jitp-dashisowm/2104/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -5451,10 +5466,6 @@ https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist.m3u8|Referer=https://w
 https://admin2.formaturamaxi.com.br/ppv.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="194" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Miller vs Yoka (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting" x-src="ip2.m3u8",[Boxing] Miller vs Yoka (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63069%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u" tvg-id="x001.event.a3af7b5f0b0971de" tvg-name="Miller vs Yoka",Miller vs Yoka
-https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u" tvg-id="x001.event.a3af7b5f0b0971de" tvg-name="Miller vs Yoka",Miller vs Yoka
-https://pl.playlist6.space/playlist/63069/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.2015bdbea4b79223" tvg-name="Buffalo Sabres vs Los Angeles Kings" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Buffalo Sabres vs Los Angeles Kings
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3fe7970a-63f7-4067-8632-cf27c7591c06/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="385" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Buffalo Sabres vs Los Angeles Kings (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Buffalo Sabres vs Los Angeles Kings (FAWA)
@@ -5615,10 +5626,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/731eb3
 http://193.47.62.41/hls/ILLLAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Indiana Pacers vs Los Angeles Clippers
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/731eb3e9-ef69-4eae-93ef-321f23f36b06/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers",Indiana Pacers vs Los Angeles Clippers
-https://chatgpt.hereisman.net/playlist/63141/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers",Indiana Pacers vs Los Angeles Clippers
-https://pl.playlist6.space/playlist/63141/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="335" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Loyola Chicago vs Nevada (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Loyola Chicago vs Nevada (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/63136/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63136%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="303" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Memphis Grizzlies vs New Orleans Pelicans | NBA League Pass 6 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Memphis Grizzlies vs New Orleans Pelicans | NBA League Pass 6 (STRMXHD)
