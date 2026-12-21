@@ -733,8 +733,6 @@ https://jmp2.uk/plu-65775d29dfed030008cb3db2.m3u8
 https://jmp2.uk/plu-66e0b4866ad04d0008fff4d8.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-id="National.Geographic.HD.us2" tvg-name="Nat Geo" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s49438_dark_360w_270h.png" group-title="Documentary & Science" x-src="ip2.m3u8",Nat Geo
 http://212.5.144.156:8080/natgeo/index.m3u8
-#EXTINF:-1 tvg-chno="102" tvg-id="National.Geographic.Wild.HD.us2" tvg-name="Nat Geo Wild" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s86880_dark_360w_270h.png" group-title="Documentary & Science" x-src="ip2.m3u8",Nat Geo Wild
-http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Outdoor_Channel_logo_2017.svg/1280px-Outdoor_Channel_logo_2017.svg.png" group-title="Documentary & Science" x-src="MYTV.m3u",OUTDOOR CHANNEL
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -915,13 +913,6 @@ https://mvts.live/zes-prima|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20U
 ###http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 ###http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34542|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
-https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVaFkFcWxOWsJEUw1Q_9uqSs=Jlaa/dash-wv/jitp-dashisowm/1000/default_prinary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1307,14 +1298,6 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/601/default_primary.mpd|
 https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2013;%20UltraBox%20Build/TP1A.220624.014;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/136.0.7103.61%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro537",Astro Premier League 2
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
-#EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
-####KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
-https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMneM2qELcvTARTcU6aoHY85s=pXFZ/dash-wv/jitp-dashisowm/2104/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
@@ -2398,8 +2381,6 @@ https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 http://23.237.104.27:8080/USA_FX/index.m3u8
 #EXTINF:-1 tvg-chno="73" tvg-id="FX.Movie.Channel.HD.us2" tvg-name="FX Movie Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70253_dark_360w_270h.png" group-title="Movies & Series" x-src="ip2.m3u8",FX Movie Channel
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/270.ts
-#EXTINF:-1 tvg-chno="74" tvg-id="FXX.HD.us2" tvg-name="FXX" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s17927_dark_360w_270h.png" group-title="Movies & Series" x-src="ip2.m3u8",FXX
-http://23.237.104.27:8080/USA_FXX/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/Galaxy.png" group-title="Movies & Series" x-src="MYTV.m3u" tvg-id="Galaxy.id",GALAXY
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2831,8 +2812,6 @@ https://tglmp02.akamaized.net/out/v1/8e5c0396bfbc4a668fac323649dc6aa1/manifest.m
 https://cdn.qd.je/163189/ch5
 #EXTINF:-1 tvg-chno="47" tvg-id="Cubavisión.Internacional.es" tvg-name="Cubavisión Internacional" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s113657_dark_360w_270h.png" group-title="General" x-src="ip2.m3u8",Cubavisión Internacional
 http://90.183.52.46:4000/play/a04a/index.m3u8
-#EXTINF:-1 tvg-chno="48" tvg-id="WGN-DT.us_locals1" tvg-name="CW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s53098_dark_360w_270h.png" group-title="General" x-src="ip2.m3u8",CW
-http://23.237.104.106:8080/USA_WGN/index.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="General" x-src="ip8.m3u",EstrellaTV
 https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8
 #EXTINF:-1 tvg-chno="75" tvg-id="Galavision.Cable.Network.HD.us2" tvg-name="Galavisión" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10222_dark_360w_270h.png" group-title="General" x-src="ip2.m3u8",Galavisión
@@ -2875,8 +2854,6 @@ https://jmp2.uk/plu-60faffc3fbbc120007fc4376.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2010;%20MiTV-AXSO0%20Build/QTZCS200912.005)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/92.0.4515.159%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b1119e01b67a19a3eb37c41140c3fa10:5124996ebcfee077b4aacec307f38d0f
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5175/default_primary.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2010;%20MiTV-AXSO0%20Build/QTZCS200912.005)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/92.0.4515.159%20Safari/537.36
-#EXTINF:-1 tvg-chno="18" tvg-id="Boomerang.us2" tvg-name="Boomerang" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s21883_dark_360w_270h.png" group-title="Kids" x-src="ip2.m3u8",Boomerang
-http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="astro371" group-title="Kids" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Cartoon_Network_v1.png" x-src="TV.m3u",Cartoon Network
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4813,6 +4790,12 @@ https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w850229424.m3u8
 https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8|Referer=https://jogjatv.tv/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png" group-title="Indonesia" x-src="MYTV.m3u",JOWO
 https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8|Referer=https://www.dens.tv/&Origin=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JTV.png" group-title="Indonesia" x-src="MYTV.m3u",JTV KEDIRI
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
+http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" group-title="Indonesia" x-src="MYTV.m3u",KAWANUA TV
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Indonesia" ch-number="" tvg-logo="https://i.ibb.co/FkrFrbLf/284821.png" x-src="ip11.m3u",Kompas TV
@@ -5390,8 +5373,6 @@ https://admin2.formaturamaxi.com.br/aew.m3u8|Referer=https://roxiestreams.info/&
 https://admin2.formaturamaxi.com.br/aewalt.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-jake-paul-vs-doumbe-639e12" tvg-name="Jake Paul vs. Doumbe" tvg-url="https://roxiestreams.info/ppv-streams-1" group-title="Events · Fighting" x-src="ip4.m3u",Jake Paul vs. Doumbe - Dec 24 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/ppv.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-chno="194" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Miller vs Yoka (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting" x-src="ip2.m3u8",[Boxing] Miller vs Yoka (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63069%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.4616b79fe583387b" tvg-name="TNA" tvg-url="https://roxiestreams.info/ppv-streams-2" group-title="Events · Fighting" x-src="ip4.m3u",TNA
 https://admin2.formaturamaxi.com.br/ppv2.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="x001.event.4616b79fe583387b" tvg-name="TNA" tvg-url="https://roxiestreams.info/ppv-streams-2" group-title="Events · Fighting" x-src="ip4.m3u",TNA
@@ -5476,7 +5457,7 @@ https://khala.futvivosk.com/global/nba9/index.m3u8?token=5764a5dec3660cb9d76ede7
 https://khala.futvivosk.com/global/nba2/index.m3u8?token=c5fc76c1b0c60dc8c336a72724b9d3b667e3331f-f4-1797856209-1797802209|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dnba2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="293" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs Los Angeles Clippers (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Indiana Pacers vs Los Angeles Clippers (MP66)
 https://node-88894cb5.mlb9.com/6b2906b5.e33b82f9i5c3b601d.1f11f.92b3902f/free.live.nba/master.m3u8|Referer=https://nba24all.ir&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="294" tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Indiana Pacers vs Los Angeles Clippers
+#EXTINF:-1 tvg-chno="294" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)
 https://khala.futvivosk.com/global/nba10/index.m3u8?token=8a1ab9f886da74c6b2748482b3359c91c4bc91eb-f7-1797856216-1797802216|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dnba10&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.15b3e33126b4d685" tvg-name="Indiana Pacers vs Los Angeles Lakers" tvg-url="https://roxiestreams.info/nba-streams-9" group-title="Events · Basketball" x-src="ip4.m3u",Indiana Pacers vs Los Angeles Lakers
 https://admin2.formaturamaxi.com.br/nba9.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
@@ -5494,8 +5475,6 @@ https://99.envivos85x.beer:443/nba5/mono.m3u8?token=8464ea9ca6ba145a984a1284aa9a
 https://ewvz.fubo18.com/nba10/mono.m3u8?token=90022bcb973436f2f5d872a073dbc16d0ca9f30a-35-1797837308-1797819308|Referer=https://la18tv.su/vivo/canales.php%3Fstream%3Dnba10&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="301" tvg-id="x001.event.c9bdb77e300842b9" tvg-name="LA Clippers vs Indiana Pacers" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",LA Clippers vs Indiana Pacers
 https://11.ftlly.com:443/nba10/mono.m3u8?token=17f7a457398a76df1c7744ad0cfebadfffb92b03-4c-1797828307-1797810307|Referer=https://tvf90.com/1.php%3Fstream%3Dnba10&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="302" tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Indiana Pacers vs Los Angeles Clippers
-https://chatgpt.hereisman.net/playlist/63141/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63141%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="273" tvg-id="x001.event.b24b69a08f28003f" tvg-name="[NBA Basketball] Los Angeles Clippers vs Indiana Pacers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Los Angeles Clippers vs Indiana Pacers
 http://193.47.62.41/hls/ILLLAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="274" tvg-id="x001.event.b24b69a08f28003f" tvg-name="[NBA Basketball] Los Angeles Clippers vs Indiana Pacers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Los Angeles Clippers vs Indiana Pacers
@@ -5764,8 +5743,6 @@ https://99.envivos85x.beer:443/espnar/mono.m3u8?token=2e68ca953ddf2c48ac15a85eb4
 https://99.envivos85x.beer:443/espn/mono.m3u8?token=dad14f813946e68eab4c0a8141d39b099db33b44-e0-1797828309-1797810309|Referer=https://stream85x.sbs/global1.php%3Fchannel%3Despn&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="180" tvg-id="Live.Event.us" tvg-name="[Adiós Apache] Amistoso de despedida de Carlos Tevez 4 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Adiós Apache] Amistoso de despedida de Carlos Tevez 4 (STRM85X)
 https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=ce49ac7ef8a24459dc99ab04b09b26f7184d3bd8-e4-1797828309-1797810309|Referer=https://stream85x.sbs/global1.php%3Fchannel%3Despn1cl&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="409" tvg-id="Live.Event.us" tvg-name="[Other] Bahamondes vs Covington (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Other] Bahamondes vs Covington (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63130/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63130%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="341" tvg-id="Live.Event.us" tvg-name="[NCAA Womens Basketbal] Clemson vs. #9 Louisville | Disney+ (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[NCAA Womens Basketbal] Clemson vs. #9 Louisville | Disney+ (TVF90)
 https://3.ftlly.com:443/disney70/mono.m3u8?token=9144f731cad37b77d48c95280881ce843a044ff6-62-1797828310-1797810310|Referer=https://tvf90.com/plus1.php%3Fstream%3Ddisney70&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="181" tvg-id="x001.event.ab9033490e0c7f4f" tvg-name="[Adiós Apache] Despedida de Carlos Tévez" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Adiós Apache] Despedida de Carlos Tévez
