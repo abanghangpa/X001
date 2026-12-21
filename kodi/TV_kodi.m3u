@@ -1822,8 +1822,6 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2303/default_primary.mpd
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2303/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/654932fa4d6d8f00084c4723/colorLogoPNG.png" group-title="Entertainment" x-src="ip8.m3u",Bad Girls Club
 https://jmp2.uk/plu-654932fa4d6d8f00084c4723.m3u8
-#EXTINF:-1 tvg-chno="12" tvg-id="BBC.America.HD.us2" tvg-name="BBC America" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s64492_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",BBC America
-http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 #EXTINF:-1 tvg-id="BestofDrPhil.us@SD" tvg-logo="https://i.imgur.com/Jj0wTFQ.png" group-title="Entertainment" x-src="ip8.m3u",Best of Dr. Phil
 https://jmp2.uk/plu-60f760bbdf090700075d7bfe.m3u8
 #EXTINF:-1 tvg-id="BETClassicsPlutoTV.us@SD" tvg-logo="https://i.imgur.com/pyqZgU7.png" group-title="Entertainment" x-src="ip8.m3u",BET Classics
@@ -4488,8 +4486,6 @@ https://jmp2.uk/plu-6549322e53fc97000838febc.m3u8
 http://linearjitp-playback.astro.com.my/dash-wv/linear/5014/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/66ff0cf663292d0008320cf8/colorLogoPNG.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",No Reservations
 https://jmp2.uk/plu-66ff0cf663292d0008320cf8.m3u8
-#EXTINF:-1 tvg-chno="120" tvg-id="Oprah.Winfrey.Network.HD.us2" tvg-name="Oprah Winfrey Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70387_dark_360w_270h.png" group-title="Lifestyle & Religion" x-src="ip2.m3u8",Oprah Winfrey Network
-http://23.237.104.106:8080/USA_OWN/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/698384cb7230043f21f4a3f4/colorLogoPNG.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",Property Brothers
 https://jmp2.uk/plu-698384cb7230043f21f4a3f4.m3u8
 #EXTINF:-1 tvg-id="QVC.us@SD" tvg-logo="https://i.pinimg.com/1200x/61/92/cb/6192cba239c6e3cb475c4ea8b53f0c54.jpg" group-title="Lifestyle & Religion" x-src="ip8.m3u",QVC
@@ -5475,10 +5471,8 @@ https://99.envivos85x.beer:443/nba5/mono.m3u8?token=8464ea9ca6ba145a984a1284aa9a
 https://ewvz.fubo18.com/nba10/mono.m3u8?token=90022bcb973436f2f5d872a073dbc16d0ca9f30a-35-1797837308-1797819308|Referer=https://la18tv.su/vivo/canales.php%3Fstream%3Dnba10&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="301" tvg-id="x001.event.c9bdb77e300842b9" tvg-name="LA Clippers vs Indiana Pacers" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",LA Clippers vs Indiana Pacers
 https://11.ftlly.com:443/nba10/mono.m3u8?token=17f7a457398a76df1c7744ad0cfebadfffb92b03-4c-1797828307-1797810307|Referer=https://tvf90.com/1.php%3Fstream%3Dnba10&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="273" tvg-id="x001.event.b24b69a08f28003f" tvg-name="[NBA Basketball] Los Angeles Clippers vs Indiana Pacers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Los Angeles Clippers vs Indiana Pacers
+#EXTINF:-1 tvg-chno="273" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Los Angeles Clippers vs Indiana Pacers 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Los Angeles Clippers vs Indiana Pacers 1 (FAWA)
 http://193.47.62.41/hls/ILLLAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="274" tvg-id="x001.event.b24b69a08f28003f" tvg-name="[NBA Basketball] Los Angeles Clippers vs Indiana Pacers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Los Angeles Clippers vs Indiana Pacers
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/731eb3e9-ef69-4eae-93ef-321f23f36b06/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.0a50b7f6b10f63bd" tvg-name="Memphis Grizzlies vs New Orleans Pelicans" tvg-url="https://roxiestreams.info/nba-streams-7" group-title="Events · Basketball" x-src="ip4.m3u",Memphis Grizzlies vs New Orleans Pelicans
 https://admin2.formaturamaxi.com.br/nba7.m3u8|Referer=https://roxiestreams.info/&Origin=https://roxiestreams.info&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36&Sec-CH-UA=Chromium%22;v%3D%22143%22,%20%22Not%3FA_Brand%22;v%3D%228&Sec-CH-UA-Mobile=%3F0&Sec-CH-UA-Platform=Android&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="303" tvg-id="x001.event.0a50b7f6b10f63bd" tvg-name="Memphis Grizzlies vs New Orleans Pelicans" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Memphis Grizzlies vs New Orleans Pelicans
