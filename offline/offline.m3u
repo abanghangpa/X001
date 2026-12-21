@@ -5,6 +5,8 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?xtreami
 https://tvsen5.aynaott.com/tsn1/index.m3u8
 #EXTINF:-1 tvg-chno="160" tvg-id="TSN2.ca" tvg-name="TSN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-2-ca.png" group-title="Sports · General" x-src="ip2.m3u8",TSN 2
 https://tvsen5.aynaott.com/tsn2/index.m3u8
+#EXTINF:-1 tvg-chno="175" tvg-id="Yes.Network.us2" tvg-name="YES Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30017_dark_360w_270h.png" group-title="Sports · General" x-src="ip2.m3u8",YES Network
+http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjTXnuE5gqsfpx7qatVfRrh9ir9_Y2GzlUoq7QDnOfyfi6EJwBaF2sIvZ4PiuPnCOIpzKDruNEJehZJp4nMYj3cJxm8J87941lMfL2eap9Q1mbGtgFU39vQWXYkXqU2aUOMHFPHouvQrm5BeRx8GfgRDgUo2sCXJtSA7UzJ_lWgXoKCwK_WkQ3giaYug34r" group-title="Documentary & Science" x-src="ip11.m3u",OUTDOOR CHANNEL
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
@@ -441,10 +443,48 @@ https://github.com/karlfazreen/playlist/disneychannel.m3u8
 https://chatgpt.hereisman.net/playlist/63068/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u",[HD] Jake Paul vs Cedric Doumbe — 1:00 PM ET Dec 24 (Source 2)
 https://pl.playlist6.space/playlist/63068/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Buffalo_Sabres_vs_Los_Angeles_Kings" tvg-name="Buffalo Sabres vs Los Angeles Kings" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Buffalo Sabres vs Los Angeles Kings [7:00 PM ET]
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3fe7970a-63f7-4067-8632-cf27c7591c06/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="385" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Buffalo Sabres vs Los Angeles Kings (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Buffalo Sabres vs Los Angeles Kings (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3fe7970a-63f7-4067-8632-cf27c7591c06/master.m3u8
+#EXTINF:-1 tvg-id="Detroit_Red_Wings_vs_Tampa_Bay_Lightning" tvg-name="Detroit Red Wings vs Tampa Bay Lightning" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Detroit Red Wings vs Tampa Bay Lightning [6:00 PM ET]
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/db45123a-9631-42d7-b437-9d2152544c9d/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="387" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Detroit Red Wings vs Tampa Bay Lightning (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Detroit Red Wings vs Tampa Bay Lightning (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/db45123a-9631-42d7-b437-9d2152544c9d/master.m3u8
 #EXTINF:-1 tvg-chno="221" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] Seattle Kraken vs. Colorado Avalanche 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Seattle Kraken vs. Colorado Avalanche 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-9f3f7a4f5ff93cd246ee.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="222" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] Seattle Kraken vs. Colorado Avalanche 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Seattle Kraken vs. Colorado Avalanche 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-51b63d8d8e0b289ff5ec.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Winnipeg_Jets_vs_Dallas_Stars" tvg-name="Winnipeg Jets vs Dallas Stars" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Winnipeg Jets vs Dallas Stars [6:00 PM ET]
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/02f5850b-99ba-4d74-a925-943212b44c05/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="391" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/02f5850b-99ba-4d74-a925-943212b44c05/master.m3u8
+#EXTINF:-1 tvg-chno="267" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 1 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/STTT.m3u8
+#EXTINF:-1 tvg-chno="268" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 2 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8?auth_key=1798156538-0-0-1f4c4d29a3a7a5d7454cdeeea4ec63ea
+#EXTINF:-1 tvg-id="Atlanta_Hawks_vs_Oklahoma_City_Thunder___CH_1" tvg-name="Atlanta Hawks vs Oklahoma City Thunder - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Atlanta Hawks vs Oklahoma City Thunder - CH 1 [8:00 PM ET]
+http://193.47.62.41/hls/STTT.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="271" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Cleveland Cavaliers vs Utah Jazz 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Cleveland Cavaliers vs Utah Jazz 1 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/FAFAFA.m3u8
+#EXTINF:-1 tvg-id="Cleveland_Cavaliers_vs_Utah_Jazz___CH_1" tvg-name="Cleveland Cavaliers vs Utah Jazz - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Cleveland Cavaliers vs Utah Jazz - CH 1 [7:00 PM ET]
+http://193.47.62.41/hls/FAFAFA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="186" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[Basketball] Detroit Pistons vs. Boston Celtics 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Detroit Pistons vs. Boston Celtics 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -461,6 +501,46 @@ https://sportsbite.org/selfhost/cdn/s-b5c60f00946eb86768b7.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-80ec95859d3f666a2e52.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="190" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[Basketball] Indiana Pacers vs. LA Clippers 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Indiana Pacers vs. LA Clippers 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-5d65a1571408f09e472d.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="191" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[Basketball] Indiana Pacers vs. LA Clippers 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Indiana Pacers vs. LA Clippers 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-180076ccafdfb64db10c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="192" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[Basketball] Indiana Pacers vs. LA Clippers 3 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Indiana Pacers vs. LA Clippers 3 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-180076ccafdfb64db10c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="275" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Miami Heat vs Sacramento Kings 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Miami Heat vs Sacramento Kings 1 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/FAFAFAQ.m3u8
+#EXTINF:-1 tvg-id="Miami_Heat_vs_Sacramento_Kings___CH_1" tvg-name="Miami Heat vs Sacramento Kings - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Miami Heat vs Sacramento Kings - CH 1 [7:00 PM ET]
+http://193.47.62.44/hls/FAFAFAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="336" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Missouri vs Illinois (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Missouri vs Illinois (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63126?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63126/load-playlist
+#EXTINF:-1 tvg-chno="337" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Notre Dame Fighting Irish vs South Carolina Gamecocks (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Women] Notre Dame Fighting Irish vs South Carolina Gamecocks (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63125?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63125/load-playlist
+#EXTINF:-1 tvg-chno="183" tvg-id="NFL.Dummy.us" tvg-name="[American Football] Detroit Lions at Minnesota Vikings 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] Detroit Lions at Minnesota Vikings 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-69ace05db6eacd0d8b02.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="184" tvg-id="NFL.Dummy.us" tvg-name="[American Football] Detroit Lions at Minnesota Vikings 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] Detroit Lions at Minnesota Vikings 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-0087d33b47eca1d187aa.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Carlos_Tevez_farewell_match" tvg-name="Carlos Tevez farewell match" tvg-logo="https://pbs.twimg.com/profile_images/683411718987476993/lZKQkOal_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",Carlos Tevez farewell match [7:00 PM ET]
+http://193.47.62.50/hls/cacaca.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="219" tvg-id="Soccer.Dummy.us" tvg-name="[Friendly Match] Carlos Tevez farewell match (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Friendly Match] Carlos Tevez farewell match (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.50/hls/cacaca.m3u8
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/lfh2yyrc6s24alm59aenc/C.png?rlkey=185eyhqvwf7au3fl60e74bquc&st=kae6aorx&dl=1" x-src="ip9.m3u",Cartoons (USA)
 https://vodcdn.bamboo-cloud.com/livehls/68c525e1063044539b09c253/master.m3u8
 #EXTINF:-1 group-title="Other" x-src="ip10.m3u",Unverified - Now Sports Hong Kong
