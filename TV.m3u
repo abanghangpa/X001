@@ -45,13 +45,6 @@ http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/197176.m3u8
-#EXTINF:-1 tvg-id="122.VPlus" tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORT1.png" group-title="Sports · General" x-src="ip9.m3u",beIN SPORTS 1 (Indonesia Feed)
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-https://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095YnxbVSFEKVh85a/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Bein%20sports%202.png" group-title="Sports · General" x-src="TV.m3u" tvg-id="",beIN SPORTS 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -80,15 +73,6 @@ http://tv.cloudcdn.me/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/288372.m3u8
-#EXTINF:-1 tvg-id="123.VPlus" tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png" group-title="Sports · General" x-src="ip9.m3u",beIN SPORTS 2 (Indonesia Feed)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVBtMDBCt8bjR3Q/index.m3u8
 #EXTINF:-1 tvg-id="beinsports3" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/03E8ED19-B3A5-44F1-9176-4EC1FD68B0A1/0-16x9.png?width=530" group-title="Sports · General" x-src="TV.m3u",beIN SPORTS 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"BCohvyNspymx40PtbgpjNw","kid":"IMiE747Saydi+LGnjy0ZEA"}],"type":"temporary"}
@@ -412,14 +396,6 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/2fcc58ccec8c45e9aa094fb980eb642d/in
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPOTV.png" group-title="Sports · General" x-src="TV.m3u" tvg-id="",SPOTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="" group-title="Sports · General" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPOTV.png" x-src="TV.m3u",SPOTV
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-https://caonima.898757.xyz/l/hxySLTGgVvE6gtk0BeccoD0xZXLJtfWNVgHcPRSPV0QV8-3fjm7aiWGxLbfZs5_R/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Sports · General" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPOTV.png" x-src="TV.m3u",SPOTV
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -965,7 +941,7 @@ https://mvts.live/zes-ria
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"N2sAl5bkrVDqj2jXlmdmkg", "kid":"P3Jv1cu/WURDek2/q0MbEA" } ], "type":"temporary" }
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimcAkcDafsqSQPmJckYoJYdY=pgWg/dash-wv/jitp-linearwm/1004/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimYyq5pd0fVu-Zw9hiTN8-BQ=YJkf/dash-wv/jitp-linearwm/1004/default_ott.mpd
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -983,7 +959,7 @@ https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzAB
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://caonima.898757.xyz/l/GVYFhuC0rdSW-7OHdeOz1uqG1DDZI-p-OqIgCLyKr7JbakOnw07C_kicrjEYg_3X/index.m3u8
+http://31.42.176.223/live.ts?channelId=132152&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro316",Astro Prima
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
@@ -1010,7 +986,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34542
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVVbAu9ti-it8AE6sK1BjaCI=9PAm/dash-wv/jitp-dashisowm/1000/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVemtSdzk0Q1AoKmF94X8UaE=wN93/dash-wv/jitp-dashisowm/1000/default_ott.mpd
 #EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -1020,6 +996,15 @@ https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVVbAu9ti-it8AE6
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
+#EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="astro315" tvg-name="ASTRO OASIS" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Oasis
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S931B Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36
@@ -1055,7 +1040,7 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34538
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPjPnW1c87HG5QONDlXcf5uI=_m6W/dash-wv/jitp-linearwm/2700/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPl0AxA88z8yliTJ6I9qzfTE=KFUy/dash-wv/jitp-linearwm/2700/default_ott.mpd
 #EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -1064,16 +1049,8 @@ https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPjPnW1c87HG5QON
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-http://31.42.176.223/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-https://caonima.898757.xyz/l/FrFMRSLhtTVLvDoLhxK71UpwTMe7ewCYF6taT6MyxZ2NuLdIhut0VOBkrm3fXAyn/index.m3u8
+http://31.42.176.223/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro401",Astro Rania
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://caonima.898757.xyz/l/oi0hDfG1h3wi4ceA2VVgo64vpu66fYXOVoMx5Hd4T24FhB2WIGKLKkFqy00UX6p3/index.m3u8
@@ -1290,6 +1267,14 @@ https://mvts.live/zes-ceria
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://tv.cloudcdn.me/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys": [{"kty": "oct", "k": "Dw6mw1Q8Kdf1E+uIbrdPiA", "kid": "tuYMoNKOj5c5Xwe04uU6EA"}], "type": "temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41jxcDBXt3UVslP48zjV_FUhJWrGrKjuM-H4aR14IQpe8=vhg6/dash-wv/jitp-dashisowm/2606/default_ott.mpd
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -1431,7 +1416,15 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/601/default_primary.mpd
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
+http://zzdaas.com:80/2156313499/5549370936/1470698
+#EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+http://zzdaas.com:80/2156313499/5549370936/29151
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro537",Astro Premier League 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43
@@ -1458,7 +1451,14 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2104/default_primary.mpd
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://caonima.898757.xyz/l/Dcleh2R1jYgZC8STjK8vxSWWyVrUr6NcOVZyDAX25iPshbMOzvwigLKJuBXdSZC6/index.m3u8
+http://zzdaas.com:80/2156313499/5549370936/1470699
+#EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+http://zzdaas.com:80/2156313499/5549370936/29150
 #EXTINF:-1 tvg-id="AstroPremierLeague3" ch-number="813" group-title="Malaysia" tvg-logo="https://i.ibb.co/6cMp29gT/Astro-Premier-League-1-2024.png" x-src="TV.m3u",Astro Premier League 3
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -1844,53 +1844,16 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
 #EXTINF:-1 tvg-id="AstroFirst" group-title="Malaysia" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" x-src="ip10.m3u",Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-59-HIYAH-PLEX/mt/plex/59/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/51/AwesomeTVMY.png" group-title="Malaysia" x-src="ip9.m3u",Awesome TV (Backup/Redirect to YouTube/Not reachable for Tivimate users)
+https://www.youtube.com/@AwesomeTVmyPlus
 #EXTINF:-1 tvg-id="FreeMovies" group-title="Malaysia" tvg-logo="https://datastore.vr.ctrp.sooka.my/content/images/ad1172Free_Movies.png" x-src="MYTV.m3u",Free Movies
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-freemoviesastrosooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Malaysia" tvg-logo="https://astromedia.com.my/wp-content/uploads/2023/07/sooka.png" x-src="MYTV.m3u",LOCAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_9/dash.mpd
-#EXTINF:-1 tvg-id="108.Astro" group-title="Malaysia" tvg-logo="https://cdn-icons-png.flaticon.com/512/11516/11516674.png" x-src="ip9.m3u",MCTR-108 (A-RAW)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/2700/default_primary.mpd
-#EXTINF:-1 tvg-id="113.Astro" group-title="Malaysia" tvg-logo="https://cdn-icons-png.flaticon.com/512/11516/11516721.png" x-src="ip9.m3u",MIAU-113 (A-RAW)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=869c3237d2fae78301a91dbb5a924d10:f5c2312185f9f0c4894b73ce17419d8c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/609/default_primary.mpd
-#EXTINF:-1 tvg-id="112.Astro" group-title="Malaysia" tvg-logo="https://cdn-icons-png.flaticon.com/512/12234/12234740.png" x-src="ip9.m3u",MIRN-112 (A-RAW)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=784c6037e5888e84106e41059fe2b110:8e4200bf5c4d523ff00bfd173d021602
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/608/default_primary.mpd
 #EXTINF:-1 tvg-id="" group-title="Malaysia" tvg-logo="https://astromedia.com.my/wp-content/uploads/2023/07/sooka.png" x-src="MYTV.m3u",MOVIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd
-#EXTINF:-1 tvg-id="105.Astro" group-title="Malaysia" tvg-logo="https://cdn-icons-png.flaticon.com/512/12211/12211763.png" x-src="ip9.m3u",MPRM-105 (A-RAW)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/1000/default_primary.mpd
-#EXTINF:-1 tvg-id="105.Astro" group-title="Malaysia" tvg-logo="https://cdn-icons-png.flaticon.com/512/12211/12211763.png" x-src="ip9.m3u",MPRM-105 (B/DOMAIN 31)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="104.Astro" group-title="Malaysia" tvg-logo="https://cdn-icons-png.flaticon.com/512/11516/11516602.png" x-src="ip9.m3u",MRIA-104 (A-RAW)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/1004/default_primary.mpd
 #EXTINF:-1 tvg-id="107.RTMKlik" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/RTM_Klik_logo.png/250px-RTM_Klik_logo.png" group-title="Malaysia" x-src="ip9.m3u",RTM Event 5
 #EXTVLCOPT:http-origin=https://rtmklik.rtm.gov.my
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
@@ -2490,8 +2453,11 @@ https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
 #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Movies & Series" x-src="ip8.m3u",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ACTION%20HOLLYWOOD%20MOVIES.png" group-title="Movies & Series" x-src="MYTV.m3u",ACTION HOLLYWOOD MOVIES
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ACTION%20HOLLYWOOD%20MOVIES.png" group-title="Movies & Series" x-src="MYTV.m3u" tvg-id="ActionHollywoodMovies.au",ACTION HOLLYWOOD MOVIES
 https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ActionHollywoodMovies.au" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=png&Quality=85&ImageId=9358840" group-title="Movies & Series" x-src="ip9.m3u",ACTION HOLLYWOOD MOVIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="AstroFAMTime" group-logo="https://iili.io/CN3tDy7.png" group-title="Movies & Series" tvg-logo="https://i.ibb.co/1cqDdLn/Astro-FAM-Time-2026.png" x-src="TV.m3u",Astro FAM Time
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"wzb9fIuxjRe_Y8nkYDKo7Q","kid":"B_pqn3_ngGu6mw6X0KxbEA"}],"type":"temporary"}
@@ -2563,6 +2529,14 @@ http://iptv12k.com:35461/live/ahlkz1175/111111/1881.ts
 #KODIPROP:inputstream.adaptive.license_key=ee7915564d7439d09bd3556ffccc87a4:b35e12a75a42a6f9184723a90ff42d9c
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"s14Sp1pCpvkYRyOpD/QtnA","kid":"7nkVVk10OdCb01Vv/MyHpA"}],"type":"temporary"}
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cinemaworld.smil/manifest.mpd
+#EXTINF:-1 tvg-id="CINEMAWORLD.id" tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png" group-title="Movies & Series" x-src="ip9.m3u",CinemaWorld (Indonesia/B)
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+http://aflaxtv.xyz:8080/F33848/cbd9779b/165082
 #EXTINF:-1 tvg-id="CINEMAWORLD.HD.vn" tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png" group-title="Movies & Series" x-src="ip9.m3u",CinemaWorld (Vietnam)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2829,15 +2803,6 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/104/104.mpd
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-http://caonima.898757.xyz/l/YqhA3x92BOwKVw9VqwFg97qglUP4Q_xAXDVEwAM0Uiq8xOGaA50tBNZ8_jHk2-Gc/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/HBO_Signature_Asia.png" group-title="Movies & Series" x-src="TV.m3u",HBO Signature
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34353
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/HBO_Signature_Asia.png" group-title="Movies & Series" x-src="TV.m3u",HBO Signature
 #EXTVLCOPT:network-caching=12000
@@ -3012,7 +2977,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5143/default_primary.mpd
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-http://aflaxtv.xyz:8080/F33848/cbd9779b/298565
+http://iptv12k.com:35461/m260807962950028/111111/13460
 #EXTINF:-1 tvg-id="473.Unifi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Rock_Entertainment.png" group-title="Movies & Series" x-src="ip9.m3u",ROCK Entertainment (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -4609,17 +4574,8 @@ https://live1.thaitvstream.com/play/siamnewstv/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=5
 https://d43tg978oium5.cloudfront.net/out/v1/8c2df39f9b2842fbb997b89378841ad9/index.mpd
-#EXTINF:-1 tvg-id="5.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/SindoNewsTV_2023.png" group-title="News" x-src="ip9.m3u",Sindonews
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linier-inews.rctiplus.id/live/web/sindonews/index.m3u8
+#EXTINF:-1 tvg-id="5.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/SindoNewsTV_2023.png" group-title="News" x-src="ip9.m3u",Sindonews (Redirect to YouTube/Not reachable for Tivimate users)
+https://www.youtube.com/@OfficialSINDOnews/streams
 #EXTINF:-1 tvg-id="SkyNews.sg" group-title="News" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Sky_News_HD_v1.png" x-src="TV.m3u",Sky News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 ###http://iptv12k.com:35461/m260807962950028/111111/13447
@@ -4950,6 +4906,8 @@ http://linearjitp-playback.astro.com.my/dash-wv/linear/5050/default_ott.mpd
 https://jmp2.uk/plu-68bb162bb3900870ec364cbe.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/68bb167e00a2f063fdf7ee8f/colorLogoPNG.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",Best of Bobby Flay by Food Network
 https://jmp2.uk/plu-68bb167e00a2f063fdf7ee8f.m3u8
+#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Lifestyle & Religion" tvg-logo="https://www.dropbox.com/scl/fi/vxnqrknfxvch5tfyn1icl/CTT.png?rlkey=h8l1s5dqvny9g1hp8195fmc51&st=xm357ez4&dl=1" x-src="ip9.m3u",Cartoons & Travel Tour by BambooCloud (ID)
+https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/68bb16a500a2f063fdf89f8c/colorLogoPNG.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",Chef vs Chef by Food Network
 https://jmp2.uk/plu-68bb16a500a2f063fdf89f8c.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/68bb16e7f89c82a68bcc4397/colorLogoPNG.png" group-title="Lifestyle & Religion" x-src="ip8.m3u",Chip & Jo: Feels Like Home by Magnolia Network
@@ -5102,12 +5060,12 @@ http://202.150.161.117:8000/play/ANTV
 https://cdn.nng.cloudns.us/live/m3u8/id/b630a001384603e.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ASHILL%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",ASHILL TV
 https://ams.juraganstreaming.com:5443/LiveApp/streams/ashiiltv2.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Astha_TV_2026.webp/250px-Logo_Astha_TV_2026.webp.png" group-title="Indonesia" x-src="MYTV.m3u",ASTHA TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Astha_TV_2026.webp/250px-Logo_Astha_TV_2026.webp.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="DROPBEATERZ.PREVIEWS",ASTHA TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://hgmtv.com:19360/asthatv/asthatv.m3u8
-#EXTINF:-1 tvg-logo="https://astha.garuda.tv/assets/logo-DLGyXEGO.png" tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" x-src="ip9.m3u",Astha TV (B)
+#EXTINF:-1 tvg-logo="https://astha.garuda.tv/assets/logo-DLGyXEGO.png" tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" x-src="ip9.m3u",ASTHA TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -5306,17 +5264,8 @@ http://202.150.172.34:4000/play/gtvhdt2
 https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/IDTV.png" group-title="Indonesia" x-src="MYTV.m3u",IDTV
 https://b1world.beritasatumedia.com/Beritasatu/B1World_1280x720.m3u8?aux=eroz_brebes.m3u8
-#EXTINF:-1 tvg-id="134.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/IDX_Channel.png" group-title="Indonesia" x-src="ip9.m3u",IDX Channel
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linier-inews.rctiplus.id/live/web/idx/index.m3u8
+#EXTINF:-1 tvg-id="134.VPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/IDX_Channel.png" group-title="Indonesia" x-src="ip9.m3u",IDX Channel (Redirect to YouTube/Not reachable for Tivimate users)
+https://www.youtube.com/@IDXChannel/streams
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://indonesiana.tv/_nuxt/img/logo-indonesianatv.bdbaf66.png" x-src="MYTV.m3u",INDONESIANA TV
 https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png" x-src="MYTV.m3u",INDOSIAR
@@ -5389,15 +5338,17 @@ https://63b2dc7196c38.streamlock.net:1937/ch23/myStream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=IndiHomeTV/8.7.12 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
 http://122.248.43.242:1935/JAWAPOSTVSBY/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="9714.Vidio" tvg-logo="https://thumb.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/500px-Logo_Jawapos_TV.png" group-title="Indonesia" x-src="ip9.m3u",JawaPosTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 OPR/136.0.0.0
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-https://63b2dc7196c38.streamlock.net:1937/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://worldstvmobile.com/
+#EXTVLCOPT:http-origin=https://worldstvmobile.com
+#EXTHTTP:{"Host":"proxy.worldstvmobile.com"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 OPR/142.0.0.0
+https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F122.248.43.242%3A1935%2FJAWAPOSTVJKT%2F_definst_%2FmyStream%2Fplaylist.m3u8&sid=xz9g5oyy75mxyqaau9
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/a/a3/Logo_Jek_TV.png" group-title="Indonesia" x-src="MYTV.m3u",JEK TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6606,10 +6557,14 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5166/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_key=229670469469aa6f78bc5bbe10071810:3b3ede68e8bb9d0d4e3b4517c422cccf
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5113/default_primary.mpd
-#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/vxnqrknfxvch5tfyn1icl/CTT.png?rlkey=h8l1s5dqvny9g1hp8195fmc51&st=xm357ez4&dl=1" x-src="ip9.m3u",Cartoons & Travel Tour (ID)
-https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/master.m3u8
-#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/lc60254blu583fdpdojoh/SAA.png?rlkey=thj83dsv0stt2wnl50o43gbqg&st=icog4eli&dl=1" x-src="ip9.m3u",Southeast Asian Archives (Mostly Malaysia & Indonesia) (MY)
+#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://images.genius.com/45d7908aa631b7024ccac8333107022b.512x512x1.jpg" x-src="ip9.m3u",High Council Marathon by Astro (MY)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_12/dash.mpd
+#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://www.dropbox.com/scl/fi/lc60254blu583fdpdojoh/SAA.png?rlkey=thj83dsv0stt2wnl50o43gbqg&st=icog4eli&dl=1" x-src="ip9.m3u",Southeast Asian Archives by BambooCloud (Mostly Malaysia & Indonesia) (MY)
 https://vodcdn.bamboo-cloud.com/livehls/6901607706304423c1685213/master.m3u8
+#EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Other" tvg-logo="https://images.seeklogo.com/logo-png/42/1/sepaktakraw-league-stl-logo-png_seeklogo-423335.png" x-src="ip9.m3u",STL Takraw League Marathon by Astro (MY)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_13/dash.mpd
 #EXTINF:-1 tvg-id="DROPBEATERZ" group-title="Other" tvg-logo="https://i.giphy.com/eNSnITXi6bdrLeabGL.gif" x-src="ip9.m3u",TEST CENTRE 1 (salam-utd)
 #EXTVLCOPT:http-referrer=https://unifitv.com.my/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -6795,16 +6750,7 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34776
-#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - Channel 5 (B)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://caonima.898757.xyz/l/u2qfEWkF_hr-tQgvnO6CymP4qr3xmSFUr5pbTnzEiR2xrWDYjXFrYfhEHLAxJIzA/index.m3u8
-#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - CinemaWorld (Indonesia)
+#EXTINF:-1 group-title="Other" x-src="ip9.m3u",Unverified - CinemaWorld (Indonesia/A)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=linear
