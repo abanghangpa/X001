@@ -962,6 +962,14 @@ http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-ria
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"N2sAl5bkrVDqj2jXlmdmkg", "kid":"P3Jv1cu/WURDek2/q0MbEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimcAkcDafsqSQPmJckYoJYdY=pgWg/dash-wv/jitp-linearwm/1004/default_ott.mpd
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -1001,6 +1009,12 @@ https://mvts.live/zes-prima
 ###http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34542
 #EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
+##https://abeott.short.gy/main
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVVbAu9ti-it8AE6sK1BjaCI=9PAm/dash-wv/jitp-dashisowm/1000/default_ott.mpd
+#EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -1037,6 +1051,14 @@ https://mvts.live/zes-citra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34538
+#EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPjPnW1c87HG5QONDlXcf5uI=_m6W/dash-wv/jitp-linearwm/2700/default_ott.mpd
 #EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -1402,6 +1424,14 @@ http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34546
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1775975.m3u8
+#EXTINF:-1 tvg-id="astro536" tvg-name="Astro SuperSport HD" ch-number="811" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Premier League
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TxVBP35HZ7UMSOGbf5ovzA", "kid":"90mrcfInmZv7CY9zNZqsEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg649pf5XZt_B8T_g29JHtAg=7Nir/dash-wv/jitp-dashisowm/601/default_ott.mpd
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1429,6 +1459,15 @@ http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
+#EXTINF:-1 tvg-id="astro537" tvg-name="Astro SuperSport 2 HD" ch-number="812" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
+#KODIPROP:inputstream.adaptive.license_key=c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMnb0A5Lg2ZjDmXQwjPom29hk=gJDh/dash-wv/jitp-dashisowm/2104/default_ott.mpd
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6124,12 +6163,6 @@ https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|
 https://admin2.formaturamaxi.com.br/ppv2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="x001.event.4616b79fe583387b" tvg-name="TNA" tvg-url="https://roxiestreams.info/ppv-streams-2" group-title="Events · Fighting" x-src="ip4.m3u",TNA
 https://admin2.formaturamaxi.com.br/ppvalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="x001.event.e9750d5cce6504f0" tvg-name="Monday Night RAW" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Events · Fighting - WWE" x-src="ip3.m3u",Monday Night RAW
-http://193.47.62.41/hls/LMLMLM.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="387" tvg-id="x001.event.e9750d5cce6504f0" tvg-name="Monday Night RAW" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting - WWE" x-src="ip2.m3u8",Monday Night RAW
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/LMLMLM.m3u8
 #EXTINF:-1 tvg-id="rs-wwe-nxt-cad399" tvg-name="WWE NXT" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting" x-src="ip4.m3u",WWE NXT - Dec 22 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="rs-wwe-smackdown-4ffc49" tvg-name="WWE Smackdown" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Events · Fighting" x-src="ip4.m3u",WWE Smackdown - Dec 25 (8:00 PM EST) EST
@@ -6194,15 +6227,11 @@ https://edge2.candyshop.st/live3/tv401892979/index.m3u8?st=lIPqsC5yGevOV0o5WIaGw
 #EXTVLCOPT:http-referrer=https://nhl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-5d763f4c.mlb9.com/6b2a512d.2bb12e34i5c3b601d.201e1.9772fe85/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="393" tvg-id="x001.event.e8cf855179cf77d0" tvg-name="[hockey] Utah Mammoth vs Vancouver Canucks" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Utah Mammoth vs Vancouver Canucks
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-f9eca500a38fb05f2d58.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="394" tvg-id="x001.event.e8cf855179cf77d0" tvg-name="[hockey] Utah Mammoth vs Vancouver Canucks" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Utah Mammoth vs Vancouver Canucks
+#EXTINF:-1 tvg-chno="394" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Utah Mammoth vs Vancouver Canucks 2 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Utah Mammoth vs Vancouver Canucks 2 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-a17bea5fd156a7143490.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="395" tvg-id="x001.event.e8cf855179cf77d0" tvg-name="[hockey] Utah Mammoth vs Vancouver Canucks" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Utah Mammoth vs Vancouver Canucks
+#EXTINF:-1 tvg-chno="395" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Utah Mammoth vs Vancouver Canucks 3 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Utah Mammoth vs Vancouver Canucks 3 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-a17bea5fd156a7143490.m3u8?cdn=1
@@ -6490,14 +6519,6 @@ https://12.ftlly.com:443/nba09/mono.m3u8?token=74f9b5a1a223f2ccde33cf90687da8a37
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-f6ba8d9f.4587.website/6b2a3c1c.ac57acc0i5c3b601d.1f3db.e13e20b9/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="186" tvg-id="x001.event.68d2938288cfa3ab" tvg-name="[Basketball] Memphis Grizzlies vs. New Orleans Pelicans" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Memphis Grizzlies vs. New Orleans Pelicans
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-2f5b3466b8a3d408434b.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="187" tvg-id="x001.event.68d2938288cfa3ab" tvg-name="[Basketball] Memphis Grizzlies vs. New Orleans Pelicans" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Memphis Grizzlies vs. New Orleans Pelicans
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-4bffc0ded9e8fea75e9b.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="266" tvg-id="x001.event.0a50b7f6b10f63bd" tvg-name="Memphis Grizzlies vs New Orleans Pelicans" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Memphis Grizzlies vs New Orleans Pelicans
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910165
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6526,14 +6547,6 @@ https://6.ftlly.com:443/nba04/mono.m3u8?token=587cb219bfbfeb30e716e8e2467f0fbd88
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-8bba18be.mlb9.com/6b2a3c1c.e31bf4a1i5c3b601d.1f3d0.c1c0068c/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="189" tvg-id="x001.event.ca2adbc828fb83cc" tvg-name="[Basketball] Milwaukee Bucks vs. San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Milwaukee Bucks vs. San Antonio Spurs
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-6f14f247dc41b701dc60.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="190" tvg-id="x001.event.ca2adbc828fb83cc" tvg-name="[Basketball] Milwaukee Bucks vs. San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Milwaukee Bucks vs. San Antonio Spurs
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-3b0f786f7e5068bfa61b.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="271" tvg-id="x001.event.88ce7fc03bc337aa" tvg-name="Milwaukee Bucks vs San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Milwaukee Bucks vs San Antonio Spurs
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910166
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6638,14 +6651,6 @@ https://khala.futvivosk.com/global/nba1/index.m3u8?token=637b0c391eaf2f3b821f54e
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-f6ba8d9f.4587.website/6b2a3c1c.3a0b5407i5c3b601d.1f3c4.a907473d/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="192" tvg-id="x001.event.47843e6256d426d2" tvg-name="[Basketball] Phoenix Suns vs. Minnesota Timberwolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Phoenix Suns vs. Minnesota Timberwolves
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-80772af4adb02e9f4579.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="193" tvg-id="x001.event.47843e6256d426d2" tvg-name="[Basketball] Phoenix Suns vs. Minnesota Timberwolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Phoenix Suns vs. Minnesota Timberwolves
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-3bb4a43c9ac5538ec7eb.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="290" tvg-id="x001.event.367c974320b2bfb5" tvg-name="Minnesota Timberwolves vs Phoenix Suns" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Minnesota Timberwolves vs Phoenix Suns
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910164
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6794,26 +6799,10 @@ https://11.ftlly.com:443/espn_usa/mono.m3u8?token=79e7c6bd5cb99840b72e93205571bf
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn_usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://yxdlc29tzq.fubo18.com/espn_usa/mono.m3u8?token=17f8cfeadfdd304f966b8ca6a0fd6b4cb6856bb5-25-1797918320-1797900320
-#EXTINF:-1 tvg-chno="333" tvg-id="x001.event.282dabd463d3a503" tvg-name="ManningCast" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",ManningCast
+#EXTINF:-1 tvg-chno="333" tvg-id="Football.Dummy.us" tvg-name="[NFL] ManningCast (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",[NFL] ManningCast (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/62111?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/62111/load-playlist
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.282dabd463d3a503" tvg-name="ManningCast",ManningCast
-https://chatgpt.hereisman.net/playlist/62111/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.282dabd463d3a503" tvg-name="ManningCast",ManningCast
-https://pl.playlist6.space/playlist/62111/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="176" tvg-id="x001.event.9bd89770658369e3" tvg-name="[American Football] New England Patriots at Kansas City Chiefs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] New England Patriots at Kansas City Chiefs
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c2f5b0faca7c25e793f3.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="177" tvg-id="x001.event.9bd89770658369e3" tvg-name="[American Football] New England Patriots at Kansas City Chiefs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] New England Patriots at Kansas City Chiefs
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c2a07cf0b6031e8a6478.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="178" tvg-id="x001.event.9bd89770658369e3" tvg-name="[American Football] New England Patriots at Kansas City Chiefs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] New England Patriots at Kansas City Chiefs
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-fc9685a267764a568a59.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="334" tvg-id="NFL.Dummy.us" tvg-name="[NFL] New England Patriots vs Kansas City Chiefs (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[NFL] New England Patriots vs Kansas City Chiefs (MP66)
 #EXTVLCOPT:http-referrer=https://nfl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
