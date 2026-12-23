@@ -6050,12 +6050,6 @@ https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist.m3u8
-#EXTINF:-1 tvg-id="x001.event.fe902c913ceedf90" tvg-name="NXT" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Events · Fighting - WWE" x-src="ip3.m3u",NXT
-http://193.47.62.41/hls/LMLMLM.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="340" tvg-id="x001.event.fe902c913ceedf90" tvg-name="NXT" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting - WWE" x-src="ip2.m3u8",NXT
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/LMLMLM.m3u8
 #EXTINF:-1 tvg-id="x001.event.3d6fbf4fd3f37279" tvg-name="Anaheim Ducks vs Vegas Golden Knights" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Anaheim Ducks vs Vegas Golden Knights
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e4a03060-ecb3-4eb7-b292-a6a83ee415df/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="269" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Anaheim Ducks vs Vegas Golden Knights (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Anaheim Ducks vs Vegas Golden Knights (FAWA)
@@ -6074,10 +6068,6 @@ https://6.ftlly.com:443/disney11/mono.m3u8?token=2d79bc0a0b290f10ba425402325a206
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://ewvz.fubo18.com/disney11/mono.m3u8?token=2bdbc3ec06b2fe5e3f88b6a6dbc4260a2dc7e015-ef-1798008307-1797990307
-#EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.3d6fbf4fd3f37279" tvg-name="Anaheim Ducks vs Vegas Golden Knights",Anaheim Ducks vs Vegas Golden Knights
-https://chatgpt.hereisman.net/playlist/63329/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.3d6fbf4fd3f37279" tvg-name="Anaheim Ducks vs Vegas Golden Knights",Anaheim Ducks vs Vegas Golden Knights
-https://pl.playlist6.space/playlist/63329/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="283" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Blues vs Lightning (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Blues vs Lightning (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6306,8 +6296,6 @@ https://2.ftlly.com:443/disney10/mono.m3u8?token=2c9907dfef9fe34cf29e622bd0fd352
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://am91cm5leq.fubo18.com/disney10/mono.m3u8?token=193ed643f5f7ef12ad658be4ef3ce0dd4054c0b9-1b-1798010107-1797992107
-#EXTINF:-1 group-title="Events · Ice Hockey" x-src="ip6.m3u" tvg-id="x001.event.51cdf10ec73d03f1" tvg-name="San Jose Sharks vs Seattle Kraken",San Jose Sharks vs Seattle Kraken
-https://chatgpt.hereisman.net/playlist/63330/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="323" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Sharks vs Kraken (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Sharks vs Kraken (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6338,14 +6326,6 @@ https://khala.futvivosk.com/global/espn3/index.m3u8?token=99a2e7353cc9020fd27968
 #EXTVLCOPT:http-referrer=https://nhl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-7a1d2f4c.mlb9.com/6b2ba2af.15d74b86i5c3b601d.20489.afbbc36f/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="359" tvg-id="x001.event.7e70f23dd71e12b8" tvg-name="[hockey] Vegas Golden Knights vs Anaheim Ducks" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Vegas Golden Knights vs Anaheim Ducks
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-b8c764c341e53e958551.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="360" tvg-id="x001.event.7e70f23dd71e12b8" tvg-name="[hockey] Vegas Golden Knights vs Anaheim Ducks" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Vegas Golden Knights vs Anaheim Ducks
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-77125e9903cde27ae2a6.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="330" tvg-id="x001.event.3d6fbf4fd3f37279" tvg-name="Anaheim Ducks vs Vegas Golden Knights" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Anaheim Ducks vs Vegas Golden Knights
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892993
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6370,10 +6350,6 @@ https://chatgpt.hereisman.net/playlist/63320/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63328?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63328/load-playlist
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.e76a327f15c271c5" tvg-name="Cal State Northridge Matadors vs North Dakota State Bison",Cal State Northridge Matadors vs North Dakota State Bison
-https://chatgpt.hereisman.net/playlist/63334/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.e76a327f15c271c5" tvg-name="Cal State Northridge Matadors vs North Dakota State Bison",Cal State Northridge Matadors vs North Dakota State Bison
-https://pl.playlist6.space/playlist/63334/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="200" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Charlotte Hornets vs Orlando Magic | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Charlotte Hornets vs Orlando Magic | NBA League Pass 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6562,10 +6538,6 @@ https://khala.futvivosk.com:443/nba1/mono.m3u8?token=1d496350eed79ff36f4c994a760
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer:443/nba1/mono.m3u8?token=d8ad8ee8a1f9f8d01fa3147c951ac5bbf052b0d0-84-1798001105-1797983105
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.c90c0c750d18c204" tvg-name="Sacramento State Hornets vs Pacific Tigers",Sacramento State Hornets vs Pacific Tigers
-https://chatgpt.hereisman.net/playlist/63333/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.c90c0c750d18c204" tvg-name="Sacramento State Hornets vs Pacific Tigers",Sacramento State Hornets vs Pacific Tigers
-https://pl.playlist6.space/playlist/63333/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="251" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Sacramento State vs Pacific (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Sacramento State vs Pacific (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63333?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6574,8 +6546,6 @@ https://chatgpt.hereisman.net/playlist/63333/load-playlist
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba6/index.m3u8?token=c59dcb97e4da9c3a035facb17ca895ebef7dec7a-b7-1798029013-1797975013
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u",[HD] Seattle Redhawks vs UC Davis Aggies — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/63332/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="252" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Seattle vs UC Davis (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Seattle vs UC Davis (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63332?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6680,10 +6650,6 @@ http://193.47.62.41/hls/sssssa.m3u8
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63322?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63322/load-playlist
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8e90e4637ea9b762" tvg-name="Washington vs Arizona St.",Washington vs Arizona St.
-https://chatgpt.hereisman.net/playlist/63322/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8e90e4637ea9b762" tvg-name="Washington vs Arizona St.",Washington vs Arizona St.
-https://pl.playlist6.space/playlist/63322/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="183" tvg-id="x001.event.6e95aca2fca69bb1" tvg-name="[Liga MX Femenil] América Femenil vs Monterrey Femenil" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga MX Femenil] América Femenil vs Monterrey Femenil
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=canal5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
