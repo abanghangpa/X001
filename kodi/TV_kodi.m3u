@@ -1148,6 +1148,14 @@ https://mvts.live/zes-ceria|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20G
 ###http://bestiptvgo.net:80/live/2E3LJPJ/WNSMMKF/1052390.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07:43|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b6e60ca0d28e8f97395f07b4e2e53a10:0f0ea6c3543c29d7f513eb886eb74f88
+https://linears2-playback.astro.com.my/vsg/41jxcDBXt3UVslP48zjV_FUmHkeQe1JP0enfAROWJ1MX8=so4R/dash-wv/jitp-dashisowm/2606/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20U;%20Android%2012%20Build/KTR982)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20like%20Chrome/39.0377867684%20Safari/537.36
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
 https://caonima.898757.xyz/l/EJWtETiQxoYmyLzLzYDxJ-SRexUp92soh4BvTwLOu4WmjAI5qbtH2vAwgkZo7fDF/video/index.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro235",Astro Arena
 #KODIPROP:inputstreamaddon=inputstream.adaptive
