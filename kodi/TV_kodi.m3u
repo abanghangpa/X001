@@ -2064,8 +2064,6 @@ https://jmp2.uk/plu-6996296087742204bff43147.m3u8
 https://jmp2.uk/plu-58d947b9e420d8656ee101ab.m3u8
 #EXTINF:-1 tvg-chno="129" tvg-id="ROAR.TV.us2" tvg-name="ROAR TV" tvg-logo="https://dtil.tmsimg.com/assets/s102116_ll_h15_ac.png?w=360&h=270" group-title="Entertainment" x-src="ip2.m3u8",ROAR TV
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
-#EXTINF:-1 tvg-id="RTP.Mundo.be" group-title="Entertainment" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/120-312926260903.png" x-src="ip9.m3u",RTP Mundo
-https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8|User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:144.0)%20Gecko/20100101%20Firefox/144.0&Origin=https://www.rtp.pt&Referer=https://www.rtp.pt/play/direto/rtpinternacional
 #EXTINF:-1 tvg-id="222.ManaTV" group-title="Entertainment" tvg-logo="https://en.shop-rt.com/upload/iblock/b7e/b7e7a9e53280d43612db48a929a8bcf2.jpg" x-src="ip9.m3u",Russia Today (RT)
 https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8|Origin=https://www.rt.com&Referer=https://www.rt.com/
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/66ba53cda4ee2700083fac09/colorLogoPNG.png" group-title="Entertainment" x-src="ip8.m3u",Sala de Emergencias: Historias Inéditas
@@ -4607,6 +4605,10 @@ http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 https://banjartv.siar.us/banjartv/live/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BANTEN%20TV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="BantenTV.id",BANTEN TV
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/chunklist_w1559299828.m3u8
+#EXTINF:-1 tvg-id="BantenTV.id" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_INDONESIA.png" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="Indonesia" x-src="ip11.m3u",BANTEN TV
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dataon.com/wp-content/uploads/2025/10/Berita-Satu.webp" group-title="Indonesia" x-src="MYTV.m3u",BERITA SATU
 https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu|Referer=https://www.dens.tv/&Origin=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-id="18280.Vidio" tvg-logo="https://play-lh.googleusercontent.com/LmxH3ouzCgYRO7UpACZAI8h74blPbooCcSaEk7Qb26G_49BX2jrr2xx5ohLBcFl_oStL=w240-h480-rw" group-title="Indonesia" x-src="ip9.m3u",Berita Satu (A)
@@ -4757,12 +4759,6 @@ https://63b2dc7196c38.streamlock.net:1937/ch23/myStream/playlist.m3u8|User-Agent
 http://122.248.43.242:1935/JAWAPOSTVSBY/_definst_/myStream/playlist.m3u8|Referer=https://www.indihometv.com/&User-Agent=IndiHomeTV/8.7.12%20(Linux;Android%2015.0.0;)%20ExoPlayerLib/2.19.1
 #EXTINF:-1 tvg-id="9714.Vidio" tvg-logo="https://thumb.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/500px-Logo_Jawapos_TV.png" group-title="Indonesia" x-src="ip9.m3u",JawaPosTV
 https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F122.248.43.242%3A1935%2FJAWAPOSTVJKT%2F_definst_%2FmyStream%2Fplaylist.m3u8&sid=xz9g5oyy75mxyqaau9|Host=proxy.worldstvmobile.com&Referer=https://worldstvmobile.com/&Origin=https://worldstvmobile.com&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/159.0.0.0%20Safari/537.36%20OPR/142.0.0.0
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/a/a3/Logo_Jek_TV.png" group-title="Indonesia" x-src="MYTV.m3u",JEK TV
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
-http://27.124.81.245:1935/jektv/myStream/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JITV.png" group-title="Indonesia" x-src="MYTV.m3u",JITV
 https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w850229424.m3u8
 #EXTINF:-1 tvg-logo="https://jogjatv.tv/wp-content/uploads/2015/08/LOGO-JOGJA-TV-NEW-pii-new.png" group-title="Indonesia" x-src="MYTV.m3u",JOGJA TV
@@ -5394,10 +5390,6 @@ https://khala.futvivosk.com/global/nba5/index.m3u8?token=81aabe82fd4541445ac72bf
 https://khala.futvivosk.com/global/nba3/index.m3u8?token=6915ac39fd226fab3605eb6c465e9d05efcf560d-26-1798099211-1798045211|Referer=https://stream04.xyz/libre/live1.php%3Fstream%3Dnba3&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="243" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Colonials vs Ohio (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Colonials vs Ohio (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/63345/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63345%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.a5142b7b8ae29513" tvg-name="Connecticut Huskies vs Georgetown Hoyas",Connecticut Huskies vs Georgetown Hoyas
-https://chatgpt.hereisman.net/playlist/63346/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.a5142b7b8ae29513" tvg-name="Connecticut Huskies vs Georgetown Hoyas",Connecticut Huskies vs Georgetown Hoyas
-https://pl.playlist6.space/playlist/63346/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Crvena_Zvezda_vs_Baskonia" tvg-name="Crvena Zvezda vs Baskonia" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Crvena Zvezda vs Baskonia [3:00 PM ET]
 http://193.47.62.48/hls/LFFFA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="177" tvg-id="Basketball.Dummy.us" tvg-name="[Basketball Euroleague] Crvena Zvezda vs Baskonia (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball Euroleague] Crvena Zvezda vs Baskonia (FAWA)
@@ -5514,10 +5506,6 @@ https://chatgpt.hereisman.net/playlist/63350/load-playlist|Referer=https://gooz.
 https://pl.playlist6.space/playlist/63350/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="180" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Jacksonville State vs Lafayette (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",[CFB] Jacksonville State vs Lafayette (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/63344/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63344%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.a8bf0e5dc8cc5eca" tvg-name="Jacksonville State vs Lafayette",Jacksonville State vs Lafayette
-https://chatgpt.hereisman.net/playlist/63344/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.a8bf0e5dc8cc5eca" tvg-name="Jacksonville State vs Lafayette",Jacksonville State vs Lafayette
-https://pl.playlist6.space/playlist/63344/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-id="Jacksonville_State_vs_Louisiana_Lafayette" tvg-name="Jacksonville State vs Louisiana-Lafayette" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · American Football" x-src="ip3.m3u",Jacksonville State vs Louisiana-Lafayette [3:00 PM ET]
 http://193.47.62.48/hls/LFFF.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="241" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA American Football] Jacksonville State vs Louisiana-Lafayette (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",[NCAA American Football] Jacksonville State vs Louisiana-Lafayette (FAWA)
