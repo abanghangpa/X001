@@ -1202,6 +1202,14 @@ http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:0
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 https://mvts.live/zes-arenabola|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro486" tvg-name="ARENA BOLA" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" ch-number="803" x-src="TV.m3u",Astro Arena Bola
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20Philips%20Google%20TV%20TA7%20Build/RTM5.220609.199;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/138.0.7204.179%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
+https://linears2-playback.astro.com.my/vsg/419enD26JB558vmMDQVuD4fPLHEi5OZXUcyXpWTDuF7LE=JCX8/dash-wv/jitp-linearwm/5099/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20Philips%20Google%20TV%20TA7%20Build/RTM5.220609.199;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/138.0.7204.179%20Mobile%20Safari/537.36
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro486" tvg-name="ARENA BOLA" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" ch-number="803" x-src="TV.m3u",Astro Arena Bola
 http://31.42.176.223/live.ts?channelId=133062&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro487",Astro Arena Bola 2
 http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
@@ -1212,6 +1220,14 @@ http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:0
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
 https://mvts.live/zes-arenabola2|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
+#EXTINF:-1 tvg-id="astro487" ch-number="804" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Arena Bola 2
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20Philips%20Google%20TV%20TA7%20Build/RTM5.220609.199;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/138.0.7204.179%20Mobile%20Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
+https://linears2-playback.astro.com.my/vsg/41mXiN1QxiXW5KQY7G540i-qwqcEbraPKikj08zTKY4ZU=zEto/dash-wv/jitp-linearwm/5100/default_ott.mpd|User-Agent=Mozilla/5.0%20(Linux;%20Android%2011;%20Philips%20Google%20TV%20TA7%20Build/RTM5.220609.199;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/138.0.7204.179%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="astro487" ch-number="804" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Arena Bola 2
 http://31.42.176.223/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Sports%20UHD.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="",Astro Sports UHD
