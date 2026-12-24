@@ -4616,10 +4616,6 @@ http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 https://banjartv.siar.us/banjartv/live/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BANTEN%20TV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="BantenTV.id",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/chunklist_w1559299828.m3u8
-#EXTINF:-1 tvg-id="BantenTV.id" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_INDONESIA.png" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="Indonesia" x-src="ip11.m3u",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dataon.com/wp-content/uploads/2025/10/Berita-Satu.webp" group-title="Indonesia" x-src="MYTV.m3u",BERITA SATU
 https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu|Referer=https://www.dens.tv/&Origin=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-id="18280.Vidio" tvg-logo="https://play-lh.googleusercontent.com/LmxH3ouzCgYRO7UpACZAI8h74blPbooCcSaEk7Qb26G_49BX2jrr2xx5ohLBcFl_oStL=w240-h480-rw" group-title="Indonesia" x-src="ip9.m3u",Berita Satu (A)
@@ -4680,8 +4676,6 @@ https://atemecdnbalancer-voe.sysln.id/live/eds/CitraMuslimHD/mediampd/CitraMusli
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=ExoPlayerDemo/2.15.1%20(Linux;%20Android%2013)%20ExoPlayerLib/2.15.1
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f0bdfdef0f564819a2b43345b328f989:9f7555440fb310341ddb00cdbc638cea
 https://atemecdnbalancer-voe.sysln.id/live/eds/CitraMuslimHD/mediampd/CitraMuslimHD.mpd|User-Agent=ExoPlayerDemo/2.15.1%20(Linux;%20Android%2013)%20ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DAAI%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",DAAI TV
-https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DAAI%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",DAAI TV
 https://op-flashcon-digdayahd-1.dens.tv/h/h16/01.m3u8|Referer=https://www.dens.tv/&Origin=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-id="18.VPlus" group-title="Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/DAAI_TV_Jakarta.png/960px-DAAI_TV_Jakarta.png" x-src="ip9.m3u",Daai TV (B)
@@ -5367,14 +5361,12 @@ https://d1211whpimeups.cloudfront.net/smil:rtb2/playlist.m3u8|User-Agent=Mozilla
 https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2015;%2023129RA5FL%20Build/AQ3A.240829.003;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/134.0.6998.39%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Singapore & Brunei" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/33/RTB_Sukmaindera_%282%29.png" x-src="ip9.m3u",RTB SUKMAINDERA
 https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist.m3u8|Referer=https://www.rtbgo.bn/
-#EXTINF:-1 tvg-id="Boxing___Jake_Paul_vs_Doumbe" tvg-name="Boxing : Jake Paul vs Doumbe" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO.jpg" group-title="Events · Fighting" x-src="ip3.m3u",Boxing : Jake Paul vs Doumbe [TBD]
-http://193.47.62.44/hls/LLLL.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="176" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Jake Paul vs Cedric Doumbe (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Fighting" x-src="ip2.m3u8",[Boxing] Jake Paul vs Cedric Doumbe (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi|Referer=https://gooz.aapmains.net/new-stream-embed/63383%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u" tvg-id="x001.event.a6508cbc0f53f6d0" tvg-name="Jake Paul vs Cedric Doumbe",Jake Paul vs Cedric Doumbe
-https://chatgpt.hereisman.net/playlist/63381/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
+https://chatgpt.hereisman.net/playlist/63383/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u" tvg-id="x001.event.a6508cbc0f53f6d0" tvg-name="Jake Paul vs Cedric Doumbe",Jake Paul vs Cedric Doumbe
-https://pl.playlist6.space/playlist/63381/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
+https://pl.playlist6.space/playlist/63383/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="199" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Canucks vs Flames (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Canucks vs Flames (WEBCAST)
 https://webcast-origin.b-cdn.net/bcdn_token=dR5kGlEy_BQUTk9q1IXU7NfdOsL8IgSwejTdNvBOuOs&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798117331/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8|Referer=https://slapstreams.com&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="200" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Sabres (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Devils vs Sabres (WEBCAST)
@@ -5451,8 +5443,6 @@ https://10.ftlly.com:443/disney61/mono.m3u8?token=27a6175566b1404f749600a70c3ea0
 https://10.ftlly.com:443/disney61/mono.m3u8?token=3e0058ea97058904f4c78c265334cc01821bd423-ca-1798134308-1798116308|Referer=https://tvf90.com/plus1.php%3Fstream%3Ddisney61&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="213" tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Gaziantep vs Balikesirspor (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Turkey Cup] Gaziantep vs Balikesirspor (FAWA)
 http://193.47.62.55/hls/JRRRAAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="214" tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Goztepe vs Corum (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Turkey Cup] Goztepe vs Corum (FAWA)
-http://193.47.62.41/hls/YYYYAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="180" tvg-id="x001.event.89b12cfbe34f0ba1" tvg-name="[Horse Racing] Horse Racing" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Horse Racing] Horse Racing
 http://193.47.62.55/hls/vavavava.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="181" tvg-id="x001.event.89b12cfbe34f0ba1" tvg-name="[Horse Racing] Horse Racing" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Horse Racing] Horse Racing
