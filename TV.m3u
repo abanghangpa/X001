@@ -1402,9 +1402,6 @@ http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07
 #KODIPROP:inputstream.adaptive.license_key=5be66a6f88efee3d6e30f72a9c58e310:168f3fadfc730ba3dfc932f7c430e27d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://mvts.live/zes-grandstand
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" group-title="Malaysia" x-src="TV.m3u" tvg-id="astro536",Astro Premier League
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -2188,7 +2185,7 @@ https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
 https://live2.thaitvstream.com/play/mounchontv/index.m3u8
 #EXTINF:-1 tvg-chno="98" tvg-id="MS.NOW.HD.us2" tvg-name="MS NOW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002H5PTP.png_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",MS NOW
 #EXTVLCOPT:http-referrer=https://usnewson.com/
-https://p10.usnlive.com/stream/msnbc.m3u8
+https://p7.usnlive.com/stream/msnbc.m3u8
 #EXTINF:-1 tvg-id="MST3K.us@US" tvg-logo="https://i.imgur.com/2LSdcga.png" group-title="Entertainment" x-src="ip8.m3u",MST3K
 https://jmp2.uk/plu-545943f1c9f133a519bbac92.m3u8
 #EXTINF:-1 tvg-chno="104" tvg-id="WNBC-DT.us_locals1" tvg-name="NBC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10991_dark_360w_270h.png" group-title="Entertainment" x-src="ip2.m3u8",NBC
@@ -4386,7 +4383,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2503/default_primary.mpd
 http://linearjitp-playback.astro.com.my/dash-wv/linear/2503/default_ott.mpd
 #EXTINF:-1 tvg-chno="37" tvg-id="astro336" tvg-name="CNN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s58646_dark_360w_270h.png" group-title="News" x-src="ip2.m3u8",CNN
 #EXTVLCOPT:http-referrer=https://usnewson.com/
-https://p10.usnlive.com/stream/cnn.m3u8
+https://p7.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="News" x-src="ip8.m3u",CNN HEADLINES
 https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
 #EXTINF:-1 tvg-chno="38" tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s138109_dark_360w_270h.png" group-title="News" x-src="ip2.m3u8",CNN HEADLINES
@@ -4457,7 +4454,7 @@ https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
 #EXTINF:-1 tvg-chno="67" tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-news-us.png" group-title="News" x-src="ip2.m3u8",Fox News
 #EXTVLCOPT:http-referrer=https://usnewson.com/
-https://p10.usnlive.com/stream/foxnews.m3u8
+https://p7.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png" group-title="News" x-src="ip8.m3u",FOX Weather
 https://jmp2.uk/plu-640a68880e884c0009979cc2.m3u8
 #EXTINF:-1 tvg-chno="69" tvg-id="FoxWeather.us@SD" tvg-name="Fox Weather" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png" group-title="News" x-src="ip2.m3u8",FOX Weather
@@ -6070,10 +6067,8 @@ https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist.m3u8
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63383?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi
-#EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u" tvg-id="x001.event.a6508cbc0f53f6d0" tvg-name="Jake Paul vs Cedric Doumbe",Jake Paul vs Cedric Doumbe
+#EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u",[HD] Jake Paul vs Cedric Doumbe — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/63382/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Fighting" x-src="ip6.m3u" tvg-id="x001.event.a6508cbc0f53f6d0" tvg-name="Jake Paul vs Cedric Doumbe",Jake Paul vs Cedric Doumbe
-https://pl.playlist6.space/playlist/63382/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="199" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Canucks vs Flames (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Canucks vs Flames (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6173,21 +6168,21 @@ https://chatgpt.hereisman.net/playlist/54923/load-playlist
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.def49b57a380feb9" tvg-name="NFL Network",NFL Network
 https://chatgpt.hereisman.net/playlist/54923/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8d018770b0a7aca6" tvg-name="Houston Texans vs Philadelphia Eagles",Houston Texans vs Philadelphia Eagles
-https://chatgpt.hereisman.net/playlist/63387/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63388/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8d018770b0a7aca6" tvg-name="Houston Texans vs Philadelphia Eagles",Houston Texans vs Philadelphia Eagles
-https://pl.playlist6.space/playlist/63387/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pl.playlist6.space/playlist/63388/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="San_Diego_State_vs_UNLV" tvg-name="San Diego State vs UNLV" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · American Football" x-src="ip3.m3u",San Diego State vs UNLV [8:00 PM ET]
 http://193.47.62.41/hls/MMMMAAAa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="198" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Texans vs Eagles (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[NFL] Texans vs Eagles (WEBCAST)
 #EXTVLCOPT:http-referrer=https://nflwebcast.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://webcast-origin.b-cdn.net/bcdn_token=qgxjIK6foNU1LdQxImaCBSdKI9KdNaOfmxqkXkKjCNE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR%2F&expires=1798117328/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR/63.m3u8
-#EXTINF:-1 tvg-id="x001.event.aa6a6f986331d6d3" tvg-name="Tulane vs Wyoming" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · American Football" x-src="ip3.m3u",Tulane vs Wyoming
+#EXTINF:-1 tvg-id="Tulane_vs_Wyoming" tvg-name="Tulane vs Wyoming" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · American Football" x-src="ip3.m3u",Tulane vs Wyoming [3:30 PM ET]
 http://193.47.62.41/hls/MMMMAAAa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.aa6a6f986331d6d3" tvg-name="Tulane vs Wyoming",Tulane vs Wyoming
-https://chatgpt.hereisman.net/playlist/63384/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.aa6a6f986331d6d3" tvg-name="Tulane vs Wyoming",Tulane vs Wyoming
-https://pl.playlist6.space/playlist/63384/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8ad1ec5303b39c1b" tvg-name="UNLV vs San Diego St.",UNLV vs San Diego St.
+https://chatgpt.hereisman.net/playlist/63389/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8ad1ec5303b39c1b" tvg-name="UNLV vs San Diego St.",UNLV vs San Diego St.
+https://pl.playlist6.space/playlist/63389/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="194" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA] Bowl: Tulane vs Wyoming | Disney+ (TVF90)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[NCAA] Bowl: Tulane vs Wyoming | Disney+ (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney61
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
