@@ -19,18 +19,48 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz
 #KODIPROP:inputstream.adaptive.license_key=3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimXqesvm28zyJIAJ81yBRRYU=7-dB/dash-wv/jitp-linearwm/1004/default_primary.mpd
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro193" tvg-name="RIA HD" group-title="Malaysia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png" ch-number="104" x-src="TV.m3u",Astro Ria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"N2sAl5bkrVDqj2jXlmdmkg", "kid":"P3Jv1cu/WURDek2/q0MbEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimbmmdRxZjLaPCKzcQ6_DHvI=r3S9/dash-wv/jitp-linearwm/1004/default_ott.mpd
 #EXTINF:-1 tvg-id="astro316" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" x-src="TV.m3u",Astro Prima
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVfXHLxYwma67osCA3zVK0d4=BcA-/dash-wv/jitp-dashisowm/1000/default_primary.mpd
+#EXTINF:-1 tvg-id="astro316" tvg-name="PRIMA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" ch-number="105" x-src="TV.m3u",Astro Prima
+##https://abeott.short.gy/main
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVbSYsOjYsn97fFn_TqFnCZM=CJx5/dash-wv/jitp-dashisowm/1000/default_ott.mpd
 #EXTINF:-1 tvg-id="astro301" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" x-src="TV.m3u",Astro Citra
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPih6yBp0Z5XDDLSstZtkvcE=Eqox/dash-wv/jitp-linearwm/2700/default_primary.mpd
+#EXTINF:-1 tvg-id="astro301" tvg-name="CITRA HD" group-title="Malaysia" group-logo="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" ch-number="108" x-src="TV.m3u",Astro Citra
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPjineSRqjeoF-6EcZ2kVmRg=Hf0j/dash-wv/jitp-linearwm/2700/default_ott.mpd
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro386" tvg-name="CERIA HD" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" ch-number="611" x-src="TV.m3u",Astro Ceria
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys": [{"kty": "oct", "k": "Dw6mw1Q8Kdf1E+uIbrdPiA", "kid": "tuYMoNKOj5c5Xwe04uU6EA"}], "type": "temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41jxcDBXt3UVslP48zjV_FUjtxiZAAGizRvZo9wJyIDJI=1sov/dash-wv/jitp-dashisowm/2606/default_ott.mpd
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="astro486" tvg-name="ARENA BOLA" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" ch-number="803" x-src="TV.m3u",Astro Arena Bola
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -370,6 +400,15 @@ https://jmp2.uk/plu-69699ae5d301d54fb3dc1499.m3u8
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://vidio123.mikrofast.web.id/vidio/782/index.mpd
+#EXTINF:-1 tvg-logo="https://astha.garuda.tv/assets/logo-DLGyXEGO.png" tvg-id="DROPBEATERZ.PREVIEWS" group-title="Indonesia" x-src="ip9.m3u",ASTHA TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://tvstreamcast.com/ashta.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BATAM%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",BATAM TV
 https://63b2dc7196c38.streamlock.net:1937/ch5/myStream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/54/BN_Channel.png" group-title="Indonesia" x-src="MYTV.m3u",BN TV
@@ -462,8 +501,6 @@ https://video1.earthcam.com/myearthcam/641f889a7774a38d5fc93dc76c4aeded.flv/play
 https://fta1-cdn-flr.visionplus.id/out/v1/980cfe26ff00479c97eb8057a1129c7f/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20JAWA%20BARAT.png" group-title="Indonesia" x-src="MYTV.m3u",TVRI JAWA BARAT
 https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar-avc1_1500000=10005-mp4a_96000=20001.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20JAWA%20TENGAH.png" group-title="Indonesia" x-src="MYTV.m3u",TVRI JAWA TENGAH
-https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_1500000=10005-mp4a_96000=20001.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20KALIMANTAN%20BARAT.png" group-title="Indonesia" x-src="MYTV.m3u",TVRI KALIMANTAN BARAT
 https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar-avc1_1500000=10006-mp4a_96000_eng=20002.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20LAMPUNG.png" group-title="Indonesia" x-src="MYTV.m3u",TVRI LAMPUNG
@@ -498,6 +535,8 @@ http://193.47.62.55/hls/CCCC.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 http://193.47.62.55/hls/CCCC.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="New_York_Knicks_vs_San_Antonio_Spurs" tvg-name="New York Knicks vs San Antonio Spurs" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",New York Knicks vs San Antonio Spurs [1:00 PM ET]
 http://193.47.62.55/hls/CCCC.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u",[HD] NFL Network — In Progress (Source 2)
+https://pl.playlist6.space/playlist/54923/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="178" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] India vs Sri Lanka (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] India vs Sri Lanka (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -514,6 +553,8 @@ http://193.47.62.41/hls/YYYYAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/YYYYAA.m3u8
+#EXTINF:-1 tvg-id="Cong_An_Ha_Noi_vs_Bac_Ninh" tvg-name="Cong An Ha Noi vs Bac Ninh" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Cong An Ha Noi vs Bac Ninh [8:15 AM ET]
+http://193.47.62.41/hls/JUJUJU.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="211" tvg-id="Soccer.Dummy.us" tvg-name="[Thailand Thai league 1] Lamphun Warrior vs Ratchaburi (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png" group-title="Events · Football" x-src="ip2.m3u8",[Thailand Thai league 1] Lamphun Warrior vs Ratchaburi (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
