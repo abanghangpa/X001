@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 26, 2026 at 12:30 PM EST
+#PLAYLIST: The TV App - December 26, 2026 at 01:00 PM EST
 # Total categories: 16
 # Total events: 22
 # Working streams: 21
@@ -11,14 +11,11 @@ http://193.47.62.41/hls/C666AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="Leuven_vs_Westerlo" tvg-name="Leuven vs Westerlo" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Leuven vs Westerlo [1:15 PM ET]
 http://193.47.62.41/hls/C666AAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Boxing_on_Boxing_Day_2026" tvg-name="Boxing on Boxing Day 2026" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO.jpg" group-title="Boxing",Boxing on Boxing Day 2026 [1:30 PM ET]
+http://193.47.62.41/hls/LMMM.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="South_Africa_W_vs_India_W" tvg-name="South Africa W vs India W" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket",South Africa W vs India W [12:00 PM ET]
 http://193.47.62.41/hls/KFFFAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Fleetwood_vs_Crewe" tvg-name="Fleetwood vs Crewe" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Fleetwood vs Crewe [11:00 AM ET]
-http://193.47.62.41/hls/T777AAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Rotherham_vs_Rochdale" tvg-name="Rotherham vs Rochdale" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="English League Two",Rotherham vs Rochdale [11:00 AM ET]
-http://193.47.62.41/hls/T777AAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Hull_City_vs_Liverpool___CH_2" tvg-name="Hull City vs Liverpool - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Hull City vs Liverpool - CH 2 [1:30 PM ET]
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558710_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -41,17 +38,20 @@ http://193.47.62.41/hls/KFFFAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agen
 #EXTINF:-1 tvg-id="Moghreb_Tetouan_vs_FAR_Rabat" tvg-name="Moghreb Tetouan vs FAR Rabat" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Morocco Botola Pro",Moghreb Tetouan vs FAR Rabat [2:00 PM ET]
 http://193.47.62.41/hls/C666AAAAQQQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Washington_Wizards_vs_Portland_Trail_Blazers" tvg-name="Washington Wizards vs Portland Trail Blazers" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Portland Trail Blazers [2:00 PM ET]
+#EXTINF:-1 tvg-id="Washington_Wizards_vs_Portland_Trail_Blazers___CH_1" tvg-name="Washington Wizards vs Portland Trail Blazers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Portland Trail Blazers - CH 1 [2:00 PM ET]
 http://193.47.62.41/hls/CZZZ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Washington_Wizards_vs_Portland_Trail_Blazers___CH_2" tvg-name="Washington Wizards vs Portland Trail Blazers - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Portland Trail Blazers - CH 2 [2:00 PM ET]
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4a6d9463-b951-471a-8052-6619fddab53a/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Northwestern_vs_Virginia" tvg-name="Northwestern vs Virginia" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Northwestern vs Virginia [1:00 PM ET]
 http://193.47.62.41/hls/C666A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Kilmarnock_vs_Rangers___CH_1" tvg-name="Kilmarnock vs Rangers - CH 1" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Kilmarnock vs Rangers - CH 1 [1:34 PM ET]
-http://193.47.62.41/hls/C666AAAAQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Kilmarnock_vs_Rangers___CH_2" tvg-name="Kilmarnock vs Rangers - CH 2" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Kilmarnock vs Rangers - CH 2 [1:34 PM ET]
+#EXTINF:-1 tvg-id="Kilmarnock_vs_Rangers___CH_2" tvg-name="Kilmarnock vs Rangers - CH 2" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Kilmarnock vs Rangers - CH 2 [1:45 PM ET]
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4557672_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Kilmarnock_vs_Rangers___CH_1" tvg-name="Kilmarnock vs Rangers - CH 1" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Kilmarnock vs Rangers - CH 1 [1:45 PM ET]
+http://193.47.62.41/hls/C666AAAAQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Orebro_vs_Vaxjo" tvg-name="Orebro vs Vaxjo" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Orebro vs Vaxjo [1:00 PM ET]
 http://193.47.62.41/hls/C666AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
