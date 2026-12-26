@@ -6241,6 +6241,8 @@ http://193.47.62.41/hls/J333AAA.m3u8
 http://193.47.62.41/hls/C666AAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Sale_Sharks_vs_Gloucester" tvg-name="Sale Sharks vs Gloucester" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="Events · Rugby" x-src="ip3.m3u",Sale Sharks vs Gloucester [1:30 PM ET]
 http://193.47.62.41/hls/C666AAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Kilmarnock_vs_Rangers" tvg-name="Kilmarnock vs Rangers" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Events · Football" x-src="ip3.m3u",Kilmarnock vs Rangers [1:45 PM ET]
+http://193.47.62.41/hls/C666AAAAQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="311" tvg-id="x001.event.2462ad46d15c641c" tvg-name="[Scottish Premiership] Celtic vs Motherwell" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/45.png" group-title="Events · Football" x-src="ip2.m3u8",[Scottish Premiership] Celtic vs Motherwell
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6619,6 +6621,386 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563779_gqzm.m3u8?auth_key=1798300005-0-
 http://193.47.62.59/hls/ORRRAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.199dd958b1212989" tvg-name="Wolves vs Swansea City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Wolves vs Swansea City
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563779_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12776.png?16355" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=293306&extension=ts&play_token=fVWfN51sGL
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12776.png?16355" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=293307&extension=ts&play_token=df8YPnDRvp
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12776.png?16355" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=293308&extension=ts&play_token=uJKXu8ZXdf
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?45911" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=409272&extension=ts&play_token=m7SUh3JMyQ
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?45911" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=409273&extension=ts&play_token=UGXopIEIRr
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://51.158.145.100/picons/logos/logos/1913008.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1523228&extension=ts&play_token=mlijs1aR0h
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://51.158.145.100/picons/logos/logos/1913007.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1523227&extension=ts&play_token=uon3pLbu0l
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/13177.jpg?61427" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1980861&extension=ts&play_token=OjLORIpp3v
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842677&extension=ts&play_token=jP3ftRO4dU
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460830&extension=ts&play_token=addt5PZmhn
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460828&extension=ts&play_token=0yk5XvK0Cz
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1467813&extension=ts&play_token=n2xbuszMfy
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?26257" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=340510&extension=ts&play_token=LVk0TedWqC
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?26257" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=340513&extension=ts&play_token=dwfGpzWfkL
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?ver=68923" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=479828&extension=ts&play_token=gKnQc7bdsX
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?10703" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380130&extension=ts&play_token=2jSDRGJPli
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1883.png?16084" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=340486&extension=ts&play_token=8VAfHt3taA
+#EXTINF:-1 tvg-chno="291" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney8/index.m3u8?token=04043b76acc4467588714abdc43e12183870f38a-c2-1798338627-1798284627
+#EXTINF:-1 tvg-chno="292" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn/index.m3u8?token=4fa3a434b50c618b91debe7149842ee2be884d03-ae-1798338628-1798284628
+#EXTINF:-1 tvg-chno="293" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espnar/index.m3u8?token=66fc3baf227c64042da24945dde8acce182fbdcb-ae-1798338629-1798284629
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=668719&extension=ts&play_token=qOLlnCWLP5
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712415&extension=ts&play_token=mh7uNL1glZ
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1431.jpg?57750" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=451374&extension=ts&play_token=la7J3F8H4P
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6333.jpg?14261" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=599983&extension=ts&play_token=Pk6W9LbgVG
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6333.jpg?14261" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=207154&extension=ts&play_token=mR8JYEhwKP
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6333.jpg?48758" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=425575&extension=ts&play_token=32ZqJXsMze
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2120428&extension=ts&play_token=m6LmvCbpPp
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6580.png?81420" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1677876&extension=ts&play_token=W4mitAtjI2
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/1974.png?3369" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153188&extension=ts&play_token=XHMddEwXYz
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/10117.png?22304" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153156&extension=ts&play_token=aZrbaRBNPg
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620786&extension=ts&play_token=gjgt4KUvtz
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620777&extension=ts&play_token=a6eYdwev1w
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620776&extension=ts&play_token=shTJk9THQ7
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12273.jpg?24018" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386053&extension=ts&play_token=hlP9JLlERK
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284705&extension=ts&play_token=hiLx06Dj6Y
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285232&extension=ts&play_token=NF2EnCdsEp
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285233&extension=ts&play_token=LLFoITUwKA
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285260&extension=ts&play_token=X174J7Kep3
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285259&extension=ts&play_token=NBDbE4qK4V
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12408.jpg?34784" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284680&extension=ts&play_token=FD2QegDPOF
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13966.png?ver=93757" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1695102&extension=ts&play_token=Q4TAzrfdwU
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1881217&extension=ts&play_token=rWlW5pcdzU
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8260.png?ver=9471" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1551&extension=ts&play_token=ES9nj40DUC
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14108.png?5351" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712556&extension=ts&play_token=8gDlYkXhNJ
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14109.png?53527" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712555&extension=ts&play_token=tNp9SxfHQn
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14107.png?90923" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389850&extension=ts&play_token=XIHvmO1TFm
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641218&extension=ts&play_token=4vz7IArUcl
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641219&extension=ts&play_token=NdaOEysoKr
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641220&extension=ts&play_token=jqiQu42VwH
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?92793" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527638&extension=ts&play_token=W1z0RqRcOF
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?92793" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527639&extension=ts&play_token=3L0AYNRBIp
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?89614" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527636&extension=ts&play_token=oeINESIkrN
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?89614" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527637&extension=ts&play_token=XISZwXSX5d
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6432.jpg?75462" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2006126&extension=ts&play_token=V6DefDA6V8
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?29194" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=670268&extension=ts&play_token=9oNV3GTJJS
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/INDUS-TV.jpg" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=437704&extension=ts&play_token=wITWEeE7mX
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/INDUS-TV.jpg" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=437703&extension=ts&play_token=FwTfFhAwhr
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14263.png?53404" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=589152&extension=ts&play_token=qQDsgNvCHk
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14263.png?53404" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386380&extension=ts&play_token=is50whAOVt
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3352.jpg?84192" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=444700&extension=ts&play_token=ZwR8LPS41A
+#EXTINF:-1 tvg-chno="294" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=telemundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/telemundo/index.m3u8?token=86076b1763717b44a3927d2190622f5f87c80206-d6-1798338629-1798284629
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2125967&extension=ts&play_token=UOYFtNNDjd
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2125958&extension=ts&play_token=PAcvbSJbyW
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2125966&extension=ts&play_token=k4UhfsNrvH
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://go4.pw/UK/premiersports.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
+http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/266684
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?31368" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588046&extension=ts&play_token=4nvrxEGRoG
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?50188" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621623&extension=ts&play_token=lxr41JNwKg
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?614" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621645&extension=ts&play_token=ZcTV4403zl
+#EXTINF:-1 tvg-chno="295" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/universo/index.m3u8?token=6ac36c0499fd8c4bbd012a931810aa5fad8139ac-ec-1798338630-1798284630
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/565.png?36581" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325025&extension=ts&play_token=PNLNvTYkgs
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8202.png?21398" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325067&extension=ts&play_token=NWYfVPXitt
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1820465&extension=ts&play_token=LlIghZzLXR
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2338.jpg?1644" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1520110&extension=ts&play_token=Yu8WpWcwOW
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14690.jpg?91994" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686953&extension=ts&play_token=bURLylphPM
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14690.jpg?91994" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686935&extension=ts&play_token=v9eWXxfYGD
+#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12234.png?62963" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2259343&extension=ts&play_token=7rG7DacYXQ
 #EXTINF:-1 tvg-chno="278" tvg-id="x001.event.a580edd7fa6fd21a" tvg-name="Everton vs Sunderland" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs Sunderland
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63420?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7779,386 +8161,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686953&exte
 #EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686935&extension=ts&play_token=v9eWXxfYGD
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12776.png?16355" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=293306&extension=ts&play_token=fVWfN51sGL
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12776.png?16355" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=293307&extension=ts&play_token=df8YPnDRvp
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12776.png?16355" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=293308&extension=ts&play_token=uJKXu8ZXdf
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?45911" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=409272&extension=ts&play_token=m7SUh3JMyQ
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?45911" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=409273&extension=ts&play_token=UGXopIEIRr
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://51.158.145.100/picons/logos/logos/1913008.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1523228&extension=ts&play_token=mlijs1aR0h
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://51.158.145.100/picons/logos/logos/1913007.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1523227&extension=ts&play_token=uon3pLbu0l
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/13177.jpg?61427" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1980861&extension=ts&play_token=OjLORIpp3v
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842677&extension=ts&play_token=jP3ftRO4dU
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460830&extension=ts&play_token=addt5PZmhn
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460828&extension=ts&play_token=0yk5XvK0Cz
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1467813&extension=ts&play_token=n2xbuszMfy
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?26257" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=340510&extension=ts&play_token=LVk0TedWqC
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?26257" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=340513&extension=ts&play_token=dwfGpzWfkL
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?ver=68923" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=479828&extension=ts&play_token=gKnQc7bdsX
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?10703" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380130&extension=ts&play_token=2jSDRGJPli
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1883.png?16084" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=340486&extension=ts&play_token=8VAfHt3taA
-#EXTINF:-1 tvg-chno="291" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/disney8/index.m3u8?token=04043b76acc4467588714abdc43e12183870f38a-c2-1798338627-1798284627
-#EXTINF:-1 tvg-chno="292" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn/index.m3u8?token=4fa3a434b50c618b91debe7149842ee2be884d03-ae-1798338628-1798284628
-#EXTINF:-1 tvg-chno="293" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espnar/index.m3u8?token=66fc3baf227c64042da24945dde8acce182fbdcb-ae-1798338629-1798284629
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=668719&extension=ts&play_token=qOLlnCWLP5
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712415&extension=ts&play_token=mh7uNL1glZ
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1431.jpg?57750" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=451374&extension=ts&play_token=la7J3F8H4P
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6333.jpg?14261" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=599983&extension=ts&play_token=Pk6W9LbgVG
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6333.jpg?14261" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=207154&extension=ts&play_token=mR8JYEhwKP
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6333.jpg?48758" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=425575&extension=ts&play_token=32ZqJXsMze
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2120428&extension=ts&play_token=m6LmvCbpPp
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6580.png?81420" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1677876&extension=ts&play_token=W4mitAtjI2
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/1974.png?3369" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153188&extension=ts&play_token=XHMddEwXYz
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/10117.png?22304" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153156&extension=ts&play_token=aZrbaRBNPg
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620786&extension=ts&play_token=gjgt4KUvtz
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620777&extension=ts&play_token=a6eYdwev1w
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620776&extension=ts&play_token=shTJk9THQ7
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12273.jpg?24018" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386053&extension=ts&play_token=hlP9JLlERK
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284705&extension=ts&play_token=hiLx06Dj6Y
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285232&extension=ts&play_token=NF2EnCdsEp
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285233&extension=ts&play_token=LLFoITUwKA
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285260&extension=ts&play_token=X174J7Kep3
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285259&extension=ts&play_token=NBDbE4qK4V
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12408.jpg?34784" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284680&extension=ts&play_token=FD2QegDPOF
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13966.png?ver=93757" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1695102&extension=ts&play_token=Q4TAzrfdwU
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1881217&extension=ts&play_token=rWlW5pcdzU
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8260.png?ver=9471" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1551&extension=ts&play_token=ES9nj40DUC
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14108.png?5351" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712556&extension=ts&play_token=8gDlYkXhNJ
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14109.png?53527" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712555&extension=ts&play_token=tNp9SxfHQn
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14107.png?90923" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389850&extension=ts&play_token=XIHvmO1TFm
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641218&extension=ts&play_token=4vz7IArUcl
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641219&extension=ts&play_token=NdaOEysoKr
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641220&extension=ts&play_token=jqiQu42VwH
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?92793" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527638&extension=ts&play_token=W1z0RqRcOF
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?92793" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527639&extension=ts&play_token=3L0AYNRBIp
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?89614" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527636&extension=ts&play_token=oeINESIkrN
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?89614" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527637&extension=ts&play_token=XISZwXSX5d
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6432.jpg?75462" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2006126&extension=ts&play_token=V6DefDA6V8
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?29194" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=670268&extension=ts&play_token=9oNV3GTJJS
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/INDUS-TV.jpg" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=437704&extension=ts&play_token=wITWEeE7mX
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/INDUS-TV.jpg" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=437703&extension=ts&play_token=FwTfFhAwhr
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14263.png?53404" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=589152&extension=ts&play_token=qQDsgNvCHk
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14263.png?53404" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386380&extension=ts&play_token=is50whAOVt
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3352.jpg?84192" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=444700&extension=ts&play_token=ZwR8LPS41A
-#EXTINF:-1 tvg-chno="294" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=telemundo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/telemundo/index.m3u8?token=86076b1763717b44a3927d2190622f5f87c80206-d6-1798338629-1798284629
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2125967&extension=ts&play_token=UOYFtNNDjd
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2125958&extension=ts&play_token=PAcvbSJbyW
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2125966&extension=ts&play_token=k4UhfsNrvH
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="https://go4.pw/UK/premiersports.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
-http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/266684
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?31368" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588046&extension=ts&play_token=4nvrxEGRoG
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?50188" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621623&extension=ts&play_token=lxr41JNwKg
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?614" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621645&extension=ts&play_token=ZcTV4403zl
-#EXTINF:-1 tvg-chno="295" tvg-id="x001.event.28b5c9c04b048c90" tvg-name="Hull City vs Liverpool" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Liverpool
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/universo/index.m3u8?token=6ac36c0499fd8c4bbd012a931810aa5fad8139ac-ec-1798338630-1798284630
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/565.png?36581" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325025&extension=ts&play_token=PNLNvTYkgs
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8202.png?21398" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325067&extension=ts&play_token=NWYfVPXitt
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1820465&extension=ts&play_token=LlIghZzLXR
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2338.jpg?1644" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1520110&extension=ts&play_token=Yu8WpWcwOW
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14690.jpg?91994" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686953&extension=ts&play_token=bURLylphPM
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14690.jpg?91994" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686935&extension=ts&play_token=v9eWXxfYGD
-#EXTINF:-1 tvg-id="x001.event.28b5c9c04b048c90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12234.png?62963" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Hull City vs Liverpool",Hull City vs Liverpool
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2259343&extension=ts&play_token=7rG7DacYXQ
 #EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.a580edd7fa6fd21a" tvg-name="Everton vs Sunderland",Everton vs Sunderland
 https://chatgpt.hereisman.net/playlist/63420/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="x001.event.a8e30ad1b89739c0" tvg-name="Fulham vs Brighton" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Fulham vs Brighton
