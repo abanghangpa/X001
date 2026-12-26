@@ -1,15 +1,15 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 26, 2026 at 04:00 PM EST
+#PLAYLIST: The TV App - December 26, 2026 at 04:30 PM EST
 # Total categories: 7
 # Total events: 14
 # Working streams: 12
 
 
-#EXTINF:-1 tvg-id="Standard_Liege_vs_Royale_Union_SG" tvg-name="Standard Liege vs Royale Union SG" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Standard Liege vs Royale Union SG [3:45 PM ET]
-http://193.47.62.41/hls/CZZZAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="RAAL_La_Louviere_vs_Beveren" tvg-name="RAAL La Louviere vs Beveren" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",RAAL La Louviere vs Beveren [3:45 PM ET]
 http://193.47.62.41/hls/CZZZAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Standard_Liege_vs_Royale_Union_SG" tvg-name="Standard Liege vs Royale Union SG" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Standard Liege vs Royale Union SG [3:45 PM ET]
+http://193.47.62.41/hls/CZZZAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Boxing_on_Boxing_Day_2026" tvg-name="Boxing on Boxing Day 2026" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO.jpg" group-title="Boxing",Boxing on Boxing Day 2026 [1:30 PM ET]
 http://193.47.62.41/hls/LMMM.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
