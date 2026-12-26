@@ -206,12 +206,12 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/xperu6ixu9/out/v1/31d3
 #KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0h
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-logo="https://i.ibb.co/0j0hFKfq/Fubo-Sports.webp" group-title="Sports · General" x-src="ip11.m3u",FUBO Sports Network 1 HD
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-logo="https://i.ibb.co/0j0hFKfq/Fubo-Sports.webp" group-title="Sports · General" x-src="ip11.m3u",FUBO Sports Network 1 CA HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="FuboSportsNetwork2.us" tvg-logo="https://i.ibb.co/0j0hFKfq/Fubo-Sports.webp" group-title="Sports · General" x-src="ip11.m3u",FUBO Sports Network 2 HD
+#EXTINF:-1 tvg-id="FuboSportsNetwork2.us" tvg-logo="https://i.ibb.co/0j0hFKfq/Fubo-Sports.webp" group-title="Sports · General" x-src="ip11.m3u",FUBO Sports Network 2 CA HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681
@@ -356,7 +356,7 @@ https://bl.rutube.ru/livestream/1fd968ce15629416dbc4e45f2b4fcf11/index.m3u8?s=Mr
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" group-title="Sports · General" tvg-logo="https://i.ibb.co/YFgFRmxH/Sky-sports-primary-tile.jpg" x-src="ip11.m3u",SkySports Premier League
+#EXTINF:-1 tvg-id="skysportspremiereleague.uk" group-title="Sports · General" tvg-logo="https://i.ibb.co/YFgFRmxH/Sky-sports-primary-tile.jpg" x-src="ip11.m3u",SkySports Premier League
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?
@@ -1400,6 +1400,14 @@ http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07
 #EXTVLCOPT:http-continuous=true
 ###http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34546
+#EXTINF:-1 tvg-id="astro536" tvg-name="Astro SuperSport HD" ch-number="811" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" group-title="Malaysia" x-src="TV.m3u",Astro Premier League
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TxVBP35HZ7UMSOGbf5ovzA", "kid":"90mrcfInmZv7CY9zNZqsEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg66CawZgEVl81bnLANHT1EY=LlF4/dash-wv/jitp-dashisowm/601/default_ott.mpd
 #EXTINF:-1 tvg-id="astro536" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" x-src="TV.m3u",Astro Premier League
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1435,6 +1443,15 @@ http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
+#EXTINF:-1 tvg-id="astro537" tvg-name="Astro SuperSport 2 HD" ch-number="812" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
+##https://abeott.short.gy/main
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
+#KODIPROP:inputstream.adaptive.license_key=c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
+https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMnVJQtjw1Sc_8Me32purMDw8=JYj4/dash-wv/jitp-dashisowm/2104/default_ott.mpd
 #EXTINF:-1 tvg-id="astro537" group-title="Malaysia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" x-src="TV.m3u",Astro Premier League 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6403,8 +6420,6 @@ https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=f1e187a76e3ab9e455ce5f38c
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer:443/espn2/mono.m3u8?token=aea1ca8dbc3820361af6d89adfa9533f588c00fa-95-1798258506-1798240506
-#EXTINF:-1 tvg-id="Tasmania_JackJumpers_vs_South_East_Melbourne" tvg-name="Tasmania JackJumpers vs South East Melbourne" tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Tasmania JackJumpers vs South East Melbourne [4:30 AM ET]
-http://193.47.62.41/hls/LOLOLOA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="262" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Thunder vs Timberwolves 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Thunder vs Timberwolves 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6541,12 +6556,12 @@ http://193.47.62.41/hls/FRFRFRa.m3u8
 http://193.47.62.41/hls/LOLOLO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="South_Africa_vs_England" tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",South Africa vs England [4:00 AM ET]
 http://193.47.62.41/hls/FRFRFRa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Sydney_Sixers_vs_Brisbane_Heat" tvg-name="Sydney Sixers vs Brisbane Heat" tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",Sydney Sixers vs Brisbane Heat [3:00 AM ET]
-http://193.47.62.41/hls/LOLOLO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Tennis_WTA_The_Six" tvg-name="Tennis WTA The Six" tvg-logo="https://pbs.twimg.com/profile_images/1988264011935137792/Y_AYbwxg_400x400.jpg" group-title="Events · Tennis" x-src="ip3.m3u",Tennis WTA The Six [5:30 AM ET]
 http://193.47.62.41/hls/FFFFa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Bolton_vs_Burnley" tvg-name="Bolton vs Burnley" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football" x-src="ip3.m3u",Bolton vs Burnley [8:30 AM ET]
+#EXTINF:-1 tvg-id="x001.event.097568db1613e5e5" tvg-name="Bolton vs Burnley" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football" x-src="ip3.m3u",Bolton vs Burnley
 http://193.47.62.41/hls/F111AAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.097568db1613e5e5" tvg-name="Bolton vs Burnley" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football" x-src="ip3.m3u",Bolton vs Burnley
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Buriram_vs_Bangkok_Utd" tvg-name="Buriram vs Bangkok Utd" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Buriram vs Bangkok Utd [7:00 AM ET]
 http://193.47.62.41/hls/SVVVAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Chiangrai_Utd_vs_Rayong_FC" tvg-name="Chiangrai Utd vs Rayong FC" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Chiangrai Utd vs Rayong FC [8:30 AM ET]
@@ -6567,10 +6582,10 @@ https://pl.playlist6.space/playlist/63418/simplefuturetower92/caxi|referer=https
 http://193.47.62.41/hls/F111A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Prachuap_vs_Ayutthaya_Utd" tvg-name="Prachuap vs Ayutthaya Utd" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Prachuap vs Ayutthaya Utd [7:30 AM ET]
 http://193.47.62.41/hls/SVVVAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Sheffield_Utd_vs_Middlesbrough" tvg-name="Sheffield Utd vs Middlesbrough" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football" x-src="ip3.m3u",Sheffield Utd vs Middlesbrough [8:30 AM ET]
+#EXTINF:-1 tvg-id="x001.event.3973a9c401e86cf0" tvg-name="Sheffield Utd vs Middlesbrough" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football" x-src="ip3.m3u",Sheffield Utd vs Middlesbrough
 http://193.47.62.41/hls/F111AAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="WS_Wanderers_vs_Newcastle_Jets" tvg-name="WS Wanderers vs Newcastle Jets" tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",WS Wanderers vs Newcastle Jets [4:40 AM ET]
-http://193.47.62.41/hls/LOLOLOAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.3973a9c401e86cf0" tvg-name="Sheffield Utd vs Middlesbrough" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football" x-src="ip3.m3u",Sheffield Utd vs Middlesbrough
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.17864f4c907f8918" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_00023066707b6414.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Aston Villa vs Leeds United",Aston Villa vs Leeds United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
@@ -6631,6 +6646,8 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=228722&e
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 6F1E2BF571E9C6C0FF6BB23585F848E2
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1084671&extension=ts&play_token=a3lN52LE9i
+#EXTINF:-1 tvg-id="x001.event.17864f4c907f8918" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Aston Villa vs Leeds United
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.17864f4c907f8918" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_587b3fb9a9326464.png" group-title="Events · Football - Premier League" x-src="ip7.m3u" tvg-name="Aston Villa vs Leeds United",Aston Villa vs Leeds United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
@@ -6772,6 +6789,10 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858640&e
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 6F1E2BF571E9C6C0FF6BB23585F848E2
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858639&extension=ts&play_token=vnWI6UHuJz
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.17864f4c907f8918" tvg-name="Aston Villa vs Leeds United",Aston Villa vs Leeds United
+https://chatgpt.hereisman.net/playlist/63419/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.17864f4c907f8918" tvg-name="Aston Villa vs Leeds United",Aston Villa vs Leeds United
+https://pl.playlist6.space/playlist/63419/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="182" tvg-id="x001.event.14522e5ea84b415a" tvg-name="Sheffield United vs Middlesbrough" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Sheffield United vs Middlesbrough
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6782,14 +6803,10 @@ https://khala.futvivosk.com/global/disney2/index.m3u8?token=847ad4f655ebe18cbbf4
 https://khala.futvivosk.com/global/espn5/index.m3u8?token=c5238cb3c32ae1ca75e58b1743b2b9fad3c88b26-94-1798302633-1798248633
 #EXTINF:-1 tvg-id="Aldershot_vs_Woking" tvg-name="Aldershot vs Woking" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="Events · Unclassified" x-src="ip3.m3u",Aldershot vs Woking [8:30 AM ET]
 http://193.47.62.41/hls/F111AAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Bali_United_vs_Persebaya" tvg-name="Bali United vs Persebaya" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",Bali United vs Persebaya [4:30 AM ET]
-http://193.47.62.41/hls/SVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Eastleigh_vs_Worthing" tvg-name="Eastleigh vs Worthing" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="Events · Unclassified" x-src="ip3.m3u",Eastleigh vs Worthing [8:30 AM ET]
 http://193.47.62.41/hls/F111AAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Garudayaksa_vs_Isenmulang_Kalteng" tvg-name="Garudayaksa vs Isenmulang Kalteng" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",Garudayaksa vs Isenmulang Kalteng [8:00 AM ET]
 http://193.47.62.41/hls/SVVVAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Java_United_vs_Dewa_United" tvg-name="Java United vs Dewa United" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",Java United vs Dewa United [4:30 AM ET]
-http://193.47.62.41/hls/SVVVA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Persijap_Jepara_vs_PSM_Makassar" tvg-name="Persijap Jepara vs PSM Makassar" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",Persijap Jepara vs PSM Makassar [8:00 AM ET]
 http://193.47.62.41/hls/SVVVAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="PSS_Sleman_vs_Persija_Jakarta" tvg-name="PSS Sleman vs Persija Jakarta" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",PSS Sleman vs Persija Jakarta [8:00 AM ET]
