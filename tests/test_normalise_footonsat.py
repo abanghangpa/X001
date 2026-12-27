@@ -145,14 +145,48 @@ class MainIntegrationTest(unittest.TestCase):
         text = self._read(out)
         self.assertIn("#EXTVLCOPT:http-header=X-Test-0=v", text)
 
-    def test_too_few_channels_refused(self):
-        src = self._write("tiny.m3u",
-                          "#EXTM3U\n#EXTINF:-1 group-title=\"03:00 11/12 | M\",A\nhttp://x/a\n")
-        out = os.path.join(self.dir, "ip7.m3u")
-        self._write("ip7.m3u", "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n")
-        with self.assertRaises(SystemExit):
-            self._run(src, out)
-        self.assertIn("http://old", self._read(out))
+    OLD = "#EXTM3U\n#EXTINF:-1,Old\nhttp://old\n"
+
+    def _refused(self, raw):
+        """The run fails, and the existing file stays as it was."""
+        out = self._write("ip7.m3u", self.OLD)
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as e:
+            self._run(self._write("raw.m3u", raw), out)
+        self.assertEqual(e.exception.code, 1)
+        self.assertEqual(self._read(out), self.OLD)
+
+    def test_source_that_ran_dry_keeps_the_file_without_failing(self):
+        one = self._raw_entry("A", "03:00 11/12 | M", "http://x/a")
+        for raw in ("#EXTM3U\n" + one, "#EXTM3U\n# Total links : 0\n"):
+            out = self._write("ip7.m3u", self.OLD)
+            said = io.StringIO()
+            old = sys.argv
+            sys.argv = ["x", "--in", self._write("raw.m3u", raw), "--out", out]
+            try:
+                with contextlib.redirect_stdout(said):
+                    nf.main()
+            finally:
+                sys.argv = old
+            self.assertEqual(self._read(out), self.OLD)
+            self.assertIn("::warning", said.getvalue())
+
+    def test_many_listed_but_few_readable_refused(self):
+        # e.g. the links moved to another form: that is a broken list, not a short one
+        self._refused("#EXTM3U\n" + self._raw_entry("A", "03:00 11/12 | M", "http://x/a")
+                      + "".join(self._raw_entry(f"C{i}", "03:00 11/12 | M", f"rtmp://x/{i}")
+                                for i in range(40)))
+
+    def test_short_list_with_nothing_usable_refused(self):
+        self._refused("#EXTM3U\n" + self._raw_entry("A", "03:00 11/12 | M", "http://127.0.0.1/a"))
+
+    def test_page_that_is_no_playlist_refused(self):
+        self._refused("<html>Sorry</html>")
+        self._refused("")
+
+    def test_too_few_channels_with_no_file_to_keep_refused(self):
+        src = self._write("raw.m3u", "#EXTM3U\n" + self._raw_entry("A", "03:00 11/12 | M", "http://x/a"))
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            self._run(src, os.path.join(self.dir, "none.m3u"))
 
     def test_shrink_beyond_ratio_refused(self):
         src, out = self._fixture()

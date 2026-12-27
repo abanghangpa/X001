@@ -40,7 +40,8 @@ jobs:
             "$SOURCE_URL" --output "$RUNNER_TEMP/in/footonsat.m3u"
 
       - name: Clean it up into ip7.m3u
-        # stops with an error, and leaves ip7.m3u as it was, when the result doesn't look right
+        # stops with an error, and leaves ip7.m3u as it was, when the result doesn't look right;
+        # when the source itself has almost no links for now, ip7.m3u stays too, with only a warning
         run: |
           set -euo pipefail
           python3 -I scripts/normalise_footonsat.py \
