@@ -1,9 +1,9 @@
 #EXTM3U
-#PLAYLIST: RoxieStreams - December 27, 2026 at 12:30 AM EST
-# Total categories: 3
-# Total events: 22
-# Working streams: 22
-# Total stream links: 40
+#PLAYLIST: RoxieStreams - December 27, 2026 at 01:00 AM EST
+# Total categories: 4
+# Total events: 26
+# Working streams: 24
+# Total stream links: 43
 
 
 #EXTINF:-1 tvg-id="rs-hearts-vs-hibernian-aa7465" tvg-name="Hearts vs Hibernian" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="SOCCER RS",Hearts vs Hibernian - Dec 27 (7:00 AM EST) EST
@@ -11,6 +11,12 @@
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/cbssn.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="rs-world-championship-darts-day-14-e5f7c7" tvg-name="World Championship Darts - Day 14" tvg-url="https://roxiestreams.info/darts" group-title="OTHER RS",World Championship Darts - Day 14 - Dec 27 (7:30 AM EST) EST
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/darts.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="rs-coventry-city-vs-chelsea-91e354" tvg-name="Coventry City vs Chelsea" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="SOCCER RS",Coventry City vs Chelsea - Dec 27 (9:00 AM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
@@ -47,6 +53,18 @@ https://admin2.formaturamaxi.com.br/usa.m3u8|Referer=https://roxiestreams.info/|
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/now.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="rs-nfl-redzone-db4efd" tvg-name="NFL RedZone" tvg-url="https://roxiestreams.info/redzone" group-title="NFL RS",NFL RedZone - Dec 27 (1:00 PM EST) EST
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/redzone.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="rs-nfl-redzone-db4efd" tvg-name="NFL RedZone" tvg-url="https://roxiestreams.info/redzone" group-title="NFL RS",NFL RedZone - Dec 27 (1:00 PM EST) EST (Stream 2)
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://temp2.formaturamaxi.com.br/redzone.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="rs-tampa-bay-buccaneers-vs-atlanta-falcons-81e59c" tvg-name="Tampa Bay Buccaneers vs Atlanta Falcons" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="NFL RS",Tampa Bay Buccaneers vs Atlanta Falcons - Dec 27 (1:00 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
