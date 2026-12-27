@@ -22,6 +22,9 @@ Safety: nothing is written unless the result looks sane (enough channels, not a
 sudden drop vs the previous file). On failure it exits with an error and the
 existing ip7.m3u is left untouched.
 
+A source that is in order but nearly empty (it runs dry now and then, for hours) is
+no failure: the existing ip7.m3u is kept, with a warning on the run instead of an error.
+
 Usage:
   normalise_footonsat.py --in RAW.m3u --out ip7.m3u
 Python 3 standard library only (reuses the playlist helpers from normalise_pluto.py).
@@ -107,6 +110,23 @@ def previous_match_counts(path):
     return counts
 
 
+def ran_dry(text, usable):
+    """Is the source itself this short, rather than a list we could no longer read?
+
+    Every channel it lists is counted, readable or not, so a changed format (many
+    listed, few usable) and a page that is no playlist still count as broken.
+    """
+    if not re.match(r"^\ufeff?\s*#?EXTM3U", text, re.IGNORECASE):
+        return False
+    listed = len(re.findall(r"^\s*#?EXTINF", text, re.IGNORECASE | re.MULTILINE))
+    return listed < MIN_CHANNELS and (listed == 0 or usable > 0)
+
+
+def keep_existing(count):
+    print(f"::warning title=FootOnSat has almost no links::The source lists only {count} usable "
+          f"channels right now (at least {MIN_CHANNELS} are needed); keeping the existing ip7.m3u")
+
+
 def is_local_endpoint(url):
     """Reject loopback/unspecified hosts that only work on the source machine."""
     try:
@@ -129,8 +149,12 @@ def main():
     a = ap.parse_args()
 
     with open(a.src, encoding="utf-8", errors="replace") as f:
-        header, entries = parse_m3u(f.read())
+        text = f.read()
+    header, entries = parse_m3u(text)
+    have_old = count_channels(a.out) if os.path.exists(a.out) else 0
     if not entries:
+        if have_old and ran_dry(text, 0):
+            return keep_existing(0)
         fail("the downloaded list has no channels")
 
     report = Counter()
@@ -185,6 +209,8 @@ def main():
 
     prev = count_channels(a.out)
     if len(out) < MIN_CHANNELS:
+        if have_old and ran_dry(text, len(out)):
+            return keep_existing(len(out))
         fail(f"only {len(out)} channels came out; keeping the existing file")
     old_counts = previous_match_counts(a.out)
     new_counts = Counter(t[0] for t in out)

@@ -701,7 +701,7 @@ class LineupTest(unittest.TestCase):
                                     "Astro Premier League", "Astro Premier League", "RTM Fitrah"])
         self.assertIn(("Indian", "Astro Vaanavil"), rows)
         self.assertIn(("Other", "Astro Premier League 5"), rows)
-        self.assertIn(("Other", "Astro 5150"), rows)  # not identified yet
+        self.assertNotIn("Astro 5150", [n for _, n in rows])  # a bare service number: left out
         self.assertIn(("Sports · General", "beIN SPORTS 3"), rows)
 
 
