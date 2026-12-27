@@ -2610,14 +2610,6 @@ https://linier-inews.rctiplus.id/live/web/cineedge/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=ee7915564d7439d09bd3556ffccc87a4:b35e12a75a42a6f9184723a90ff42d9c
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"s14Sp1pCpvkYRyOpD/QtnA","kid":"7nkVVk10OdCb01Vv/MyHpA"}],"type":"temporary"}
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cinemaworld.smil/manifest.mpd
-#EXTINF:-1 tvg-id="CINEMAWORLD.id" tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png" group-title="Movies & Series" x-src="ip9.m3u",CinemaWorld (Indonesia/B)
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://aflaxtv.xyz:8080/F33848/cbd9779b/165082
 #EXTINF:-1 tvg-id="CINEMAWORLD.HD.vn" tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png" group-title="Movies & Series" x-src="ip9.m3u",CinemaWorld (Vietnam)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6069,11 +6061,6 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"699Wuko1YsyCBTopUpdUMg", "kid":"gwdv8vaNF2S1WcQyq0nKEA" } ], "type":"temporary" }
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_ott.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ZEE%20BIOSKOP.webp" group-title="Indian" x-src="MYTV.m3u",ZEE BIOSKOP
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://aflaxtv.xyz:8080/F33848/cbd9779b/157584
 #EXTINF:-1 tvg-id="Zee.Bioskop.id" group-title="Indian" tvg-logo="https://yt3.googleusercontent.com/R7Dl3OUQsID8TK6lARx83pBc5x-zD_xatx-j0b4h6P1Xd__sc4E13DPxKCHLbycrVleUQ-XhQA=s900-c-k-c0x00ffffff-no-rj" x-src="ip9.m3u",Zee Bioskop (B)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
@@ -6420,9 +6407,9 @@ https://admin2.formaturamaxi.com.br/ncaa.m3u8|Referer=https://roxiestreams.info/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin.formaturamaxi.com.br/ncaa.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.2e20f9dc595f752c" tvg-name="Atlanta Falcons vs Tampa Bay Buccaneers",Atlanta Falcons vs Tampa Bay Buccaneers
-https://chatgpt.hereisman.net/playlist/63473/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63474/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.2e20f9dc595f752c" tvg-name="Atlanta Falcons vs Tampa Bay Buccaneers",Atlanta Falcons vs Tampa Bay Buccaneers
-https://pl.playlist6.space/playlist/63473/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pl.playlist6.space/playlist/63474/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8c83ab6409a14200" tvg-name="Baltimore Ravens vs Cleveland Browns",Baltimore Ravens vs Cleveland Browns
 https://chatgpt.hereisman.net/playlist/63476/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.8c83ab6409a14200" tvg-name="Baltimore Ravens vs Cleveland Browns",Baltimore Ravens vs Cleveland Browns
@@ -6529,9 +6516,9 @@ https://chatgpt.hereisman.net/playlist/63482/load-playlist|referer=https://gooz.
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.d7a9793e268d5c37" tvg-name="Arizona Cardinals vs New Orleans Saints",Arizona Cardinals vs New Orleans Saints
 https://pl.playlist6.space/playlist/63482/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.f77ac88c32b048a7" tvg-name="New England Patriots vs New York Jets",New England Patriots vs New York Jets
-https://chatgpt.hereisman.net/playlist/63480/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63479/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.f77ac88c32b048a7" tvg-name="New England Patriots vs New York Jets",New England Patriots vs New York Jets
-https://pl.playlist6.space/playlist/63480/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pl.playlist6.space/playlist/63479/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="255" tvg-id="x001.event.def49b57a380feb9" tvg-name="NFL Network" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",NFL Network
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/54923?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6555,9 +6542,9 @@ https://admin2.formaturamaxi.com.br/redzone.m3u8|Referer=https://roxiestreams.in
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://temp2.formaturamaxi.com.br/redzone.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.7e3d6e0d9a38e0f7" tvg-name="Carolina Panthers vs Pittsburgh Steelers",Carolina Panthers vs Pittsburgh Steelers
-https://chatgpt.hereisman.net/playlist/63472/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63471/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.7e3d6e0d9a38e0f7" tvg-name="Carolina Panthers vs Pittsburgh Steelers",Carolina Panthers vs Pittsburgh Steelers
-https://pl.playlist6.space/playlist/63472/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pl.playlist6.space/playlist/63471/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="258" tvg-id="Football.Dummy.us" tvg-name="[NFL] RedZone | ESPN 4 (STRMXHD)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Events · American Football" x-src="ip2.m3u8",[NFL] RedZone | ESPN 4 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6613,8 +6600,6 @@ https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=b0e5cea71cd232452e22
 https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?token=5df9f76adf1ca7d193869093f643b5fa5307a728-90-1798425028-1798371028
 #EXTINF:-1 tvg-id="India_vs_Sri_Lanka" tvg-name="India vs Sri Lanka" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",India vs Sri Lanka [9:30 AM ET]
 http://193.47.62.44/hls/HH888AAAXX.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="South_Africa_vs_England" tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",South Africa vs England [3:30 AM ET]
-http://193.47.62.44/hls/QAQAQAAAAAaX.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="207" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa vs England (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] South Africa vs England (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6700,8 +6685,6 @@ https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=392ddf99f9eaf6cf1304c06
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798387087-0-0-3476b4297234684ca4ca0b43a0a2a90a&token=628c4ff2106eb02b&device=4&platform=rrty
-#EXTINF:-1 tvg-id="AFS_vs_FC_Porto_B" tvg-name="AFS vs FC Porto B" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",AFS vs FC Porto B [10:00 AM ET]
-http://193.47.62.44/hls/NGGG.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="196" tvg-id="Soccer.Dummy.us" tvg-name="[AFC Champions League Elite] Al-Nassr FC vs Al Wasl | Main Feed (FUTBOLX)" tvg-logo="https://imgsharehub.com/i/5255dlam.webp" group-title="Events · Football" x-src="ip2.m3u8",[AFC Champions League Elite] Al-Nassr FC vs Al Wasl | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6722,26 +6705,20 @@ https://99.envivos85x.beer:443/espn3cl/mono.m3u8?token=8d32afa2781f60fb4e442d4d9
 http://193.47.62.44/hls/JNNNNA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.cc8cfe1c3cc95937" tvg-name="Al Nassr vs Al Wasl" tvg-logo="https://pbs.twimg.com/profile_images/1874131743009382400/4xdlDIiK_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Al Nassr vs Al Wasl
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4621430_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Arezzo_vs_Vicenza" tvg-name="Arezzo vs Vicenza" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Arezzo vs Vicenza [10:00 AM ET]
-http://193.47.62.44/hls/KVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="Catanzaro_vs_Empoli" tvg-name="Catanzaro vs Empoli" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Catanzaro vs Empoli [10:00 AM ET]
-http://193.47.62.44/hls/KVVVA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u" tvg-id="x001.event.cc8cfe1c3cc95937" tvg-name="Al Nassr vs Al Wasl",Al Nassr vs Al Wasl
+https://chatgpt.hereisman.net/playlist/63461/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="Cesena_vs_Pisa" tvg-name="Cesena vs Pisa" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Cesena vs Pisa [12:15 PM ET]
 http://193.47.62.44/hls/JNNNNAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="223" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Serie B] Cesena vs Pisa (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Events · Football" x-src="ip2.m3u8",[Italy Serie B] Cesena vs Pisa (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JNNNNAA.m3u8
-#EXTINF:-1 tvg-id="Cremonese_vs_Ascoli" tvg-name="Cremonese vs Ascoli" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Cremonese vs Ascoli [10:00 AM ET]
-http://193.47.62.44/hls/KVVVAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Enppi_vs_National_Bank_Egypt" tvg-name="Enppi vs National Bank Egypt" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Enppi vs National Bank Egypt [11:00 AM ET]
 http://193.47.62.44/hls/JRRRA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="208" tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] Enppi vs National Bank Egypt (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Events · Football" x-src="ip2.m3u8",[Egypt Premier League] Enppi vs National Bank Egypt (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JRRRA.m3u8
-#EXTINF:-1 tvg-id="Entella_vs_Benevento" tvg-name="Entella vs Benevento" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Entella vs Benevento [10:00 AM ET]
-http://193.47.62.44/hls/KVVVAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Genk_vs_Lommel_SK" tvg-name="Genk vs Lommel SK" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Events · Football" x-src="ip3.m3u",Genk vs Lommel SK [11:00 AM ET]
 http://193.47.62.44/hls/NGGGA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="204" tvg-id="Soccer.Dummy.us" tvg-name="[Belgium Pro League] Genk vs Lommel SK (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png" group-title="Events · Football" x-src="ip2.m3u8",[Belgium Pro League] Genk vs Lommel SK (FAWA)
@@ -6771,8 +6748,6 @@ https://admin2.formaturamaxi.com.br/usa.m3u8|Referer=https://roxiestreams.info/|
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/now.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="Mantova_vs_Padova" tvg-name="Mantova vs Padova" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Mantova vs Padova [10:00 AM ET]
-http://193.47.62.44/hls/KVVVAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="224" tvg-id="Live.Event.us" tvg-name="[Liga Nacional de Básquet] Olímpico vs Quimsa | TyC Sports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Nacional de Básquet] Olímpico vs Quimsa | TyC Sports (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tycsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6783,8 +6758,6 @@ http://193.47.62.44/hls/JRRRAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agen
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JRRRAAAAQ.m3u8
-#EXTINF:-1 tvg-id="Sudtirol_vs_Carrarese" tvg-name="Sudtirol vs Carrarese" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Sudtirol vs Carrarese [10:00 AM ET]
-http://193.47.62.44/hls/KVVVAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="216" tvg-id="x001.event.7485579006f2121c" tvg-name="Manchester United vs. Nottingham Forest" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Manchester United vs. Nottingham Forest
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7413,8 +7386,6 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858538&exte
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 7FBE60B28755790321858358380C4998
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858538&extension=ts&play_token=Q5GalO3NXN
-#EXTINF:-1 tvg-id="x001.event.c04eaa66c934b232" tvg-name="Coventry vs Chelsea" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Coventry vs Chelsea
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="277" tvg-id="x001.event.c04eaa66c934b232" tvg-name="Coventry vs Chelsea" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Coventry vs Chelsea
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
