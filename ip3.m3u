@@ -1,9 +1,12 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 27, 2026 at 10:00 AM EST
-# Total categories: 12
-# Total events: 28
-# Working streams: 26
+#PLAYLIST: The TV App - December 27, 2026 at 10:30 AM EST
+# Total categories: 13
+# Total events: 25
+# Working streams: 24
 
+
+#EXTINF:-1 tvg-id="PAOK_vs_Panathinaikos" tvg-name="PAOK vs Panathinaikos" tvg-logo="https://pbs.twimg.com/profile_images/1766404207723032576/t5cxyxlX_400x400.jpg" group-title="Basketball Greece League",PAOK vs Panathinaikos [11:30 AM ET]
+http://193.47.62.44/hls/OOOO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Genk_vs_Lommel_SK" tvg-name="Genk vs Lommel SK" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Genk vs Lommel SK [11:00 AM ET]
 http://193.47.62.44/hls/NGGGA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -26,20 +29,17 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8|referer=http://www.
 #EXTINF:-1 tvg-id="Exeter_Chiefs_vs_Saracens" tvg-name="Exeter Chiefs vs Saracens" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="English Premiership Rugby",Exeter Chiefs vs Saracens [11:05 AM ET]
 http://193.47.62.44/hls/JRRRAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Section_Paloise_vs_Clermont" tvg-name="Section Paloise vs Clermont" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Section Paloise vs Clermont [9:00 AM ET]
-http://193.47.62.44/hls/HH888AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Vannes_vs_Stade_Rochelais" tvg-name="Vannes vs Stade Rochelais" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Vannes vs Stade Rochelais [11:00 AM ET]
+http://193.47.62.44/hls/NGGGAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="USA_Perpignan_vs_Lyon" tvg-name="USA Perpignan vs Lyon" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",USA Perpignan vs Lyon [11:00 AM ET]
 http://193.47.62.44/hls/NGGGAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Vannes_vs_Stade_Rochelais" tvg-name="Vannes vs Stade Rochelais" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Vannes vs Stade Rochelais [11:00 AM ET]
-http://193.47.62.44/hls/NGGGAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Montpellier_vs_Aviron_Bayonnais" tvg-name="Montpellier vs Aviron Bayonnais" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Montpellier vs Aviron Bayonnais [11:00 AM ET]
+http://193.47.62.44/hls/NGGGAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Castres_Olympique_vs_Bordeaux_Begles" tvg-name="Castres Olympique vs Bordeaux Begles" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Castres Olympique vs Bordeaux Begles [11:00 AM ET]
 http://193.47.62.44/hls/NGGGAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Montpellier_vs_Aviron_Bayonnais" tvg-name="Montpellier vs Aviron Bayonnais" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Montpellier vs Aviron Bayonnais [11:00 AM ET]
-http://193.47.62.44/hls/NGGGAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sudtirol_vs_Carrarese" tvg-name="Sudtirol vs Carrarese" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Italy Serie B",Sudtirol vs Carrarese [10:00 AM ET]
 http://193.47.62.44/hls/KVVVAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -59,14 +59,11 @@ http://193.47.62.44/hls/KVVVA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Arezzo_vs_Vicenza" tvg-name="Arezzo vs Vicenza" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Italy Serie B",Arezzo vs Vicenza [10:00 AM ET]
 http://193.47.62.44/hls/KVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Kuching_City_FC_vs_Star_City" tvg-name="Kuching City FC vs Star City" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Malaysia Super League",Kuching City FC vs Star City [8:15 AM ET]
-http://193.47.62.44/hls/LTTTAAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Kelantan_Red_Warrior_vs_Melaka_FC" tvg-name="Kelantan Red Warrior vs Melaka FC" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Malaysia Super League",Kelantan Red Warrior vs Melaka FC [9:00 AM ET]
-http://193.47.62.44/hls/HH888.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="AFS_vs_FC_Porto_B" tvg-name="AFS vs FC Porto B" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Portugal Liga 2",AFS vs FC Porto B [10:00 AM ET]
 http://193.47.62.44/hls/NGGG.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Santa_Clara_vs_Estrela_Estrela" tvg-name="Santa Clara vs Estrela Estrela" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Portugal Primeira Liga",Santa Clara vs Estrela Estrela [11:30 AM ET]
+http://193.47.62.44/hls/JRRRAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Vasteras_vs_Oskarshamn" tvg-name="Vasteras vs Oskarshamn" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Vasteras vs Oskarshamn [10:00 AM ET]
 http://193.47.62.44/hls/KVVVAAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -76,9 +73,6 @@ http://193.47.62.44/hls/KVVVAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-ag
 
 #EXTINF:-1 tvg-id="Nybro_vs_Visby_Roma" tvg-name="Nybro vs Visby Roma" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Sweden HockeyAllsvenskan",Nybro vs Visby Roma [10:00 AM ET]
 http://193.47.62.44/hls/KVVVAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Benetton_vs_Zebre" tvg-name="Benetton vs Zebre" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Benetton vs Zebre [9:30 AM ET]
-http://193.47.62.44/hls/HH888AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Edinburgh_vs_Glasgow_Warriors" tvg-name="Edinburgh vs Glasgow Warriors" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Edinburgh vs Glasgow Warriors [11:00 AM ET]
 http://193.47.62.44/hls/JRRR.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
