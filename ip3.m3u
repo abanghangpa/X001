@@ -1,9 +1,15 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 26, 2026 at 10:30 PM EST
-# Total categories: 6
-# Total events: 30
-# Working streams: 29
+#PLAYLIST: The TV App - December 26, 2026 at 11:00 PM EST
+# Total categories: 8
+# Total events: 29
+# Working streams: 23
 
+
+#EXTINF:-1 tvg-id="Illawarra_Hawks_vs_New_Zealand_Breakers" tvg-name="Illawarra Hawks vs New Zealand Breakers" tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Basketball NBL",Illawarra Hawks vs New Zealand Breakers [12:00 AM ET]
+http://193.47.62.44/hls/QAQAQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Adelaide_Lightning_W_vs_Canberra_Capitals_W" tvg-name="Adelaide Lightning W vs Canberra Capitals W" tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Basketball WNBL",Adelaide Lightning W vs Canberra Capitals W [12:00 AM ET]
+http://193.47.62.44/hls/QAQAQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Australia_vs_New_Zealand" tvg-name="Australia vs New Zealand" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket",Australia vs New Zealand [7:00 PM ET]
 http://193.47.62.41/hls/FRFRFRa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -16,30 +22,6 @@ http://193.47.62.41/hls/JUUUA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 
 #EXTINF:-1 tvg-id="Sweden_U20_vs_Finland_U20" tvg-name="Sweden U20 vs Finland U20" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Hockey World Cup U20",Sweden U20 vs Finland U20 [4:30 PM ET]
 http://193.47.62.41/hls/CZZZA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Brooklyn_Nets_vs_New_Orleans_Pelicans___CH_1" tvg-name="Brooklyn Nets vs New Orleans Pelicans - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Brooklyn Nets vs New Orleans Pelicans - CH 1 [7:00 PM ET]
-http://193.47.62.44/hls/VRVRVR.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Brooklyn_Nets_vs_New_Orleans_Pelicans___CH_2" tvg-name="Brooklyn Nets vs New Orleans Pelicans - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Brooklyn Nets vs New Orleans Pelicans - CH 2 [7:00 PM ET]
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e834011-871c-43fd-a566-53005d529781/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Orlando_Magic_vs_Toronto_Raptors___CH_1" tvg-name="Orlando Magic vs Toronto Raptors - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Orlando Magic vs Toronto Raptors - CH 1 [8:00 PM ET]
-http://193.47.62.59/hls/VRVRVRAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Orlando_Magic_vs_Toronto_Raptors___CH_2" tvg-name="Orlando Magic vs Toronto Raptors - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Orlando Magic vs Toronto Raptors - CH 2 [8:00 PM ET]
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/02d6fc10-957c-4023-a1fd-29fd2ed1671f/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Chicago_Bulls_vs_Detroit_Pistons___CH_2" tvg-name="Chicago Bulls vs Detroit Pistons - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Chicago Bulls vs Detroit Pistons - CH 2 [9:00 PM ET]
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dc16dd40-386b-48f0-a2ed-5d42321e41d0/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Dallas_Mavericks_vs_Phoenix_Suns___CH_2" tvg-name="Dallas Mavericks vs Phoenix Suns - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Dallas Mavericks vs Phoenix Suns - CH 2 [9:00 PM ET]
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c0529-b2a5-434c-b4b0-e3d4007330c9/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Dallas_Mavericks_vs_Phoenix_Suns___CH_1" tvg-name="Dallas Mavericks vs Phoenix Suns - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Dallas Mavericks vs Phoenix Suns - CH 1 [9:00 PM ET]
-http://193.47.62.44/hls/VRVRVRA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Chicago_Bulls_vs_Detroit_Pistons___CH_1" tvg-name="Chicago Bulls vs Detroit Pistons - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Chicago Bulls vs Detroit Pistons - CH 1 [9:00 PM ET]
-http://193.47.62.41/hls/VRVRVRAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Los_Angeles_Clippers_vs_Memphis_Grizzlies___CH_1" tvg-name="Los Angeles Clippers vs Memphis Grizzlies - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Los Angeles Clippers vs Memphis Grizzlies - CH 1 [11:30 PM ET]
 http://193.47.62.59/hls/VRVRVRAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -83,11 +65,11 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f19
 #EXTINF:-1 tvg-id="Washington_Capitals_vs_Columbus_Blue_Jackets" tvg-name="Washington Capitals vs Columbus Blue Jackets" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Washington Capitals vs Columbus Blue Jackets [9:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="San_Jose_Sharks_vs_Vegas_Golden_Knights" tvg-name="San Jose Sharks vs Vegas Golden Knights" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",San Jose Sharks vs Vegas Golden Knights [11:00 PM ET]
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Los_Angeles_Kings_vs_Utah_Mammoth" tvg-name="Los Angeles Kings vs Utah Mammoth" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Los Angeles Kings vs Utah Mammoth [11:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="San_Jose_Sharks_vs_Vegas_Golden_Knights" tvg-name="San Jose Sharks vs Vegas Golden Knights" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",San Jose Sharks vs Vegas Golden Knights [11:00 PM ET]
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Calgary_Flames_vs_Vancouver_Canucks" tvg-name="Calgary Flames vs Vancouver Canucks" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Calgary Flames vs Vancouver Canucks [11:00 PM ET]
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
