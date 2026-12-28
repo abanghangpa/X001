@@ -235,6 +235,8 @@ https://mifntechnology.github.io/siaranMy/radio/JohorFm/playlist.m3u8
 http://cloud.tujuh.my:8018/stream?type=.mp3/;
 #EXTINF:-1 group-title="Music & Radio" tvg-id="Kool FM" tvg-name="Kool 101" tvg-logo="https://mifntechnology.github.io/siaranMy/logo/Kool101.png" x-src="ip11.m3u",Kool 101
 https://mifntechnology.github.io/siaranMy/radio/BuletinFm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Langkawi%20FM.webp" group-title="Music & Radio" x-src="MYTV.m3u",LANGKAWI FM
+https://22273.live.streamtheworld.com/LANGKAWI_FMAAC.aac
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Melaka%20FM.png" group-title="Music & Radio" x-src="MYTV.m3u" tvg-id="39.RTMKlik",MELAKA FM
 https://28153.live.streamtheworld.com/MELAKA_FMAAC
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Miri%20FM.webp" group-title="Music & Radio" x-src="MYTV.m3u",MIRI FM
@@ -517,6 +519,10 @@ https://sportsbite.org/selfhost/cdn/s-1e4722e5fa2587a7bf81.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-ff75d4b75e0d5014ec9e.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="216" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Denver Nuggets vs Indiana Pacers (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Denver Nuggets vs Indiana Pacers (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63523?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63523/load-playlist
 #EXTINF:-1 tvg-chno="380" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Indiana Pacers vs Denver Nuggets 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Indiana Pacers vs Denver Nuggets 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -529,6 +535,8 @@ https://sportsbite.org/selfhost/cdn/s-1b7683cc2433d49c97f8.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-1b7683cc2433d49c97f8.m3u8?cdn=1
+#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u",[HD] Los Angeles Lakers vs Memphis Grizzlies — In Progress (Source 2)
+https://pl.playlist6.space/playlist/63528/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="383" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Memphis Grizzlies vs Los Angeles Lakers 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Memphis Grizzlies vs Los Angeles Lakers 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -553,6 +561,10 @@ https://sportsbite.org/selfhost/cdn/s-186dcbe6503ea79b8c20.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-186dcbe6503ea79b8c20.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="388" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Minnesota Timberwolves vs Golden State Warriors 2 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Minnesota Timberwolves vs Golden State Warriors 2 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-7829c85bbd00d5e9576b.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="391" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Philadelphia 76ers vs LA Clippers 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Philadelphia 76ers vs LA Clippers 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -565,6 +577,10 @@ https://sportsbite.org/selfhost/cdn/s-443869372b6e26ba90c1.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-600eda97d67827bf90b6.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="395" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Portland Trail Blazers vs. Detroit Pistons 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Portland Trail Blazers vs. Detroit Pistons 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-e492763942cead9b068e.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="181" tvg-id="NFL.Dummy.us" tvg-name="[American Football] Jacksonville Jaguars at Dallas Cowboys 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Events · American Football" x-src="ip2.m3u8",[American Football] Jacksonville Jaguars at Dallas Cowboys 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -577,6 +593,12 @@ https://sportsbite.org/selfhost/cdn/s-0087d33b47eca1d187aa.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/universo/mono.m3u8?token=0b9832628c5320683d11064848d6dab04d9b7a86-b2-1798434905-1798416905
+#EXTINF:-1 tvg-id="Brisbane_Heat_vs_Adelaide_Strikers" tvg-name="Brisbane Heat vs Adelaide Strikers" tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",Brisbane Heat vs Adelaide Strikers [4:15 AM ET]
+http://193.47.62.55/hls/IBBB.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="186" tvg-id="Live.Event.us" tvg-name="[Cricket BBL] Brisbane Heat vs Adelaide Strikers (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket BBL] Brisbane Heat vs Adelaide Strikers (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/IBBB.m3u8
 #EXTINF:-1 tvg-chno="189" tvg-id="Darts.Dummy.us" tvg-name="[Darts] Darts PDC World Championship (FAWA)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="Events · Darts" x-src="ip2.m3u8",[Darts] Darts PDC World Championship (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

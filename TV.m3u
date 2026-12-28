@@ -3775,8 +3775,6 @@ https://22243.live.streamtheworld.com/LABUAN_FMAAC
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://28093.live.streamtheworld.com/LABUAN_FMAAC.aac
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Langkawi%20FM.webp" group-title="Music & Radio" x-src="MYTV.m3u",LANGKAWI FM
-https://22273.live.streamtheworld.com/LANGKAWI_FMAAC.aac
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/LIMBANG%20FM.png" group-title="Music & Radio" x-src="MYTV.m3u",LIMBANG FM
 https://22273.live.streamtheworld.com/LIMBANGAAC.aac
 #EXTINF:-1 group-title="Music & Radio" tvg-id="LITE" tvg-logo="https://pictr.com/images/2025/01/20/xppK4I.png" x-src="MYTV.m3u",LITE FM
@@ -6353,10 +6351,6 @@ https://12.ftlly.com:443/nba06/mono.m3u8?token=57a591590b4bc3ade151300f215b9b5de
 #EXTVLCOPT:http-referrer=https://streamseast.fans/match/2602108-denver-nuggets-vs-indiana-pacers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://thornbyte.s3.eu-north-1.amazonaws.com/nuggets.m3u8
-#EXTINF:-1 tvg-chno="216" tvg-id="x001.event.36652ee389127f86" tvg-name="Denver Nuggets vs Indiana Pacers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Denver Nuggets vs Indiana Pacers
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63523?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63523/load-playlist
 #EXTINF:-1 tvg-chno="195" tvg-id="x001.event.9627adbe763bf8db" tvg-name="[NBA Basketball] Denver Nuggets vs Indiana Pacers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Denver Nuggets vs Indiana Pacers
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6512,8 +6506,6 @@ http://193.47.62.44/hls/IIIIAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2e6aa9dc-9ca4-4f0a-8609-190194dfabd7/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.93b0398db1fde663" tvg-name="Los Angeles Lakers vs Memphis Grizzlies",Los Angeles Lakers vs Memphis Grizzlies
 https://chatgpt.hereisman.net/playlist/63528/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.93b0398db1fde663" tvg-name="Los Angeles Lakers vs Memphis Grizzlies",Los Angeles Lakers vs Memphis Grizzlies
-https://pl.playlist6.space/playlist/63528/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="242" tvg-id="x001.event.93b0398db1fde663" tvg-name="Los Angeles Lakers vs Memphis Grizzlies" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Los Angeles Lakers vs Memphis Grizzlies
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=nba11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6551,11 +6543,7 @@ https://khala.futvivosk.com/global/nba4/index.m3u8?token=cfc301fef69063f436b0b4a
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-59639d19.mlb9.com/6b322c1d.89a17d9ei5c3b601d.205b8.ff24feb6/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="388" tvg-id="x001.event.a7f89ef18efbbb15" tvg-name="[basketball] Minnesota Timberwolves vs. Golden State Warriors" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Minnesota Timberwolves vs. Golden State Warriors
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-7829c85bbd00d5e9576b.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="390" tvg-id="x001.event.a7f89ef18efbbb15" tvg-name="[basketball] Minnesota Timberwolves vs. Golden State Warriors" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Minnesota Timberwolves vs. Golden State Warriors
+#EXTINF:-1 tvg-chno="390" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Minnesota Timberwolves vs. Golden State Warriors 2 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Minnesota Timberwolves vs. Golden State Warriors 2 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-7a93138b4bee781da628.m3u8?cdn=1
@@ -6612,10 +6600,6 @@ https://node-8bba18be.mlb9.com/6b323326.5e5b919bi5c3b601d.205c2.df488c14/free.li
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba11/index.m3u8?token=bc54d9cee46765db2bf25da78d93e10bc5152393-4d-1798464617-1798410617
-#EXTINF:-1 tvg-chno="395" tvg-id="Basketball.Dummy.us" tvg-name="[basketball] Portland Trail Blazers vs. Detroit Pistons 1 (SPRTSBITE)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",[basketball] Portland Trail Blazers vs. Detroit Pistons 1 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e492763942cead9b068e.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="261" tvg-id="x001.event.7493c75f72650fb3" tvg-name="Detroit Pistons vs Portland Trail Blazers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Detroit Pistons vs Portland Trail Blazers
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6891,12 +6875,6 @@ http://193.47.62.44/hls/55666.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/55666.m3u8
-#EXTINF:-1 tvg-id="Brisbane_Heat_vs_Adelaide_Strikers" tvg-name="Brisbane Heat vs Adelaide Strikers" tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",Brisbane Heat vs Adelaide Strikers [4:15 AM ET]
-http://193.47.62.55/hls/IBBB.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="186" tvg-id="Live.Event.us" tvg-name="[Cricket BBL] Brisbane Heat vs Adelaide Strikers (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket BBL] Brisbane Heat vs Adelaide Strikers (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/IBBB.m3u8
 #EXTINF:-1 tvg-id="South_Africa_vs_England" tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",South Africa vs England [3:30 AM ET]
 http://193.47.62.44/hls/55666.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="188" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa vs England (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] South Africa vs England (FAWA)
