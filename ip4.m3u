@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST: RoxieStreams - December 28, 2026 at 01:00 AM EST
+#PLAYLIST: RoxieStreams - December 28, 2026 at 01:30 AM EST
 # Total categories: 5
 # Total events: 23
 # Working streams: 23
@@ -12,6 +12,12 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/cbssn.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="rs-vegas-golden-knights-vs-minnesota-wild-692ed4" tvg-name="Vegas Golden Knights vs Minnesota Wild" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="NHL RS",Vegas Golden Knights vs Minnesota Wild - Dec 28 (2:00 PM EST) EST
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/nhl.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="rs-army-vs-virginia-tech-d086c6" tvg-name="Army vs Virginia Tech" tvg-url="https://roxiestreams.info/ncaa-streams-1" group-title="NFL RS",Army vs Virginia Tech - Dec 28 (2:00 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
@@ -23,12 +29,6 @@ https://admin2.formaturamaxi.com.br/ncaa.m3u8|Referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin.formaturamaxi.com.br/ncaa.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="rs-vegas-golden-knights-vs-minnesota-wild-692ed4" tvg-name="Vegas Golden Knights vs Minnesota Wild" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="NHL RS",Vegas Golden Knights vs Minnesota Wild - Dec 28 (2:00 PM EST) EST
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/nhl.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="rs-porto-vs-nacional-b69329" tvg-name="Porto vs Nacional" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="SOCCER RS",Porto vs Nacional - Dec 28 (3:45 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
@@ -84,17 +84,17 @@ https://admin2.formaturamaxi.com.br/nba.m3u8|Referer=https://roxiestreams.info/|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/nba2.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="rs-wwe-raw-497410" tvg-name="WWE RAW" tvg-url="https://roxiestreams.info/wwe-streams" group-title="FIGHTING RS",WWE RAW - Dec 28 (8:00 PM EST) EST
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="rs-san-jose-sharks-vs-winnipeg-jets-259a2b" tvg-name="San Jose Sharks vs Winnipeg Jets" tvg-url="https://roxiestreams.info/nhl-streams-6" group-title="NHL RS",San Jose Sharks vs Winnipeg Jets - Dec 28 (8:00 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/nhl6.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="rs-wwe-raw-497410" tvg-name="WWE RAW" tvg-url="https://roxiestreams.info/wwe-streams" group-title="FIGHTING RS",WWE RAW - Dec 28 (8:00 PM EST) EST
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="rs-new-york-giants-vs-detroit-lions-3c443f" tvg-name="New York Giants vs Detroit Lions" tvg-url="https://roxiestreams.info/nfl-streams-1" group-title="NFL RS",New York Giants vs Detroit Lions - Dec 28 (8:15 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
