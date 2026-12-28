@@ -380,8 +380,6 @@ https://63b2dc7196c38.streamlock.net:1937/ch5/myStream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/54/BN_Channel.png" group-title="Indonesia" x-src="MYTV.m3u",BN TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://flv.intechmedia.net/live/ch112.m3u8|user-agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",BUNGO TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DUTA%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",DUTA TV
 https://dutatv.siar.us/dutatv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Logo_GarudaTV_Merah_Flat_2022.svg/1280px-Logo_GarudaTV_Merah_Flat_2022.svg.png" group-title="Indonesia" x-src="MYTV.m3u",GARUDA TV
@@ -503,3 +501,15 @@ https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 tvg-id="Zee TV" tvg-name="Zee TV" tvg-logo="https://poster.starhubgo.com/Linear_channels2/125_1920x1080_HTV.png" group-title="Indian" x-src="ip11.m3u",Zee TV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 11; Redmi Note 8 Pro Build/RP1A.200720.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Mobile Safari/537.36
 https://github.com/karlfazreen/playlist/disneychannel.m3u8
+#EXTINF:-1 tvg-chno="296" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Vegas Golden Knights vs. Minnesota Wild 1 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Vegas Golden Knights vs. Minnesota Wild 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-76c9e8dd6c3834a840e3.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="290" tvg-id="Live.Event.us" tvg-name="[Tennis The Six Kings Slam] Tennis : Djokovic vs Zverev (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Tennis" x-src="ip2.m3u8",[Tennis The Six Kings Slam] Tennis : Djokovic vs Zverev (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/JNNNN.m3u8
+#EXTINF:-1 tvg-chno="181" tvg-id="Rugby.Dummy.us" tvg-name="[English Premiership Rugby] Harlequins vs Northampton Saints (FAWA)" tvg-logo="https://i.namu.wiki/i/LGf4j-Q5V2vAb3zluQtGa1fAwNH6-Qp4W4qZJGMhb36aPdPDHeUowt_ptSLTDh2k88_r4LdkEBTYM8-wcUOQug.webp" group-title="Events · Rugby" x-src="ip2.m3u8",[English Premiership Rugby] Harlequins vs Northampton Saints (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/IBBBAA.m3u8
