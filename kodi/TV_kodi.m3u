@@ -2284,6 +2284,8 @@ http://iptv12k.com:35461/live/ahlkz1175/111111/1881.ts
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ee7915564d7439d09bd3556ffccc87a4:b35e12a75a42a6f9184723a90ff42d9c
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cinemaworld.smil/manifest.mpd|User-Agent=Dalvik/2.1.0
+#EXTINF:-1 tvg-id="CINEMAWORLD.id" tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png" group-title="Movies & Series" x-src="ip9.m3u",CinemaWorld (Indonesia/B)
+http://aflaxtv.xyz:8080/F33848/cbd9779b/165082
 #EXTINF:-1 tvg-id="CINEMAWORLD.HD.vn" tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png" group-title="Movies & Series" x-src="ip9.m3u",CinemaWorld (Vietnam)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3423,8 +3425,6 @@ https://22243.live.streamtheworld.com/PERAK_FMAAC.aac|Origin=null&Referer=https:
 https://22243.live.streamtheworld.com/PERLIS_FMAAC.aac|Origin=null&Referer=https://rtm-player.glueapi.io/&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/157.0.0.0%20Safari/537.36%20OPR/140.0.0.0
 #EXTINF:-1 tvg-id="DROPBEATERZ.PREVIEWS" group-title="Music & Radio" tvg-logo="https://www.diycraftsguide.com/uploads/tv_image/pmc-royale.jpg" x-src="ip9.m3u",PMC Royalé
 https://pmcrohls.wns.live/hls/stream.m3u8|User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/157.0.0.0%20Safari/537.36%20OPR/140.0.0.0
-#EXTINF:-1 tvg-id="Prambors.id" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png" group-title="Music & Radio" x-src="ip9.m3u",Prambors Live (Sometimes Disactive)
-https://stream.prambors.live/hls/live/master.m3u8|Origin=https://prambors.live&Referer=https://prambors.live/&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/154.0.0.0%20Safari/537.36%20OPR/138.0.0.0
 #EXTINF:-1 group-title="Music & Radio" radio="true" tvg-logo="https://prambors.live/logo-prambors.png" x-src="ip9.m3u",Prambors Live Radio
 https://n02-us2.rcs.revma.com/h77wwp48kxcwv?rj-ttl=5&rj-tok=AAABoWgPDeIAd4XEl-sz6_rCXQ|User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/157.0.0.0%20Safari/537.36%20OPR/140.0.0.0
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/696998915a0ae9e1b563f0c6/colorLogoPNG.png" group-title="Music & Radio" x-src="ip8.m3u",Qello Concerts
@@ -4547,12 +4547,6 @@ https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
 https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ANTV.webp" group-title="Indonesia" x-src="MYTV.m3u",ANTV
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-https://vidsemar.pages.dev/terraluna3/782.mpd|Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 group-title="Indonesia" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" tvg-logo="https://i.ibb.co/Ld78PXvP/Antv-logo-svg.png" x-src="ip11.m3u",ANTV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4597,10 +4591,6 @@ http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 https://banjartv.siar.us/banjartv/live/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BANTEN%20TV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="BantenTV.id",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/chunklist_w1559299828.m3u8
-#EXTINF:-1 tvg-id="BantenTV.id" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_INDONESIA.png" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="Indonesia" x-src="ip11.m3u",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dataon.com/wp-content/uploads/2025/10/Berita-Satu.webp" group-title="Indonesia" x-src="MYTV.m3u",BERITA SATU
 https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu|Referer=https://www.dens.tv/&Origin=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
 #EXTINF:-1 tvg-id="18280.Vidio" tvg-logo="https://play-lh.googleusercontent.com/LmxH3ouzCgYRO7UpACZAI8h74blPbooCcSaEk7Qb26G_49BX2jrr2xx5ohLBcFl_oStL=w240-h480-rw" group-title="Indonesia" x-src="ip9.m3u",Berita Satu (A)
@@ -4613,8 +4603,6 @@ http://khano.nng.cloudns.us/live/m3u8/id/270f72deeb5843f.m3u8
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8|Origin=https://btv.id&Referer=https://btv.id/&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/159.0.0.0%20Safari/537.36%20OPR/142.0.0.0
 #EXTINF:-1 tvg-id="6165.Vidio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/1280px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Indonesia" x-src="ip9.m3u",BTV (B)
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV|Referer=https://www.dens.tv&User-Agent=Mozilla/5.0%20(X11;%20Linux%20x86_64;%20rv:102.0)%20Gecko/20100101%20Firefox/102.0/v2206
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",BUNGO TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" group-title="Indonesia" x-src="MYTV.m3u",CARUBAN TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4724,12 +4712,6 @@ https://tvstreamcast.com/indonesiana.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
 https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/136.0.0.0%20Safari/537.36&Referer=http://www.vidio.com/
-#EXTINF:-1 group-title="Indonesia" tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png" x-src="MYTV.m3u",INDOSIAR
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
-https://vidsemar.pages.dev/terraluna3/205.mpd|Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Google%20TV%20Streamer%20Build/UTT3.240625.001.K5;%20wv)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Version/4.0%20Chrome/130.0.6723.60%20Mobile%20Safari/537.36
 #EXTINF:-1 tvg-id="205.Vidio" tvg-logo="https://statik.tempo.co/data/2023/07/06/id_1217478/1217478_720.jpg" group-title="Indonesia" x-src="ip9.m3u",Indosiar (A)
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=205|Referer=https://m.vidio.com/&Origin=https://m.vidio.com&User-Agent=VidioPlayer/6.41.11
 #EXTINF:-1 tvg-id="807.Trans" tvg-logo="https://statik.tempo.co/data/2023/07/06/id_1217478/1217478_720.jpg" group-title="Indonesia" x-src="ip9.m3u",Indosiar (C)
@@ -4759,12 +4741,6 @@ https://63b2dc7196c38.streamlock.net:1937/ch23/myStream/playlist.m3u8|User-Agent
 http://122.248.43.242:1935/JAWAPOSTVSBY/_definst_/myStream/playlist.m3u8|Referer=https://www.indihometv.com/&User-Agent=IndiHomeTV/8.7.12%20(Linux;Android%2015.0.0;)%20ExoPlayerLib/2.19.1
 #EXTINF:-1 tvg-id="9714.Vidio" tvg-logo="https://thumb.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/500px-Logo_Jawapos_TV.png" group-title="Indonesia" x-src="ip9.m3u",JawaPosTV
 https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F122.248.43.242%3A1935%2FJAWAPOSTVJKT%2F_definst_%2FmyStream%2Fplaylist.m3u8&sid=xz9g5oyy75mxyqaau9|Host=proxy.worldstvmobile.com&Referer=https://worldstvmobile.com/&Origin=https://worldstvmobile.com&User-Agent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/159.0.0.0%20Safari/537.36%20OPR/142.0.0.0
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/a/a3/Logo_Jek_TV.png" group-title="Indonesia" x-src="MYTV.m3u",JEK TV
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
-http://27.124.81.245:1935/jektv/myStream/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JITV.png" group-title="Indonesia" x-src="MYTV.m3u",JITV
 https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w850229424.m3u8
 #EXTINF:-1 tvg-logo="https://jogjatv.tv/wp-content/uploads/2015/08/LOGO-JOGJA-TV-NEW-pii-new.png" group-title="Indonesia" x-src="MYTV.m3u",JOGJA TV
@@ -4781,8 +4757,6 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8|Referer=https://www.d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/140.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" group-title="Indonesia" x-src="MYTV.m3u",KAWANUA TV
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Indonesia" ch-number="" tvg-logo="https://i.ibb.co/FkrFrbLf/284821.png" x-src="ip11.m3u",Kompas TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
@@ -5448,10 +5422,8 @@ https://admin2.formaturamaxi.com.br/nba2.m3u8|Referer=https://roxiestreams.info/
 https://khala.futvivosk.com/global/nba2/index.m3u8?token=f3509d8942433c1bd90c18d6552643a2f48b4416-26-1798527616-1798473616|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dnba2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="227" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] FL Atlantic vs Saint Thomas Bobcats (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] FL Atlantic vs Saint Thomas Bobcats (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/63533/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63533%3Fad%3D111&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.73703d2c21c8685f" tvg-name="Florida Atlantic Owls vs Saint Thomas Bobcats",Florida Atlantic Owls vs Saint Thomas Bobcats
+#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u",[HD] Florida Atlantic Owls vs Saint Thomas Bobcats — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/63533/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
-#EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.73703d2c21c8685f" tvg-name="Florida Atlantic Owls vs Saint Thomas Bobcats",Florida Atlantic Owls vs Saint Thomas Bobcats
-https://pl.playlist6.space/playlist/63533/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.d6218326266402af" tvg-name="Florida Gulf Coast Eagles vs Florida Tech Panthers",Florida Gulf Coast Eagles vs Florida Tech Panthers
 https://chatgpt.hereisman.net/playlist/63538/load-playlist|Referer=https://gooz.aapmains.net/&Origin=https://gooz.aapmains.net&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/143.0.0.0%20Safari/537.36
 #EXTINF:-1 group-title="Events · Basketball" x-src="ip6.m3u" tvg-id="x001.event.d6218326266402af" tvg-name="Florida Gulf Coast Eagles vs Florida Tech Panthers",Florida Gulf Coast Eagles vs Florida Tech Panthers
@@ -5604,8 +5576,6 @@ http://193.47.62.59/hls/LEEEEA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=M
 http://193.47.62.50/hls/I555AAAAAQQQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="195" tvg-id="Live.Event.us" tvg-name="[LaLiga FC Futures] Cuartos de final | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga FC Futures] Cuartos de final | DSports 2 (STRMXHD)
 https://khala.futvivosk.com/global/dsports2/index.m3u8?token=42e75ed68efd1b5cd28778a9f335fabc98aea0e4-73-1798527624-1798473624|Referer=https://streamxhd1.com/live1.php%3Fstream%3Ddsports2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="179" tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] El Gouna vs Ghazl El Mahallah (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Events · Football" x-src="ip2.m3u8",[Egypt Premier League] El Gouna vs Ghazl El Mahallah (FAWA)
-http://193.47.62.50/hls/I555AAAAAQQQQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="196" tvg-id="Live.Event.us" tvg-name="[LaLiga FC Futures] Fase de grupos | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[LaLiga FC Futures] Fase de grupos | DSports 2 (STRMXHD)
 https://khala.futvivosk.com/global/dsports2/index.m3u8?token=df67126556dec4d8697faf641dbafbd3aed146e0-ce-1798527624-1798473624|Referer=https://streamxhd1.com/live1.php%3Fstream%3Ddsports2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="197" tvg-id="Live.Event.us" tvg-name="[Liga Nacional de Básquet] Ferro vs San Lorenzo | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Nacional de Básquet] Ferro vs San Lorenzo | DSports 2 (STRMXHD)
@@ -5630,24 +5600,12 @@ https://am91cm5leq.fubo18.com/beinsportes/mono.m3u8?token=ac2e8804e26b1734487a89
 https://khala.futvivosk.com/global/tycsports/index.m3u8?token=001b892ae71e27e7c02e3f5c459a5dd3c952a473-cf-1798527618-1798473618|Referer=https://streamxhd1.com/live1.php%3Fstream%3Dtycsports&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="199" tvg-id="Live.Event.us" tvg-name="[Liga Profesional de Béisbol] Vaqueros de Montería vs Leones de Barranquilla | ESPN 5 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Liga Profesional de Béisbol] Vaqueros de Montería vs Leones de Barranquilla | ESPN 5 (STRMXHD)
 https://khala.futvivosk.com/global/espn5/index.m3u8?token=7aabc9108fc47ba80c7b3f64fc9795d21dfce7a7-ca-1798527633-1798473633|Referer=https://streamxhd1.com/live1.php%3Fstream%3Despn5&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="180" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] AFC Fylde vs Gateshead (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] AFC Fylde vs Gateshead (FAWA)
-http://193.47.62.50/hls/I555.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="268" tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Division 1] Al Anwar vs Al Raed (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Saudi Division 1] Al Anwar vs Al Raed (FAWA)
-http://193.47.62.55/hls/U999AAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="181" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Altrincham vs Barrow (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Altrincham vs Barrow (FAWA)
-http://193.47.62.50/hls/I555A.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="182" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Carlisle vs Hartlepool (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Carlisle vs Hartlepool (FAWA)
-http://193.47.62.50/hls/I555AA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="200" tvg-id="Live.Event.us" tvg-name="[Live Event] Cleveland Cavaliers vs Boston Celtics 1 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Live Event] Cleveland Cavaliers vs Boston Celtics 1 (STP)
 https://khala.futvivosk.com:443/nba2/mono.m3u8?token=7657363d0c64339a834cb59f1ce83d8f2900f33b-23-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Dnba2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="183" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] FC Halifax vs Scunthorpe (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] FC Halifax vs Scunthorpe (FAWA)
-http://193.47.62.50/hls/I555AAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="201" tvg-id="Live.Event.us" tvg-name="[Live Event] FC Porto vs Nacional 1 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Live Event] FC Porto vs Nacional 1 (STP)
 https://khala.futvivosk.com:443/dsports/mono.m3u8?token=51d344e1ce4ab10a9bbb5b5afac584f9f251e1af-31-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Ddsports&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="202" tvg-id="Live.Event.us" tvg-name="[Live Event] Golden State Warriors vs Phoenix Suns 1 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Live Event] Golden State Warriors vs Phoenix Suns 1 (STP)
 https://khala.futvivosk.com:443/nba3/mono.m3u8?token=76c79e7bdc54931455ef5fe9bb17680e10009708-a3-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Dnba3&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="184" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Hornchurch vs Boreham Wood (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Hornchurch vs Boreham Wood (FAWA)
-http://193.47.62.50/hls/I555AAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="193" tvg-id="x001.event.89b12cfbe34f0ba1" tvg-name="[Horse Racing] Horse Racing" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Horse Racing] Horse Racing
 http://193.47.62.55/hls/vavavava.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="194" tvg-id="x001.event.89b12cfbe34f0ba1" tvg-name="[Horse Racing] Horse Racing" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Horse Racing] Horse Racing
@@ -5660,14 +5618,6 @@ https://khala.futvivosk.com:443/nba4/mono.m3u8?token=1769e1be303a8a02539e9473485
 https://khala.futvivosk.com:443/nba1/mono.m3u8?token=52746ed0c774de9dd187a25d3763a66e1f6eb5af-8e-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Dnba1&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 tvg-chno="206" tvg-id="Live.Event.us" tvg-name="[Live Event] New York Giants vs Detroit Lions 1 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Live Event] New York Giants vs Detroit Lions 1 (STP)
 https://khala.futvivosk.com:443/espn2/mono.m3u8?token=398351e0bac2181d073ff4cb787fc1635330aa15-a3-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php%3Fstream%3Despn2&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="185" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Sutton vs Southend (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Sutton vs Southend (FAWA)
-http://193.47.62.50/hls/I555AAAAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="186" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Tamworth vs Kidderminster (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Tamworth vs Kidderminster (FAWA)
-http://193.47.62.50/hls/I555AAAAAQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="187" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Woking vs Yeovil (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Woking vs Yeovil (FAWA)
-http://193.47.62.50/hls/I555AAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
-#EXTINF:-1 tvg-chno="188" tvg-id="Soccer.Dummy.us" tvg-name="[English National League] Worthing vs Aldershot (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[English National League] Worthing vs Aldershot (FAWA)
-http://193.47.62.50/hls/I555AAAAAQQQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/111.0.0.0%20Safari/537.36
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="Other" x-src="ip11.m3u",8:30pm Gegar Vaganza Fantasia (GV13)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream=inputstream.adaptive
