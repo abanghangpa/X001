@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 28, 2026 at 08:30 AM EST
+#PLAYLIST: The TV App - December 28, 2026 at 09:00 AM EST
 # Total categories: 10
 # Total events: 25
 # Working streams: 23
@@ -32,11 +32,11 @@ http://193.47.62.50/hls/I555AAAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-
 #EXTINF:-1 tvg-id="Tamworth_vs_Kidderminster" tvg-name="Tamworth vs Kidderminster" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Tamworth vs Kidderminster [11:00 AM ET]
 http://193.47.62.50/hls/I555AAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Woking_vs_Yeovil" tvg-name="Woking vs Yeovil" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Woking vs Yeovil [11:00 AM ET]
-http://193.47.62.50/hls/I555AAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Worthing_vs_Aldershot" tvg-name="Worthing vs Aldershot" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Worthing vs Aldershot [11:00 AM ET]
 http://193.47.62.50/hls/I555AAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Woking_vs_Yeovil" tvg-name="Woking vs Yeovil" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Woking vs Yeovil [11:00 AM ET]
+http://193.47.62.50/hls/I555AAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sutton_vs_Southend" tvg-name="Sutton vs Southend" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Sutton vs Southend [11:00 AM ET]
 http://193.47.62.50/hls/I555AAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -65,11 +65,11 @@ http://193.47.62.55/hls/JYYY.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 #EXTINF:-1 tvg-id="Borneo_vs_Madura_United" tvg-name="Borneo vs Madura United" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Indonesia Liga 1",Borneo vs Madura United [8:00 AM ET]
 http://193.47.62.55/hls/U999.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Al_Taee_vs_Al_Jeel" tvg-name="Al Taee vs Al Jeel" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Taee vs Al Jeel [8:30 AM ET]
-http://193.47.62.55/hls/U999AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Al_Jandal_vs_Al_Ula" tvg-name="Al Jandal vs Al Ula" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Jandal vs Al Ula [8:30 AM ET]
 http://193.47.62.55/hls/U999A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Al_Taee_vs_Al_Jeel" tvg-name="Al Taee vs Al Jeel" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Taee vs Al Jeel [8:30 AM ET]
+http://193.47.62.55/hls/U999AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Al_Anwar_vs_Al_Raed" tvg-name="Al Anwar vs Al Raed" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Anwar vs Al Raed [10:50 AM ET]
 http://193.47.62.55/hls/U999AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
