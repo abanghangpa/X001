@@ -5158,10 +5158,6 @@ http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BANTEN%20TV.png" group-title="Indonesia" x-src="MYTV.m3u" tvg-id="BantenTV.id",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/chunklist_w1559299828.m3u8
-#EXTINF:-1 tvg-id="BantenTV.id" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_INDONESIA.png" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="Indonesia" x-src="ip11.m3u",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dataon.com/wp-content/uploads/2025/10/Berita-Satu.webp" group-title="Indonesia" x-src="MYTV.m3u",BERITA SATU
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
@@ -5205,8 +5201,6 @@ https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/ma
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp" group-title="Indonesia" x-src="MYTV.m3u",BUNGO TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" group-title="Indonesia" x-src="MYTV.m3u",CARUBAN TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6207,10 +6201,6 @@ https://webcast-origin.b-cdn.net/bcdn_token=T4S0oSOyyi9dvKkqWkozpmqblsKjwAKLARss
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/nhl5.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="329" tvg-id="Live.Event.us" tvg-name="[Hockey Spengler Cup] Collegiate Selects vs Adler Mannheim (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Hockey Spengler Cup] Collegiate Selects vs Adler Mannheim (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/FRRRAAAAQ.m3u8
 #EXTINF:-1 tvg-id="rs-columbus-blue-jackets-vs-montreal-canadi-41528a" tvg-name="Columbus Blue Jackets vs Montreal Canadiens" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Events · Ice Hockey" x-src="ip4.m3u",Columbus Blue Jackets vs Montreal Canadiens - Dec 29 (7:00 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
@@ -6315,22 +6305,6 @@ https://webcast-origin.b-cdn.net/bcdn_token=saC0LZdhsbPCnNBohqyNE2un2nff_2ezpQG9
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/FRRR.m3u8
-#EXTINF:-1 tvg-chno="334" tvg-id="x001.event.c0fe46d219b56071" tvg-name="[Ice Hockey] Switzerland vs. Czechia" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Switzerland vs. Czechia
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-938df2f62c6ea255720b.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="498" tvg-id="x001.event.21017ac58849f061" tvg-name="[hockey] Switzerland vs. Czechia" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Switzerland vs. Czechia
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-938df2f62c6ea255720b.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="335" tvg-id="x001.event.c0fe46d219b56071" tvg-name="[Ice Hockey] Switzerland vs. Czechia" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Switzerland vs. Czechia
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-9789591eabd1d3db570d.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="499" tvg-id="x001.event.21017ac58849f061" tvg-name="[hockey] Switzerland vs. Czechia" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[hockey] Switzerland vs. Czechia
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-9789591eabd1d3db570d.m3u8?cdn=1
 #EXTINF:-1 tvg-id="rs-vegas-golden-knights-vs-chicago-blackhaw-0fb746" tvg-name="Vegas Golden Knights vs Chicago Blackhawks" tvg-url="https://roxiestreams.info/nhl-streams-6" group-title="Events · Ice Hockey" x-src="ip4.m3u",Vegas Golden Knights vs Chicago Blackhawks - Dec 29 (8:00 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
@@ -6578,10 +6552,6 @@ http://193.47.62.41/hls/DHHHAA.m3u8|referer=http://www.fawanews.sc/|user-agent=M
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/DHHHAA.m3u8
-#EXTINF:-1 tvg-chno="380" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Rockets vs Lakers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Rockets vs Lakers 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=tntar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/tntar/mono.m3u8?token=67d3b5b0629b7100013c104f2f3aee25be359759-bc-1798584307-1798566307
 #EXTINF:-1 tvg-chno="381" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Rockets vs Lakers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Rockets vs Lakers 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=tntar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6671,8 +6641,6 @@ https://chatgpt.hereisman.net/playlist/63598/load-playlist
 http://193.47.62.41/hls/rrrrr.m3u8
 #EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.0ebf2748e71f7ef9" tvg-name="East Carolina vs South Carolina",East Carolina vs South Carolina
 https://chatgpt.hereisman.net/playlist/63598/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · American Football" x-src="ip6.m3u" tvg-id="x001.event.0ebf2748e71f7ef9" tvg-name="East Carolina vs South Carolina",East Carolina vs South Carolina
-https://pl.playlist6.space/playlist/63598/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Events · Darts" x-src="ip3.m3u",Darts PDC World Championship [3:15 PM ET]
 http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="211" tvg-id="Darts.Dummy.us" tvg-name="[Darts] Darts PDC World Championship (FAWA)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="Events · Darts" x-src="ip2.m3u8",[Darts] Darts PDC World Championship (FAWA)
@@ -6684,46 +6652,6 @@ http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/darts.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="440" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Leeds United 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Leeds United 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com:443/disney2/mono.m3u8?token=90394753f93130ff47c027ef6d0f19f0ce4d6aa7-12-1798584305-1798566305
-#EXTINF:-1 tvg-chno="441" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Leeds United 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Leeds United 1 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/disney1/mono.m3u8?token=aedfd27cb48092db191f803768676c7fe30a9a1e-a4-1798580705-1798562705
-#EXTINF:-1 tvg-chno="307" tvg-id="Soccer.Dummy.us" tvg-name="[English Premier League] Hull City vs Leeds United 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[English Premier League] Hull City vs Leeds United 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798575569-0-0-40fbc039d0358fc364297528ae088ad0&token=da75023f4cb5b0e0&device=4&platform=rrty
-#EXTINF:-1 tvg-chno="442" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Leeds United 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Leeds United 2 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=62bea503b1447f90dd974568d3980be85af86156-6d-1798580705-1798562705
-#EXTINF:-1 tvg-chno="454" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=foxone2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/foxone2/mono.m3u8?token=8453052be220a5439e6e3ba9064cde063fd3e688-a2-1798584305-1798566305
-#EXTINF:-1 tvg-chno="455" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/disney2/mono.m3u8?token=53d0f8d27ef4f979cf1e740c6d2f4b33f1ddb372-47-1798580705-1798562705
-#EXTINF:-1 tvg-chno="456" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com:443/espn2/mono.m3u8?token=4d17a9d5c3c583aed3bfae8b206ccc60898a128b-4c-1798584305-1798566305
-#EXTINF:-1 tvg-chno="457" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/foxone2/mono.m3u8?token=78bcd0540f8cfb125d1afc3fc062c259e8ef63dd-6d-1798580705-1798562705
-#EXTINF:-1 tvg-chno="458" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 3 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=c91357c7e3a25bddca9a8d2cff49b1bbd192b7ea-c4-1798580705-1798562705
-#EXTINF:-1 tvg-chno="459" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 4 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn2/mono.m3u8?token=7a0ad459bd2f249da997ffac8bb69fc2e2bbce3a-d5-1798580705-1798562705
 #EXTINF:-1 tvg-chno="215" tvg-id="x001.event.b8a3f6d1b372e3d1" tvg-name="Bolton Wanderers vs Middlesbrough" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",Bolton Wanderers vs Middlesbrough
 #EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879673
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6802,10 +6730,6 @@ https://99.envivos85x.beer:443/disney3/mono.m3u8?token=f7c57bec891aeb848f466e4d4
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798573223-0-0-a78903ec0ca44d20e3aaa6c203eb2b48&token=9909198214c5e29c&device=4&platform=rrty
-#EXTINF:-1 tvg-chno="423" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Everton vs Manchester City 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Everton vs Manchester City 2 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/universo/mono.m3u8?token=5f99dadf5a7ca4f2c34a3025b37b5d0d179b8f54-74-1798584306-1798566306
 #EXTINF:-1 tvg-chno="424" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Everton vs Manchester City 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Everton vs Manchester City 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6888,6 +6812,42 @@ https://bsj.futx.nx.kg/ben/index.m3u8?token=eab763590c6fc79b9add27aa75b8c2596252
 #EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401885350
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401885350/index.m3u8?st=cixXdqkU_1SX7D8h08CaLg&e=1798587005
+#EXTINF:-1 tvg-chno="440" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Leeds United 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Leeds United 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/disney2/mono.m3u8?token=90394753f93130ff47c027ef6d0f19f0ce4d6aa7-12-1798584305-1798566305
+#EXTINF:-1 tvg-chno="441" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Leeds United 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Leeds United 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney1/mono.m3u8?token=aedfd27cb48092db191f803768676c7fe30a9a1e-a4-1798580705-1798562705
+#EXTINF:-1 tvg-chno="307" tvg-id="Soccer.Dummy.us" tvg-name="[English Premier League] Hull City vs Leeds United 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[English Premier League] Hull City vs Leeds United 2 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798575569-0-0-40fbc039d0358fc364297528ae088ad0&token=da75023f4cb5b0e0&device=4&platform=rrty
+#EXTINF:-1 tvg-chno="442" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Leeds United 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Hull City vs Leeds United 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=62bea503b1447f90dd974568d3980be85af86156-6d-1798580705-1798562705
+#EXTINF:-1 tvg-chno="455" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/disney2/mono.m3u8?token=53d0f8d27ef4f979cf1e740c6d2f4b33f1ddb372-47-1798580705-1798562705
+#EXTINF:-1 tvg-chno="456" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/espn2/mono.m3u8?token=4d17a9d5c3c583aed3bfae8b206ccc60898a128b-4c-1798584305-1798566305
+#EXTINF:-1 tvg-chno="457" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/foxone2/mono.m3u8?token=78bcd0540f8cfb125d1afc3fc062c259e8ef63dd-6d-1798580705-1798562705
+#EXTINF:-1 tvg-chno="458" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 3 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=c91357c7e3a25bddca9a8d2cff49b1bbd192b7ea-c4-1798580705-1798562705
+#EXTINF:-1 tvg-chno="459" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 4 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn2/mono.m3u8?token=7a0ad459bd2f249da997ffac8bb69fc2e2bbce3a-d5-1798580705-1798562705
 #EXTINF:-1 tvg-chno="411" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Primeira Liga] Casa Pia vs Famalicao (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Events · Football" x-src="ip2.m3u8",[Portugal Primeira Liga] Casa Pia vs Famalicao (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7278,202 +7238,6 @@ http://193.47.62.41/hls/K555AAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8
-#EXTINF:-1 tvg-chno="439" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63602?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63602/load-playlist-multi
-#EXTINF:-1 tvg-chno="314" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-0cab0e61b7d2f9e4101f.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="315" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-001c849d8577a0931dbf.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="316" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-133a00e3bda44f175be0.m3u8?cdn=1
-#EXTINF:-1 tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Hull City vs. Leeds United
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="443" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/disney2/index.m3u8?token=71cc93d846aa05c5e62c0e1018fa6a4651b80b15-c9-1798614032-1798560032
-#EXTINF:-1 tvg-chno="444" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://imgsharehub.com/i/dm5q4ovv.webp" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://ghj.futbolx.ryzn.pro/hull/index.m3u8?token=a76027a9007bc25cd0dfc7dd1bee3756fa656c0f-1e342bec430db3b94f3d6cec841ed71e-1798587005-1798572305
-#EXTINF:-1 tvg-chno="447" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879190
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://candyshop.st/live3/tv401879190/index.m3u8?st=JtBJLKkkjFSgdTn98k0OLA&e=1798581605
-#EXTINF:-1 tvg-chno="416" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879186
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401879186/index.m3u8?st=WwsRembz_fT0yoULncASKA&e=1798581605
-#EXTINF:-1 tvg-chno="464" tvg-id="x001.event.d8cb262680d27de1" tvg-name="Tottenham Hotspur vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs Brighton
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/disney1/index.m3u8?token=b3b4521d48da6d560e5155ee4b2a942676dbb853-a7-1798614029-1798560029
-#EXTINF:-1 tvg-chno="465" tvg-id="x001.event.d8cb262680d27de1" tvg-name="Tottenham Hotspur vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs Brighton
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn2/index.m3u8?token=ff8a413e08cb5d4ecc5ac1bd9691cb49b6edcbbb-b5-1798614030-1798560030
-#EXTINF:-1 tvg-chno="466" tvg-id="x001.event.d8cb262680d27de1" tvg-name="Tottenham Hotspur vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs Brighton
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=f361badfffaee2880f8adda221bddf2b436bd3bc-93-1798614031-1798560031
-#EXTINF:-1 tvg-chno="453" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63603?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63603/load-playlist-multi
-#EXTINF:-1 tvg-chno="323" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-f53dfe08bffea5dc7d98.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="324" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-4892d86dbca111ee707c.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="325" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c3a9ed8c8de5769a3aaf.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="460" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://12.ftlly.com:443/espn2/mono.m3u8?token=db76952e453657cff3a6b96d67c3b0c79af331ef-e-1798586106-1798568106
-#EXTINF:-1 tvg-chno="461" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://5.ftlly.com:443/espn2/mono.m3u8?token=79c1e4f53eb93c23a29127fe6b8fb3e4daf3c13a-d8-1798586106-1798568106
-#EXTINF:-1 tvg-chno="462" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://13.ftlly.com:443/espn2/mono.m3u8?token=ec51a5e46055fca54b8b5696805f0b9109fc3332-9b-1798586106-1798568106
-#EXTINF:-1 tvg-chno="463" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://10.ftlly.com:443/espn2/mono.m3u8?token=308ba51b64633cff14bbd8c4ea40d7045df90623-3a-1798586106-1798568106
-#EXTINF:-1 tvg-chno="420" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63609?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63609/load-playlist-multi
-#EXTINF:-1 tvg-chno="310" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-a29ae0bce606b5902aa0.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="311" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-7ffb0a95b52a67658b77.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="312" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-0a62f302651021737d6c.m3u8?cdn=1
-#EXTINF:-1 tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Everton vs. Manchester City
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-url="https://roxiestreams.info/soccer-streams-11" group-title="Events · Football - Premier League" x-src="ip4.m3u",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/prem.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-url="https://roxiestreams.info/soccer-streams-11" group-title="Events · Football - Premier League" x-src="ip4.m3u",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/usa.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="427" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/disney3/index.m3u8?token=631b2b73f35d589052d9657b9ce972d878e6dd55-c5-1798614032-1798560032
-#EXTINF:-1 tvg-chno="433" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://yxdlc29tzq.fubo18.com/espn/mono.m3u8?token=861ea4e5a8d2fbc4eaef7c94f5340ea0c55067ff-18-1798591506-1798573506
-#EXTINF:-1 tvg-chno="434" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://am91cm5leq.fubo18.com/disney4/mono.m3u8?token=c2be0364d87f23fe2e7d4f712223f70579e58f80-4f-1798591507-1798573507
-#EXTINF:-1 tvg-chno="435" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://am91cm5leq.fubo18.com/universo/mono.m3u8?token=713c5790621af62fbdaf386d104a2102072d650d-f8-1798591508-1798573508
-#EXTINF:-1 tvg-chno="428" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn/index.m3u8?token=94b98dec1fc7ec1dab8b081a3544a4d0d0f142a4-53-1798614033-1798560033
-#EXTINF:-1 tvg-chno="429" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://13.ftlly.com:443/espn/mono.m3u8?token=9d59bc0917295588ca48729d1035c1d90b5f5320-6c-1798586107-1798568107
-#EXTINF:-1 tvg-chno="430" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espnar/index.m3u8?token=4a6b2875e5d4d4594528672f809119c7d90b9512-e1-1798614034-1798560034
-#EXTINF:-1 tvg-chno="431" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://1.ftlly.com:443/espn/mono.m3u8?token=76a1d821d57d15b45dea28824b6a3ffc3263c730-cb-1798586107-1798568107
-#EXTINF:-1 tvg-chno="432" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://11.ftlly.com:443/espn/mono.m3u8?token=2b254fc405ac571628ca8df9c3f5f3134ac5e1fe-a8-1798586107-1798568107
-#EXTINF:-1 tvg-chno="436" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/universo/index.m3u8?token=86fb18457fe5cf87473037a59ead967789e56942-ea-1798614035-1798560035
-#EXTINF:-1 tvg-chno="448" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879192
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401879192/index.m3u8?st=YqtY0iCU0V2OsTKUE_6cpA&e=1798585205
-#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City",Everton vs. Manchester City
-https://chatgpt.hereisman.net/playlist/63609/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City",Everton vs. Manchester City
-https://pl.playlist6.space/playlist/63609/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.1a31a74856c53be8" tvg-name="Hull City vs Leeds" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football - Premier League" x-src="ip4.m3u",Hull City vs Leeds
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/plus.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.1a31a74856c53be8" tvg-name="Hull City vs Leeds" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football - Premier League" x-src="ip4.m3u",Hull City vs Leeds
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/now3.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="445" tvg-id="x001.event.1a31a74856c53be8" tvg-name="Hull City vs Leeds" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Leeds
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://yxdlc29tzq.fubo18.com/disney2/mono.m3u8?token=1ab67ebc065ac1d1a664fa3c2639abbbbec845cc-15-1798587906-1798569906
-#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United",Hull City vs. Leeds United
-https://chatgpt.hereisman.net/playlist/63602/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United",Hull City vs. Leeds United
-https://pl.playlist6.space/playlist/63602/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion",Tottenham Hotspur vs. Brighton & Hove Albion
-https://chatgpt.hereisman.net/playlist/63603/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion",Tottenham Hotspur vs. Brighton & Hove Albion
-https://pl.playlist6.space/playlist/63603/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Tottenham vs Brighton
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football - Premier League" x-src="ip4.m3u",Tottenham vs Brighton
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/main.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football - Premier League" x-src="ip4.m3u",Tottenham vs Brighton
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/sky1.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="467" tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham vs Brighton
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://bgvnzw5k.fubo18.com/espn2/mono.m3u8?token=48699fcf32f9d1b993115694731f025c38e0693d-1f-1798587907-1798569907
-#EXTINF:-1 tvg-chno="468" tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham vs Brighton
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://ewvz.fubo18.com/disney3/mono.m3u8?token=45cddb6d49398c64f3bcdcfbc438cbc9b2c4a34b-68-1798587908-1798569908
 #EXTINF:-1 tvg-chno="257" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7729,6 +7493,202 @@ https://ewvz.fubo18.com/espnmx/mono.m3u8?token=ac2aa7ee7304a6f385775fb7faf9a817d
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://am91cm5leq.fubo18.com/foxsports/mono.m3u8?token=0bac25267a211b37e41ffc7fa194939e5b4b35fd-28-1798584310-1798566310
+#EXTINF:-1 tvg-chno="420" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63609?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63609/load-playlist-multi
+#EXTINF:-1 tvg-chno="310" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-a29ae0bce606b5902aa0.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="311" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-7ffb0a95b52a67658b77.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="312" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-0a62f302651021737d6c.m3u8?cdn=1
+#EXTINF:-1 tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Everton vs. Manchester City
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-url="https://roxiestreams.info/soccer-streams-11" group-title="Events · Football - Premier League" x-src="ip4.m3u",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/prem.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-url="https://roxiestreams.info/soccer-streams-11" group-title="Events · Football - Premier League" x-src="ip4.m3u",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/usa.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="427" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney3/index.m3u8?token=631b2b73f35d589052d9657b9ce972d878e6dd55-c5-1798614032-1798560032
+#EXTINF:-1 tvg-chno="433" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://yxdlc29tzq.fubo18.com/espn/mono.m3u8?token=861ea4e5a8d2fbc4eaef7c94f5340ea0c55067ff-18-1798591506-1798573506
+#EXTINF:-1 tvg-chno="434" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://am91cm5leq.fubo18.com/disney4/mono.m3u8?token=c2be0364d87f23fe2e7d4f712223f70579e58f80-4f-1798591507-1798573507
+#EXTINF:-1 tvg-chno="435" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://am91cm5leq.fubo18.com/universo/mono.m3u8?token=713c5790621af62fbdaf386d104a2102072d650d-f8-1798591508-1798573508
+#EXTINF:-1 tvg-chno="428" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn/index.m3u8?token=94b98dec1fc7ec1dab8b081a3544a4d0d0f142a4-53-1798614033-1798560033
+#EXTINF:-1 tvg-chno="429" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://13.ftlly.com:443/espn/mono.m3u8?token=9d59bc0917295588ca48729d1035c1d90b5f5320-6c-1798586107-1798568107
+#EXTINF:-1 tvg-chno="430" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espnar/index.m3u8?token=4a6b2875e5d4d4594528672f809119c7d90b9512-e1-1798614034-1798560034
+#EXTINF:-1 tvg-chno="431" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://1.ftlly.com:443/espn/mono.m3u8?token=76a1d821d57d15b45dea28824b6a3ffc3263c730-cb-1798586107-1798568107
+#EXTINF:-1 tvg-chno="432" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://11.ftlly.com:443/espn/mono.m3u8?token=2b254fc405ac571628ca8df9c3f5f3134ac5e1fe-a8-1798586107-1798568107
+#EXTINF:-1 tvg-chno="436" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/universo/index.m3u8?token=86fb18457fe5cf87473037a59ead967789e56942-ea-1798614035-1798560035
+#EXTINF:-1 tvg-chno="448" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Everton vs. Manchester City
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879192
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge2.candyshop.st/live3/tv401879192/index.m3u8?st=YqtY0iCU0V2OsTKUE_6cpA&e=1798585205
+#EXTINF:-1 tvg-chno="439" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63602?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63602/load-playlist-multi
+#EXTINF:-1 tvg-chno="314" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-0cab0e61b7d2f9e4101f.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="315" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-001c849d8577a0931dbf.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="316" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-133a00e3bda44f175be0.m3u8?cdn=1
+#EXTINF:-1 tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Hull City vs. Leeds United
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="443" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney2/index.m3u8?token=71cc93d846aa05c5e62c0e1018fa6a4651b80b15-c9-1798614032-1798560032
+#EXTINF:-1 tvg-chno="444" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://imgsharehub.com/i/dm5q4ovv.webp" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://ghj.futbolx.ryzn.pro/hull/index.m3u8?token=a76027a9007bc25cd0dfc7dd1bee3756fa656c0f-1e342bec430db3b94f3d6cec841ed71e-1798587005-1798572305
+#EXTINF:-1 tvg-chno="447" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879190
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401879190/index.m3u8?st=JtBJLKkkjFSgdTn98k0OLA&e=1798581605
+#EXTINF:-1 tvg-chno="416" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879186
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401879186/index.m3u8?st=WwsRembz_fT0yoULncASKA&e=1798581605
+#EXTINF:-1 tvg-chno="464" tvg-id="x001.event.d8cb262680d27de1" tvg-name="Tottenham Hotspur vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs Brighton
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney1/index.m3u8?token=b3b4521d48da6d560e5155ee4b2a942676dbb853-a7-1798614029-1798560029
+#EXTINF:-1 tvg-chno="465" tvg-id="x001.event.d8cb262680d27de1" tvg-name="Tottenham Hotspur vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs Brighton
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn2/index.m3u8?token=ff8a413e08cb5d4ecc5ac1bd9691cb49b6edcbbb-b5-1798614030-1798560030
+#EXTINF:-1 tvg-chno="466" tvg-id="x001.event.d8cb262680d27de1" tvg-name="Tottenham Hotspur vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs Brighton
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=f361badfffaee2880f8adda221bddf2b436bd3bc-93-1798614031-1798560031
+#EXTINF:-1 tvg-chno="453" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63603?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63603/load-playlist-multi
+#EXTINF:-1 tvg-chno="323" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-f53dfe08bffea5dc7d98.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="324" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-4892d86dbca111ee707c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="325" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-c3a9ed8c8de5769a3aaf.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="460" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://12.ftlly.com:443/espn2/mono.m3u8?token=db76952e453657cff3a6b96d67c3b0c79af331ef-e-1798586106-1798568106
+#EXTINF:-1 tvg-chno="461" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://5.ftlly.com:443/espn2/mono.m3u8?token=79c1e4f53eb93c23a29127fe6b8fb3e4daf3c13a-d8-1798586106-1798568106
+#EXTINF:-1 tvg-chno="462" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://13.ftlly.com:443/espn2/mono.m3u8?token=ec51a5e46055fca54b8b5696805f0b9109fc3332-9b-1798586106-1798568106
+#EXTINF:-1 tvg-chno="463" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham Hotspur vs. Brighton & Hove Albion
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://10.ftlly.com:443/espn2/mono.m3u8?token=308ba51b64633cff14bbd8c4ea40d7045df90623-3a-1798586106-1798568106
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City",Everton vs. Manchester City
+https://chatgpt.hereisman.net/playlist/63609/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.6027c7a04f3745f3" tvg-name="Everton vs. Manchester City",Everton vs. Manchester City
+https://pl.playlist6.space/playlist/63609/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.1a31a74856c53be8" tvg-name="Hull City vs Leeds" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football - Premier League" x-src="ip4.m3u",Hull City vs Leeds
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/plus.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.1a31a74856c53be8" tvg-name="Hull City vs Leeds" tvg-url="https://roxiestreams.info/soccer-streams-2" group-title="Events · Football - Premier League" x-src="ip4.m3u",Hull City vs Leeds
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/now3.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="445" tvg-id="x001.event.1a31a74856c53be8" tvg-name="Hull City vs Leeds" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs Leeds
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://yxdlc29tzq.fubo18.com/disney2/mono.m3u8?token=1ab67ebc065ac1d1a664fa3c2639abbbbec845cc-15-1798587906-1798569906
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United",Hull City vs. Leeds United
+https://chatgpt.hereisman.net/playlist/63602/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United",Hull City vs. Leeds United
+https://pl.playlist6.space/playlist/63602/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion",Tottenham Hotspur vs. Brighton & Hove Albion
+https://chatgpt.hereisman.net/playlist/63603/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - Premier League" x-src="ip6.m3u" tvg-id="x001.event.b3ebfd1842ea37ad" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion",Tottenham Hotspur vs. Brighton & Hove Albion
+https://pl.playlist6.space/playlist/63603/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Events · Football - Premier League" x-src="ip3.m3u",Tottenham vs Brighton
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football - Premier League" x-src="ip4.m3u",Tottenham vs Brighton
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/main.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-url="https://roxiestreams.info/soccer-streams-3" group-title="Events · Football - Premier League" x-src="ip4.m3u",Tottenham vs Brighton
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/sky1.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="467" tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham vs Brighton
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://bgvnzw5k.fubo18.com/espn2/mono.m3u8?token=48699fcf32f9d1b993115694731f025c38e0693d-1f-1798587907-1798569907
+#EXTINF:-1 tvg-chno="468" tvg-id="x001.event.51bf77d060f5f963" tvg-name="Tottenham vs Brighton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Tottenham vs Brighton
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://ewvz.fubo18.com/disney3/mono.m3u8?token=45cddb6d49398c64f3bcdcfbc438cbc9b2c4a34b-68-1798587908-1798569908
 #EXTINF:-1 tvg-chno="347" tvg-id="x001.event.3dc1e64930355604" tvg-name="[Live Event] LALIGA FC Futures" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",[Live Event] LALIGA FC Futures
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney62
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
