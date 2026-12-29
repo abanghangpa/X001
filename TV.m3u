@@ -5437,8 +5437,6 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/dafcaf8b26064ae7b27702088240b535/in
 http://123.253.54.61:8000/play/a011
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/Logo_KSTV_Kediri.png" group-title="Indonesia" x-src="MYTV.m3u",KSTV
 https://5bf7b725107e5.streamlock.net:443/kstv/kstv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/LINGKAR%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",LINGKAR TV
-https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8aonQ0v.png" group-title="Indonesia" x-src="MYTV.m3u",MADANI TV
 https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MADU%20TV.png" group-title="Indonesia" x-src="MYTV.m3u",MADU TV
@@ -6177,11 +6175,7 @@ https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://5.ftlly.com:443/disney2/mono.m3u8?token=c0545e5de1e97cb79a2e3ea9cbf21ade0ef3c807-d1-1798519507-1798501507
-#EXTINF:-1 tvg-chno="196" tvg-id="x001.event.8f889868c4d4ea7d" tvg-name="[Hockey World Cup U20] Canada U20 vs Latvia U20" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Hockey World Cup U20] Canada U20 vs Latvia U20
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/KKKK.m3u8
-#EXTINF:-1 tvg-chno="197" tvg-id="x001.event.8f889868c4d4ea7d" tvg-name="[Hockey World Cup U20] Canada U20 vs Latvia U20" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Hockey World Cup U20] Canada U20 vs Latvia U20
+#EXTINF:-1 tvg-chno="197" tvg-id="Live.Event.us" tvg-name="[Hockey World Cup U20] Canada U20 vs Latvia U20 2 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Hockey World Cup U20] Canada U20 vs Latvia U20 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/9c86ea77-7908-4210-b470-c14627ef5dca/master.m3u8
