@@ -6704,14 +6704,6 @@ http://193.47.62.41/hls/bbbba.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/bbbb.m3u8
-#EXTINF:-1 tvg-chno="195" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Wrexham vs Blackburn Rovers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Wrexham vs Blackburn Rovers 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com:443/espn5/mono.m3u8?token=ac27aded1afcbe387ab06887d3f4e1065c6f30d0-8b-1798584305-1798566305
-#EXTINF:-1 tvg-chno="196" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Wrexham vs Blackburn Rovers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Wrexham vs Blackburn Rovers 1 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn5/mono.m3u8?token=ee505ccb2b67762ccddb7278cfcccc5fbc6a8e74-61-1798580705-1798562705
 #EXTINF:-1 tvg-id="Casa_Pia_vs_Famalicao" tvg-name="Casa Pia vs Famalicao" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Events · Football" x-src="ip3.m3u",Casa Pia vs Famalicao [2:45 PM ET]
 http://193.47.62.41/hls/FRRRAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="387" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Primeira Liga] Casa Pia vs Famalicao (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Events · Football" x-src="ip2.m3u8",[Portugal Primeira Liga] Casa Pia vs Famalicao (FAWA)
@@ -6886,6 +6878,14 @@ https://3.ftlly.com:443/dsports/mono.m3u8?token=c3859d16df28aa23fc8ccf0128e32f06
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=714970d354a3cf2a039bc070239b8ead784c5802-dc-1798614047-1798560047
+#EXTINF:-1 tvg-chno="195" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Wrexham vs Blackburn Rovers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Wrexham vs Blackburn Rovers 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/espn5/mono.m3u8?token=ac27aded1afcbe387ab06887d3f4e1065c6f30d0-8b-1798584305-1798566305
+#EXTINF:-1 tvg-chno="196" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Wrexham vs Blackburn Rovers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football" x-src="ip2.m3u8",[Championship] Wrexham vs Blackburn Rovers 1 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://99.envivos85x.beer:443/espn5/mono.m3u8?token=ee505ccb2b67762ccddb7278cfcccc5fbc6a8e74-61-1798580705-1798562705
 #EXTINF:-1 tvg-id="Accrington_vs_Rotherham" tvg-name="Accrington vs Rotherham" tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="Events · Football" x-src="ip3.m3u",Accrington vs Rotherham [3:45 PM ET]
 http://193.47.62.41/hls/P333AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="287" tvg-id="Soccer.Dummy.us" tvg-name="[English League Two] Accrington vs Rotherham (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png" group-title="Events · Football" x-src="ip2.m3u8",[English League Two] Accrington vs Rotherham (FAWA)
@@ -7233,269 +7233,6 @@ http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8|referer=http://www.fawanews.sc/|user-
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8
-#EXTINF:-1 tvg-chno="209" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879666
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401879666/index.m3u8?st=iwCChhJO2bCvrE_aHWe2Lw&e=1798578006
-#EXTINF:-1 tvg-chno="194" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63601?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63601/load-playlist-multi
-#EXTINF:-1 tvg-chno="273" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/Y999.m3u8
-#EXTINF:-1 tvg-chno="462" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c59daeb4899f5a773ec2.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="274" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
-#EXTINF:-1 tvg-chno="463" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-afcf2dc11118f6f6c4ce.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="464" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-658355deae2af91ec4d5.m3u8?cdn=1
-#EXTINF:-1 tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Wrexham vs. Blackburn Rovers
-http://193.47.62.44/hls/Y999.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Wrexham vs. Blackburn Rovers
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="Events · Football - English Championship" x-src="ip4.m3u",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/foot.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="197" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=2eae4875e4ee4767bd65fc5ad9fe4bd51f30fb1a-15-1798614025-1798560025
-#EXTINF:-1 tvg-chno="198" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://1.ftlly.com:443/espn5/mono.m3u8?token=3e98fbee0387fd7f749921fd6c2c7c6474220021-96-1798586109-1798568109
-#EXTINF:-1 tvg-chno="199" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://12.ftlly.com:443/espn5/mono.m3u8?token=b76e39e8de08b4f636997a61020215a72d01ca9b-10-1798586110-1798568110
-#EXTINF:-1 tvg-chno="200" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://6.ftlly.com:443/espn5/mono.m3u8?token=18077cc3646b6aa46b21fa55a17ddaf6156691a1-ae-1798586109-1798568109
-#EXTINF:-1 tvg-chno="201" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://4.ftlly.com:443/espn5/mono.m3u8?token=05c51f14d937a5e2753a2e033e1c40da96af0132-b7-1798586109-1798568109
-#EXTINF:-1 tvg-chno="202" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox1ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=ad413d0a12fec922585ac84c63d5231dc4ad0ee8-6e-1798614026-1798560026
-#EXTINF:-1 tvg-chno="253" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/B666.m3u8
-#EXTINF:-1 tvg-chno="254" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563780_gqzm.m3u8?auth_key=1798572845-0-0-86b0b2388e1fdc0c453e9fc8ef26fd19&token=100b8edc58e49360&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Bristol City vs Stoke City
-http://193.47.62.59/hls/B666.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Bristol City vs Stoke City
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563780_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="218" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879676
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401879676/index.m3u8?st=_Y0NaDkz8WWK9xY-vWccFA&e=1798583407
-#EXTINF:-1 tvg-chno="255" tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Burnley vs Lincoln
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/J222.m3u8
-#EXTINF:-1 tvg-chno="256" tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Burnley vs Lincoln
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8?auth_key=1798572845-0-0-8a6740d218b73bfa751b4e617cb1285d&token=7b0ec992cb51acf2&device=4&platform=rrty
-#EXTINF:-1 tvg-chno="257" tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Derby County vs Sheffield United
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/L111.m3u8
-#EXTINF:-1 tvg-chno="258" tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Derby County vs Sheffield United
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-0-2b8248fb09d83e1744233ec3bb85825c&token=e206c3294c18107d&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Derby County vs Sheffield United
-http://193.47.62.55/hls/L111.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Derby County vs Sheffield United
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="217" tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Derby County vs Sheffield United
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879674
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401879674/index.m3u8?st=Nyzqc0ro6pQjWbef0IAJqA&e=1798583407
-#EXTINF:-1 tvg-chno="261" tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Millwall vs Portsmouth
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/B666A.m3u8
-#EXTINF:-1 tvg-chno="262" tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Millwall vs Portsmouth
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563784_gqzm.m3u8?auth_key=1798572969-0-0-a50ddaedb149f396a761e44f5369f721&token=33d2bfa46ac6464f&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Millwall vs Portsmouth
-http://193.47.62.59/hls/B666A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Millwall vs Portsmouth
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563784_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="214" tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Millwall vs Portsmouth
-#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879672
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401879672/index.m3u8?st=Hb5r0D82_xm6ZNGR6aAT4Q&e=1798583408
-#EXTINF:-1 tvg-chno="251" tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Birmingham vs Cardiff City
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/J222AA.m3u8
-#EXTINF:-1 tvg-chno="252" tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Birmingham vs Cardiff City
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563789_gqzm.m3u8?auth_key=1798573097-0-0-2fa7ccfe9585467e6a3ed6aa766f5ef2&token=28db0aff4b256139&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Birmingham vs Cardiff City
-http://193.47.62.50/hls/J222AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Birmingham vs Cardiff City
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563789_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="187" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/disney4/index.m3u8?token=228e48f9daf97b63bb51184b0efb2d21dc20c4a3-d2-1798614027-1798560027
-#EXTINF:-1 tvg-chno="188" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=0866eddce5246520552c34cf6e13c97c13ecd95e-a2-1798614028-1798560028
-#EXTINF:-1 tvg-chno="189" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://7.ftlly.com:443/espn5/mono.m3u8?token=80c0e991162ba2b438262720cdc66307e44bb2d5-55-1798586110-1798568110
-#EXTINF:-1 tvg-chno="190" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://12.ftlly.com:443/espn5/mono.m3u8?token=49c6d559a5ee88b310097b4b1405316333cae7f3-3e-1798586111-1798568111
-#EXTINF:-1 tvg-chno="191" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://9.ftlly.com:443/espn5/mono.m3u8?token=282cc3d157b3db6bd581aeda7ac68867f1c045c7-11-1798586110-1798568110
-#EXTINF:-1 tvg-chno="192" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://10.ftlly.com:443/espn5/mono.m3u8?token=72cf1e6529b71973797c36b741d55c9e7c462a49-4a-1798586111-1798568111
-#EXTINF:-1 tvg-chno="193" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox1ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=3879399512c59b2be99816ae5d709c3cefb92655-36-1798614029-1798560029
-#EXTINF:-1 tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Burnley vs Lincoln
-http://193.47.62.50/hls/J222.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Burnley vs Lincoln
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="259" tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Middlesbrough vs Bolton
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/Y999A.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Middlesbrough vs Bolton
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563783_gqzm.m3u8?auth_key=1798572969-0-0-15ff95acd53edbd64af8161ee7f63232&token=b8f26184a29e0a2a&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Middlesbrough vs Bolton
-http://193.47.62.44/hls/Y999A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Middlesbrough vs Bolton
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563783_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="263" tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Norwich City vs Charlton
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/J222A.m3u8
-#EXTINF:-1 tvg-chno="264" tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Norwich City vs Charlton
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563785_gqzm.m3u8?auth_key=1798573097-0-0-1df6de18f8b3e0bd6982499cf0f8131c&token=e517e2c0b28117e4&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Norwich City vs Charlton
-http://193.47.62.50/hls/J222A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Norwich City vs Charlton
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563785_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="265" tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/L111AA.m3u8
-#EXTINF:-1 tvg-chno="266" tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798573223-0-0-1a3caf8a454ed2f1117dc5bb46ee2700&token=aa86788cdecf8c2a&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Southampton vs West Ham
-http://193.47.62.55/hls/L111AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Southampton vs West Ham
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-url="https://roxiestreams.info/soccer-streams-12" group-title="Events · Football - English Championship" x-src="ip4.m3u",Southampton vs West Ham
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/foot.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="267" tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Swansea City vs QPR
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/L111A.m3u8
-#EXTINF:-1 tvg-chno="268" tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Swansea City vs QPR
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563790_gqzm.m3u8?auth_key=1798573097-0-0-9030515da25b99abe4f8b5a88ca8ee1b&token=926c84c332c426c3&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Swansea City vs QPR
-http://193.47.62.55/hls/L111A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Swansea City vs QPR
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563790_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="269" tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Watford vs Wolves
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/Y999AA.m3u8
-#EXTINF:-1 tvg-chno="270" tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Watford vs Wolves
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563787_gqzm.m3u8?auth_key=1798572972-0-0-7bd77c846b7d8243cdb37d2ccb1580dd&token=491dc45d3442a445&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Watford vs Wolves
-http://193.47.62.44/hls/Y999AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Watford vs Wolves
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563787_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-url="https://roxiestreams.info/soccer-streams-4" group-title="Events · Football - English Championship" x-src="ip4.m3u",Watford vs Wolves
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/wolves.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="271" tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",West Bromwich vs Preston
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/B666AA.m3u8
-#EXTINF:-1 tvg-chno="272" tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",West Bromwich vs Preston
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563788_gqzm.m3u8?auth_key=1798573098-0-0-f85352efdecb62fc9f7635561e2dd3a6&token=9681dc480100da20&device=4&platform=rrty
-#EXTINF:-1 tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",West Bromwich vs Preston
-http://193.47.62.59/hls/B666AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",West Bromwich vs Preston
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563788_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="203" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://y2fzdgxl.fubo18.com/espn5/mono.m3u8?token=a8ee3db888cd5c8a9927e80129348b40b2068399-fd-1798584307-1798566307
-#EXTINF:-1 tvg-chno="204" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://yxdlc29tzq.fubo18.com/disney1/mono.m3u8?token=362364b723523d1255ef38b5b45eca9e69ae2c01-58-1798584308-1798566308
-#EXTINF:-1 tvg-chno="205" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espnmx
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://ewvz.fubo18.com/espnmx/mono.m3u8?token=ac2aa7ee7304a6f385775fb7faf9a817d7c16a77-65-1798584309-1798566309
-#EXTINF:-1 tvg-chno="206" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://am91cm5leq.fubo18.com/foxsports/mono.m3u8?token=0bac25267a211b37e41ffc7fa194939e5b4b35fd-28-1798584310-1798566310
-#EXTINF:-1 group-title="Events · Football - English Championship" x-src="ip6.m3u" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers",Wrexham vs. Blackburn Rovers
-https://chatgpt.hereisman.net/playlist/63601/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Events · Football - English Championship" x-src="ip6.m3u" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers",Wrexham vs. Blackburn Rovers
-https://pl.playlist6.space/playlist/63601/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="306" tvg-id="x001.event.68e7ed10be146b10" tvg-name="Hull City vs. Leeds United" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - Premier League" x-src="ip2.m3u8",Hull City vs. Leeds United
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -7643,6 +7380,269 @@ https://bgvnzw5k.fubo18.com/espn2/mono.m3u8?token=48699fcf32f9d1b993115694731f02
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://ewvz.fubo18.com/disney3/mono.m3u8?token=45cddb6d49398c64f3bcdcfbc438cbc9b2c4a34b-68-1798587908-1798569908
+#EXTINF:-1 tvg-chno="253" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/B666.m3u8
+#EXTINF:-1 tvg-chno="254" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563780_gqzm.m3u8?auth_key=1798572845-0-0-86b0b2388e1fdc0c453e9fc8ef26fd19&token=100b8edc58e49360&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Bristol City vs Stoke City
+http://193.47.62.59/hls/B666.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Bristol City vs Stoke City
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563780_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="218" tvg-id="x001.event.99409b120257418e" tvg-name="Bristol City vs Stoke City" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Bristol City vs Stoke City
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879676
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401879676/index.m3u8?st=_Y0NaDkz8WWK9xY-vWccFA&e=1798583407
+#EXTINF:-1 tvg-chno="255" tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Burnley vs Lincoln
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.50/hls/J222.m3u8
+#EXTINF:-1 tvg-chno="256" tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Burnley vs Lincoln
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8?auth_key=1798572845-0-0-8a6740d218b73bfa751b4e617cb1285d&token=7b0ec992cb51acf2&device=4&platform=rrty
+#EXTINF:-1 tvg-chno="257" tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Derby County vs Sheffield United
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/L111.m3u8
+#EXTINF:-1 tvg-chno="258" tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Derby County vs Sheffield United
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-0-2b8248fb09d83e1744233ec3bb85825c&token=e206c3294c18107d&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Derby County vs Sheffield United
+http://193.47.62.55/hls/L111.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Derby County vs Sheffield United
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="217" tvg-id="x001.event.f3ff80d26fc2fe39" tvg-name="Derby County vs Sheffield United" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Derby County vs Sheffield United
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879674
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401879674/index.m3u8?st=Nyzqc0ro6pQjWbef0IAJqA&e=1798583407
+#EXTINF:-1 tvg-chno="261" tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Millwall vs Portsmouth
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/B666A.m3u8
+#EXTINF:-1 tvg-chno="262" tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Millwall vs Portsmouth
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563784_gqzm.m3u8?auth_key=1798572969-0-0-a50ddaedb149f396a761e44f5369f721&token=33d2bfa46ac6464f&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Millwall vs Portsmouth
+http://193.47.62.59/hls/B666A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Millwall vs Portsmouth
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563784_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="214" tvg-id="x001.event.1dd8c4bb35d9e922" tvg-name="Millwall vs Portsmouth" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Millwall vs Portsmouth
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879672
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401879672/index.m3u8?st=Hb5r0D82_xm6ZNGR6aAT4Q&e=1798583408
+#EXTINF:-1 tvg-chno="251" tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Birmingham vs Cardiff City
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.50/hls/J222AA.m3u8
+#EXTINF:-1 tvg-chno="252" tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Birmingham vs Cardiff City
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563789_gqzm.m3u8?auth_key=1798573097-0-0-2fa7ccfe9585467e6a3ed6aa766f5ef2&token=28db0aff4b256139&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Birmingham vs Cardiff City
+http://193.47.62.50/hls/J222AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.e1e81199fb35874f" tvg-name="Birmingham vs Cardiff City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Birmingham vs Cardiff City
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563789_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="187" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/disney4/index.m3u8?token=228e48f9daf97b63bb51184b0efb2d21dc20c4a3-d2-1798614027-1798560027
+#EXTINF:-1 tvg-chno="188" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn5/index.m3u8?token=0866eddce5246520552c34cf6e13c97c13ecd95e-a2-1798614028-1798560028
+#EXTINF:-1 tvg-chno="189" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://7.ftlly.com:443/espn5/mono.m3u8?token=80c0e991162ba2b438262720cdc66307e44bb2d5-55-1798586110-1798568110
+#EXTINF:-1 tvg-chno="190" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://12.ftlly.com:443/espn5/mono.m3u8?token=49c6d559a5ee88b310097b4b1405316333cae7f3-3e-1798586111-1798568111
+#EXTINF:-1 tvg-chno="191" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://9.ftlly.com:443/espn5/mono.m3u8?token=282cc3d157b3db6bd581aeda7ac68867f1c045c7-11-1798586110-1798568110
+#EXTINF:-1 tvg-chno="192" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://10.ftlly.com:443/espn5/mono.m3u8?token=72cf1e6529b71973797c36b741d55c9e7c462a49-4a-1798586111-1798568111
+#EXTINF:-1 tvg-chno="193" tvg-id="x001.event.ccf720bf83c05126" tvg-name="Southampton vs West Ham United" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham United
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox1ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=3879399512c59b2be99816ae5d709c3cefb92655-36-1798614029-1798560029
+#EXTINF:-1 tvg-chno="209" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401879666
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge2.candyshop.st/live3/tv401879666/index.m3u8?st=iwCChhJO2bCvrE_aHWe2Lw&e=1798578006
+#EXTINF:-1 tvg-chno="194" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63601?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63601/load-playlist-multi
+#EXTINF:-1 tvg-chno="273" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/Y999.m3u8
+#EXTINF:-1 tvg-chno="462" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-c59daeb4899f5a773ec2.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="274" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
+#EXTINF:-1 tvg-chno="463" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-afcf2dc11118f6f6c4ce.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="464" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-658355deae2af91ec4d5.m3u8?cdn=1
+#EXTINF:-1 tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Wrexham vs. Blackburn Rovers
+http://193.47.62.44/hls/Y999.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Wrexham vs. Blackburn Rovers
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-url="https://roxiestreams.info/soccer-streams-1" group-title="Events · Football - English Championship" x-src="ip4.m3u",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/foot.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="197" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn5/index.m3u8?token=2eae4875e4ee4767bd65fc5ad9fe4bd51f30fb1a-15-1798614025-1798560025
+#EXTINF:-1 tvg-chno="198" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://1.ftlly.com:443/espn5/mono.m3u8?token=3e98fbee0387fd7f749921fd6c2c7c6474220021-96-1798586109-1798568109
+#EXTINF:-1 tvg-chno="199" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://12.ftlly.com:443/espn5/mono.m3u8?token=b76e39e8de08b4f636997a61020215a72d01ca9b-10-1798586110-1798568110
+#EXTINF:-1 tvg-chno="200" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://6.ftlly.com:443/espn5/mono.m3u8?token=18077cc3646b6aa46b21fa55a17ddaf6156691a1-ae-1798586109-1798568109
+#EXTINF:-1 tvg-chno="201" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://4.ftlly.com:443/espn5/mono.m3u8?token=05c51f14d937a5e2753a2e033e1c40da96af0132-b7-1798586109-1798568109
+#EXTINF:-1 tvg-chno="202" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs. Blackburn Rovers
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox1ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=ad413d0a12fec922585ac84c63d5231dc4ad0ee8-6e-1798614026-1798560026
+#EXTINF:-1 tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Burnley vs Lincoln
+http://193.47.62.50/hls/J222.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.eb9ef4a37b3206f9" tvg-name="Burnley vs Lincoln" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Burnley vs Lincoln
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="259" tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Middlesbrough vs Bolton
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/Y999A.m3u8
+#EXTINF:-1 tvg-chno="260" tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Middlesbrough vs Bolton
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563783_gqzm.m3u8?auth_key=1798572969-0-0-15ff95acd53edbd64af8161ee7f63232&token=b8f26184a29e0a2a&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Middlesbrough vs Bolton
+http://193.47.62.44/hls/Y999A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.a2f9b853c8f858e0" tvg-name="Middlesbrough vs Bolton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Middlesbrough vs Bolton
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563783_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="263" tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Norwich City vs Charlton
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.50/hls/J222A.m3u8
+#EXTINF:-1 tvg-chno="264" tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Norwich City vs Charlton
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563785_gqzm.m3u8?auth_key=1798573097-0-0-1df6de18f8b3e0bd6982499cf0f8131c&token=e517e2c0b28117e4&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Norwich City vs Charlton
+http://193.47.62.50/hls/J222A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.ab6feddba8f9eaa3" tvg-name="Norwich City vs Charlton" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Norwich City vs Charlton
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563785_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="265" tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/L111AA.m3u8
+#EXTINF:-1 tvg-chno="266" tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Southampton vs West Ham
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798573223-0-0-1a3caf8a454ed2f1117dc5bb46ee2700&token=aa86788cdecf8c2a&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Southampton vs West Ham
+http://193.47.62.55/hls/L111AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Southampton vs West Ham
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.b6295a3e6fcd7bf4" tvg-name="Southampton vs West Ham" tvg-url="https://roxiestreams.info/soccer-streams-12" group-title="Events · Football - English Championship" x-src="ip4.m3u",Southampton vs West Ham
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/foot.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="267" tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Swansea City vs QPR
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/L111A.m3u8
+#EXTINF:-1 tvg-chno="268" tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Swansea City vs QPR
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563790_gqzm.m3u8?auth_key=1798573097-0-0-9030515da25b99abe4f8b5a88ca8ee1b&token=926c84c332c426c3&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Swansea City vs QPR
+http://193.47.62.55/hls/L111A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.6b98d11f8ca666db" tvg-name="Swansea City vs QPR" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Swansea City vs QPR
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563790_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="269" tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Watford vs Wolves
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/Y999AA.m3u8
+#EXTINF:-1 tvg-chno="270" tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Watford vs Wolves
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563787_gqzm.m3u8?auth_key=1798572972-0-0-7bd77c846b7d8243cdb37d2ccb1580dd&token=491dc45d3442a445&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Watford vs Wolves
+http://193.47.62.44/hls/Y999AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",Watford vs Wolves
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563787_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.ae7162aaba2ce6bb" tvg-name="Watford vs Wolves" tvg-url="https://roxiestreams.info/soccer-streams-4" group-title="Events · Football - English Championship" x-src="ip4.m3u",Watford vs Wolves
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/wolves.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="271" tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",West Bromwich vs Preston
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/B666AA.m3u8
+#EXTINF:-1 tvg-chno="272" tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",West Bromwich vs Preston
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563788_gqzm.m3u8?auth_key=1798573098-0-0-f85352efdecb62fc9f7635561e2dd3a6&token=9681dc480100da20&device=4&platform=rrty
+#EXTINF:-1 tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",West Bromwich vs Preston
+http://193.47.62.59/hls/B666AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="x001.event.7f3a239e8ae2a2bd" tvg-name="West Bromwich vs Preston" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Events · Football - English Championship" x-src="ip3.m3u",West Bromwich vs Preston
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563788_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="203" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://y2fzdgxl.fubo18.com/espn5/mono.m3u8?token=a8ee3db888cd5c8a9927e80129348b40b2068399-fd-1798584307-1798566307
+#EXTINF:-1 tvg-chno="204" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://yxdlc29tzq.fubo18.com/disney1/mono.m3u8?token=362364b723523d1255ef38b5b45eca9e69ae2c01-58-1798584308-1798566308
+#EXTINF:-1 tvg-chno="205" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=espnmx
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://ewvz.fubo18.com/espnmx/mono.m3u8?token=ac2aa7ee7304a6f385775fb7faf9a817d7c16a77-65-1798584309-1798566309
+#EXTINF:-1 tvg-chno="206" tvg-id="x001.event.3226c97d5536c7e2" tvg-name="Wrexham vs Blackburn" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Events · Football - English Championship" x-src="ip2.m3u8",Wrexham vs Blackburn
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://am91cm5leq.fubo18.com/foxsports/mono.m3u8?token=0bac25267a211b37e41ffc7fa194939e5b4b35fd-28-1798584310-1798566310
+#EXTINF:-1 group-title="Events · Football - English Championship" x-src="ip6.m3u" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers",Wrexham vs. Blackburn Rovers
+https://chatgpt.hereisman.net/playlist/63601/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Events · Football - English Championship" x-src="ip6.m3u" tvg-id="x001.event.16da42bf1eab8661" tvg-name="Wrexham vs. Blackburn Rovers",Wrexham vs. Blackburn Rovers
+https://pl.playlist6.space/playlist/63601/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="327" tvg-id="x001.event.3dc1e64930355604" tvg-name="[Live Event] LALIGA FC Futures" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football - LaLiga" x-src="ip2.m3u8",[Live Event] LALIGA FC Futures
 #EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney62
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
