@@ -1,11 +1,14 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 29, 2026 at 05:30 PM EST
-# Total categories: 6
-# Total events: 9
-# Working streams: 8
+#PLAYLIST: The TV App - December 29, 2026 at 06:00 PM EST
+# Total categories: 7
+# Total events: 31
+# Working streams: 10
 
 
-#EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship [3:15 PM ET]
+#EXTINF:-1 tvg-id="Australia_vs_New_Zealand" tvg-name="Australia vs New Zealand" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket",Australia vs New Zealand [7:00 PM ET]
+http://193.47.62.44/hls/55666.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship [TBD]
 http://193.47.62.47/hls/LTTTAAAAAAQQQQX.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Everton_vs_Manchester_City___CH_2" tvg-name="Everton vs Manchester City - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Everton vs Manchester City - CH 2 [4:15 PM ET]
@@ -17,14 +20,17 @@ http://193.47.62.41/hls/K555AACC.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="MMA_Oktagon_100" tvg-name="MMA Oktagon 100" tvg-logo="https://pbs.twimg.com/profile_images/1933644695852216320/wQhK_eGO_400x400.jpg" group-title="MMA Fighting",MMA Oktagon 100 [1:00 PM ET]
 http://193.47.62.41/hls/biii.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Oregon_vs_Houston" tvg-name="Oregon vs Houston" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Oregon vs Houston [10:00 PM ET]
+http://193.47.62.41/hls/rrrrr.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="South_Carolina_vs_East_Carolina" tvg-name="South Carolina vs East Carolina" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",South Carolina vs East Carolina [3:30 PM ET]
 http://193.47.62.41/hls/rrrrr.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Oklahoma_State_vs_Clemson" tvg-name="Oklahoma State vs Clemson" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Oklahoma State vs Clemson [6:30 PM ET]
 http://193.47.62.41/hls/rrrrr.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Benfica_vs_Sporting_Lisbon___CH_2" tvg-name="Benfica vs Sporting Lisbon - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Portugal Primeira Liga",Benfica vs Sporting Lisbon - CH 2 [4:45 PM ET]
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4578285_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Benfica_vs_Sporting_Lisbon___CH_1" tvg-name="Benfica vs Sporting Lisbon - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Portugal Primeira Liga",Benfica vs Sporting Lisbon - CH 1 [4:45 PM ET]
 http://193.47.62.41/hls/K555AAACC.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Benfica_vs_Sporting_Lisbon___CH_2" tvg-name="Benfica vs Sporting Lisbon - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Portugal Primeira Liga",Benfica vs Sporting Lisbon - CH 2 [4:45 PM ET]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4578285_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
