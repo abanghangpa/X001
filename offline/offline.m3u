@@ -502,6 +502,8 @@ http://193.47.62.41/hls/6III.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/6III.m3u8
+#EXTINF:-1 tvg-id="Germany_U20_vs_Slovakia_U20" tvg-name="Germany U20 vs Slovakia U20" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Germany U20 vs Slovakia U20 [6:00 PM ET]
+http://193.47.62.41/hls/D444AAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="HV_71_vs_Orebro" tvg-name="HV 71 vs Orebro" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",HV 71 vs Orebro [2:00 PM ET]
 http://193.47.62.41/hls/D444AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="410" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[Sweden Hockey SHL] HV 71 vs Orebro (FAWA)" tvg-logo="https://liquipedia.net/commons/images/thumb/2/2e/Swedish_Hockey_League_lightmode.png/600px-Swedish_Hockey_League_lightmode.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Sweden Hockey SHL] HV 71 vs Orebro (FAWA)
