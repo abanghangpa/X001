@@ -570,12 +570,12 @@ https://sportsbite.org/selfhost/cdn/s-4594c5795994f0123d6f.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-ac9a3808774925800bd8.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="202" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Australia vs New Zealand (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] Australia vs New Zealand (FAWA)
+#EXTINF:-1 tvg-id="South_Africa_W_vs_India_W" tvg-name="South Africa W vs India W" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",South Africa W vs India W [12:30 PM ET]
+http://193.47.62.41/hls/5KKK.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-chno="202" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa W vs India W (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Events · Cricket" x-src="ip2.m3u8",[Cricket] South Africa W vs India W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/5KKK.m3u8
-#EXTINF:-1 tvg-id="South_Africa_W_vs_India_W" tvg-name="South Africa W vs India W" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Events · Cricket" x-src="ip3.m3u",South Africa W vs India W [12:30 PM ET]
-http://193.47.62.41/hls/5KKK.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="Al_Faisaly_Amman_vs_Al_Salt" tvg-name="Al Faisaly Amman vs Al Salt" tvg-logo="https://pbs.twimg.com/profile_images/1822960052237398016/a8ib4bau.jpg" group-title="Events · Football" x-src="ip3.m3u",Al Faisaly Amman vs Al Salt [12:00 PM ET]
 http://193.47.62.41/hls/JV444.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="248" tvg-id="Live.Event.us" tvg-name="[Jordan Premier League] Al Faisaly Amman vs Al Salt (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Football" x-src="ip2.m3u8",[Jordan Premier League] Al Faisaly Amman vs Al Salt (FAWA)
@@ -588,10 +588,6 @@ http://193.47.62.41/hls/JJ777AA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/JJ777AA.m3u8
-#EXTINF:-1 tvg-chno="188" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] América SE vs CSA | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] América SE vs CSA | English (STRMGATE)
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401953993
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge.candyshop.st/live3/tv401953993/index.m3u8?st=cuoxFXcpMzmVaEG2WCe6uA&e=1798664408
 #EXTINF:-1 tvg-chno="310" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Aston Villa vs Liverpool 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Events · Football" x-src="ip2.m3u8",[Premier League] Aston Villa vs Liverpool 3 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -624,14 +620,6 @@ https://sportsbite.org/selfhost/cdn/s-fcf453edf48f7108b511.m3u8?cdn=1
 https://sportsbite.org/selfhost/cdn/s-fcf453edf48f7108b511.m3u8?cdn=1
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u",[HD] Crystal Palace vs Bournemouth — In Progress (Source 2)
 https://pl.playlist6.space/playlist/63696/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="193" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] Democrata SL vs América Mineiro | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] Democrata SL vs América Mineiro | English (STRMGATE)
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401943425
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge1.candyshop.st/live3/tv401943425/index.m3u8?st=Pf_rL6wMD3rr45y6xrNaWA&e=1798664405
-#EXTINF:-1 tvg-chno="194" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] FC Juárez vs Tijuana | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] FC Juárez vs Tijuana | English (STRMGATE)
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401945608
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://candyshop.st/live3/tv401945608/index.m3u8?st=cWWXZRGlpSG_xA_lEJjyFA&e=1798664407
 #EXTINF:-1 tvg-chno="226" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Fulham vs. Arsenal 1 (SPRTSBITE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[Football] Fulham vs. Arsenal 1 (SPRTSBITE)
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -670,7 +658,7 @@ https://sportsbite.org/selfhost/cdn/s-39b10417c50e8b82435f.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-083a614ba69b8858afcd.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="196" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] Maranhao vs Sampaio Corrêa | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] Maranhao vs Sampaio Corrêa | English (STRMGATE)
+#EXTINF:-1 tvg-chno="195" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] Maranhao vs Sampaio Corrêa | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] Maranhao vs Sampaio Corrêa | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401943427
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge.candyshop.st/live3/tv401943427/index.m3u8?st=-EqyvaUM5WUt7u0MNZXOVw&e=1798666206
@@ -680,10 +668,6 @@ https://edge.candyshop.st/live3/tv401943427/index.m3u8?st=-EqyvaUM5WUt7u0MNZXOVw
 https://sportsbite.org/selfhost/cdn/s-f209d17c0f162d705028.m3u8?cdn=1
 #EXTINF:-1 group-title="Events · Football" x-src="ip6.m3u",[HD] Newcastle United vs Nottingham Forest — In Progress (Source 2)
 https://pl.playlist6.space/playlist/63695/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="199" tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] Santa Cruz de Natal vs Botafogo PB | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Events · Football" x-src="ip2.m3u8",[CLUB FRIENDLY] Santa Cruz de Natal vs Botafogo PB | English (STRMGATE)
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401943325
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge1.candyshop.st/live3/tv401943325/index.m3u8?st=nbDhrbfdNoXYv7FiptGwbg&e=1798664409
 #EXTINF:-1 tvg-id="Al_Adalah_vs_Al_Zulfi" tvg-name="Al Adalah vs Al Zulfi" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Events · Unclassified" x-src="ip3.m3u",Al Adalah vs Al Zulfi [10:40 AM ET]
 http://193.47.62.41/hls/JJ777AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="403" tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Division 1] Al Adalah vs Al Zulfi (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png" group-title="Events · Unclassified" x-src="ip2.m3u8",[Saudi Division 1] Al Adalah vs Al Zulfi (FAWA)
