@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 30, 2026 at 04:30 PM EST
-# Total categories: 21
-# Total events: 51
-# Working streams: 45
+#PLAYLIST: The TV App - December 30, 2026 at 05:00 PM EST
+# Total categories: 20
+# Total events: 45
+# Working streams: 41
 
 
 #EXTINF:-1 tvg-id="Cedevita_Olimpija_vs_Aris" tvg-name="Cedevita Olimpija vs Aris" tvg-logo="https://pbs.twimg.com/profile_images/2018292396694372354/nBdWXvtu_400x400.jpg" group-title="Basketball Eurocup",Cedevita Olimpija vs Aris [1:30 PM ET]
@@ -101,18 +101,6 @@ http://193.47.62.41/hls/ooooA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Al_Adalah_vs_Al_Zulfi" tvg-name="Al Adalah vs Al Zulfi" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Adalah vs Al Zulfi [10:40 AM ET]
 http://193.47.62.41/hls/JJ777AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="St_Johnstone_vs_Hearts" tvg-name="St Johnstone vs Hearts" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",St Johnstone vs Hearts [3:45 PM ET]
-http://193.47.62.41/hls/MDDDAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Kilmarnock_vs_Falkirk" tvg-name="Kilmarnock vs Falkirk" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Kilmarnock vs Falkirk [3:45 PM ET]
-http://193.47.62.41/hls/MDDDAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Hibernian_vs_St_Mirren" tvg-name="Hibernian vs St Mirren" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Hibernian vs St Mirren [3:45 PM ET]
-http://193.47.62.41/hls/MDDDA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Aberdeen_vs_Motherwell" tvg-name="Aberdeen vs Motherwell" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Aberdeen vs Motherwell [3:45 PM ET]
-http://193.47.62.41/hls/MDDD.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Malmo_vs_Vaxjo" tvg-name="Malmo vs Vaxjo" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Malmo vs Vaxjo [2:00 PM ET]
 http://193.47.62.41/hls/D444AAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
@@ -122,11 +110,11 @@ http://193.47.62.41/hls/D444AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="IF_Bjorkloven_vs_Skelleftea" tvg-name="IF Bjorkloven vs Skelleftea" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",IF Bjorkloven vs Skelleftea [2:00 PM ET]
 http://193.47.62.41/hls/D444AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Farjestad_vs_Linkoping" tvg-name="Farjestad vs Linkoping" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Farjestad vs Linkoping [2:00 PM ET]
-http://193.47.62.41/hls/D444A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="HV_71_vs_Orebro" tvg-name="HV 71 vs Orebro" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",HV 71 vs Orebro [2:00 PM ET]
 http://193.47.62.41/hls/D444AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Farjestad_vs_Linkoping" tvg-name="Farjestad vs Linkoping" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Farjestad vs Linkoping [2:00 PM ET]
+http://193.47.62.41/hls/D444A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Brynas_vs_Djurgarden" tvg-name="Brynas vs Djurgarden" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Brynas vs Djurgarden [2:00 PM ET]
 http://193.47.62.41/hls/D444.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
