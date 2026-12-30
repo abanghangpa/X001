@@ -5417,6 +5417,11 @@ https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206|user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206","user-agent":"Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206"}
 https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JTV.png" group-title="Indonesia" x-src="MYTV.m3u",JTV KEDIRI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" group-title="Indonesia" x-src="MYTV.m3u",KAWANUA TV
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Indonesia" ch-number="" tvg-logo="https://i.ibb.co/FkrFrbLf/284821.png" x-src="ip11.m3u",Kompas TV
@@ -6216,10 +6221,6 @@ https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/b6bf81bc-63ca-44b4-b785-7518fb11978a/master.m3u8
-#EXTINF:-1 tvg-chno="365" tvg-id="x001.event.fd15b493e0d10c39" tvg-name="Calgary Flames vs San Jose Sharks" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Calgary Flames vs San Jose Sharks
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63655?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63655/load-playlist
 #EXTINF:-1 tvg-chno="366" tvg-id="x001.event.fd15b493e0d10c39" tvg-name="Calgary Flames vs San Jose Sharks" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Calgary Flames vs San Jose Sharks
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6228,20 +6229,12 @@ https://7.ftlly.com:443/disney11/mono.m3u8?token=2114efbfc335f400ba847194274264f
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://ewvz.fubo18.com/disney11/mono.m3u8?token=b902e9ad0e194fa6d20f2fde8b8293ce49aca282-1d-1798607710-1798589710
-#EXTINF:-1 tvg-chno="368" tvg-id="x001.event.239307beb234f154" tvg-name="Carolina Hurricanes vs Pittsburgh Penguins" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Carolina Hurricanes vs Pittsburgh Penguins
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893023
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://candyshop.st/live3/tv401893023/index.m3u8?st=d7zn8CBrtBsXAfV_1U5tlg&e=1798608607
 #EXTINF:-1 tvg-id="x001.event.c137c964483df5e9" tvg-name="Chicago Blackhawks vs Vegas Golden Knights" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Chicago Blackhawks vs Vegas Golden Knights
 https://live-ng.kinescopecdn.net/bcbf367c-c2c5-4cab-87c7-da2844dcae41/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="347" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Chicago Blackhawks vs Vegas Golden Knights (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Chicago Blackhawks vs Vegas Golden Knights (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/bcbf367c-c2c5-4cab-87c7-da2844dcae41/master.m3u8
-#EXTINF:-1 tvg-chno="369" tvg-id="x001.event.c137c964483df5e9" tvg-name="Chicago Blackhawks vs Vegas Golden Knights" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Chicago Blackhawks vs Vegas Golden Knights
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63652?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63652/load-playlist
 #EXTINF:-1 tvg-chno="370" tvg-id="x001.event.c137c964483df5e9" tvg-name="Chicago Blackhawks vs Vegas Golden Knights" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Chicago Blackhawks vs Vegas Golden Knights
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6268,18 +6261,6 @@ https://1.ftlly.com:443/disney14/mono.m3u8?token=3d6e19a26af865b7f29f428f15280ab
 #EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://ym9yzq.fubo18.com/disney14/mono.m3u8?token=c7160d3fb759534346cd0a7eccc4f9ceaf484817-7b-1798611307-1798593307
-#EXTINF:-1 tvg-chno="375" tvg-id="x001.event.c484a8789784cf07" tvg-name="Columbus Blue Jackets vs Montreal Canadiens" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Columbus Blue Jackets vs Montreal Canadiens
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893019
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401893019/index.m3u8?st=H7m_qSt0SLyRkF16YyXlKg&e=1798608605
-#EXTINF:-1 tvg-chno="376" tvg-id="x001.event.eb26088c13b4ad1c" tvg-name="Dallas Stars vs Ottawa Senators" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Dallas Stars vs Ottawa Senators
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893020
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401893020/index.m3u8?st=4D-leezKcOqx7R8WwrizZA&e=1798608606
-#EXTINF:-1 tvg-chno="377" tvg-id="x001.event.0ae0a2a5130ab934" tvg-name="Detroit Red Wings vs New York Rangers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Detroit Red Wings vs New York Rangers
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893022
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401893022/index.m3u8?st=PnqK9qevRkp2ao09xgav4A&e=1798608607
 #EXTINF:-1 tvg-chno="378" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Utah (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL] Devils vs Utah (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6304,35 +6285,27 @@ https://webcast-origin.b-cdn.net/bcdn_token=ulXkPne4wGYM9mR2-kQRLjCmiRA8F0SdBZPX
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://webcast-origin.b-cdn.net/bcdn_token=GTlRLk8xYBwmvzjFxxscxnV6qqdxlnmNpF5PZ_31TTw&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH%2F&expires=1798601530/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH/90.m3u8
-#EXTINF:-1 tvg-id="x001.event.c484a8789784cf07" tvg-name="Columbus Blue Jackets vs Montreal Canadiens" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Columbus Blue Jackets vs Montreal Canadiens
+#EXTINF:-1 tvg-id="x001.event.c484a8789784cf07" tvg-name="Montreal Canadiens vs Columbus Blue Jackets" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Montreal Canadiens vs Columbus Blue Jackets
 https://live-ng.kinescopecdn.net/b2dd69a9-500a-4a26-b3be-629b731b00a7/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="349" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Montreal Canadiens vs Columbus Blue Jackets (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Montreal Canadiens vs Columbus Blue Jackets (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/b2dd69a9-500a-4a26-b3be-629b731b00a7/master.m3u8
-#EXTINF:-1 tvg-chno="384" tvg-id="x001.event.c484a8789784cf07" tvg-name="Columbus Blue Jackets vs Montreal Canadiens" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Columbus Blue Jackets vs Montreal Canadiens
+#EXTINF:-1 tvg-chno="384" tvg-id="x001.event.c484a8789784cf07" tvg-name="Montreal Canadiens vs Columbus Blue Jackets" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Montreal Canadiens vs Columbus Blue Jackets
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://10.ftlly.com:443/disney7/mono.m3u8?token=2987dd23fb0938f13f7010d64260b420b71c347c-8e-1798605912-1798587912
-#EXTINF:-1 tvg-chno="385" tvg-id="x001.event.07096a8854eb058b" tvg-name="Nashville Predators vs Tampa Bay Lightning" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Nashville Predators vs Tampa Bay Lightning
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893021
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge.candyshop.st/live3/tv401893021/index.m3u8?st=q6z7uDiekDFWZTj0f0vfWQ&e=1798608606
-#EXTINF:-1 tvg-chno="211" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] New Jersey Devils vs. Utah Mammoth 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] New Jersey Devils vs. Utah Mammoth 2 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-839fb480cc976150eb4a.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="386" tvg-id="x001.event.34d9c49471904660" tvg-name="New Jersey Devils vs Utah Mammoth" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",New Jersey Devils vs Utah Mammoth
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893027
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge1.candyshop.st/live3/tv401893027/index.m3u8?st=rsGos_W-2q7dtAWTdsy6JQ&e=1798615806
-#EXTINF:-1 tvg-id="x001.event.0ae0a2a5130ab934" tvg-name="Detroit Red Wings vs New York Rangers" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Detroit Red Wings vs New York Rangers
+#EXTINF:-1 tvg-id="x001.event.0ae0a2a5130ab934" tvg-name="New York Rangers vs Detroit Red Wings" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",New York Rangers vs Detroit Red Wings
 https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="350" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] New York Rangers vs Detroit Red Wings (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] New York Rangers vs Detroit Red Wings (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8
-#EXTINF:-1 tvg-chno="387" tvg-id="x001.event.0ae0a2a5130ab934" tvg-name="Detroit Red Wings vs New York Rangers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Detroit Red Wings vs New York Rangers
+#EXTINF:-1 tvg-chno="387" tvg-id="x001.event.0ae0a2a5130ab934" tvg-name="New York Rangers vs Detroit Red Wings" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",New York Rangers vs Detroit Red Wings
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://5.ftlly.com:443/disney9/mono.m3u8?token=cf3d66c32a8baea13634ed707dc046d39a1cd740-b9-1798605912-1798587912
@@ -6348,31 +6321,27 @@ https://live-ng.kinescopecdn.net/7b1340b8-1317-49e5-af58-fb5f55631cd3/master.m3u
 http://193.47.62.41/hls/CZZZ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.d9656ca23967eddb" tvg-name="Norway U20 vs Canada U20" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Norway U20 vs Canada U20
 https://live-ng.kinescopecdn.net/7b1340b8-1317-49e5-af58-fb5f55631cd3/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.eb26088c13b4ad1c" tvg-name="Dallas Stars vs Ottawa Senators" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Dallas Stars vs Ottawa Senators
+#EXTINF:-1 tvg-id="x001.event.eb26088c13b4ad1c" tvg-name="Ottawa Senators vs Dallas Stars" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Ottawa Senators vs Dallas Stars
 https://live-ng.kinescopecdn.net/2498ea2d-d90a-4099-bbfd-2a73721c739b/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="351" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Ottawa Senators vs Dallas Stars (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Ottawa Senators vs Dallas Stars (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/2498ea2d-d90a-4099-bbfd-2a73721c739b/master.m3u8
-#EXTINF:-1 tvg-chno="388" tvg-id="x001.event.eb26088c13b4ad1c" tvg-name="Dallas Stars vs Ottawa Senators" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Dallas Stars vs Ottawa Senators
+#EXTINF:-1 tvg-chno="388" tvg-id="x001.event.eb26088c13b4ad1c" tvg-name="Ottawa Senators vs Dallas Stars" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Ottawa Senators vs Dallas Stars
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://9.ftlly.com:443/disney8/mono.m3u8?token=13a426f12423d2ab33d08996f03430b23ba06fa5-3f-1798605912-1798587912
-#EXTINF:-1 tvg-chno="213" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] Philadelphia Flyers vs. Seattle Kraken 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Philadelphia Flyers vs. Seattle Kraken 2 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-a26543bb7669f408eee5.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="389" tvg-id="x001.event.8a2c26d31494615e" tvg-name="Philadelphia Flyers vs Seattle Kraken" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Philadelphia Flyers vs Seattle Kraken
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893028
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge.candyshop.st/live3/tv401893028/index.m3u8?st=ehNeNHLQen8LkyKz1fhmDg&e=1798608608
-#EXTINF:-1 tvg-id="x001.event.239307beb234f154" tvg-name="Carolina Hurricanes vs Pittsburgh Penguins" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Carolina Hurricanes vs Pittsburgh Penguins
+#EXTINF:-1 tvg-id="x001.event.239307beb234f154" tvg-name="Pittsburgh Penguins vs Carolina Hurricanes" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Pittsburgh Penguins vs Carolina Hurricanes
 https://live-ng.kinescopecdn.net/88f777c3-6c17-4759-bbcd-8cd837bcac20/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="352" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Pittsburgh Penguins vs Carolina Hurricanes (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Pittsburgh Penguins vs Carolina Hurricanes (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/88f777c3-6c17-4759-bbcd-8cd837bcac20/master.m3u8
-#EXTINF:-1 tvg-chno="390" tvg-id="x001.event.239307beb234f154" tvg-name="Carolina Hurricanes vs Pittsburgh Penguins" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Carolina Hurricanes vs Pittsburgh Penguins
+#EXTINF:-1 tvg-chno="390" tvg-id="x001.event.239307beb234f154" tvg-name="Pittsburgh Penguins vs Carolina Hurricanes" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Pittsburgh Penguins vs Carolina Hurricanes
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://1.ftlly.com:443/disney6/mono.m3u8?token=8c1b3757ab6edfeab0ab658a997a69aecc09cea0-a6-1798605911-1798587911
@@ -6414,10 +6383,6 @@ https://webcast-origin.b-cdn.net/bcdn_token=PsVeFIyVcPStLIfrU8yiuTAQkp9ExKSbStJq
 #EXTVLCOPT:http-referrer=https://nhl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-8c93266d.mlb9.com/6b34dd2d.95730eebi5c3b601d.21518.1307463f/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="216" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] St. Louis Blues vs. Colorado Avalanche 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] St. Louis Blues vs. Colorado Avalanche 2 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-2a9fe576635c8500d104.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="399" tvg-id="x001.event.6a719ffe76378667" tvg-name="Colorado Avalanche vs St. Louis Blues" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Colorado Avalanche vs St. Louis Blues
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6426,10 +6391,6 @@ https://edge1.candyshop.st/live3/tv401893026/index.m3u8?st=RcKR8RQWN7eUABI5k15xW
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://webcast-origin.b-cdn.net/bcdn_token=X6Unm7DPlTHtLquQCK9xPS5BgIRvvbUCsTO_rSl-Eeo&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s%2F&expires=1798601527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s/102.m3u8
-#EXTINF:-1 tvg-chno="436" tvg-id="Live.Event.us" tvg-name="[World Junior Ice Hockey Championships] Sweden U20 vs Germany U20 (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[World Junior Ice Hockey Championships] Sweden U20 vs Germany U20 (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63667?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63667/load-playlist
 #EXTINF:-1 tvg-chno="205" tvg-id="x001.event.0d6b98c7c4cff17b" tvg-name="[Hockey World Cup U20] Sweden U20 vs Germany U20" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Hockey World Cup U20] Sweden U20 vs Germany U20
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6442,13 +6403,13 @@ https://live-ng.kinescopecdn.net/418e2603-432f-4241-8f68-c138416d0a95/master.m3u
 http://193.47.62.41/hls/CZZZa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.32a78706fcfc3778" tvg-name="Sweden U20 vs Germany U20" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Sweden U20 vs Germany U20
 https://live-ng.kinescopecdn.net/418e2603-432f-4241-8f68-c138416d0a95/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-id="x001.event.07096a8854eb058b" tvg-name="Nashville Predators vs Tampa Bay Lightning" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Nashville Predators vs Tampa Bay Lightning
+#EXTINF:-1 tvg-id="x001.event.07096a8854eb058b" tvg-name="Tampa Bay Lightning vs Nashville Predators" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Events · Ice Hockey" x-src="ip3.m3u",Tampa Bay Lightning vs Nashville Predators
 https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="354" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Tampa Bay Lightning vs Nashville Predators (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[NHL Hockey] Tampa Bay Lightning vs Nashville Predators (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u8
-#EXTINF:-1 tvg-chno="401" tvg-id="x001.event.07096a8854eb058b" tvg-name="Nashville Predators vs Tampa Bay Lightning" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Nashville Predators vs Tampa Bay Lightning
+#EXTINF:-1 tvg-chno="401" tvg-id="x001.event.07096a8854eb058b" tvg-name="Tampa Bay Lightning vs Nashville Predators" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Tampa Bay Lightning vs Nashville Predators
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://3.ftlly.com:443/disney10/mono.m3u8?token=19d6b41175d130fd89b90cab3e90b1f662037037-1e-1798605911-1798587911
@@ -6456,10 +6417,6 @@ https://3.ftlly.com:443/disney10/mono.m3u8?token=19d6b41175d130fd89b90cab3e90b1f
 #EXTVLCOPT:http-referrer=https://nhl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-914aa807.mlb9.com/6b34eb3e.95423846i5c3b601d.2151a.66d7dace/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="220" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[Ice Hockey] Toronto Maple Leafs vs. Anaheim Ducks 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",[Ice Hockey] Toronto Maple Leafs vs. Anaheim Ducks 2 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-3b6ebfc87b2e18684a63.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="403" tvg-id="x001.event.ab4f351ef3612071" tvg-name="Anaheim Ducks vs Toronto Maple Leafs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Events · Ice Hockey" x-src="ip2.m3u8",Anaheim Ducks vs Toronto Maple Leafs
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893029
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6510,20 +6467,10 @@ https://99.envivos85x.beer:443/nba6/mono.m3u8?token=bc5f8979ac6ee91a4febf2ca8617
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63677?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63677/load-playlist
-#EXTINF:-1 tvg-chno="328" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Arkansas vs UTRGV (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Arkansas vs UTRGV (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63653?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63653/load-playlist
-#EXTINF:-1 tvg-chno="224" tvg-id="x001.event.8fb9f8a9dc3000aa" tvg-name="[NBA Basketball] Atlanta Hawks vs Chicago Bulls" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Atlanta Hawks vs Chicago Bulls
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/TTTT.m3u8
-#EXTINF:-1 tvg-chno="225" tvg-id="x001.event.8fb9f8a9dc3000aa" tvg-name="[NBA Basketball] Atlanta Hawks vs Chicago Bulls" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Atlanta Hawks vs Chicago Bulls
+#EXTINF:-1 tvg-chno="225" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Atlanta Hawks vs Chicago Bulls 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Atlanta Hawks vs Chicago Bulls 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/61fdf8b4-8e78-4800-b090-b0aa9cd4628c/master.m3u8
-#EXTINF:-1 tvg-id="x001.event.ddae565661ac305d" tvg-name="Atlanta Hawks vs Chicago Bulls" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Atlanta Hawks vs Chicago Bulls
-http://193.47.62.44/hls/TTTT.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.ddae565661ac305d" tvg-name="Atlanta Hawks vs Chicago Bulls" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Atlanta Hawks vs Chicago Bulls
 https://live-ng.kinescopecdn.net/61fdf8b4-8e78-4800-b090-b0aa9cd4628c/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="245" tvg-id="x001.event.ddae565661ac305d" tvg-name="Atlanta Hawks vs Chicago Bulls" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Atlanta Hawks vs Chicago Bulls
@@ -6538,10 +6485,6 @@ https://khala.futvivosk.com/global/nba3/index.m3u8?token=efbdb450502a2f853f3f88c
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-8bba18be.mlb9.com/6b34e435.759edd86i5c3b601d.20a27.fde7230b/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="178" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[Basketball] Brooklyn Nets vs. Portland Trail Blazers 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Brooklyn Nets vs. Portland Trail Blazers 2 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-63e073ed8bef577a3867.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="248" tvg-id="x001.event.25ab5c2ddc7350ff" tvg-name="Brooklyn Nets vs Portland Trail Blazers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Brooklyn Nets vs Portland Trail Blazers
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910217
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6566,26 +6509,16 @@ https://khala.futvivosk.com:443/nba1/mono.m3u8?token=6aed869c0e6dd1a1fb74476df3e
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer:443/nba1/mono.m3u8?token=da95825957a74adcc29594b3b0f1ff3bae716e9b-9b-1798620305-1798602305
-#EXTINF:-1 tvg-chno="226" tvg-id="x001.event.10ab132c8539e542" tvg-name="[NBA Basketball] Charlotte Hornets vs Orlando Magic" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Charlotte Hornets vs Orlando Magic
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/TTTTAAA.m3u8
-#EXTINF:-1 tvg-chno="227" tvg-id="x001.event.10ab132c8539e542" tvg-name="[NBA Basketball] Charlotte Hornets vs Orlando Magic" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Charlotte Hornets vs Orlando Magic
+#EXTINF:-1 tvg-chno="227" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Charlotte Hornets vs Orlando Magic 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Charlotte Hornets vs Orlando Magic 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/e7978516-14bb-4c39-92da-ff6bc4e82855/master.m3u8
-#EXTINF:-1 tvg-id="x001.event.8e7ae2aae72b3e51" tvg-name="Charlotte Hornets vs Orlando Magic" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Charlotte Hornets vs Orlando Magic
-http://193.47.62.59/hls/TTTTAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.8e7ae2aae72b3e51" tvg-name="Charlotte Hornets vs Orlando Magic" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Charlotte Hornets vs Orlando Magic
 https://live-ng.kinescopecdn.net/e7978516-14bb-4c39-92da-ff6bc4e82855/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="254" tvg-id="x001.event.8e7ae2aae72b3e51" tvg-name="Charlotte Hornets vs Orlando Magic" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Charlotte Hornets vs Orlando Magic
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba03
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://14.ftlly.com:443/nba03/mono.m3u8?token=96c3c5cef2a59d2a4bc4e68e3c8a9e6f5e039738-69-1798605909-1798587909
-#EXTINF:-1 tvg-chno="255" tvg-id="x001.event.ddae565661ac305d" tvg-name="Atlanta Hawks vs Chicago Bulls" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Atlanta Hawks vs Chicago Bulls
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910211
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910211/index.m3u8?st=Exx-5bI97BUb8_gsF94PbQ&e=1798608609
 #EXTINF:-1 tvg-chno="256" tvg-id="x001.event.ddae565661ac305d" tvg-name="Atlanta Hawks vs Chicago Bulls" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Atlanta Hawks vs Chicago Bulls
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6602,10 +6535,6 @@ https://99.envivos85x.beer:443/nba3/mono.m3u8?token=344635981ef7a565cbc10b371c48
 #EXTVLCOPT:http-referrer=https://streamseast.fans/match/2602119-dallas-mavericks-vs-miami-heat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rootspire.s3.eu-north-1.amazonaws.com/mavericks.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-id="x001.event.b8421c7c468cf727" tvg-name="Dallas Mavericks vs Miami Heat" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Dallas Mavericks vs Miami Heat
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63650?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63650/load-playlist
 #EXTINF:-1 tvg-chno="228" tvg-id="x001.event.5b865a175901a0a2" tvg-name="[NBA Basketball] Dallas Mavericks vs Miami Heat" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Dallas Mavericks vs Miami Heat
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6626,10 +6555,6 @@ https://y2fzdgxl.fubo18.com/nba04/mono.m3u8?token=5f05c4141f5af49cb88b2882513e40
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://4.ftlly.com:443/nba04/mono.m3u8?token=99a081a6391cfc7a20bbb6d1d156c3980509df49-1f-1798605910-1798587910
-#EXTINF:-1 tvg-chno="330" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Evansville vs Illinois State (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Evansville vs Illinois State (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63656?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63656/load-playlist
 #EXTINF:-1 tvg-chno="263" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Heat vs Mavericks 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Heat vs Mavericks 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=tntsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6646,18 +6571,6 @@ https://khala.futvivosk.com/global/nba6/index.m3u8?token=18ea3bddee4d042687d0553
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-9b5feb01.mlb9.com/6b34eb3e.f83f265di5c3b601d.20a49.39b8607c/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="180" tvg-id="x001.event.7b78ff774bc5ce72" tvg-name="[Basketball] Houston Rockets vs. Los Angeles Lakers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Houston Rockets vs. Los Angeles Lakers
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-088d2625f2fbe492cd73.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="181" tvg-id="x001.event.7b78ff774bc5ce72" tvg-name="[Basketball] Houston Rockets vs. Los Angeles Lakers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Houston Rockets vs. Los Angeles Lakers
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-18d7009444bea0b765f4.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="182" tvg-id="x001.event.7b78ff774bc5ce72" tvg-name="[Basketball] Houston Rockets vs. Los Angeles Lakers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Houston Rockets vs. Los Angeles Lakers
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-d516503d0697a4b8b9d5.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="267" tvg-id="x001.event.cb1cf757f6114e23" tvg-name="Houston Rockets vs Los Angeles Lakers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Houston Rockets vs Los Angeles Lakers
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910219
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6670,7 +6583,7 @@ https://khala.futvivosk.com/global/nba9/index.m3u8?token=8259a8a610447f67aea5893
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tntsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/tntsports/index.m3u8?token=94209394903e36f4c64cd977d54bb0f556fbbc14-0c-1798633816-1798579816
-#EXTINF:-1 tvg-chno="270" tvg-id="x001.event.c9bdb77e300842b9" tvg-name="Indiana Pacers vs LA Clippers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Indiana Pacers vs LA Clippers
+#EXTINF:-1 tvg-chno="270" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs LA Clippers | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Indiana Pacers vs LA Clippers | NBA (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba02
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://4.ftlly.com:443/nba02/mono.m3u8?token=42a0c1ef51a5b3a17e0679d513a4046189e2bb6f-be-1798605909-1798587909
@@ -6686,30 +6599,12 @@ https://live-ng.kinescopecdn.net/423d6498-18b9-44b2-8748-9e7f395dc3d2/master.m3u
 http://193.47.62.50/hls/EEEE.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Indiana Pacers vs Los Angeles Clippers
 https://live-ng.kinescopecdn.net/423d6498-18b9-44b2-8748-9e7f395dc3d2/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="331" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Iowa Hawkeyes vs South Dakota (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Iowa Hawkeyes vs South Dakota (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63666?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63666/load-playlist
-#EXTINF:-1 tvg-chno="332" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Iowa State vs New Hampshire (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Iowa State vs New Hampshire (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63658?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63658/load-playlist
-#EXTINF:-1 tvg-id="Iowa_State_vs_New_Hampshire_Wildcats" tvg-name="Iowa State vs New Hampshire Wildcats" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Iowa State vs New Hampshire Wildcats [9:00 PM ET]
-http://193.47.62.41/hls/HVVVX.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTINF:-1 tvg-chno="324" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Basketball] Iowa State vs New Hampshire Wildcats (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Basketball] Iowa State vs New Hampshire Wildcats (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/HVVVX.m3u8
 #EXTINF:-1 tvg-id="Iowa_vs_South_Dakota" tvg-name="Iowa vs South Dakota" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Events · Basketball" x-src="ip3.m3u",Iowa vs South Dakota [9:30 PM ET]
 http://193.47.62.41/hls/HVVV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="325" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Basketball] Iowa vs South Dakota (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Basketball] Iowa vs South Dakota (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/HVVV.m3u8
-#EXTINF:-1 tvg-chno="271" tvg-id="x001.event.c9bdb77e300842b9" tvg-name="Indiana Pacers vs LA Clippers" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Events · Basketball" x-src="ip2.m3u8",Indiana Pacers vs LA Clippers
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910213
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://candyshop.st/live3/tv401910213/index.m3u8?st=vXmPNjG1E7LarVmJgNRjNg&e=1798608610
 #EXTINF:-1 tvg-chno="272" tvg-id="x001.event.35295a3b76c8b572" tvg-name="Indiana Pacers vs Los Angeles Clippers" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Indiana Pacers vs Los Angeles Clippers
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6758,10 +6653,6 @@ https://99.envivos85x.beer:443/nba2/mono.m3u8?token=4de263155a360d2d00d58f848e01
 #EXTVLCOPT:http-referrer=https://streamseast.fans/match/2602120-memphis-grizzlies-vs-san-antonio-spurs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rootspire.s3.eu-north-1.amazonaws.com/grizzlies.m3u8
-#EXTINF:-1 tvg-chno="280" tvg-id="x001.event.99cd81ba339c803e" tvg-name="Memphis Grizzlies vs San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Memphis Grizzlies vs San Antonio Spurs
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63664?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63664/load-playlist
 #EXTINF:-1 tvg-chno="234" tvg-id="x001.event.2942cf31799ca97d" tvg-name="[NBA Basketball] Memphis Grizzlies vs San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Memphis Grizzlies vs San Antonio Spurs
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6798,30 +6689,14 @@ https://khala.futvivosk.com/global/nba4/index.m3u8?token=512a275160c08694d443929
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tntsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/tntsports/index.m3u8?token=d0cde27ca86c0081b0d30e3b7f96270f859d54ec-33-1798633811-1798579811
-#EXTINF:-1 tvg-chno="334" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Miami vs NC State (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Miami vs NC State (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63657?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63657/load-playlist
-#EXTINF:-1 tvg-chno="335" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Michigan State vs Pennsylvania (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Michigan State vs Pennsylvania (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63649?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63649/load-playlist
 #EXTINF:-1 tvg-chno="287" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Oklahoma City Thunder (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Milwaukee Bucks vs Oklahoma City Thunder (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-7a1d2f4c.mlb9.com/6b34c816.d6c39b96i5c3b601d.20a22.8aefb5ce/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="288" tvg-id="x001.event.a195ae48d3e53a49" tvg-name="Milwaukee Bucks vs Oklahoma City Thunder" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Milwaukee Bucks vs Oklahoma City Thunder
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910216
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401910216/index.m3u8?st=BHv8qhdMItH8OkUnIKnO_A&e=1798612209
 #EXTINF:-1 tvg-chno="289" tvg-id="x001.event.a195ae48d3e53a49" tvg-name="Milwaukee Bucks vs Oklahoma City Thunder" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Milwaukee Bucks vs Oklahoma City Thunder
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba6/index.m3u8?token=4eb86e310ed2447beff4c4442348f2b60d2cab87-ae-1798633813-1798579813
-#EXTINF:-1 tvg-chno="343" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Nebraska Cornhuskers vs Washington Huskies (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Women] Nebraska Cornhuskers vs Washington Huskies (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63654?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63654/load-playlist
 #EXTINF:-1 tvg-chno="290" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Nets @ Trail Blazers | Main Feed (FUTBOLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Nets @ Trail Blazers | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6842,18 +6717,10 @@ https://khala.futvivosk.com/global/nba1/index.m3u8?token=c583c73f263acee8be35fbe
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/nba5/index.m3u8?token=dbb22bb5558ede75c4f961ec6481dcbcdb31cf39-70-1798633821-1798579821
-#EXTINF:-1 tvg-chno="337" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] NW Wildcats vs Chicago State (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] NW Wildcats vs Chicago State (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63662?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63662/load-playlist
 #EXTINF:-1 tvg-chno="295" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Oklahoma City Thunder Vs Milwaukee Bucks (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Oklahoma City Thunder Vs Milwaukee Bucks (SPRTSPASS)
 #EXTVLCOPT:http-referrer=https://streamseast.fans/match/2602121-oklahoma-city-thunder-vs-milwaukee-bucks
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rootspire.s3.eu-north-1.amazonaws.com/thunder.m3u8
-#EXTINF:-1 tvg-chno="296" tvg-id="x001.event.a195ae48d3e53a49" tvg-name="Milwaukee Bucks vs Oklahoma City Thunder" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Milwaukee Bucks vs Oklahoma City Thunder
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63660?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63660/load-playlist
 #EXTINF:-1 tvg-chno="236" tvg-id="x001.event.64317b165a8ceb0b" tvg-name="[NBA Basketball] Oklahoma City Thunder vs Milwaukee Bucks" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA Basketball] Oklahoma City Thunder vs Milwaukee Bucks
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6874,10 +6741,6 @@ https://am91cm5leq.fubo18.com/nba05/mono.m3u8?token=08fa0d61ffc253a2af504a17e175
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba05
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://1.ftlly.com:443/nba05/mono.m3u8?token=0f6bd7875fd18e725f17c0b115b9091458f697f4-54-1798605910-1798587910
-#EXTINF:-1 tvg-chno="299" tvg-id="x001.event.8e7ae2aae72b3e51" tvg-name="Charlotte Hornets vs Orlando Magic" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Charlotte Hornets vs Orlando Magic
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910212
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910212/index.m3u8?st=eJ2zksIM7l7oNBLjMUoV7w&e=1798608609
 #EXTINF:-1 tvg-chno="300" tvg-id="x001.event.8e7ae2aae72b3e51" tvg-name="Charlotte Hornets vs Orlando Magic" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Charlotte Hornets vs Orlando Magic
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6890,10 +6753,6 @@ https://khala.futvivosk.com/global/nba4/index.m3u8?token=d89d0c693abc8856aa2bb0c
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-8bba18be.mlb9.com/6b34e436.4259feb5i5c3b601d.20a3a.106cdcf9/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="192" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[Basketball] Philadelphia 76ers vs. Sacramento Kings 3 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[Basketball] Philadelphia 76ers vs. Sacramento Kings 3 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-857a35e85fce06112a99.m3u8?cdn=1
 #EXTINF:-1 tvg-chno="303" tvg-id="x001.event.dcdbfd4b7537dd26" tvg-name="Philadelphia 76ers vs Sacramento Kings" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Philadelphia 76ers vs Sacramento Kings
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910218
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6970,10 +6829,6 @@ https://9.ftlly.com:443/nba08/mono.m3u8?token=99acd8f850848dee06f1113d6d697bea9d
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-5d763f4c.mlb9.com/6b34c815.2177ecc4i5c3b601d.20a11.16ff0067/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="317" tvg-id="x001.event.99cd81ba339c803e" tvg-name="Memphis Grizzlies vs San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Memphis Grizzlies vs San Antonio Spurs
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910215
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://candyshop.st/live3/tv401910215/index.m3u8?st=cHGwODbzzLa0Jwjds0cz2w&e=1798612208
 #EXTINF:-1 tvg-chno="318" tvg-id="x001.event.99cd81ba339c803e" tvg-name="Memphis Grizzlies vs San Antonio Spurs" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",Memphis Grizzlies vs San Antonio Spurs
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6982,14 +6837,6 @@ https://khala.futvivosk.com/global/nba5/index.m3u8?token=bd0860c3467145d859ad786
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=ivc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer:443/ivc/mono.m3u8?token=814cf45339ce75ddfa81af78f47f99bae09fab13-2e-1798620305-1798602305
-#EXTINF:-1 tvg-chno="338" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Texas A&M vs Prairie View A&M (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Texas A&M vs Prairie View A&M (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63659?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63659/load-playlist
-#EXTINF:-1 tvg-chno="339" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Texas vs A&M–Commerce (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Texas vs A&M–Commerce (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63661?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63661/load-playlist
 #EXTINF:-1 tvg-chno="340" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] UCLA vs San Diego St (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] UCLA vs San Diego St (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63675?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -6998,10 +6845,6 @@ https://chatgpt.hereisman.net/playlist/63675/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63676?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63676/load-playlist
-#EXTINF:-1 tvg-chno="342" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Vanderbilt vs Alcorn St. (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NCAA Men] Vanderbilt vs Alcorn St. (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63651?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63651/load-playlist
 #EXTINF:-1 tvg-chno="320" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Washington Wizards vs Toronto Raptors | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Events · Basketball" x-src="ip2.m3u8",[NBA] Washington Wizards vs Toronto Raptors | NBA League Pass 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
