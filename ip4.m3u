@@ -1,9 +1,9 @@
 #EXTM3U
-#PLAYLIST: RoxieStreams - December 29, 2026 at 09:30 PM EST
+#PLAYLIST: RoxieStreams - December 29, 2026 at 10:30 PM EST
 # Total categories: 7
 # Total events: 58
 # Working streams: 50
-# Total stream links: 61
+# Total stream links: 62
 
 
 #EXTINF:-1 tvg-id="rs-k-1-world-max-ee7d48" tvg-name="K-1 World MAX" tvg-url="https://roxiestreams.info/ppv-streams-1" group-title="FIGHTING RS",K-1 World MAX - Dec 29 (12:00 AM EST) EST
@@ -322,7 +322,13 @@ https://admin2.formaturamaxi.com.br/nhl5.m3u8|Referer=https://roxiestreams.info/
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/nba9.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin2.formaturamaxi.com.br/nba4.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="rs-houston-rockets-vs-los-angeles-lakers-80aec7" tvg-name="Houston Rockets vs Los Angeles Lakers" tvg-url="https://roxiestreams.info/nba-streams-9" group-title="NBA RS",Houston Rockets vs Los Angeles Lakers - Dec 29 (10:30 PM EST) EST (Stream 2)
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://admin.formaturamaxi.com.br/nba4.m3u8|Referer=https://roxiestreams.info/|Origin=https://roxiestreams.info|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="rs-aew-0e60de" tvg-name="AEW" tvg-url="https://roxiestreams.info/aew" group-title="FIGHTING RS",AEW - Dec 30 (8:00 PM EST) EST
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
