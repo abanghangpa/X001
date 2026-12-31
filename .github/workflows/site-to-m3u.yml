@@ -49,4 +49,11 @@ jobs:
           git add fullmatchreplays.m3u reports/fullmatchreplays.csv
           if git diff --cached --quiet; then echo "No playlist changes."; exit 0; fi
           git commit -m "Build FullMatchReplays playlist"
-          git push
+          # Other repository workflows may update main at the same time.
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          echo "Could not push after five attempts." >&2
+          exit 1
