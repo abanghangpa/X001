@@ -1,9 +1,21 @@
 {
   "name": "FullMatchReplays",
-  "start_urls": ["https://fullmatchreplays.net/"],
-  "allowed_domains": ["fullmatchreplays.net"],
+  "start_urls": [
+    "https://fullmatchreplays.net/"
+  ],
+  "allowed_domains": [
+    "fullmatchreplays.net"
+  ],
   "max_pages": 80,
   "render_wait_ms": 5000,
   "detail_wait_ms": 2500,
-  "delay_seconds": 1.0
+  "delay_seconds": 1,
+  "inspect_external_players": true,
+  "external_player_domains": [
+    "rubyvod.com",
+    "my3cloud.com",
+    "loadme.cc"
+  ],
+  "max_external_players": 40,
+  "external_player_wait_ms": 6000
 }
