@@ -1,0 +1,43 @@
+name: Inspect Rubyvod target for Abah2jer
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/inspect_rubyvod_target.py"
+      - ".github/workflows/inspect-rubyvod-target.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: inspect-rubyvod-target
+  cancel-in-progress: false
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright Chromium
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Inspect public Rubyvod player page
+        run: python scripts/inspect_rubyvod_target.py
+      - name: Commit target playlist and diagnostics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+abanghangpa@users.noreply.github.com"
+          git add rubyvod-5jig9ywh7t0o.m3u reports/rubyvod-5jig9ywh7t0o.csv reports/rubyvod-5jig9ywh7t0o-diagnostics.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Inspect Rubyvod target playback for Abah2jer"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          echo "Could not push after five attempts." >&2
+          exit 1
