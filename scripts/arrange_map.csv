@@ -30,6 +30,8 @@ source,group_pattern,target,name_pattern
 *,^Pluto TV US · ,Entertainment
 *,^FootOnSat · ,=MATCH
 *,^1 Pix Media$,-
+# ── Replay sources: keep authorised on-demand replays together ──
+*,^Replay$,Replay
 # Astro's Self Service channel (service 5128), under every name the lists give it
 *,.*,-,^\s*\d*\s*(Astro\s+)?Self[\s-]*Service\b|^\s*Astro 5128\s*$|\(5128-sat\)
 *,^$,-
@@ -111,7 +113,7 @@ ip9.m3u,^Live Events & Pop-up Channels$,Sports,^(Telewebion Sport Iran|IRIB Iran
 ip9.m3u,^Live Events & Pop-up Channels$,Events
 ip9.m3u,^Cloud Channels by BambooCloud$,Other · ip9
 ip9.m3u,^Test Centre$,Other · Test Centre
-ip9.m3u,^(Our Radio|World Radio|Borneo Radio|RTM Radio|Web Radio|Media Prima Radio|The Star Radio|Peninsular Malaysia Radio|Astro Radio)$,Music & Radio
+ip9.m3u,^(Our Radio|World Radio|Borneo Radio|RTM Radio|Media Prima Radio|The Star Radio|Peninsular Malaysia Radio|Astro Radio)$,Music & Radio
 
 # ── ip10: Astro lineup (split mixed groups by channel identity) ──
 ip10.m3u,^Astro$,Malaysia TV
@@ -139,6 +141,3 @@ ip10.m3u,^PPV$,Malaysia TV
 ip10.m3u,^Mediacorp SG$,Singapore & Brunei
 
 ip11.m3u,^SPORTS$,Malaysia TV,^\s*\d*\s*(Astro |Stadium Astro|Unifi Sports)
-
-
-
