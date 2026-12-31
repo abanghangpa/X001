@@ -1,0 +1,9 @@
+{
+  "name": "FullMatchReplays",
+  "start_urls": ["https://fullmatchreplays.net/"],
+  "allowed_domains": ["fullmatchreplays.net"],
+  "max_pages": 80,
+  "render_wait_ms": 5000,
+  "detail_wait_ms": 2500,
+  "delay_seconds": 1.0
+}
