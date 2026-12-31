@@ -110,3 +110,5 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Workflow trigger refresh: focused inspection remains limited to the specified public page.
