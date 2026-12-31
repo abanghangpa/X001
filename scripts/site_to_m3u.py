@@ -18,7 +18,7 @@ def is_direct_media_url(v): return urlparse(v).path.lower().endswith(MEDIA_SUFFI
 def same_allowed_domain(url,domains):
     host=(urlparse(url).hostname or "").lower()
     return any(host==d or host.endswith("."+d) for d in domains)
-def safe_title(v): return re.sub(r"\s+"," ",v or "").strip().replace(","," - ")
+def safe_title(v): return re.sub(r"\s+"," ",(v or "").replace(","," - ")).strip()
 def collect_source(cfg,max_pages=None):
     if sync_playwright is None: raise RuntimeError("Install Playwright: pip install playwright")
     domains=[d.lower() for d in cfg["allowed_domains"]]; limit=max_pages or int(cfg.get("max_pages",80))
