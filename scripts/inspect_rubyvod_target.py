@@ -23,8 +23,9 @@ def safe_media_url(url):
         p = urlparse(url)
         if p.scheme not in ("http", "https") or not p.netloc:
             return False
-        keys = {x.split("=", 1)[0].lower() for x in p.query.split("&") if x}
-        if keys & SENSITIVE_KEYS:
+        # Reject all query strings and fragments: CDN signatures often use opaque parameter names.
+        # Only query-free URLs are suitable candidates for a reusable playlist.
+        if p.query or p.fragment:
             return False
         return p.path.lower().endswith(MEDIA_EXTS)
     except Exception:
