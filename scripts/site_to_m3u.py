@@ -170,6 +170,54 @@ def collect_source(cfg, max_pages=None):
             finally:
                 page.remove_listener("response", on_response)
             time.sleep(float(cfg.get("delay_seconds", 1.0)))
+
+        # Optional second-stage inspection of publicly reachable third-party player pages.
+        # Only inspect explicitly allowlisted hosts; never log in or bypass access controls.
+        if cfg.get("inspect_external_players", False):
+            external_domains = [d.lower() for d in cfg.get("external_player_domains", [])]
+            external_pages = [r for r in discovered_external
+                              if r.get("kind") == "embedded-player-page"
+                              and same_allowed_domain(r["url"], external_domains)]
+            external_limit = int(cfg.get("max_external_players", 40))
+            for i, item in enumerate(external_pages[:external_limit], 1):
+                media, response_media = set(), []
+                def on_player_response(resp):
+                    try:
+                        ctype = resp.headers.get("content-type", "").lower()
+                        if any(x in ctype for x in ("mpegurl", "x-mpegurl", "video/mp4", "video/webm")):
+                            response_media.append(resp.url)
+                        elif is_direct_media_url(resp.url):
+                            response_media.append(resp.url)
+                    except Exception:
+                        pass
+                page.on("response", on_player_response)
+                try:
+                    page.goto(item["url"], wait_until="domcontentloaded", timeout=30000)
+                    page.wait_for_timeout(int(cfg.get("external_player_wait_ms", 5000)))
+                    title = safe_title(page.title()) or item["title"] or item["url"]
+                    candidates = response_media
+                    candidates += page.locator("video[src], video source[src]").evaluate_all(
+                        "(els) => els.map(e => e.src || e.getAttribute('src'))")
+                    for raw in candidates:
+                        url = urljoin(item["url"], raw)
+                        if not is_http_url(url) or not is_direct_media_url(url):
+                            continue
+                        # Do not persist URLs carrying common authentication/signature parameters.
+                        query_keys = {k.lower() for k in re.findall(r"[?&]([^=&#]+)=", url)}
+                        if query_keys.intersection({"token", "auth", "authorization", "signature",
+                                                    "sig", "key", "hdnea", "expires", "policy"}):
+                            continue
+                        media.add(url)
+                    for url in sorted(media):
+                        records.append({"title": title, "source_page": item["url"],
+                                        "url": url, "kind": "direct-media"})
+                    print(f"[player {i}/{min(len(external_pages), external_limit)}] "
+                          f"{title}: {len(media)} public media URL(s)")
+                except Exception as exc:
+                    print(f"Player inspection warning {item['url']}: {exc}", file=sys.stderr)
+                finally:
+                    page.remove_listener("response", on_player_response)
+                time.sleep(float(cfg.get("delay_seconds", 1.0)))
         browser.close()
     for line in diagnostics:
         print("DISCOVERY: " + line)
