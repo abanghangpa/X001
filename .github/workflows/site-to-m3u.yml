@@ -1,0 +1,46 @@
+name: Build replay playlist
+on:
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "Maximum match pages to inspect (1-150)"
+        required: false
+        default: "80"
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: site-to-m3u
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out X001
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Extract public match and player links
+        run: |
+          count="\${{ inputs.max_pages }}"
+          if ! [[ "$count" =~ ^[0-9]+$ ]] || [ "$count" -lt 1 ] || [ "$count" -gt 150 ]; then
+            echo "max_pages must be between 1 and 150" >&2
+            exit 1
+          fi
+          python scripts/site_to_m3u.py --config sources/fullmatchreplays.json --out fullmatchreplays.m3u --report reports/fullmatchreplays.csv --max-pages "$count"
+      - name: Commit generated playlist and extraction report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fullmatchreplays.m3u reports/fullmatchreplays.csv
+          if git diff --cached --quiet; then echo "No playlist changes."; exit 0; fi
+          git commit -m "Build FullMatchReplays playlist"
+          git push
