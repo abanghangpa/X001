@@ -1,9 +1,12 @@
 #EXTM3U
-#PLAYLIST: The TV App - January 01, 2027 at 02:30 PM EST
+#PLAYLIST: The TV App - January 01, 2027 at 03:00 PM EST
 # Total categories: 7
-# Total events: 15
+# Total events: 14
 # Working streams: 13
 
+
+#EXTINF:-1 tvg-id="AEW_New_Years_Smash" tvg-name="AEW New Years Smash" tvg-logo="https://pbs.twimg.com/profile_images/2033318081175621633/JctrbH2d_400x400.jpg" group-title="AEW Wrestling",AEW New Years Smash [4:45 PM ET]
+http://193.47.62.41/hls/GOOO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship [3:15 PM ET]
 http://193.47.62.55/hls/BSSSA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -40,6 +43,3 @@ https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u
 
 #EXTINF:-1 tvg-id="Anaheim_Ducks_New_vs_Jersey_Devils" tvg-name="Anaheim Ducks New vs Jersey Devils" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Anaheim Ducks New vs Jersey Devils [5:00 PM ET]
 https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Zimamoto_vs_Jamus_SC" tvg-name="Zimamoto vs Jamus SC" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Tanzania Cup",Zimamoto vs Jamus SC [1:00 PM ET]
-http://193.47.62.55/hls/BSSSAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
