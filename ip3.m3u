@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - January 01, 2027 at 08:00 AM EST
-# Total categories: 7
-# Total events: 10
-# Working streams: 8
+#PLAYLIST: The TV App - January 01, 2027 at 08:30 AM EST
+# Total categories: 9
+# Total events: 13
+# Working streams: 11
 
 
 #EXTINF:-1 tvg-id="Cyclocross_in_Baal_Belgium" tvg-name="Cyclocross in Baal Belgium" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Cyclocross",Cyclocross in Baal Belgium [8:45 AM ET]
@@ -10,6 +10,9 @@ http://193.47.62.55/hls/BSSS.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 
 #EXTINF:-1 tvg-id="Darts_PDC_World_Championship" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship [8:45 AM ET]
 http://193.47.62.55/hls/BSSSA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Al_Ahly_vs_Petrojet" tvg-name="Al Ahly vs Petrojet" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Cup",Al Ahly vs Petrojet [11:00 AM ET]
+http://193.47.62.55/hls/BSSSAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Millwall_vs_Wolves___CH_1" tvg-name="Millwall vs Wolves - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Millwall vs Wolves - CH 1 [8:30 AM ET]
 http://193.47.62.50/hls/BSSSAAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -20,8 +23,14 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563797_gqzm.m3u8|referer=http://www.faw
 #EXTINF:-1 tvg-id="Abha_vs_Al_Fateh" tvg-name="Abha vs Al Fateh" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Premier League",Abha vs Al Fateh [8:50 AM ET]
 http://193.47.62.55/hls/BSSSAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Neom_SC_vs_Al_Ahli_SC" tvg-name="Neom SC vs Al Ahli SC" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Premier League",Neom SC vs Al Ahli SC [10:00 AM ET]
+http://193.47.62.55/hls/BSSSAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Cross_Country_Skiing_World_Cup" tvg-name="Cross Country Skiing World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Ski Cross",Cross Country Skiing World Cup [5:30 AM ET]
 http://193.47.62.50/hls/feeee.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Ski_Jumping_World_Cup" tvg-name="Ski Jumping World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Ski Jumping",Ski Jumping World Cup [11:15 AM ET]
+http://193.47.62.55/hls/BSSS.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Coastal_Union_vs_Mbeya_City" tvg-name="Coastal Union vs Mbeya City" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Tanzania Ligi Kuu Bara",Coastal Union vs Mbeya City [9:00 AM ET]
 http://193.47.62.55/hls/BSSSAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
